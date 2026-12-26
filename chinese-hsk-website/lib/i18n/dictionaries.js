@@ -1,8 +1,9 @@
 import { arabicUiReplacements } from "./ui-replacements.js";
+import { vi } from "./vi.js";
 
 export const languages = {
   en: { label: "English", dir: "ltr" },
-  ar: { label: "\u0627\u0644\u0639\u0631\u0628\u064a\u0629", dir: "rtl" },
+  vi: { label: "Tiếng Việt", dir: "ltr" },
 };
 
 export const dictionary = {
@@ -2099,6 +2100,12 @@ export function getLocalizedExample(example, lang = "en") {
 
 export function t(key, lang = "en") {
   if (!key) return "";
+  if (lang === "vi") {
+    if (vi[key]) return vi[key];
+    // Some callers pass the English text instead of a key.
+    const match = Object.keys(dictionary).find((k) => dictionary[k].en === key);
+    if (match && vi[match]) return vi[match];
+  }
   if (dictionary[key]?.[lang]) {
     return dictionary[key][lang];
   }
@@ -2123,54 +2130,54 @@ export function t(key, lang = "en") {
 export { arabicUiReplacements };
 
 export const levelThemeScenes = {
-  1: { en: "First conversations", zh: "初识会话", ar: "أول المحادثات" },
-  2: { en: "Daily confidence", zh: "日常自信", ar: "ثقة يومية" },
-  3: { en: "Real situations", zh: "真实场景", ar: "مواقف واقعية" },
-  4: { en: "Complex stories", zh: "丰富语篇", ar: "قصص أكثر تعقيدا" },
-  5: { en: "Fluent flow", zh: "流畅表达", ar: "طلاقة متدرجة" },
-  6: { en: "Advanced mastery", zh: "高级精通", ar: "إتقان متقدم" },
+  1: { en: "First conversations", zh: "初识会话", vi: "Hội thoại đầu tiên" },
+  2: { en: "Daily confidence", zh: "日常自信", vi: "Tự tin mỗi ngày" },
+  3: { en: "Real situations", zh: "真实场景", vi: "Tình huống thực tế" },
+  4: { en: "Complex stories", zh: "丰富语篇", vi: "Bài dài hơn" },
+  5: { en: "Fluent flow", zh: "流畅表达", vi: "Trôi chảy hơn" },
+  6: { en: "Advanced mastery", zh: "高级精通", vi: "Thành thạo nâng cao" },
 };
 
 export const levelThemeTones = {
   1: {
     en: "Start speaking with high-frequency words.",
     zh: "用高频词汇开启日常表达。",
-    ar: "ابدأ التحدث بالكلمات الأكثر استخداما.",
+    vi: "Bắt đầu nói với những từ thông dụng nhất.",
   },
   2: {
     en: "Connect familiar ideas into longer exchanges.",
     zh: "将熟悉的观点串联成更长对话。",
-    ar: "اربط الأفكار المألوفة في حوارات أطول.",
+    vi: "Nối các ý quen thuộc thành đoạn dài hơn.",
   },
   3: {
     en: "Handle plans, preferences, and practical needs.",
     zh: "应对计划、喜好与实际生活需求。",
-    ar: "تعامل مع الخطط والتفضيلات والاحتياجات اليومية.",
+    vi: "Nói về kế hoạch, sở thích và nhu cầu hằng ngày.",
   },
   4: {
     en: "Discuss work, travel, study, and opinions.",
     zh: "探讨工作、旅行、学术与各方见解。",
-    ar: "ناقش العمل والسفر والدراسة والآراء.",
+    vi: "Bàn về công việc, du lịch, học tập và quan điểm.",
   },
   5: {
     en: "Grow into nuanced listening and expression.",
     zh: "提升对细腻语感的听辨与深层表达。",
-    ar: "طوّر الاستماع والتعبير بتفاصيل أدق.",
+    vi: "Nghe và diễn đạt tinh tế hơn.",
   },
   6: {
     en: "Build advanced vocabulary, grammar, and reading confidence with focused practice units.",
     zh: "借助针对性训练单元建立高级词汇、语法及阅读自信。",
-    ar: "ابن مفردات متقدمة وقواعد وثقة في القراءة من خلال وحدات تدريب مركزة.",
+    vi: "Xây vốn từ, ngữ pháp nâng cao và sự tự tin khi đọc.",
   },
 };
 
 export const grammarLevelLabels = {
-  1: { en: "Sentence basics", zh: "基础句型", ar: "أساسيات الجملة" },
-  2: { en: "Daily patterns", zh: "日常句式", ar: "الأنماط اليومية" },
-  3: { en: "Longer ideas", zh: "复合意群", ar: "أفكار أطول" },
-  4: { en: "Connected speech", zh: "连贯语段", ar: "الكلام المتصل" },
-  5: { en: "Advanced flow", zh: "高级流畅", ar: "طلاقة متقدمة" },
-  6: { en: "Polished expression", zh: "精准润色", ar: "تعبير متقن" },
+  1: { en: "Sentence basics", zh: "基础句型", vi: "Câu cơ bản" },
+  2: { en: "Daily patterns", zh: "日常句式", vi: "Mẫu câu hằng ngày" },
+  3: { en: "Longer ideas", zh: "复合意群", vi: "Ý dài hơn" },
+  4: { en: "Connected speech", zh: "连贯语段", vi: "Nói liền mạch" },
+  5: { en: "Advanced flow", zh: "高级流畅", vi: "Trôi chảy nâng cao" },
+  6: { en: "Polished expression", zh: "精准润色", vi: "Diễn đạt trau chuốt" },
 };
 
 export function getLevelScene(level, lang = "en") {

@@ -14,6 +14,10 @@ export default function ConversationLevelHero({
       title: `محادثات HSK ${level}`,
       body: `اختر من بين ${conversationCount} درساً، واقرأ المحادثات مع خيارات إظهار النطق الصوتي والترجمة ودعم الاستماع.`,
     },
+    vi: {
+      title: `Hội thoại HSK ${level}`,
+      body: `Chọn trong ${conversationCount} bài, đọc hội thoại với pinyin, bản dịch và phần nghe tùy chọn.`,
+    },
     en: {
       title: `HSK ${level} conversations`,
       body: `Choose from ${conversationCount} lessons and read each conversation with optional pinyin, translation, and listening support.`,

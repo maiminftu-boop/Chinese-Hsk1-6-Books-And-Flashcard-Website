@@ -17,7 +17,7 @@ export const viewport = {
 export const metadata = {
   title: "Mandarin Flow HSK",
   description:
-    "Conversation-based HSK 3.0 Chinese learning for English, Chinese, and Arabic learners.",
+    "Conversation-based HSK 3.0 Chinese learning for English, Chinese, and Vietnamese learners.",
   icons: {
     icon: [
       { url: "/icon.svg", type: "image/svg+xml" },

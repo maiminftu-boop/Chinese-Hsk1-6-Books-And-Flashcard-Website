@@ -179,7 +179,7 @@ export default function BooksView() {
                       : "text-slate-600 hover:text-slate-950"
                   }`}
                 >
-                  {language === "ar" ? "القواعد" : language === "zh" ? "语法手册" : "Grammar"}
+                  {language === "vi" ? "Ngữ pháp" : language === "ar" ? "القواعد" : language === "zh" ? "语法手册" : "Grammar"}
                 </button>
                 <button
                   type="button"
@@ -253,7 +253,7 @@ export default function BooksView() {
                       {activeWordsCount && (
                         <div className="shrink-0 whitespace-nowrap rounded-full border border-slate-200/80 bg-white/95 px-3 py-1 shadow-2xs">
                           <span className="text-xs font-black text-slate-700">
-                            {activeWordsCount} {language === "ar" ? "كلمة" : language === "zh" ? "词" : "Words"}
+                            {activeWordsCount} {language === "vi" ? "từ" : language === "ar" ? "كلمة" : language === "zh" ? "词" : "Words"}
                           </span>
                         </div>
                       )}
@@ -296,7 +296,7 @@ export default function BooksView() {
                     ) : (
                       <div className="mt-3.5 inline-flex items-center gap-1.5 rounded-lg border border-slate-200/70 bg-white/60 px-2.5 py-1 text-[11px] font-bold text-slate-600">
                         <span className="h-1.5 w-1.5 rounded-full bg-slate-400"></span>
-                        <span>{language === "ar" ? "الدورة القياسية الرسمية (HSK 2.0)" : language === "zh" ? "官方标准教程 (HSK 2.0)" : "Official Standard Course (HSK 2.0)"}</span>
+                        <span>{language === "vi" ? "Giáo trình chuẩn (HSK 2.0)" : language === "ar" ? "الدورة القياسية الرسمية (HSK 2.0)" : language === "zh" ? "官方标准教程 (HSK 2.0)" : "Official Standard Course (HSK 2.0)"}</span>
                       </div>
                     )}
                   </div>
@@ -355,7 +355,7 @@ export default function BooksView() {
                                     <svg className="h-3 w-3 text-slate-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
                                       <path strokeLinecap="round" strokeLinejoin="round" d="M5.25 5.653c0-.856.917-1.398 1.667-.986l11.54 6.348a1.125 1.125 0 010 1.971l-11.54 6.347a1.125 1.125 0 01-1.667-.985V5.653z" />
                                     </svg>
-                                    <span>{language === "ar" ? "استماع" : language === "zh" ? "在线试听" : "Listen Audio"}</span>
+                                    <span>{language === "vi" ? "Nghe" : language === "ar" ? "استماع" : language === "zh" ? "在线试听" : "Listen Audio"}</span>
                                     <span className="text-[10px] text-slate-400">↗</span>
                                   </a>
                                 )}
@@ -369,7 +369,7 @@ export default function BooksView() {
                                     <svg className="h-3 w-3 text-slate-200" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
                                       <path strokeLinecap="round" strokeLinejoin="round" d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5M16.5 12L12 16.5m0 0L7.5 12m4.5 4.5V3" />
                                     </svg>
-                                    <span>{language === "ar" ? "مجلد الصوتيات" : language === "zh" ? "音频目录" : "Drive Audios"}</span>
+                                    <span>{language === "vi" ? "Thư mục audio" : language === "ar" ? "مجلد الصوتيات" : language === "zh" ? "音频目录" : "Drive Audios"}</span>
                                   </a>
                                 )}
                               </>
@@ -529,7 +529,7 @@ export default function BooksView() {
                       {/* Right Stats Pill */}
                       <div className="shrink-0 whitespace-nowrap rounded-full border border-slate-200/80 bg-white/95 px-3 py-1 shadow-2xs">
                         <span className="text-xs font-black text-slate-700">
-                          {card.items.length} {language === "ar" ? "ملفات" : language === "zh" ? "份文件" : "Packages"}
+                          {card.items.length} {language === "vi" ? "bộ tài liệu" : language === "ar" ? "ملفات" : language === "zh" ? "份文件" : "Packages"}
                         </span>
                       </div>
                     </div>

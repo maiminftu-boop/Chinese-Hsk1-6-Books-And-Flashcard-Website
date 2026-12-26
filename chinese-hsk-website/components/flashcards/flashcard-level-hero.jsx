@@ -10,6 +10,10 @@ export default function FlashcardLevelHero({ accent, level, wordCount }) {
       body: `تدرّب على ${wordCount} كلمة بالصينية، والبينيين، والمعنى، والأمثلة، وأزرار مراجعة واضحة.`,
       title: `بطاقات HSK ${level}`,
     },
+    vi: {
+      body: `Luyện ${wordCount} từ với chữ Hán, pinyin, nghĩa, ví dụ và nút chấm đơn giản.`,
+      title: `Thẻ từ HSK ${level}`,
+    },
     en: {
       body: `Practice ${wordCount} words with Mandarin, pinyin, meaning, examples, and simple review controls.`,
       title: `HSK ${level} flashcards`,
