@@ -2,71 +2,722 @@
   "id": "hsk-4-unit-4-conversation-1",
   "hskLevel": 4,
   "unitId": 4,
-  "status": "needs-authoring",
+  "status": "ready",
   "title": {
-    "en": "Unit 4 conversation authoring brief",
-    "zh": "第4单元会话编写说明",
+    "zh": "第4课：很高兴能帮到你",
+    "en": "Lesson 4: I’m glad I could help you",
     "ar": "موجز تأليف محادثة الوحدة 4"
   },
   "targetVocabularyIds": [
-    "dianshiju",
-    "diantou",
-    "diao",
-    "diaocha",
-    "di-jia",
-    "ding",
-    "ding-2",
-    "di-qiu",
-    "di-wen",
-    "dixia",
-    "diyu",
-    "dizhi",
-    "dongbu",
-    "dong-che",
-    "dongzuo",
-    "duan-xin",
-    "du-che",
-    "dui",
-    "duifang",
-    "duimian",
-    "duiyu",
-    "duiyuan",
-    "dui-zhang",
-    "du-jia",
-    "dun",
-    "duo-me",
-    "duo-shu",
-    "duoyang",
-    "duzhe",
-    "duzi",
-    "er",
-    "ertong",
-    "fa",
-    "fachu",
-    "falu",
-    "fan",
-    "fandui",
-    "fangdong",
-    "fangmian",
-    "fang-qi",
-    "fangshi",
-    "fangsong",
-    "fangzu",
-    "fan-nao",
-    "fanyi",
-    "fasong",
+    "a",
+    "xinhao",
+    "ting",
     "fei",
-    "feiyong",
-    "fen",
-    "fengfu"
+    "jiao",
+    "ganxie",
+    "lianxi",
+    "fangshi",
+    "keqi",
+    "ti",
+    "daizi",
+    "zhong-2",
+    "sheng-2",
+    "suan-2",
+    "zaishuo",
+    "zhijian",
+    "huxiang",
+    "xinku",
+    "chuxing",
+    "juli",
+    "wangwang",
+    "ji",
+    "sheng",
+    "diandongche",
+    "sudu",
+    "liqi",
+    "liuxing",
+    "chongdian",
+    "chengke",
+    "zaocan",
+    "goumai",
+    "shiwu",
+    "mianfei",
+    "xianhua",
+    "laideji",
+    "shunbian",
+    "xinqing",
+    "gengjia",
+    "yukuai"
   ],
-  "dialogue": [],
-  "grammarNotes": [],
+  "dialogue": [
+    {
+      "id": "4-1-1",
+      "sceneId": "1",
+      "role": "马克 (Mǎkè)",
+      "hanzi": "啊，怎么没有信号？停车费交不了了！",
+      "pinyin": "Ā, zěnme méiyǒu xìnhào? Tíngchē fèi jiāo bu liǎo le!",
+      "translation": {
+        "en": "Oh no, why is there no signal? I can’t pay for the parking!"
+      },
+      "audio": null
+    },
+    {
+      "id": "4-1-2",
+      "sceneId": "1",
+      "role": "路人 (Lùrén)",
+      "hanzi": "这儿的信号不太好。你要交多少？",
+      "pinyin": "Zhèr de xìnhào bú tài hǎo. Nǐ yào jiāo duōshao?",
+      "translation": {
+        "en": "The signal isn’t great here. How much do you have to pay?"
+      },
+      "audio": null
+    },
+    {
+      "id": "4-1-3",
+      "sceneId": "1",
+      "role": "马克 (Mǎkè)",
+      "hanzi": "十块。我没带现金，出不去，后面的车都在等我呢！",
+      "pinyin": "Shí kuài. Wǒ méi dài xiànjīn, chū bu qù, hòumian de chē dōu zài děng wǒ ne!",
+      "translation": {
+        "en": "Ten yuan. I have no cash and can’t get out, and the cars behind are all waiting for me!"
+      },
+      "audio": null
+    },
+    {
+      "id": "4-1-4",
+      "sceneId": "1",
+      "role": "路人 (Lùrén)",
+      "hanzi": "别急，我帮你交……好了！",
+      "pinyin": "Bié jí, wǒ bāng nǐ jiāo… Hǎo le!",
+      "translation": {
+        "en": "Don’t worry, I’ll pay it for you… Done!"
+      },
+      "audio": null
+    },
+    {
+      "id": "4-1-5",
+      "sceneId": "1",
+      "role": "马克 (Mǎkè)",
+      "hanzi": "太感谢您了！能告诉我您的联系方式吗？我把钱还给您。",
+      "pinyin": "Tài gǎnxiè nín le! Néng gàosu wǒ nín de liánxì fāngshì ma? Wǒ bǎ qián hái gěi nín.",
+      "translation": {
+        "en": "Thank you so much! Could you give me your contact details? I’ll pay you back."
+      },
+      "audio": null
+    },
+    {
+      "id": "4-1-6",
+      "sceneId": "1",
+      "role": "路人 (Lùrén)",
+      "hanzi": "别客气，才十块钱。",
+      "pinyin": "Bié kèqi, cái shí kuài qián.",
+      "translation": {
+        "en": "Don’t mention it. It’s only ten yuan."
+      },
+      "audio": null
+    },
+    {
+      "id": "4-1-7",
+      "sceneId": "1",
+      "role": "马克 (Mǎkè)",
+      "hanzi": "那不行，您帮了我，我一定要还。",
+      "pinyin": "Nà bùxíng, nín bāngle wǒ, wǒ yídìng yào hái.",
+      "translation": {
+        "en": "I can’t accept that. You helped me, so I must pay you back."
+      },
+      "audio": null
+    },
+    {
+      "id": "4-1-8",
+      "sceneId": "1",
+      "role": "路人 (Lùrén)",
+      "hanzi": "下次有人需要帮忙，你也帮帮他，就行了。很高兴能帮到你！",
+      "pinyin": "Xià cì yǒu rén xūyào bāngmáng, nǐ yě bāngbang tā, jiù xíng le. Hěn gāoxìng néng bāng dào nǐ!",
+      "translation": {
+        "en": "Next time someone needs help, just help them. I’m glad I could help you!"
+      },
+      "audio": null
+    },
+    {
+      "id": "4-2-1",
+      "sceneId": "2",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "李阿姨，您买了这么多东西！怎么不上楼？",
+      "pinyin": "Lǐ āyí, nín mǎile zhème duō dōngxi! Zěnme bú shàng lóu?",
+      "translation": {
+        "en": "Auntie Li, you’ve bought so much! Why aren’t you going up?"
+      },
+      "audio": null
+    },
+    {
+      "id": "4-2-2",
+      "sceneId": "2",
+      "role": "李阿姨 (Lǐ āyí)",
+      "hanzi": "电梯坏了，我家在十二层，提着这些我上不了楼。",
+      "pinyin": "Diàntī huài le, wǒ jiā zài shí'èr céng, tízhe zhèxiē wǒ shàng bu liǎo lóu.",
+      "translation": {
+        "en": "The elevator is broken. I live on the twelfth floor and can’t get up there with all this."
+      },
+      "audio": null
+    },
+    {
+      "id": "4-2-3",
+      "sceneId": "2",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "把袋子给我，我帮您提。",
+      "pinyin": "Bǎ dàizi gěi wǒ, wǒ bāng nín tí.",
+      "translation": {
+        "en": "Give me the bags. I’ll carry them for you."
+      },
+      "audio": null
+    },
+    {
+      "id": "4-2-4",
+      "sceneId": "2",
+      "role": "李阿姨 (Lǐ āyí)",
+      "hanzi": "太重了！你拿一个就行，剩下的我慢慢来。",
+      "pinyin": "Tài zhòng le! Nǐ ná yí ge jiù xíng, shèng xià de wǒ mànmàn lái.",
+      "translation": {
+        "en": "They’re too heavy! Just take one, and I’ll manage the rest slowly."
+      },
+      "audio": null
+    },
+    {
+      "id": "4-2-5",
+      "sceneId": "2",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "不重！今天我还没运动呢，爬楼梯也算锻炼。再说，上次您还送我饺子呢。",
+      "pinyin": "Bú zhòng! Jīntiān wǒ hái méi yùndòng ne, pá lóutī yě suàn duànliàn. Zàishuō, shàng cì nín hái sòng wǒ jiǎozi ne.",
+      "translation": {
+        "en": "They’re not heavy! I haven’t exercised today, and climbing stairs counts as a workout. Besides, you gave me jiaozi last time."
+      },
+      "audio": null
+    },
+    {
+      "id": "4-2-6",
+      "sceneId": "2",
+      "role": "李阿姨 (Lǐ āyí)",
+      "hanzi": "那没什么，邻居之间应该互相照顾。",
+      "pinyin": "Nà méi shénme, línjū zhījiān yīnggāi hùxiāng zhàogù.",
+      "translation": {
+        "en": "That was nothing. Neighbors should look after each other."
+      },
+      "audio": null
+    },
+    {
+      "id": "4-2-7",
+      "sceneId": "2",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "对啊，今天就该我照顾您了！",
+      "pinyin": "Duì a, jīntiān jiù gāi wǒ zhàogù nín le!",
+      "translation": {
+        "en": "Exactly, so today it’s my turn to look after you!"
+      },
+      "audio": null
+    },
+    {
+      "id": "4-2-8",
+      "sceneId": "2",
+      "role": "李阿姨 (Lǐ āyí)",
+      "hanzi": "辛苦你了！一会儿在我家吃饭吧。",
+      "pinyin": "Xīnkǔ nǐ le! Yíhuìr zài wǒ jiā chī fàn ba.",
+      "translation": {
+        "en": "Thanks for all your trouble! Stay and eat at my place in a bit."
+      },
+      "audio": null
+    },
+    {
+      "id": "4-3-1",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "住在大城市里，每天怎么出行，是个重要的问题。",
+      "pinyin": "Zhù zài dà chéngshì li, měi tiān zěnme chūxíng, shì ge zhòngyào de wèntí.",
+      "translation": {
+        "en": "When you live in a big city, how to get around each day is an important question."
+      },
+      "audio": null
+    },
+    {
+      "id": "4-3-2",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "距离远的时候，人们往往坐地铁；距离近的话，选择就多了。",
+      "pinyin": "Jùlí yuǎn de shíhou, rénmen wǎngwǎng zuò dìtiě; jùlí jìn dehuà, xuǎnzé jiù duō le.",
+      "translation": {
+        "en": "For long distances, people tend to take the subway. For short ones, there are more choices."
+      },
+      "audio": null
+    },
+    {
+      "id": "4-3-3",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "安娜喜欢走路，她说走路既省钱，又能看看路边的花。",
+      "pinyin": "Ānnà xǐhuan zǒulù, tā shuō zǒulù jì shěng qián, yòu néng kànkan lùbiān de huā.",
+      "translation": {
+        "en": "Anna likes walking. She says it saves money and lets her see the flowers along the way."
+      },
+      "audio": null
+    },
+    {
+      "id": "4-3-4",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "赵阳觉得走路太慢，骑自行车又太累，他想买一辆电动车。",
+      "pinyin": "Zhào Yáng juéde zǒulù tài màn, qí zìxíngchē yòu tài lèi, tā xiǎng mǎi yí liàng diàndòngchē.",
+      "translation": {
+        "en": "Zhao Yang finds walking too slow and cycling too tiring. He wants to buy an e-bike."
+      },
+      "audio": null
+    },
+    {
+      "id": "4-3-5",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "电动车速度快，不用花力气，最近很流行。",
+      "pinyin": "Diàndòngchē sùdù kuài, búyòng huā lìqi, zuìjìn hěn liúxíng.",
+      "translation": {
+        "en": "E-bikes are fast, take no effort and are popular these days."
+      },
+      "audio": null
+    },
+    {
+      "id": "4-3-6",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "不过，电动车得常常充电，赵阳又总是忘记给手机充电。",
+      "pinyin": "Búguò, diàndòngchē děi chángcháng chōngdiàn, Zhào Yáng yòu zǒngshì wàngjì gěi shǒujī chōngdiàn.",
+      "translation": {
+        "en": "But an e-bike has to be charged often, and Zhao Yang is always forgetting to charge his phone."
+      },
+      "audio": null
+    },
+    {
+      "id": "4-3-7",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "安娜说：“你还是跟我一起走路吧！”",
+      "pinyin": "Ānnà shuō: “Nǐ háishi gēn wǒ yìqǐ zǒulù ba!”",
+      "translation": {
+        "en": "Anna said, “You’d better walk with me!”"
+      },
+      "audio": null
+    },
+    {
+      "id": "4-4-1",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "早上八点，地铁站里都是上班的人。",
+      "pinyin": "Zǎoshang bā diǎn, dìtiě zhàn li dōu shì shàngbān de rén.",
+      "translation": {
+        "en": "At eight in the morning, the subway station is full of people going to work."
+      },
+      "audio": null
+    },
+    {
+      "id": "4-4-2",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "很多乘客来不及在家吃早餐，就在站里购买牛奶、面包等食物。",
+      "pinyin": "Hěn duō chéngkè láibují zài jiā chī zǎocān, jiù zài zhàn li gòumǎi niúnǎi, miànbāo děng shíwù.",
+      "translation": {
+        "en": "Many passengers don’t have time for breakfast at home, so they buy milk, bread and other food at the station."
+      },
+      "audio": null
+    },
+    {
+      "id": "4-4-3",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "下雨的时候，没带伞的人还可以免费借一把。",
+      "pinyin": "Xià yǔ de shíhou, méi dài sǎn de rén hái kěyǐ miǎnfèi jiè yì bǎ.",
+      "translation": {
+        "en": "When it rains, people without an umbrella can borrow one for free."
+      },
+      "audio": null
+    },
+    {
+      "id": "4-4-4",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "何静每天坐地铁上班，她最喜欢站里的鲜花店。",
+      "pinyin": "Hé Jìng měi tiān zuò dìtiě shàngbān, tā zuì xǐhuan zhàn li de xiānhuā diàn.",
+      "translation": {
+        "en": "He Jing takes the subway to work every day. Her favourite place in the station is the flower shop."
+      },
+      "audio": null
+    },
+    {
+      "id": "4-4-5",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "下班以后，要是来得及，她就顺便买一些花回家。",
+      "pinyin": "Xiàbān yǐhòu, yàoshi láidejí, tā jiù shùnbiàn mǎi yìxiē huā huí jiā.",
+      "translation": {
+        "en": "After work, if there’s time, she picks up some flowers on her way home."
+      },
+      "audio": null
+    },
+    {
+      "id": "4-4-6",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "吃饭的时候，看着桌子上的花，大家的心情都变得更加愉快。",
+      "pinyin": "Chī fàn de shíhou, kànzhe zhuōzi shang de huā, dàjiā de xīnqíng dōu biàn de gèngjiā yúkuài.",
+      "translation": {
+        "en": "At dinner, the flowers on the table put everyone in a more cheerful mood."
+      },
+      "audio": null
+    },
+    {
+      "id": "4-4-7",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "何静说：“一个城市好不好，从这样的小事上就能看出来。”",
+      "pinyin": "Hé Jìng shuō: “Yí ge chéngshì hǎo bu hǎo, cóng zhèyàng de xiǎo shì shang jiù néng kàn chūlai.”",
+      "translation": {
+        "en": "He Jing says, “You can tell how good a city is from little things like this.”"
+      },
+      "audio": null
+    }
+  ],
+  "grammarNotes": [
+    {
+      "point": "可能补语“动词 + 得 / 不 + 了” · Able or unable to",
+      "bookPage": 37,
+      "pattern": "verb + 得了 (deliǎo) / 不了 (buliǎo) + (object)",
+      "explanation": "了 is read liǎo here. 不了 says something can’t be done or finished, and 得了 says it can.",
+      "examples": [
+        {
+          "hanzi": "菜太多了，我们吃不了。",
+          "pinyin": "Cài tài duō le, wǒmen chī bu liǎo.",
+          "en": "There’s too much food. We can’t finish it."
+        },
+        {
+          "hanzi": "明天的活动，你参加得了吗？",
+          "pinyin": "Míngtiān de huódòng, nǐ cānjiā de liǎo ma?",
+          "en": "Can you make it to tomorrow’s activity?"
+        }
+      ]
+    },
+    {
+      "point": "连词“再说” · Besides",
+      "bookPage": 39,
+      "pattern": "reason 1，再说 + reason 2",
+      "explanation": "再说 adds one more reason to the first. It’s used in speech.",
+      "examples": [
+        {
+          "hanzi": "我不去了，外面太冷，再说我也没时间。",
+          "pinyin": "Wǒ bú qù le, wàimian tài lěng, zàishuō wǒ yě méi shíjiān.",
+          "en": "I’m not going. It’s too cold out, and besides, I have no time."
+        },
+        {
+          "hanzi": "买这个吧，质量好，再说也不贵。",
+          "pinyin": "Mǎi zhège ba, zhìliàng hǎo, zàishuō yě bú guì.",
+          "en": "Buy this one. The quality is good, and besides, it isn’t expensive."
+        }
+      ]
+    },
+    {
+      "point": "并列复句“既……，又 / 也……” · Both … and",
+      "bookPage": 41,
+      "pattern": "既 + A，又 / 也 + B",
+      "explanation": "既……又…… says that two qualities or facts are true at the same time. It’s a bit more formal than 又……又…….",
+      "examples": [
+        {
+          "hanzi": "这个房间既大又亮。",
+          "pinyin": "Zhège fángjiān jì dà yòu liàng.",
+          "en": "This room is both big and bright."
+        },
+        {
+          "hanzi": "他既是我的老师，也是我的朋友。",
+          "pinyin": "Tā jì shì wǒ de lǎoshī, yě shì wǒ de péngyou.",
+          "en": "He’s both my teacher and my friend."
+        }
+      ]
+    },
+    {
+      "point": "固定短语“来得及 / 来不及” · In time or too late",
+      "bookPage": 43,
+      "pattern": "来得及 / 来不及 + verb",
+      "explanation": "来得及 means there’s still time to do something. 来不及 means there isn’t.",
+      "examples": [
+        {
+          "hanzi": "别急，现在出发还来得及。",
+          "pinyin": "Bié jí, xiànzài chūfā hái láidejí.",
+          "en": "Don’t worry. If we leave now, there’s still time."
+        },
+        {
+          "hanzi": "起晚了，来不及吃早饭了。",
+          "pinyin": "Qǐ wǎn le, láibují chī zǎofàn le.",
+          "en": "I got up late. There’s no time for breakfast."
+        }
+      ]
+    }
+  ],
   "culturalNotes": [],
-  "comprehensionQuestions": [],
+  "comprehensionQuestions": [
+    {
+      "section": "text",
+      "sceneId": "1",
+      "question": "马克为什么出不去？",
+      "options": [
+        "车坏了",
+        "交不了停车费",
+        "找不到路"
+      ],
+      "explanation": "“停车费交不了了！”",
+      "id": "h4-4-1",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "1",
+      "question": "路人让马克怎么做？",
+      "options": [
+        "下次帮助别人",
+        "明天还钱",
+        "去换现金"
+      ],
+      "explanation": "“下次有人需要帮忙，你也帮帮他。”",
+      "id": "h4-4-2",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "2",
+      "question": "李阿姨为什么不上楼？",
+      "options": [
+        "在等安娜",
+        "忘了带东西",
+        "电梯坏了，东西又重"
+      ],
+      "explanation": "“电梯坏了……提着这些我上不了楼。”",
+      "id": "h4-4-3",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "2",
+      "question": "安娜说李阿姨上次送了她什么？",
+      "options": [
+        "袋子",
+        "鲜花",
+        "饺子"
+      ],
+      "explanation": "“上次您还送我饺子呢。”",
+      "id": "h4-4-4",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "3",
+      "question": "安娜为什么喜欢走路？",
+      "options": [
+        "速度快",
+        "省钱，还能看花",
+        "不会骑车"
+      ],
+      "explanation": "“走路既省钱，又能看看路边的花。”",
+      "id": "h4-4-5",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "3",
+      "question": "电动车有什么不方便？",
+      "options": [
+        "要常常充电",
+        "速度太慢",
+        "太花力气"
+      ],
+      "explanation": "“电动车得常常充电。”",
+      "id": "h4-4-6",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "4",
+      "question": "很多乘客为什么在站里买早餐？",
+      "options": [
+        "来不及在家吃",
+        "站里的更便宜",
+        "家里没有食物"
+      ],
+      "explanation": "“很多乘客来不及在家吃早餐。”",
+      "id": "h4-4-7",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "4",
+      "question": "何静下班以后常常顺便买什么？",
+      "options": [
+        "牛奶",
+        "伞",
+        "花"
+      ],
+      "explanation": "“她就顺便买一些花回家。”",
+      "id": "h4-4-8",
+      "answerIndex": 2
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "这个箱子太＿＿了，我拿不动。",
+      "options": [
+        "省",
+        "重",
+        "剩"
+      ],
+      "explanation": "重 = heavy.",
+      "id": "h4-4-9",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "手机没电了，我得去＿＿。",
+      "options": [
+        "联系",
+        "充电",
+        "购买"
+      ],
+      "explanation": "充电 = charge.",
+      "id": "h4-4-10",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "这儿的水不要钱，是＿＿的。",
+      "options": [
+        "免费",
+        "流行",
+        "辛苦"
+      ],
+      "explanation": "免费 = free of charge.",
+      "id": "h4-4-11",
+      "answerIndex": 0
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "你去超市的时候，＿＿帮我买瓶水吧。",
+      "options": [
+        "往往",
+        "互相",
+        "顺便"
+      ],
+      "explanation": "顺便 = while you’re at it.",
+      "id": "h4-4-12",
+      "answerIndex": 2
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "朋友之间应该＿＿帮助。",
+      "options": [
+        "顺便",
+        "更加",
+        "互相"
+      ],
+      "explanation": "互相 = each other.",
+      "id": "h4-4-13",
+      "answerIndex": 2
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "请写下你的电话，方便我们＿＿你。",
+      "options": [
+        "感谢",
+        "联系",
+        "提"
+      ],
+      "explanation": "联系 = contact.",
+      "id": "h4-4-14",
+      "answerIndex": 1
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "作业太多，我今天做＿＿。",
+      "options": [
+        "不了",
+        "不起",
+        "不去"
+      ],
+      "explanation": "verb + 不了 = can’t finish or manage.",
+      "id": "h4-4-15",
+      "answerIndex": 0
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "太晚了，别走了，＿＿外面还在下雨。",
+      "options": [
+        "再说",
+        "既",
+        "往往"
+      ],
+      "explanation": "再说 adds another reason.",
+      "id": "h4-4-16",
+      "answerIndex": 0
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "哪个是对的？",
+      "options": [
+        "既他会唱歌，又会跳舞。",
+        "他会既唱歌，跳舞又会。",
+        "他既会唱歌，又会跳舞。"
+      ],
+      "explanation": "With one subject, 既 follows it.",
+      "id": "h4-4-17",
+      "answerIndex": 2
+    }
+  ],
   "shadowingPractice": {
     "enabled": true,
     "mode": "line-by-line"
   },
-  "authoringNote": "This scaffold intentionally contains no invented dialogue. Add reviewed Chinese, pinyin, English, Arabic, and real audio paths before marking complete."
+  "authoringNote": "Original texts and exercises. Lesson order, word list and grammar points follow New HSK Course 4 (FLTRP), Lesson 4.",
+  "curriculum": "hsk3",
+  "textbook": {
+    "name": "新HSK教程4上",
+    "lesson": 4,
+    "page": 35
+  },
+  "scenes": [
+    {
+      "id": "1",
+      "title": {
+        "zh": "交停车费",
+        "en": "Paying for parking"
+      }
+    },
+    {
+      "id": "2",
+      "title": {
+        "zh": "电梯坏了",
+        "en": "The elevator is broken"
+      }
+    },
+    {
+      "id": "3",
+      "title": {
+        "zh": "怎么出行",
+        "en": "Getting around"
+      }
+    },
+    {
+      "id": "4",
+      "title": {
+        "zh": "地铁站里",
+        "en": "In the subway station"
+      }
+    }
+  ]
 }

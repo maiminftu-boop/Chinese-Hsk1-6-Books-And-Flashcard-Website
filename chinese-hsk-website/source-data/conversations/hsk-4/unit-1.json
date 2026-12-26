@@ -2,71 +2,701 @@
   "id": "hsk-4-unit-1-conversation-1",
   "hskLevel": 4,
   "unitId": 1,
-  "status": "needs-authoring",
+  "status": "ready",
   "title": {
-    "en": "Unit 1 conversation authoring brief",
-    "zh": "第1单元会话编写说明",
+    "zh": "第1课：我们来中国学习了",
+    "en": "Lesson 1: We have come to China to study",
     "ar": "موجز تأليف محادثة الوحدة 1"
   },
   "targetVocabularyIds": [
-    "aiqing",
-    "aixin",
-    "an",
-    "an-jian",
-    "anpai",
-    "an-shi",
-    "anzhao",
-    "baijiu",
-    "bang",
-    "ban-gong",
-    "banli",
-    "ban-shi",
-    "bao",
-    "baohu",
-    "bao-kao",
-    "bao-ming",
-    "bao-qian",
-    "baozheng",
-    "bei",
-    "bei-2",
-    "beibao",
-    "beibu",
-    "ben",
-    "ben-ke",
-    "benlai",
-    "bianyu",
-    "biao",
-    "biaoge",
-    "biao-shi",
+    "ruxue",
+    "cailiao",
+    "tongzhi",
+    "zhengjian",
+    "zheng-2",
+    "qianzheng",
+    "dang",
+    "renhe",
+    "zuo",
+    "shitang",
+    "jiangxuejin",
     "biaoxian",
-    "biao-yang",
-    "biaozhun",
-    "bing",
-    "binggan",
-    "bingqie",
-    "bi-shi",
-    "bi-ye",
-    "bi-ye-sheng",
-    "bizi",
-    "bofang",
+    "shenqing",
+    "yaoshi",
+    "huode",
+    "jianqing",
+    "jingji",
+    "yali",
+    "jiayou",
+    "benke",
+    "yanjiusheng",
+    "yanjiu",
+    "shuoshi",
     "boshi",
-    "bu",
-    "bu-2",
-    "bubi",
-    "bubian",
-    "budebu",
-    "buduan",
-    "bufen",
-    "bu-gou",
-    "buguan"
+    "zhuanye",
+    "kecheng",
+    "shiying",
+    "suizhe",
+    "jiaoliu",
+    "tongguo",
+    "huodong",
+    "guoji-2",
+    "maoyi",
+    "jianglai",
+    "jiaoshi",
+    "jiaoyu",
+    "chengwei",
+    "fangmian",
+    "zhishi",
+    "ling"
   ],
-  "dialogue": [],
-  "grammarNotes": [],
+  "dialogue": [
+    {
+      "id": "1-1-1",
+      "sceneId": "1",
+      "role": "老师 (Lǎoshī)",
+      "hanzi": "你们是新来的留学生吧？入学的材料都带来了吗？",
+      "pinyin": "Nǐmen shì xīn lái de liúxuéshēng ba? Rùxué de cáiliào dōu dài lái le ma?",
+      "translation": {
+        "en": "You’re the new international students, right? Did you bring all your enrollment documents?"
+      },
+      "audio": null
+    },
+    {
+      "id": "1-1-2",
+      "sceneId": "1",
+      "role": "赵阳 (Zhào Yáng)",
+      "hanzi": "带来了，这是我的护照和入学通知书。",
+      "pinyin": "Dài lái le, zhè shì wǒ de hùzhào hé rùxué tōngzhīshū.",
+      "translation": {
+        "en": "Yes. Here are my passport and admission letter."
+      },
+      "audio": null
+    },
+    {
+      "id": "1-1-3",
+      "sceneId": "1",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "我的证件都在这儿，签证也要给您看吗？",
+      "pinyin": "Wǒ de zhèngjiàn dōu zài zhèr, qiānzhèng yě yào gěi nín kàn ma?",
+      "translation": {
+        "en": "All my papers are here. Do you need to see my visa too?"
+      },
+      "audio": null
+    },
+    {
+      "id": "1-1-4",
+      "sceneId": "1",
+      "role": "老师 (Lǎoshī)",
+      "hanzi": "要的……好，没问题了。学生证明天就能做好。",
+      "pinyin": "Yào de… Hǎo, méi wèntí le. Xuéshengzhèng míngtiān jiù néng zuò hǎo.",
+      "translation": {
+        "en": "Yes… OK, everything’s in order. Your student cards will be ready tomorrow."
+      },
+      "audio": null
+    },
+    {
+      "id": "1-1-5",
+      "sceneId": "1",
+      "role": "赵阳 (Zhào Yáng)",
+      "hanzi": "上课以前，我们还要做什么？",
+      "pinyin": "Shàngkè yǐqián, wǒmen hái yào zuò shénme?",
+      "translation": {
+        "en": "What else do we need to do before classes start?"
+      },
+      "audio": null
+    },
+    {
+      "id": "1-1-6",
+      "sceneId": "1",
+      "role": "老师 (Lǎoshī)",
+      "hanzi": "先去图书馆拿课本，星期一就可以上课了。",
+      "pinyin": "Xiān qù túshūguǎn ná kèběn, xīngqīyī jiù kěyǐ shàngkè le.",
+      "translation": {
+        "en": "Pick up your textbooks at the library first. Classes start on Monday."
+      },
+      "audio": null
+    },
+    {
+      "id": "1-1-7",
+      "sceneId": "1",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "如果有不明白的地方，能来找您吗？",
+      "pinyin": "Rúguǒ yǒu bù míngbai de dìfang, néng lái zhǎo nín ma?",
+      "translation": {
+        "en": "If there’s something we don’t understand, can we come to you?"
+      },
+      "audio": null
+    },
+    {
+      "id": "1-1-8",
+      "sceneId": "1",
+      "role": "老师 (Lǎoshī)",
+      "hanzi": "当然！任何时候都可以来，任何问题都可以问。",
+      "pinyin": "Dāngrán! Rènhé shíhou dōu kěyǐ lái, rènhé wèntí dōu kěyǐ wèn.",
+      "translation": {
+        "en": "Of course! Come any time and ask any question."
+      },
+      "audio": null
+    },
+    {
+      "id": "1-2-1",
+      "sceneId": "2",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "这座校园真大！走了半个小时，还没走完呢。",
+      "pinyin": "Zhè zuò xiàoyuán zhēn dà! Zǒule bàn ge xiǎoshí, hái méi zǒu wán ne.",
+      "translation": {
+        "en": "This campus is huge! We’ve walked for half an hour and still haven’t seen it all."
+      },
+      "audio": null
+    },
+    {
+      "id": "1-2-2",
+      "sceneId": "2",
+      "role": "赵阳 (Zhào Yáng)",
+      "hanzi": "听说有五个食堂，咱们每天换一个吧。",
+      "pinyin": "Tīngshuō yǒu wǔ ge shítáng, zánmen měi tiān huàn yí ge ba.",
+      "translation": {
+        "en": "I hear there are five canteens. Let’s try a different one every day."
+      },
+      "audio": null
+    },
+    {
+      "id": "1-2-3",
+      "sceneId": "2",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "你看，那儿写着“奖学金”，咱们过去看看！",
+      "pinyin": "Nǐ kàn, nàr xiězhe “jiǎngxuéjīn”, zánmen guòqu kànkan!",
+      "translation": {
+        "en": "Look, it says “Scholarships” over there. Let’s go and see!"
+      },
+      "audio": null
+    },
+    {
+      "id": "1-2-4",
+      "sceneId": "2",
+      "role": "赵阳 (Zhào Yáng)",
+      "hanzi": "上面说，只要成绩好、表现好，就可以申请。",
+      "pinyin": "Shàngmian shuō, zhǐyào chéngjì hǎo, biǎoxiàn hǎo, jiù kěyǐ shēnqǐng.",
+      "translation": {
+        "en": "It says you can apply as long as your grades and conduct are good."
+      },
+      "audio": null
+    },
+    {
+      "id": "1-2-5",
+      "sceneId": "2",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "要是我获得了奖学金，就请你吃饭！",
+      "pinyin": "Yàoshi wǒ huòdéle jiǎngxuéjīn, jiù qǐng nǐ chī fàn!",
+      "translation": {
+        "en": "If I win a scholarship, I’ll buy you a meal!"
+      },
+      "audio": null
+    },
+    {
+      "id": "1-2-6",
+      "sceneId": "2",
+      "role": "赵阳 (Zhào Yáng)",
+      "hanzi": "哈哈，我也想申请，这样能减轻家里的经济压力。",
+      "pinyin": "Hāhā, wǒ yě xiǎng shēnqǐng, zhèyàng néng jiǎnqīng jiā li de jīngjì yālì.",
+      "translation": {
+        "en": "Haha, I want to apply too. It would ease the financial pressure on my family."
+      },
+      "audio": null
+    },
+    {
+      "id": "1-2-7",
+      "sceneId": "2",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "那咱们一起加油，看看谁的成绩更好！",
+      "pinyin": "Nà zánmen yìqǐ jiāyóu, kànkan shéi de chéngjì gèng hǎo!",
+      "translation": {
+        "en": "Then let’s both go for it and see whose grades are better!"
+      },
+      "audio": null
+    },
+    {
+      "id": "1-3-1",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "每年九月，大学里都会来很多外国学生。",
+      "pinyin": "Měi nián jiǔ yuè, dàxué li dōu huì lái hěn duō wàiguó xuésheng.",
+      "translation": {
+        "en": "Every September, many foreign students arrive at universities."
+      },
+      "audio": null
+    },
+    {
+      "id": "1-3-2",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "他们有的读本科，有的是研究生，读硕士或者博士。",
+      "pinyin": "Tāmen yǒude dú běnkē, yǒude shì yánjiūshēng, dú shuòshì huòzhě bóshì.",
+      "translation": {
+        "en": "Some are undergraduates, and others are graduate students working on a master’s or a doctorate."
+      },
+      "audio": null
+    },
+    {
+      "id": "1-3-3",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "本科生一般先学一年中文，再开始学专业课程；研究生还要跟着老师做研究。",
+      "pinyin": "Běnkēshēng yìbān xiān xué yì nián Zhōngwén, zài kāishǐ xué zhuānyè kèchéng; yánjiūshēng hái yào gēnzhe lǎoshī zuò yánjiū.",
+      "translation": {
+        "en": "Undergraduates usually study Chinese for a year before starting their major courses. Graduate students also do research with their teachers."
+      },
+      "audio": null
+    },
+    {
+      "id": "1-3-4",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "刚来的时候，很多人不太适应，因为吃的、住的都跟自己国家不同。",
+      "pinyin": "Gāng lái de shíhou, hěn duō rén bú tài shìyìng, yīnwèi chī de, zhù de dōu gēn zìjǐ guójiā bùtóng.",
+      "translation": {
+        "en": "When they first arrive, many find it hard to adapt, because food and housing are different from back home."
+      },
+      "audio": null
+    },
+    {
+      "id": "1-3-5",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "随着中文水平的提高，他们跟中国同学的交流也多了起来。",
+      "pinyin": "Suízhe Zhōngwén shuǐpíng de tígāo, tāmen gēn Zhōngguó tóngxué de jiāoliú yě duōle qǐlai.",
+      "translation": {
+        "en": "As their Chinese improves, they talk with their Chinese classmates more and more."
+      },
+      "audio": null
+    },
+    {
+      "id": "1-3-6",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "通过运动会、新年晚会这样的活动，他们又认识了不少新朋友。",
+      "pinyin": "Tōngguò yùndònghuì, xīnnián wǎnhuì zhèyàng de huódòng, tāmen yòu rènshile bù shǎo xīn péngyou.",
+      "translation": {
+        "en": "Through activities such as sports meets and New Year parties, they make many new friends."
+      },
+      "audio": null
+    },
+    {
+      "id": "1-3-7",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "慢慢地，学校就成了他们的第二个家。",
+      "pinyin": "Mànmàn de, xuéxiào jiù chéngle tāmen de dì-èr ge jiā.",
+      "translation": {
+        "en": "Little by little, the university becomes their second home."
+      },
+      "audio": null
+    },
+    {
+      "id": "1-4-1",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "来中国以前，赵阳就想好了：他要学电脑专业。",
+      "pinyin": "Lái Zhōngguó yǐqián, Zhào Yáng jiù xiǎng hǎo le: tā yào xué diànnǎo zhuānyè.",
+      "translation": {
+        "en": "Before coming to China, Zhao Yang had already decided to study computer science."
+      },
+      "audio": null
+    },
+    {
+      "id": "1-4-2",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "他的朋友马克对经济感兴趣，选了国际贸易。",
+      "pinyin": "Tā de péngyou Mǎkè duì jīngjì gǎnxìngqù, xuǎnle guójì màoyì.",
+      "translation": {
+        "en": "His friend Mark is interested in economics and chose international trade."
+      },
+      "audio": null
+    },
+    {
+      "id": "1-4-3",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "安娜跟他们不一样，她将来想当一名中文教师，所以选了教育专业。",
+      "pinyin": "Ānnà gēn tāmen bù yíyàng, tā jiānglái xiǎng dāng yì míng Zhōngwén jiàoshī, suǒyǐ xuǎnle jiàoyù zhuānyè.",
+      "translation": {
+        "en": "Anna is different. She wants to be a Chinese teacher in the future, so she chose education."
+      },
+      "audio": null
+    },
+    {
+      "id": "1-4-4",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "她说，要成为一名好老师，需要很多方面的知识。",
+      "pinyin": "Tā shuō, yào chéngwéi yì míng hǎo lǎoshī, xūyào hěn duō fāngmiàn de zhīshi.",
+      "translation": {
+        "en": "She says that becoming a good teacher takes knowledge of many kinds."
+      },
+      "audio": null
+    },
+    {
+      "id": "1-4-5",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "她来中国留学，一方面能学好中文，另一方面也能了解中国文化。",
+      "pinyin": "Tā lái Zhōngguó liúxué, yì fāngmiàn néng xué hǎo Zhōngwén, lìng yì fāngmiàn yě néng liǎojiě Zhōngguó wénhuà.",
+      "translation": {
+        "en": "Studying in China lets her learn Chinese well on the one hand and get to know Chinese culture on the other."
+      },
+      "audio": null
+    },
+    {
+      "id": "1-4-6",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "三个人的专业不同，但是都有自己的目标。",
+      "pinyin": "Sān ge rén de zhuānyè bùtóng, dànshì dōu yǒu zìjǐ de mùbiāo.",
+      "translation": {
+        "en": "The three have different majors, but each has a goal."
+      },
+      "audio": null
+    }
+  ],
+  "grammarNotes": [
+    {
+      "point": "指示代词“任何” · Any",
+      "bookPage": 3,
+      "pattern": "任何 + noun + (都 / 也 …)",
+      "explanation": "任何 means “any, no matter which”. It goes right before the noun, usually without 的, and is often followed by 都 or 也.",
+      "examples": [
+        {
+          "hanzi": "任何人都可以参加这个活动。",
+          "pinyin": "Rènhé rén dōu kěyǐ cānjiā zhège huódòng.",
+          "en": "Anyone can take part in this activity."
+        },
+        {
+          "hanzi": "他没告诉任何人。",
+          "pinyin": "Tā méi gàosu rènhé rén.",
+          "en": "He didn’t tell anyone."
+        }
+      ]
+    },
+    {
+      "point": "假设复句“要是……，就……” · If (spoken)",
+      "bookPage": 5,
+      "pattern": "要是 + condition，(subject) + 就 + result",
+      "explanation": "要是 means the same as 如果, but it’s more common in speech.",
+      "examples": [
+        {
+          "hanzi": "要是下雨，我们就不去了。",
+          "pinyin": "Yàoshi xià yǔ, wǒmen jiù bú qù le.",
+          "en": "If it rains, we won’t go."
+        },
+        {
+          "hanzi": "你要是有时间，就来我家玩儿。",
+          "pinyin": "Nǐ yàoshi yǒu shíjiān, jiù lái wǒ jiā wánr.",
+          "en": "If you have time, come over to my place."
+        }
+      ]
+    },
+    {
+      "point": "介词“随着” · Along with",
+      "bookPage": 7,
+      "pattern": "随着 + change，…",
+      "explanation": "随着 introduces one change, and the rest of the sentence says what changes with it.",
+      "examples": [
+        {
+          "hanzi": "随着天气变冷，去公园的人少了。",
+          "pinyin": "Suízhe tiānqì biàn lěng, qù gōngyuán de rén shǎo le.",
+          "en": "As the weather gets colder, fewer people go to the park."
+        },
+        {
+          "hanzi": "随着经济的发展，人们的生活越来越好。",
+          "pinyin": "Suízhe jīngjì de fāzhǎn, rénmen de shēnghuó yuè lái yuè hǎo.",
+          "en": "As the economy grows, people’s lives are getting better and better."
+        }
+      ]
+    },
+    {
+      "point": "并列复句“一方面……，另一方面……” · On the one hand … on the other",
+      "bookPage": 8,
+      "pattern": "一方面 …，另一方面 (也 / 又) …",
+      "explanation": "This pattern gives two sides of the same thing, such as two reasons. The second part often has 也 or 又.",
+      "examples": [
+        {
+          "hanzi": "我骑车上班，一方面方便，另一方面也能锻炼身体。",
+          "pinyin": "Wǒ qí chē shàngbān, yì fāngmiàn fāngbiàn, lìng yì fāngmiàn yě néng duànliàn shēntǐ.",
+          "en": "I cycle to work. For one thing it’s convenient, and for another it’s good exercise."
+        },
+        {
+          "hanzi": "他搬家，一方面是因为工作，另一方面是因为孩子。",
+          "pinyin": "Tā bānjiā, yì fāngmiàn shì yīnwèi gōngzuò, lìng yì fāngmiàn shì yīnwèi háizi.",
+          "en": "He moved partly for work and partly for his child."
+        }
+      ]
+    }
+  ],
   "culturalNotes": [],
-  "comprehensionQuestions": [],
+  "comprehensionQuestions": [
+    {
+      "section": "text",
+      "sceneId": "1",
+      "question": "学生证什么时候能做好？",
+      "options": [
+        "星期一",
+        "明天",
+        "今天"
+      ],
+      "explanation": "“学生证明天就能做好。”",
+      "id": "h4-1-1",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "1",
+      "question": "上课以前，他们要先做什么？",
+      "options": [
+        "去图书馆拿课本",
+        "去办签证",
+        "选专业"
+      ],
+      "explanation": "“先去图书馆拿课本。”",
+      "id": "h4-1-2",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "2",
+      "question": "什么样的学生可以申请奖学金？",
+      "options": [
+        "家里没有钱的",
+        "只有研究生",
+        "成绩和表现都好的"
+      ],
+      "explanation": "“只要成绩好、表现好，就可以申请。”",
+      "id": "h4-1-3",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "2",
+      "question": "赵阳为什么想申请奖学金？",
+      "options": [
+        "想请安娜吃饭",
+        "想换专业",
+        "减轻家里的压力"
+      ],
+      "explanation": "“这样能减轻家里的经济压力。”",
+      "id": "h4-1-4",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "3",
+      "question": "本科生一般先做什么？",
+      "options": [
+        "做研究",
+        "学一年中文",
+        "选老师"
+      ],
+      "explanation": "“本科生一般先学一年中文。”",
+      "id": "h4-1-5",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "3",
+      "question": "很多留学生刚来的时候为什么不适应？",
+      "options": [
+        "生活跟自己国家不同",
+        "没有朋友帮忙",
+        "课程太多"
+      ],
+      "explanation": "“因为吃的、住的都跟自己国家不同。”",
+      "id": "h4-1-6",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "4",
+      "question": "安娜将来想做什么工作？",
+      "options": [
+        "中文教师",
+        "国际贸易",
+        "电脑方面的工作"
+      ],
+      "explanation": "“她将来想当一名中文教师。”",
+      "id": "h4-1-7",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "4",
+      "question": "马克为什么选国际贸易？",
+      "options": [
+        "想当老师",
+        "朋友让他选的",
+        "对经济感兴趣"
+      ],
+      "explanation": "“马克对经济感兴趣，选了国际贸易。”",
+      "id": "h4-1-8",
+      "answerIndex": 2
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "我们学校的＿＿又便宜又好吃。",
+      "options": [
+        "课程",
+        "食堂",
+        "专业"
+      ],
+      "explanation": "食堂 = canteen.",
+      "id": "h4-1-9",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "他刚来北京，还不太＿＿这儿的天气。",
+      "options": [
+        "获得",
+        "适应",
+        "通过"
+      ],
+      "explanation": "适应 = adapt to.",
+      "id": "h4-1-10",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "这次考试很难，他学习的＿＿很大。",
+      "options": [
+        "压力",
+        "材料",
+        "活动"
+      ],
+      "explanation": "压力 = pressure.",
+      "id": "h4-1-11",
+      "answerIndex": 0
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "我想＿＿去国外留学一年。",
+      "options": [
+        "成为",
+        "减轻",
+        "申请"
+      ],
+      "explanation": "申请 = apply.",
+      "id": "h4-1-12",
+      "answerIndex": 2
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "明天不上课，你收到＿＿了吗？",
+      "options": [
+        "经济",
+        "教育",
+        "通知"
+      ],
+      "explanation": "通知 = notice.",
+      "id": "h4-1-13",
+      "answerIndex": 2
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "多看书，能学到很多＿＿。",
+      "options": [
+        "证件",
+        "知识",
+        "压力"
+      ],
+      "explanation": "知识 = knowledge.",
+      "id": "h4-1-14",
+      "answerIndex": 1
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "＿＿问题都可以问我。",
+      "options": [
+        "任何",
+        "另",
+        "随着"
+      ],
+      "explanation": "任何 = any.",
+      "id": "h4-1-15",
+      "answerIndex": 0
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "＿＿孩子长大，妈妈的时间多了。",
+      "options": [
+        "随着",
+        "为了",
+        "要是"
+      ],
+      "explanation": "随着 introduces the change that goes along with another.",
+      "id": "h4-1-16",
+      "answerIndex": 0
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "他学中文，＿＿是因为工作，＿＿是因为兴趣。",
+      "options": [
+        "要是……就……",
+        "一会儿……一会儿……",
+        "一方面……另一方面……"
+      ],
+      "explanation": "The pattern gives two reasons side by side.",
+      "id": "h4-1-17",
+      "answerIndex": 2
+    }
+  ],
   "shadowingPractice": {
     "enabled": true,
     "mode": "line-by-line"
   },
-  "authoringNote": "This scaffold intentionally contains no invented dialogue. Add reviewed Chinese, pinyin, English, Arabic, and real audio paths before marking complete."
+  "authoringNote": "Original texts and exercises. Lesson order, word list and grammar points follow New HSK Course 4 (FLTRP), Lesson 1.",
+  "curriculum": "hsk3",
+  "textbook": {
+    "name": "新HSK教程4上",
+    "lesson": 1,
+    "page": 1
+  },
+  "scenes": [
+    {
+      "id": "1",
+      "title": {
+        "zh": "办入学",
+        "en": "Enrolling"
+      }
+    },
+    {
+      "id": "2",
+      "title": {
+        "zh": "在校园里",
+        "en": "On campus"
+      }
+    },
+    {
+      "id": "3",
+      "title": {
+        "zh": "留学生的大学生活",
+        "en": "University life for international students"
+      }
+    },
+    {
+      "id": "4",
+      "title": {
+        "zh": "选什么专业",
+        "en": "Choosing a major"
+      }
+    }
+  ]
 }

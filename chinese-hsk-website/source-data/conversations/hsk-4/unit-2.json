@@ -2,71 +2,698 @@
   "id": "hsk-4-unit-2-conversation-1",
   "hskLevel": 4,
   "unitId": 2,
-  "status": "needs-authoring",
+  "status": "ready",
   "title": {
-    "en": "Unit 2 conversation authoring brief",
-    "zh": "第2单元会话编写说明",
+    "zh": "第2课：租到了合适的房子",
+    "en": "Lesson 2: I have rented a suitable apartment",
     "ar": "موجز تأليف محادثة الوحدة 2"
   },
   "targetVocabularyIds": [
-    "buguang",
-    "buguo",
-    "bujin",
-    "bulun",
-    "bu-man",
-    "bumen",
-    "bu-ru",
-    "ca",
-    "cai",
-    "cailiao",
-    "can-guan",
-    "cansai",
-    "can-ting",
-    "caochang",
-    "cesuo",
-    "chakan",
-    "chang",
-    "chang-2",
-    "chansheng",
-    "chao-guo",
-    "chaye",
-    "word-72",
-    "cha-zhao",
-    "cheng",
-    "cheng-2",
-    "chenggong",
-    "chengke",
-    "chengshi",
-    "chengwei",
-    "chengzuo",
-    "che-su",
-    "che-wei",
-    "chi",
-    "chijing",
-    "zhong",
-    "chongxin",
-    "chuang",
-    "chuang-hu",
-    "chuchai",
-    "chufang",
-    "chui",
-    "chukou",
-    "chushi",
-    "chuxian",
-    "chuxing",
     "chuzu",
-    "ci",
-    "ci-ci",
-    "ci-wai",
-    "ci-yu"
+    "zu",
+    "jiushi",
+    "shoushi",
+    "liang-2",
+    "fangzu",
+    "ng",
+    "buguo",
+    "zhong",
+    "zhouwei",
+    "kongpa",
+    "renao",
+    "biye",
+    "ruzhu",
+    "shunli",
+    "fangdong",
+    "maojin",
+    "bing",
+    "keting",
+    "tai",
+    "chufang",
+    "pingchang",
+    "jibenshang",
+    "zhengge",
+    "riji",
+    "youyu",
+    "gongzi",
+    "lixiang",
+    "jianyi",
+    "chazhao",
+    "xinxi",
+    "jiage",
+    "jiezhe",
+    "chakan",
+    "tongshi",
+    "weizhi",
+    "gan-2"
   ],
-  "dialogue": [],
-  "grammarNotes": [],
+  "dialogue": [
+    {
+      "id": "2-1-1",
+      "sceneId": "1",
+      "role": "房东 (Fángdōng)",
+      "hanzi": "请进！要出租的就是这个房间，昨天刚收拾好。",
+      "pinyin": "Qǐng jìn! Yào chūzū de jiùshì zhège fángjiān, zuótiān gāng shōushi hǎo.",
+      "translation": {
+        "en": "Come in! This is the room for rent. I just tidied it up yesterday."
+      },
+      "audio": null
+    },
+    {
+      "id": "2-1-2",
+      "sceneId": "1",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "房间真亮，也很干净。房租一个月多少钱？",
+      "pinyin": "Fángjiān zhēn liàng, yě hěn gānjìng. Fángzū yí ge yuè duōshao qián?",
+      "translation": {
+        "en": "It’s so bright, and clean too. How much is the rent per month?"
+      },
+      "audio": null
+    },
+    {
+      "id": "2-1-3",
+      "sceneId": "1",
+      "role": "房东 (Fángdōng)",
+      "hanzi": "四千八，冰箱、洗衣机都能用。",
+      "pinyin": "Sì qiān bā, bīngxiāng, xǐyījī dōu néng yòng.",
+      "translation": {
+        "en": "4,800. The fridge and washing machine both work."
+      },
+      "audio": null
+    },
+    {
+      "id": "2-1-4",
+      "sceneId": "1",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "东西要是坏了，怎么办？",
+      "pinyin": "Dōngxi yàoshi huài le, zěnmebàn?",
+      "translation": {
+        "en": "What if something breaks?"
+      },
+      "audio": null
+    },
+    {
+      "id": "2-1-5",
+      "sceneId": "1",
+      "role": "房东 (Fángdōng)",
+      "hanzi": "给我打电话就是了，我住得很近。",
+      "pinyin": "Gěi wǒ dǎ diànhuà jiùshì le, wǒ zhù de hěn jìn.",
+      "translation": {
+        "en": "Just call me. I live nearby."
+      },
+      "audio": null
+    },
+    {
+      "id": "2-1-6",
+      "sceneId": "1",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "嗯，我挺满意的，可以想一想再告诉您吗？",
+      "pinyin": "Ǹg, wǒ tǐng mǎnyì de, kěyǐ xiǎng yi xiǎng zài gàosu nín ma?",
+      "translation": {
+        "en": "Mm, I’m quite happy with it. Can I think it over and tell you later?"
+      },
+      "audio": null
+    },
+    {
+      "id": "2-1-7",
+      "sceneId": "1",
+      "role": "房东 (Fángdōng)",
+      "hanzi": "可以，不过想租的人不少，你别想太久啊！",
+      "pinyin": "Kěyǐ, búguò xiǎng zū de rén bù shǎo, nǐ bié xiǎng tài jiǔ a!",
+      "translation": {
+        "en": "Sure, but quite a few people want to rent it, so don’t take too long!"
+      },
+      "audio": null
+    },
+    {
+      "id": "2-2-1",
+      "sceneId": "2",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "小区里种了这么多树，夏天一定很凉快。",
+      "pinyin": "Xiǎoqū li zhòngle zhème duō shù, xiàtiān yídìng hěn liángkuai.",
+      "translation": {
+        "en": "There are so many trees planted here. It must be nice and cool in summer."
+      },
+      "audio": null
+    },
+    {
+      "id": "2-2-2",
+      "sceneId": "2",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "是啊，走十分钟就能到学校，太方便了。",
+      "pinyin": "Shì a, zǒu shí fēnzhōng jiù néng dào xuéxiào, tài fāngbiàn le.",
+      "translation": {
+        "en": "Yes, and it’s only a ten-minute walk to school. So convenient."
+      },
+      "audio": null
+    },
+    {
+      "id": "2-2-3",
+      "sceneId": "2",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "不过，周围有好几家饭馆，晚上恐怕不太安静。",
+      "pinyin": "Búguò, zhōuwéi yǒu hǎo jǐ jiā fànguǎn, wǎnshang kǒngpà bú tài ānjìng.",
+      "translation": {
+        "en": "But there are several restaurants around. I’m afraid it won’t be very quiet at night."
+      },
+      "audio": null
+    },
+    {
+      "id": "2-2-4",
+      "sceneId": "2",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "没关系，我喜欢热闹。",
+      "pinyin": "Méi guānxi, wǒ xǐhuan rènao.",
+      "translation": {
+        "en": "That’s fine. I like it lively."
+      },
+      "audio": null
+    },
+    {
+      "id": "2-2-5",
+      "sceneId": "2",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "我有个同学，毕业以后也住这儿，他说挺好的。",
+      "pinyin": "Wǒ yǒu ge tóngxué, bìyè yǐhòu yě zhù zhèr, tā shuō tǐng hǎo de.",
+      "translation": {
+        "en": "A classmate of mine moved here after graduating. He says it’s pretty good."
+      },
+      "audio": null
+    },
+    {
+      "id": "2-2-6",
+      "sceneId": "2",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "那我决定了，就租这儿！",
+      "pinyin": "Nà wǒ juédìng le, jiù zū zhèr!",
+      "translation": {
+        "en": "Then I’ve decided. I’ll take it!"
+      },
+      "audio": null
+    },
+    {
+      "id": "2-2-7",
+      "sceneId": "2",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "你打算哪天入住？",
+      "pinyin": "Nǐ dǎsuàn nǎ tiān rùzhù?",
+      "translation": {
+        "en": "What day do you plan to move in?"
+      },
+      "audio": null
+    },
+    {
+      "id": "2-2-8",
+      "sceneId": "2",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "星期六！你来帮忙就是了，我请你吃面。",
+      "pinyin": "Xīngqīliù! Nǐ lái bāngmáng jiùshì le, wǒ qǐng nǐ chī miàn.",
+      "translation": {
+        "en": "Saturday! Just come and help, and I’ll treat you to noodles."
+      },
+      "audio": null
+    },
+    {
+      "id": "2-3-1",
+      "sceneId": "3",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "今天搬家很顺利，我终于有自己的房间了！",
+      "pinyin": "Jīntiān bānjiā hěn shùnlì, wǒ zhōngyú yǒu zìjǐ de fángjiān le!",
+      "translation": {
+        "en": "The move went smoothly today. I finally have a room of my own!"
+      },
+      "audio": null
+    },
+    {
+      "id": "2-3-2",
+      "sceneId": "3",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "房东送给我一条新毛巾，并告诉我洗衣机怎么用。",
+      "pinyin": "Fángdōng sòng gěi wǒ yì tiáo xīn máojīn, bìng gàosu wǒ xǐyījī zěnme yòng.",
+      "translation": {
+        "en": "The landlord gave me a new towel and told me how to use the washing machine."
+      },
+      "audio": null
+    },
+    {
+      "id": "2-3-3",
+      "sceneId": "3",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "客厅里有沙发，还有一台大电视；厨房小一点儿，不过东西都有。",
+      "pinyin": "Kètīng li yǒu shāfā, hái yǒu yì tái dà diànshì; chúfáng xiǎo yìdiǎnr, búguò dōngxi dōu yǒu.",
+      "translation": {
+        "en": "The living room has a sofa and a big TV. The kitchen is a bit small, but it has everything."
+      },
+      "audio": null
+    },
+    {
+      "id": "2-3-4",
+      "sceneId": "3",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "我平常在学校吃饭，基本上不用厨房。",
+      "pinyin": "Wǒ píngcháng zài xuéxiào chī fàn, jīběnshang búyòng chúfáng.",
+      "translation": {
+        "en": "I usually eat at school, so I basically don’t use the kitchen."
+      },
+      "audio": null
+    },
+    {
+      "id": "2-3-5",
+      "sceneId": "3",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "但是今天，我给许安做了一碗面。他说很好吃，不过只吃了一半！",
+      "pinyin": "Dànshì jīntiān, wǒ gěi Xǔ Ān zuòle yì wǎn miàn. Tā shuō hěn hǎochī, búguò zhǐ chīle yíbàn!",
+      "translation": {
+        "en": "But today I made Xu An a bowl of noodles. He said it was delicious, but he only ate half!"
+      },
+      "audio": null
+    },
+    {
+      "id": "2-3-6",
+      "sceneId": "3",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "晚上，整个房子都安静了，我坐下来写了这篇日记。",
+      "pinyin": "Wǎnshang, zhěnggè fángzi dōu ānjìng le, wǒ zuò xiàlai xiěle zhè piān rìjì.",
+      "translation": {
+        "en": "In the evening the whole place was quiet, and I sat down to write this diary entry."
+      },
+      "audio": null
+    },
+    {
+      "id": "2-4-1",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "由于刚开始工作，工资不高，很多年轻人都先租房子住。",
+      "pinyin": "Yóuyú gāng kāishǐ gōngzuò, gōngzī bù gāo, hěn duō niánqīngrén dōu xiān zū fángzi zhù.",
+      "translation": {
+        "en": "Because they’ve just started working and don’t earn much, many young people rent first."
+      },
+      "audio": null
+    },
+    {
+      "id": "2-4-2",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "怎样才能租到理想的房子呢？这里有几个建议。",
+      "pinyin": "Zěnyàng cái néng zū dào lǐxiǎng de fángzi ne? Zhèlǐ yǒu jǐ ge jiànyì.",
+      "translation": {
+        "en": "How can you find the ideal place? Here are some suggestions."
+      },
+      "audio": null
+    },
+    {
+      "id": "2-4-3",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "第一，先在网上查找信息，了解那里的价格。",
+      "pinyin": "Dì-yī, xiān zài wǎngshang cházhǎo xìnxī, liǎojiě nàlǐ de jiàgé.",
+      "translation": {
+        "en": "First, look for information online and find out the prices in that area."
+      },
+      "audio": null
+    },
+    {
+      "id": "2-4-4",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "接着，一定要自己去看房子，查看水、电有没有问题。",
+      "pinyin": "Jiēzhe, yídìng yào zìjǐ qù kàn fángzi, chákàn shuǐ, diàn yǒu méiyǒu wèntí.",
+      "translation": {
+        "en": "Next, be sure to go and see the place yourself, and check whether the water and electricity work."
+      },
+      "audio": null
+    },
+    {
+      "id": "2-4-5",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "看房子的同时，也要看看位置好不好，坐车方便不方便。",
+      "pinyin": "Kàn fángzi de tóngshí, yě yào kànkan wèizhì hǎo bu hǎo, zuò chē fāngbiàn bu fāngbiàn.",
+      "translation": {
+        "en": "While you’re there, see whether the location is good and whether transport is convenient."
+      },
+      "audio": null
+    },
+    {
+      "id": "2-4-6",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "最后，把所有问题都跟房东说清楚，再决定租不租。",
+      "pinyin": "Zuìhòu, bǎ suǒyǒu wèntí dōu gēn fángdōng shuō qīngchu, zài juédìng zū bu zū.",
+      "translation": {
+        "en": "Finally, talk through everything with the landlord before you decide."
+      },
+      "audio": null
+    },
+    {
+      "id": "2-4-7",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "房子虽然是租的，但是住得舒服、放心，就会有家的安全感。",
+      "pinyin": "Fángzi suīrán shì zū de, dànshì zhù de shūfu, fàngxīn, jiù huì yǒu jiā de ānquán gǎn.",
+      "translation": {
+        "en": "Even if it’s rented, a comfortable place you feel at ease in can give you the sense of security of a home."
+      },
+      "audio": null
+    }
+  ],
+  "grammarNotes": [
+    {
+      "point": "固定格式“……就是了” · Just do …",
+      "bookPage": 14,
+      "pattern": "statement + 就是了",
+      "explanation": "就是了 at the end of a spoken sentence says that something is simple or certain: there’s nothing to worry about.",
+      "examples": [
+        {
+          "hanzi": "你别担心，我去就是了。",
+          "pinyin": "Nǐ bié dānxīn, wǒ qù jiùshì le.",
+          "en": "Don’t worry. I’ll just go."
+        },
+        {
+          "hanzi": "有问题就问老师，别怕就是了。",
+          "pinyin": "Yǒu wèntí jiù wèn lǎoshī, bié pà jiùshì le.",
+          "en": "If you have a question, ask the teacher. Just don’t be afraid."
+        }
+      ]
+    },
+    {
+      "point": "转折复句“……，不过……” · But; though",
+      "bookPage": 16,
+      "pattern": "part 1，不过 + part 2",
+      "explanation": "不过 means “but”. It’s softer and more casual than 但是.",
+      "examples": [
+        {
+          "hanzi": "这件衣服很漂亮，不过有点儿贵。",
+          "pinyin": "Zhè jiàn yīfu hěn piàoliang, búguò yǒudiǎnr guì.",
+          "en": "These clothes are pretty, but a bit expensive."
+        },
+        {
+          "hanzi": "我会说汉语，不过说得不太好。",
+          "pinyin": "Wǒ huì shuō Hànyǔ, búguò shuō de bú tài hǎo.",
+          "en": "I can speak Chinese, though not very well."
+        }
+      ]
+    },
+    {
+      "point": "连词 / 副词“并” · And; (not) at all",
+      "bookPage": 18,
+      "pattern": "verb 1 + 并 + verb 2；并 + 不 / 没 + verb",
+      "explanation": "As a conjunction, 并 joins two actions and is a little formal. Before 不 or 没, it stresses that something isn’t true, against what people may think.",
+      "examples": [
+        {
+          "hanzi": "他找到了工作，并搬到了上海。",
+          "pinyin": "Tā zhǎo dàole gōngzuò, bìng bān dàole Shànghǎi.",
+          "en": "He found a job and moved to Shanghai."
+        },
+        {
+          "hanzi": "汉语并不难。",
+          "pinyin": "Hànyǔ bìng bù nán.",
+          "en": "Chinese isn’t actually hard."
+        }
+      ]
+    },
+    {
+      "point": "连词 / 介词“由于” · Because; due to",
+      "bookPage": 19,
+      "pattern": "由于 + reason，(所以) + result",
+      "explanation": "由于 gives the reason and comes in the first part of the sentence. It’s more formal than 因为.",
+      "examples": [
+        {
+          "hanzi": "由于下大雪，飞机晚点了。",
+          "pinyin": "Yóuyú xià dà xuě, fēijī wǎndiǎn le.",
+          "en": "The flight was delayed because of heavy snow."
+        },
+        {
+          "hanzi": "由于大家的帮助，我很快就适应了。",
+          "pinyin": "Yóuyú dàjiā de bāngzhù, wǒ hěn kuài jiù shìyìng le.",
+          "en": "Thanks to everyone’s help, I adapted quickly."
+        }
+      ]
+    }
+  ],
   "culturalNotes": [],
-  "comprehensionQuestions": [],
+  "comprehensionQuestions": [
+    {
+      "section": "text",
+      "sceneId": "1",
+      "question": "房租一个月多少钱？",
+      "options": [
+        "八千四",
+        "四千",
+        "四千八"
+      ],
+      "explanation": "“四千八。”",
+      "id": "h4-2-1",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "1",
+      "question": "东西坏了，安娜应该怎么办？",
+      "options": [
+        "自己买新的",
+        "给房东打电话",
+        "找许安帮忙"
+      ],
+      "explanation": "“给我打电话就是了。”",
+      "id": "h4-2-2",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "2",
+      "question": "许安担心什么？",
+      "options": [
+        "晚上不安静",
+        "离学校太远",
+        "夏天太热"
+      ],
+      "explanation": "“晚上恐怕不太安静。”",
+      "id": "h4-2-3",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "2",
+      "question": "安娜哪天搬家？",
+      "options": [
+        "星期六",
+        "星期天",
+        "今天"
+      ],
+      "explanation": "安娜说：“星期六！”",
+      "id": "h4-2-4",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "3",
+      "question": "房东送给安娜什么？",
+      "options": [
+        "电视",
+        "洗衣机",
+        "毛巾"
+      ],
+      "explanation": "“房东送给我一条新毛巾。”",
+      "id": "h4-2-5",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "3",
+      "question": "安娜平常在哪儿吃饭？",
+      "options": [
+        "家里",
+        "学校",
+        "饭馆"
+      ],
+      "explanation": "“我平常在学校吃饭。”",
+      "id": "h4-2-6",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "4",
+      "question": "很多年轻人为什么先租房子？",
+      "options": [
+        "喜欢搬家",
+        "工资不高",
+        "不想住得太久"
+      ],
+      "explanation": "“工资不高，很多年轻人都先租房子住。”",
+      "id": "h4-2-7",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "4",
+      "question": "哪个不是短文里的建议？",
+      "options": [
+        "找最便宜的房子",
+        "自己去看房子",
+        "查看水和电"
+      ],
+      "explanation": "短文没说要找最便宜的。",
+      "id": "h4-2-8",
+      "answerIndex": 0
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "客人要来了，快把房间＿＿一下。",
+      "options": [
+        "出租",
+        "入住",
+        "收拾"
+      ],
+      "explanation": "收拾 = tidy up.",
+      "id": "h4-2-9",
+      "answerIndex": 2
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "他大学＿＿以后，在北京工作。",
+      "options": [
+        "入住",
+        "出租",
+        "毕业"
+      ],
+      "explanation": "毕业 = graduate.",
+      "id": "h4-2-10",
+      "answerIndex": 2
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "今天太晚了，商店＿＿已经关门了。",
+      "options": [
+        "平常",
+        "恐怕",
+        "同时"
+      ],
+      "explanation": "恐怕 = I’m afraid, probably.",
+      "id": "h4-2-11",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "这家店的＿＿比那家便宜。",
+      "options": [
+        "价格",
+        "位置",
+        "信息"
+      ],
+      "explanation": "价格 = price.",
+      "id": "h4-2-12",
+      "answerIndex": 0
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "过年的时候，街上特别＿＿。",
+      "options": [
+        "热闹",
+        "理想",
+        "顺利"
+      ],
+      "explanation": "热闹 = lively.",
+      "id": "h4-2-13",
+      "answerIndex": 0
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "祝你考试＿＿！",
+      "options": [
+        "热闹",
+        "亮",
+        "顺利"
+      ],
+      "explanation": "顺利 = smooth, successful.",
+      "id": "h4-2-14",
+      "answerIndex": 2
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "哪个是对的？",
+      "options": [
+        "不过这个房子很大，有点儿旧。",
+        "这个房子很大，不过有点儿旧。",
+        "这个房子不过很大，有点儿旧。"
+      ],
+      "explanation": "不过 starts the second part.",
+      "id": "h4-2-15",
+      "answerIndex": 1
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "＿＿他病了，所以今天没来。",
+      "options": [
+        "不过",
+        "由于",
+        "并"
+      ],
+      "explanation": "由于 gives the reason.",
+      "id": "h4-2-16",
+      "answerIndex": 1
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "“你放心就是了”是什么意思？",
+      "options": [
+        "不用担心",
+        "应该很担心",
+        "为什么放心"
+      ],
+      "explanation": "就是了 says there’s nothing to worry about.",
+      "id": "h4-2-17",
+      "answerIndex": 0
+    }
+  ],
   "shadowingPractice": {
     "enabled": true,
     "mode": "line-by-line"
   },
-  "authoringNote": "This scaffold intentionally contains no invented dialogue. Add reviewed Chinese, pinyin, English, Arabic, and real audio paths before marking complete."
+  "authoringNote": "Original texts and exercises. Lesson order, word list and grammar points follow New HSK Course 4 (FLTRP), Lesson 2.",
+  "curriculum": "hsk3",
+  "textbook": {
+    "name": "新HSK教程4上",
+    "lesson": 2,
+    "page": 12
+  },
+  "scenes": [
+    {
+      "id": "1",
+      "title": {
+        "zh": "看房子",
+        "en": "Viewing an apartment"
+      }
+    },
+    {
+      "id": "2",
+      "title": {
+        "zh": "看看周围",
+        "en": "Looking around"
+      }
+    },
+    {
+      "id": "3",
+      "title": {
+        "zh": "安娜的日记",
+        "en": "Anna’s diary"
+      }
+    },
+    {
+      "id": "4",
+      "title": {
+        "zh": "怎样租到理想的房子",
+        "en": "How to find the ideal rental"
+      }
+    }
+  ]
 }

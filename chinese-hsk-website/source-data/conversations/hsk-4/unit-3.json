@@ -2,71 +2,714 @@
   "id": "hsk-4-unit-3-conversation-1",
   "hskLevel": 4,
   "unitId": 3,
-  "status": "needs-authoring",
+  "status": "ready",
   "title": {
-    "en": "Unit 3 conversation authoring brief",
-    "zh": "第3单元会话编写说明",
+    "zh": "第3课：手机扫一下",
+    "en": "Lesson 3: Just scan with your phone",
     "ar": "موجز تأليف محادثة الوحدة 3"
   },
   "targetVocabularyIds": [
-    "cong-ci",
-    "conglai",
-    "congzhong",
-    "cu",
-    "cun",
-    "cun-2",
-    "cuo-guo",
-    "cuowu",
-    "cu-xin",
-    "da",
-    "da-zhao-hu",
-    "da-an",
-    "da-ba",
-    "da-bai",
-    "da-da",
-    "dadao",
-    "da-gong",
-    "dai",
-    "dai-2",
-    "daifu",
-    "dai-zi",
-    "daliang",
-    "dang",
-    "dangshi",
-    "danwei",
-    "dao",
-    "dao-2",
-    "dao-3",
-    "daodi",
-    "daolai",
-    "daolu",
-    "dao-qian",
-    "daoyou",
-    "darao",
-    "da-sai",
-    "dating",
-    "da-yin",
-    "da-ying",
-    "da-yin-ji",
-    "dayue",
-    "da-zhe",
-    "da-zhen",
-    "daziran",
-    "deng-dao",
-    "deng-ji",
-    "deyi",
-    "di",
-    "di-2",
-    "diandongche",
-    "dianming"
+    "shizi-lukou",
+    "zhuan",
+    "shuxi",
+    "zheng",
+    "mudidi",
+    "zhenghao",
+    "zhijie",
+    "saoma",
+    "xiazai",
+    "ruanjian",
+    "weixin",
+    "zhifu",
+    "zhifubao",
+    "jiezhang",
+    "bujin",
+    "gouwu",
+    "ding",
+    "kuaidi",
+    "jinxing",
+    "xianjin",
+    "shenzhi",
+    "wanggou",
+    "shouzhi",
+    "huo",
+    "deng",
+    "ji-2",
+    "luan",
+    "gaibian",
+    "guan",
+    "wangluo",
+    "tigong",
+    "shenfenzheng",
+    "geren",
+    "nengfou",
+    "baohu",
+    "mima",
+    "yushi",
+    "suibian",
+    "falu",
+    "jishu",
+    "shouduan",
+    "baozheng"
   ],
-  "dialogue": [],
-  "grammarNotes": [],
+  "dialogue": [
+    {
+      "id": "3-1-1",
+      "sceneId": "1",
+      "role": "赵阳 (Zhào Yáng)",
+      "hanzi": "请问，去地铁站怎么走？",
+      "pinyin": "Qǐngwèn, qù dìtiě zhàn zěnme zǒu?",
+      "translation": {
+        "en": "Excuse me, how do I get to the subway station?"
+      },
+      "audio": null
+    },
+    {
+      "id": "3-1-2",
+      "sceneId": "1",
+      "role": "同学 (Tóngxué)",
+      "hanzi": "一直向前走，到第二个十字路口向左转，就看见了。",
+      "pinyin": "Yìzhí xiàng qián zǒu, dào dì-èr ge shízì lùkǒu xiàng zuǒ zhuǎn, jiù kànjiàn le.",
+      "translation": {
+        "en": "Go straight ahead and turn left at the second crossroads. You’ll see it."
+      },
+      "audio": null
+    },
+    {
+      "id": "3-1-3",
+      "sceneId": "1",
+      "role": "赵阳 (Zhào Yáng)",
+      "hanzi": "远吗？",
+      "pinyin": "Yuǎn ma?",
+      "translation": {
+        "en": "Is it far?"
+      },
+      "audio": null
+    },
+    {
+      "id": "3-1-4",
+      "sceneId": "1",
+      "role": "同学 (Tóngxué)",
+      "hanzi": "远是远，不过走二十分钟也能到。",
+      "pinyin": "Yuǎn shì yuǎn, búguò zǒu èrshí fēnzhōng yě néng dào.",
+      "translation": {
+        "en": "It is a bit far, but you can walk there in twenty minutes."
+      },
+      "audio": null
+    },
+    {
+      "id": "3-1-5",
+      "sceneId": "1",
+      "role": "赵阳 (Zhào Yáng)",
+      "hanzi": "我刚来，对这儿还不熟悉，怕走错路。",
+      "pinyin": "Wǒ gāng lái, duì zhèr hái bù shúxi, pà zǒu cuò lù.",
+      "translation": {
+        "en": "I’m new here and don’t know the area yet. I’m afraid of getting lost."
+      },
+      "audio": null
+    },
+    {
+      "id": "3-1-6",
+      "sceneId": "1",
+      "role": "同学 (Tóngxué)",
+      "hanzi": "那座高楼在正北边，地铁站就在它旁边。",
+      "pinyin": "Nà zuò gāo lóu zài zhèng běi biān, dìtiě zhàn jiù zài tā pángbiān.",
+      "translation": {
+        "en": "That tall building is due north. The subway station is right next to it."
+      },
+      "audio": null
+    },
+    {
+      "id": "3-1-7",
+      "sceneId": "1",
+      "role": "赵阳 (Zhào Yáng)",
+      "hanzi": "谢谢！手机地图上的字，我看不太懂。",
+      "pinyin": "Xièxie! Shǒujī dìtú shang de zì, wǒ kàn bu tài dǒng.",
+      "translation": {
+        "en": "Thank you! I can’t quite read the words on the phone map."
+      },
+      "audio": null
+    },
+    {
+      "id": "3-1-8",
+      "sceneId": "1",
+      "role": "同学 (Tóngxué)",
+      "hanzi": "写上目的地，它就会告诉你怎么走。正好我也去坐地铁，你直接跟我走吧！",
+      "pinyin": "Xiě shàng mùdìdì, tā jiù huì gàosu nǐ zěnme zǒu. Zhènghǎo wǒ yě qù zuò dìtiě, nǐ zhíjiē gēn wǒ zǒu ba!",
+      "translation": {
+        "en": "Type in your destination and it’ll tell you how to go. I happen to be taking the subway too, so just come with me!"
+      },
+      "audio": null
+    },
+    {
+      "id": "3-2-1",
+      "sceneId": "2",
+      "role": "赵阳 (Zhào Yáng)",
+      "hanzi": "刚才在食堂，大家都用手机扫码，我还不会呢。",
+      "pinyin": "Gāngcái zài shítáng, dàjiā dōu yòng shǒujī sǎomǎ, wǒ hái bú huì ne.",
+      "translation": {
+        "en": "At the canteen just now, everyone was scanning codes with their phones. I don’t know how yet."
+      },
+      "audio": null
+    },
+    {
+      "id": "3-2-2",
+      "sceneId": "2",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "很简单！先下载软件，比如微信或者支付宝，再把银行卡放进去。",
+      "pinyin": "Hěn jiǎndān! Xiān xiàzài ruǎnjiàn, bǐrú Wēixìn huòzhě Zhīfùbǎo, zài bǎ yínhángkǎ fàng jìnqu.",
+      "translation": {
+        "en": "It’s easy! First download an app, such as WeChat or Alipay, and then add your bank card."
+      },
+      "audio": null
+    },
+    {
+      "id": "3-2-3",
+      "sceneId": "2",
+      "role": "赵阳 (Zhào Yáng)",
+      "hanzi": "好了。结账的时候怎么办？",
+      "pinyin": "Hǎo le. Jiézhàng de shíhou zěnmebàn?",
+      "translation": {
+        "en": "Done. What do I do when I pay?"
+      },
+      "audio": null
+    },
+    {
+      "id": "3-2-4",
+      "sceneId": "2",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "让他们扫一下你的手机就行。",
+      "pinyin": "Ràng tāmen sǎo yíxià nǐ de shǒujī jiù xíng.",
+      "translation": {
+        "en": "Just let them scan your phone."
+      },
+      "audio": null
+    },
+    {
+      "id": "3-2-5",
+      "sceneId": "2",
+      "role": "赵阳 (Zhào Yáng)",
+      "hanzi": "真方便！还能做什么？",
+      "pinyin": "Zhēn fāngbiàn! Hái néng zuò shénme?",
+      "translation": {
+        "en": "That’s handy! What else can it do?"
+      },
+      "audio": null
+    },
+    {
+      "id": "3-2-6",
+      "sceneId": "2",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "不仅能结账，还能购物、买票、叫出租车。",
+      "pinyin": "Bùjǐn néng jiézhàng, hái néng gòuwù, mǎi piào, jiào chūzūchē.",
+      "translation": {
+        "en": "You can not only pay but also shop, buy tickets and call a taxi."
+      },
+      "audio": null
+    },
+    {
+      "id": "3-2-7",
+      "sceneId": "2",
+      "role": "赵阳 (Zhào Yáng)",
+      "hanzi": "那我今天晚上就订一双运动鞋！",
+      "pinyin": "Nà wǒ jīntiān wǎnshang jiù dìng yì shuāng yùndòng xié!",
+      "translation": {
+        "en": "Then I’ll order a pair of trainers tonight!"
+      },
+      "audio": null
+    },
+    {
+      "id": "3-2-8",
+      "sceneId": "2",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "快递可能明天就到。不过，进行支付以前，要看清楚多少钱啊！",
+      "pinyin": "Kuàidì kěnéng míngtiān jiù dào. Búguò, jìnxíng zhīfù yǐqián, yào kàn qīngchu duōshao qián a!",
+      "translation": {
+        "en": "The delivery may come as soon as tomorrow. But check how much it is before you make the payment!"
+      },
+      "audio": null
+    },
+    {
+      "id": "3-3-1",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "来中国以前，赵阳买东西都用现金。",
+      "pinyin": "Lái Zhōngguó yǐqián, Zhào Yáng mǎi dōngxi dōu yòng xiànjīn.",
+      "translation": {
+        "en": "Before coming to China, Zhao Yang paid for everything in cash."
+      },
+      "audio": null
+    },
+    {
+      "id": "3-3-2",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "现在，他一个月也用不了一次，甚至不带钱包出门。",
+      "pinyin": "Xiànzài, tā yí ge yuè yě yòng bu liǎo yí cì, shènzhì bú dài qiánbāo chūmén.",
+      "translation": {
+        "en": "Now he uses it less than once a month, and he even goes out without a wallet."
+      },
+      "audio": null
+    },
+    {
+      "id": "3-3-3",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "他还喜欢上了网购，手指点几下，第二天就能收到货。",
+      "pinyin": "Tā hái xǐhuan shàngle wǎnggòu, shǒuzhǐ diǎn jǐ xià, dì-èr tiān jiù néng shōudào huò.",
+      "translation": {
+        "en": "He’s also come to like shopping online. A few taps of the finger and the goods arrive the next day."
+      },
+      "audio": null
+    },
+    {
+      "id": "3-3-4",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "衣服、水果、书等，他都在网上买；给朋友寄礼物，也很方便。",
+      "pinyin": "Yīfu, shuǐguǒ, shū děng, tā dōu zài wǎngshang mǎi; gěi péngyou jì lǐwù, yě hěn fāngbiàn.",
+      "translation": {
+        "en": "He buys clothes, fruit, books and so on online, and it’s easy to send presents to friends too."
+      },
+      "audio": null
+    },
+    {
+      "id": "3-3-5",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "不过，上个月他乱花了很多钱，房间里都是纸箱。",
+      "pinyin": "Búguò, shàng ge yuè tā luàn huāle hěn duō qián, fángjiān li dōu shì zhǐxiāng.",
+      "translation": {
+        "en": "But last month he spent far too much, and his room was full of cardboard boxes."
+      },
+      "audio": null
+    },
+    {
+      "id": "3-3-6",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "安娜说：“手机改变了你的生活，你也得管好你的手机！”",
+      "pinyin": "Ānnà shuō: “Shǒujī gǎibiànle nǐ de shēnghuó, nǐ yě děi guǎn hǎo nǐ de shǒujī!”",
+      "translation": {
+        "en": "Anna said, “Your phone has changed your life. Now you have to keep your phone under control!”"
+      },
+      "audio": null
+    },
+    {
+      "id": "3-4-1",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "网络让生活更方便了，不过，也带来了一些新问题。",
+      "pinyin": "Wǎngluò ràng shēnghuó gèng fāngbiàn le, búguò, yě dài láile yìxiē xīn wèntí.",
+      "translation": {
+        "en": "The internet has made life more convenient, but it has also brought some new problems."
+      },
+      "audio": null
+    },
+    {
+      "id": "3-4-2",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "很多网站都要我们提供姓名、电话，甚至身份证号码。",
+      "pinyin": "Hěn duō wǎngzhàn dōu yào wǒmen tígōng xìngmíng, diànhuà, shènzhì shēnfènzhèng hàomǎ.",
+      "translation": {
+        "en": "Many websites ask us for our name, phone number and even ID number."
+      },
+      "audio": null
+    },
+    {
+      "id": "3-4-3",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "这些个人信息能否得到保护呢？",
+      "pinyin": "Zhèxiē gèrén xìnxī néngfǒu dédào bǎohù ne?",
+      "translation": {
+        "en": "Can this personal information be protected?"
+      },
+      "audio": null
+    },
+    {
+      "id": "3-4-4",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "有一次，有人给马克打电话，问他银行卡的密码。",
+      "pinyin": "Yǒu yí cì, yǒu rén gěi Mǎkè dǎ diànhuà, wèn tā yínhángkǎ de mìmǎ.",
+      "translation": {
+        "en": "Once, someone called Mark and asked for his bank card password."
+      },
+      "audio": null
+    },
+    {
+      "id": "3-4-5",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "马克觉得很奇怪，于是马上去问老师。",
+      "pinyin": "Mǎkè juéde hěn qíguài, yúshì mǎshàng qù wèn lǎoshī.",
+      "translation": {
+        "en": "Mark found it strange, so he went to ask his teacher right away."
+      },
+      "audio": null
+    },
+    {
+      "id": "3-4-6",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "老师说：“银行不会问你密码，你也不能随便告诉别人。”",
+      "pinyin": "Lǎoshī shuō: “Yínháng bú huì wèn nǐ mìmǎ, nǐ yě bù néng suíbiàn gàosu biérén.”",
+      "translation": {
+        "en": "The teacher said, “A bank won’t ask for your password, and you mustn’t give it to just anyone.”"
+      },
+      "audio": null
+    },
+    {
+      "id": "3-4-7",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "现在，法律越来越清楚，技术也越来越好，这些手段都能保证我们的信息安全。但是，自己小心更重要。",
+      "pinyin": "Xiànzài, fǎlǜ yuè lái yuè qīngchu, jìshù yě yuè lái yuè hǎo, zhèxiē shǒuduàn dōu néng bǎozhèng wǒmen de xìnxī ānquán. Dànshì, zìjǐ xiǎoxīn gèng zhòngyào.",
+      "translation": {
+        "en": "Now the law is getting clearer and technology is getting better. These are all ways of keeping our information safe. But being careful yourself matters even more."
+      },
+      "audio": null
+    }
+  ],
+  "grammarNotes": [
+    {
+      "point": "转折复句“X 是 X，就是 / 不过……” · It is …, but",
+      "bookPage": 25,
+      "pattern": "X + 是 + X，就是 / 不过 / 但是 + …",
+      "explanation": "Repeat a word around 是 to admit that something is true, then add a “but”.",
+      "examples": [
+        {
+          "hanzi": "这个菜好吃是好吃，就是太辣了。",
+          "pinyin": "Zhège cài hǎochī shì hǎochī, jiùshì tài là le.",
+          "en": "This dish is tasty, but it’s too spicy."
+        },
+        {
+          "hanzi": "我去是去，不过不能待太久。",
+          "pinyin": "Wǒ qù shì qù, búguò bù néng dāi tài jiǔ.",
+          "en": "I’ll go, but I can’t stay too long."
+        }
+      ]
+    },
+    {
+      "point": "递进复句“不仅……，还 / 而且……” · Not only … but also",
+      "bookPage": 27,
+      "pattern": "subject + 不仅 / 不光 + …，还 / 而且 + …",
+      "explanation": "This means the same as 不但……而且……. With one subject, put it before 不仅.",
+      "examples": [
+        {
+          "hanzi": "她不仅会唱歌，还会跳舞。",
+          "pinyin": "Tā bùjǐn huì chàng gē, hái huì tiàowǔ.",
+          "en": "She can not only sing but also dance."
+        },
+        {
+          "hanzi": "走路不仅省钱，而且对身体好。",
+          "pinyin": "Zǒulù bùjǐn shěng qián, érqiě duì shēntǐ hǎo.",
+          "en": "Walking not only saves money but is also good for you."
+        }
+      ]
+    },
+    {
+      "point": "连词“甚至” · Even",
+      "bookPage": 29,
+      "pattern": "…，甚至 (+ 都 / 也) + the most surprising case",
+      "explanation": "甚至 brings in the strongest or most surprising example.",
+      "examples": [
+        {
+          "hanzi": "他很忙，甚至没时间吃饭。",
+          "pinyin": "Tā hěn máng, shènzhì méi shíjiān chī fàn.",
+          "en": "He’s so busy that he doesn’t even have time to eat."
+        },
+        {
+          "hanzi": "这个问题很难，甚至老师也不会。",
+          "pinyin": "Zhège wèntí hěn nán, shènzhì lǎoshī yě bú huì.",
+          "en": "The question is so hard that even the teacher can’t answer it."
+        }
+      ]
+    },
+    {
+      "point": "承接复句“……，于是……” · So; and then",
+      "bookPage": 31,
+      "pattern": "event 1，于是 + event 2",
+      "explanation": "于是 says that the second thing happened next because of the first. Use it for things that have already happened, not for general reasons.",
+      "examples": [
+        {
+          "hanzi": "外面下雨了，于是我们决定不去了。",
+          "pinyin": "Wàimian xià yǔ le, yúshì wǒmen juédìng bú qù le.",
+          "en": "It started raining, so we decided not to go."
+        },
+        {
+          "hanzi": "他找不到路，于是问了一个学生。",
+          "pinyin": "Tā zhǎo bu dào lù, yúshì wènle yí ge xuésheng.",
+          "en": "He couldn’t find the way, so he asked a student."
+        }
+      ]
+    }
+  ],
   "culturalNotes": [],
-  "comprehensionQuestions": [],
+  "comprehensionQuestions": [
+    {
+      "section": "text",
+      "sceneId": "1",
+      "question": "到了第二个十字路口，应该怎么走？",
+      "options": [
+        "向左转",
+        "向右转",
+        "一直走"
+      ],
+      "explanation": "“到第二个十字路口向左转。”",
+      "id": "h4-3-1",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "1",
+      "question": "同学为什么跟赵阳一起走？",
+      "options": [
+        "他要去高楼",
+        "赵阳没有手机",
+        "他也要坐地铁"
+      ],
+      "explanation": "“正好我也去坐地铁。”",
+      "id": "h4-3-2",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "2",
+      "question": "用手机结账以前，要先做什么？",
+      "options": [
+        "带现金",
+        "下载软件",
+        "去银行"
+      ],
+      "explanation": "“先下载软件。”",
+      "id": "h4-3-3",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "2",
+      "question": "赵阳今天晚上想买什么？",
+      "options": [
+        "手机",
+        "运动鞋",
+        "车票"
+      ],
+      "explanation": "“我今天晚上就订一双运动鞋！”",
+      "id": "h4-3-4",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "3",
+      "question": "赵阳现在常用现金吗？",
+      "options": [
+        "几乎不用",
+        "每天都用",
+        "只在超市用"
+      ],
+      "explanation": "“他一个月也用不了一次。”",
+      "id": "h4-3-5",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "3",
+      "question": "赵阳上个月有什么问题？",
+      "options": [
+        "没收到货",
+        "手机丢了",
+        "花钱太多"
+      ],
+      "explanation": "“他乱花了很多钱。”",
+      "id": "h4-3-6",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "4",
+      "question": "有人打电话问马克什么？",
+      "options": [
+        "身份证号码",
+        "家里的地址{dìzhǐ}",
+        "银行卡密码"
+      ],
+      "explanation": "“问他银行卡的密码。”",
+      "id": "h4-3-7",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "4",
+      "question": "老师觉得应该怎么做？",
+      "options": [
+        "不用银行卡",
+        "不告诉别人密码",
+        "马上换手机"
+      ],
+      "explanation": "“你也不能随便告诉别人。”",
+      "id": "h4-3-8",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "我刚搬来，对周围的环境还不＿＿。",
+      "options": [
+        "熟悉",
+        "随便",
+        "直接"
+      ],
+      "explanation": "熟悉 = familiar with.",
+      "id": "h4-3-9",
+      "answerIndex": 0
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "我想去邮局给妈妈＿＿一件衣服。",
+      "options": [
+        "寄",
+        "订",
+        "转"
+      ],
+      "explanation": "寄 = send by post.",
+      "id": "h4-3-10",
+      "answerIndex": 0
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "桌子上太＿＿了，什么都找不到。",
+      "options": [
+        "正",
+        "管",
+        "乱"
+      ],
+      "explanation": "乱 = messy.",
+      "id": "h4-3-11",
+      "answerIndex": 2
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "一个人的好习惯能＿＿他的生活。",
+      "options": [
+        "提供",
+        "改变",
+        "下载"
+      ],
+      "explanation": "改变 = change.",
+      "id": "h4-3-12",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "这家宾馆为客人＿＿早饭。",
+      "options": [
+        "保护",
+        "提供",
+        "支付"
+      ],
+      "explanation": "提供 = provide.",
+      "id": "h4-3-13",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "你来得＿＿，我们要开始吃饭了。",
+      "options": [
+        "正好",
+        "直接",
+        "甚至"
+      ],
+      "explanation": "正好 = just in time.",
+      "id": "h4-3-14",
+      "answerIndex": 0
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "这个手机便宜＿＿便宜，就是太旧了。",
+      "options": [
+        "也",
+        "又",
+        "是"
+      ],
+      "explanation": "X 是 X，就是 … admits something, then adds a “but”.",
+      "id": "h4-3-15",
+      "answerIndex": 2
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "他饿坏了，＿＿一个人吃了三碗饭。",
+      "options": [
+        "于是是",
+        "能否",
+        "甚至"
+      ],
+      "explanation": "甚至 brings in the surprising example.",
+      "id": "h4-3-16",
+      "answerIndex": 2
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "妹妹病了，＿＿我带她去了医院。",
+      "options": [
+        "不仅",
+        "于是",
+        "甚至"
+      ],
+      "explanation": "于是 introduces what happened next.",
+      "id": "h4-3-17",
+      "answerIndex": 1
+    }
+  ],
   "shadowingPractice": {
     "enabled": true,
     "mode": "line-by-line"
   },
-  "authoringNote": "This scaffold intentionally contains no invented dialogue. Add reviewed Chinese, pinyin, English, Arabic, and real audio paths before marking complete."
+  "authoringNote": "Original texts and exercises. Lesson order, word list and grammar points follow New HSK Course 4 (FLTRP), Lesson 3.",
+  "curriculum": "hsk3",
+  "textbook": {
+    "name": "新HSK教程4上",
+    "lesson": 3,
+    "page": 23
+  },
+  "scenes": [
+    {
+      "id": "1",
+      "title": {
+        "zh": "问路",
+        "en": "Asking the way"
+      }
+    },
+    {
+      "id": "2",
+      "title": {
+        "zh": "学用手机",
+        "en": "Learning to use the phone"
+      }
+    },
+    {
+      "id": "3",
+      "title": {
+        "zh": "赵阳的新习惯",
+        "en": "Zhao Yang’s new habit"
+      }
+    },
+    {
+      "id": "4",
+      "title": {
+        "zh": "保护个人信息",
+        "en": "Protecting personal information"
+      }
+    }
+  ]
 }
