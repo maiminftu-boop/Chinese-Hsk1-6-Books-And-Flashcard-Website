@@ -5,6 +5,7 @@ import AudioButton from "@/components/audio/audio-button";
 import { useLanguage } from "@/components/language/language-provider";
 import CompletionToggle from "@/components/progress/completion-toggle";
 import { Card, Pill } from "@/components/ui/card";
+import { GrammarNotes, LessonQuiz } from "./lesson-practice";
 
 function groupDialogueByScene(dialogue) {
   const scenes = [];
@@ -22,6 +23,11 @@ function groupDialogueByScene(dialogue) {
   }
 
   return scenes;
+}
+
+function sceneTitle(conversation, sceneId) {
+  const title = conversation.scenes?.find((item) => item.id === sceneId)?.title;
+  return title ? ` · ${title.zh}` : "";
 }
 
 export default function ConversationLesson({
@@ -220,6 +226,7 @@ export default function ConversationLesson({
                   <div className="flex items-center gap-3 px-1">
                     <span className="text-[10px] font-black uppercase tracking-[0.16em] text-slate-400">
                       {tr("scene")} {sceneIndex + 1}
+                      {sceneTitle(conversation, scene.id)}
                     </span>
                     <span className="h-px flex-1 bg-slate-200" />
                   </div>
@@ -323,6 +330,16 @@ export default function ConversationLesson({
             ))}
           </div>
         </section>
+      ) : null}
+
+      {conversation.textbook ? (
+        <>
+          <GrammarNotes
+            notes={conversation.grammarNotes}
+            playbackRate={playbackRate}
+          />
+          <LessonQuiz questions={conversation.comprehensionQuestions} />
+        </>
       ) : null}
     </Card>
   );

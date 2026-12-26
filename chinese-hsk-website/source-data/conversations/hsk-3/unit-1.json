@@ -5,63 +5,702 @@
   "status": "ready",
   "title": {
     "zh": "第1课：我们去机场接你们",
-    "en": "Lesson 1: We’ll meet you at the airport",
+    "en": "Lesson 1: We will pick you up at the airport",
     "ar": "الدرس 1: سنستقبلكما في المطار"
   },
-  "targetVocabularyIds": ["xingli", "yiwei"],
+  "targetVocabularyIds": [
+    "yiwei",
+    "xiang-2",
+    "zhang-2",
+    "shengao",
+    "mi",
+    "shou-2",
+    "jie",
+    "xingli",
+    "diu",
+    "xiangzi",
+    "haoma",
+    "haoxiang",
+    "zhongyao",
+    "zhaoji",
+    "huzhao",
+    "fuwutai",
+    "yinggai",
+    "zhan",
+    "zhongjian",
+    "duan",
+    "toufa",
+    "nianqing",
+    "faxian",
+    "bujian",
+    "dai",
+    "bangzhu",
+    "zhaopian"
+  ],
   "dialogue": [
     {
       "id": "1-1-1",
+      "sceneId": "1",
       "role": "林然 (Lín Rán)",
-      "hanzi": "你看起来有点儿累，飞机晚点了吗？",
-      "pinyin": "Nǐ kànqǐlái yǒudiǎnr lèi, fēijī wǎndiǎn le ma?",
+      "hanzi": "照片上这个很瘦的男孩儿是你吗？",
+      "pinyin": "Zhàopiàn shang zhège hěn shòu de nánháir shì nǐ ma?",
       "translation": {
-        "en": "You look a little tired. Was the flight delayed?",
-        "ar": "تبدو متعباً قليلاً. هل تأخرت الطائرة؟"
+        "en": "Is this very thin boy in the photo you?"
       },
       "audio": null
     },
     {
       "id": "1-1-2",
+      "sceneId": "1",
       "role": "许安 (Xǔ Ān)",
-      "hanzi": "没有，提前到了二十分钟。",
-      "pinyin": "Méiyǒu, tíqián dào le èrshí fēnzhōng.",
+      "hanzi": "不是，是我哥哥周宁，那时候他十五岁。",
+      "pinyin": "Bú shì, shì wǒ gēge Zhōu Níng, nà shíhou tā shíwǔ suì.",
       "translation": {
-        "en": "No, it arrived twenty minutes early.",
-        "ar": "لا، وصلت قبل موعدها بعشرين دقيقة."
+        "en": "No, that’s my older brother, Zhou Ning. He was fifteen then."
       },
       "audio": null
     },
     {
       "id": "1-1-3",
+      "sceneId": "1",
       "role": "林然 (Lín Rán)",
-      "hanzi": "我们在出口等了半天，还以为走错了。",
-      "pinyin": "Wǒmen zài chūkǒu děng le bàntiān, hái yǐwéi zǒucuò le.",
+      "hanzi": "你们长得真像！他现在有多高？",
+      "pinyin": "Nǐmen zhǎng de zhēn xiàng! Tā xiànzài yǒu duō gāo?",
       "translation": {
-        "en": "We waited at the exit for ages and thought we had the wrong place.",
-        "ar": "انتظرنا عند المخرج وقتاً طويلاً وظننا أننا في المكان الخطأ."
+        "en": "You two look so alike! How tall is he now?"
       },
       "audio": null
     },
     {
       "id": "1-1-4",
+      "sceneId": "1",
       "role": "许安 (Xǔ Ān)",
-      "hanzi": "我一看见你们就放心了，先去拿行李吧。",
-      "pinyin": "Wǒ yí kànjiàn nǐmen jiù fàngxīn le, xiān qù ná xíngli ba.",
+      "hanzi": "身高一米八五。你看，这是他去年的照片。",
+      "pinyin": "Shēngāo yì mǐ bā wǔ. Nǐ kàn, zhè shì tā qùnián de zhàopiàn.",
       "translation": {
-        "en": "I felt relieved as soon as I saw you. Let’s get the luggage first.",
-        "ar": "اطمأننت فور أن رأيتكما. لنذهب أولاً لأخذ الحقائب."
+        "en": "He’s 1.85 metres tall. Look, this is a photo of him from last year."
+      },
+      "audio": null
+    },
+    {
+      "id": "1-1-5",
+      "sceneId": "1",
+      "role": "林然 (Lín Rán)",
+      "hanzi": "看上去像一个打篮球的。",
+      "pinyin": "Kàn shàngqù xiàng yí ge dǎ lánqiú de.",
+      "translation": {
+        "en": "He looks like a basketball player."
+      },
+      "audio": null
+    },
+    {
+      "id": "1-1-6",
+      "sceneId": "1",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "很多人都以为他会打篮球，但是他最不喜欢运动。",
+      "pinyin": "Hěn duō rén dōu yǐwéi tā huì dǎ lánqiú, dànshì tā zuì bù xǐhuan yùndòng.",
+      "translation": {
+        "en": "Lots of people think he can play basketball, but sports are what he likes least."
+      },
+      "audio": null
+    },
+    {
+      "id": "1-1-7",
+      "sceneId": "1",
+      "role": "林然 (Lín Rán)",
+      "hanzi": "他是不是星期六到？我有时间，跟你一起去接他。",
+      "pinyin": "Tā shì bu shì xīngqīliù dào? Wǒ yǒu shíjiān, gēn nǐ yìqǐ qù jiē tā.",
+      "translation": {
+        "en": "He arrives on Saturday, doesn’t he? I’m free, so I’ll go with you to pick him up."
+      },
+      "audio": null
+    },
+    {
+      "id": "1-1-8",
+      "sceneId": "1",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "太好了！他的东西多，我一个人拿太累了。",
+      "pinyin": "Tài hǎo le! Tā de dōngxi duō, wǒ yí ge rén ná tài lèi le.",
+      "translation": {
+        "en": "Great! He has a lot of things. Carrying them by myself would be exhausting."
+      },
+      "audio": null
+    },
+    {
+      "id": "1-2-1",
+      "sceneId": "2",
+      "role": "周宁 (Zhōu Níng)",
+      "hanzi": "您好，这个箱子不是我的，我的好像不见了。",
+      "pinyin": "Nín hǎo, zhège xiāngzi bú shì wǒ de, wǒ de hǎoxiàng bújiàn le.",
+      "translation": {
+        "en": "Hello, this suitcase isn’t mine. Mine seems to be missing."
+      },
+      "audio": null
+    },
+    {
+      "id": "1-2-2",
+      "sceneId": "2",
+      "role": "服务台 (Fúwùtái)",
+      "hanzi": "别着急。您的箱子是什么颜色的？",
+      "pinyin": "Bié zháojí. Nín de xiāngzi shì shénme yánsè de?",
+      "translation": {
+        "en": "Don’t worry. What colour is your suitcase?"
+      },
+      "audio": null
+    },
+    {
+      "id": "1-2-3",
+      "sceneId": "2",
+      "role": "周宁 (Zhōu Níng)",
+      "hanzi": "也是红色的，上面写着我的手机号码。",
+      "pinyin": "Yě shì hóngsè de, shàngmian xiězhe wǒ de shǒujī hàomǎ.",
+      "translation": {
+        "en": "It’s red too, with my mobile number written on it."
+      },
+      "audio": null
+    },
+    {
+      "id": "1-2-4",
+      "sceneId": "2",
+      "role": "服务台 (Fúwùtái)",
+      "hanzi": "里面有重要的东西吗？",
+      "pinyin": "Lǐmian yǒu zhòngyào de dōngxi ma?",
+      "translation": {
+        "en": "Is there anything important inside?"
+      },
+      "audio": null
+    },
+    {
+      "id": "1-2-5",
+      "sceneId": "2",
+      "role": "周宁 (Zhōu Níng)",
+      "hanzi": "有我给弟弟买的衣服。护照没丢，我带着呢。",
+      "pinyin": "Yǒu wǒ gěi dìdi mǎi de yīfu. Hùzhào méi diū, wǒ dàizhe ne.",
+      "translation": {
+        "en": "There are clothes I bought for my younger brother. My passport isn’t lost; I have it with me."
+      },
+      "audio": null
+    },
+    {
+      "id": "1-2-6",
+      "sceneId": "2",
+      "role": "服务台 (Fúwùtái)",
+      "hanzi": "请给我看一下您的护照。您看，那个行李是您的吗？",
+      "pinyin": "Qǐng gěi wǒ kàn yíxià nín de hùzhào. Nín kàn, nàge xíngli shì nín de ma?",
+      "translation": {
+        "en": "Please let me see your passport. Look, is that piece of luggage yours?"
+      },
+      "audio": null
+    },
+    {
+      "id": "1-2-7",
+      "sceneId": "2",
+      "role": "周宁 (Zhōu Níng)",
+      "hanzi": "是我的！太谢谢您了。我真想在哪儿坐一坐，喝点儿什么。",
+      "pinyin": "Shì wǒ de! Tài xièxie nín le. Wǒ zhēn xiǎng zài nǎr zuò yi zuò, hē diǎnr shénme.",
+      "translation": {
+        "en": "It’s mine! Thank you so much. I’d really like to sit down somewhere and drink something."
+      },
+      "audio": null
+    },
+    {
+      "id": "1-2-8",
+      "sceneId": "2",
+      "role": "服务台 (Fúwùtái)",
+      "hanzi": "不客气。前面有一家咖啡店，您可以去那儿休息一下。",
+      "pinyin": "Bú kèqi. Qiánmian yǒu yì jiā kāfēidiàn, nín kěyǐ qù nàr xiūxi yíxià.",
+      "translation": {
+        "en": "You’re welcome. There’s a coffee shop ahead. You can take a rest there."
+      },
+      "audio": null
+    },
+    {
+      "id": "1-3-1",
+      "sceneId": "3",
+      "role": "林然 (Lín Rán)",
+      "hanzi": "飞机四点就到了，你哥哥应该出来了吧？",
+      "pinyin": "Fēijī sì diǎn jiù dào le, nǐ gēge yīnggāi chūlái le ba?",
+      "translation": {
+        "en": "The plane landed at four. Your brother should be out by now, right?"
+      },
+      "audio": null
+    },
+    {
+      "id": "1-3-2",
+      "sceneId": "3",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "他说行李有点儿问题，让我们等等他。",
+      "pinyin": "Tā shuō xíngli yǒudiǎnr wèntí, ràng wǒmen děngdeng tā.",
+      "translation": {
+        "en": "He said there was a small problem with his luggage and asked us to wait for him."
+      },
+      "audio": null
+    },
+    {
+      "id": "1-3-3",
+      "sceneId": "3",
+      "role": "林然 (Lín Rán)",
+      "hanzi": "别站在中间了，后面还有人呢。",
+      "pinyin": "Bié zhàn zài zhōngjiān le, hòumian hái yǒu rén ne.",
+      "translation": {
+        "en": "Let’s not stand in the middle. There are people behind us."
+      },
+      "audio": null
+    },
+    {
+      "id": "1-3-4",
+      "sceneId": "3",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "好。你看，那个拿着红箱子的年轻人是不是他？",
+      "pinyin": "Hǎo. Nǐ kàn, nàge názhe hóng xiāngzi de niánqīngrén shì bu shì tā?",
+      "translation": {
+        "en": "OK. Look, is that young man with the red suitcase him?"
+      },
+      "audio": null
+    },
+    {
+      "id": "1-3-5",
+      "sceneId": "3",
+      "role": "林然 (Lín Rán)",
+      "hanzi": "不是吧？那个人头发很长，照片上你哥哥头发很短。",
+      "pinyin": "Bú shì ba? Nàge rén tóufa hěn cháng, zhàopiàn shang nǐ gēge tóufa hěn duǎn.",
+      "translation": {
+        "en": "I don’t think so. That person has long hair, and your brother’s hair is short in the photo."
+      },
+      "audio": null
+    },
+    {
+      "id": "1-3-6",
+      "sceneId": "3",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "你看错了。我说的是后面那个穿着白衣服的高个子男人。",
+      "pinyin": "Nǐ kàncuò le. Wǒ shuō de shì hòumian nàge chuānzhe bái yīfu de gāo gèzi nánrén.",
+      "translation": {
+        "en": "You’re looking at the wrong person. I mean that tall man in white at the back."
+      },
+      "audio": null
+    },
+    {
+      "id": "1-3-7",
+      "sceneId": "3",
+      "role": "林然 (Lín Rán)",
+      "hanzi": "看见了！他旁边那个长头发的女孩儿是谁？",
+      "pinyin": "Kànjiàn le! Tā pángbiān nàge cháng tóufa de nǚháir shì shéi?",
+      "translation": {
+        "en": "I see him! Who’s the girl with long hair next to him?"
+      },
+      "audio": null
+    },
+    {
+      "id": "1-3-8",
+      "sceneId": "3",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "我也不认识，可能是他在哪儿认识的新朋友吧。",
+      "pinyin": "Wǒ yě bú rènshi, kěnéng shì tā zài nǎr rènshi de xīn péngyou ba.",
+      "translation": {
+        "en": "I don’t know her either. Perhaps she’s a new friend he met somewhere."
+      },
+      "audio": null
+    },
+    {
+      "id": "1-4-1",
+      "sceneId": "4",
+      "role": "周宁 (Zhōu Níng)",
+      "hanzi": "今天下午我坐飞机来看弟弟。",
+      "pinyin": "Jīntiān xiàwǔ wǒ zuò fēijī lái kàn dìdi.",
+      "translation": {
+        "en": "This afternoon I flew here to see my younger brother."
+      },
+      "audio": null
+    },
+    {
+      "id": "1-4-2",
+      "sceneId": "4",
+      "role": "周宁 (Zhōu Níng)",
+      "hanzi": "到机场的时候，我发现行李箱不见了，非常着急。",
+      "pinyin": "Dào jīchǎng de shíhou, wǒ fāxiàn xínglixiāng bújiàn le, fēicháng zháojí.",
+      "translation": {
+        "en": "When I got to the airport, I found that my suitcase was missing and was very worried."
+      },
+      "audio": null
+    },
+    {
+      "id": "1-4-3",
+      "sceneId": "4",
+      "role": "周宁 (Zhōu Níng)",
+      "hanzi": "服务台的人帮助我找到了箱子，是一个长头发的女孩儿拿错了。",
+      "pinyin": "Fúwùtái de rén bāngzhù wǒ zhǎodào le xiāngzi, shì yí ge cháng tóufa de nǚháir nácuò le.",
+      "translation": {
+        "en": "The person at the service desk helped me find it. A girl with long hair had taken it by mistake."
+      },
+      "audio": null
+    },
+    {
+      "id": "1-4-4",
+      "sceneId": "4",
+      "role": "周宁 (Zhōu Níng)",
+      "hanzi": "她说了很多次“对不起”，看起来很不好意思，我说没关系。",
+      "pinyin": "Tā shuōle hěn duō cì “duìbuqǐ”, kàn qǐlái hěn bù hǎoyìsi, wǒ shuō méi guānxi.",
+      "translation": {
+        "en": "She said “sorry” many times and looked embarrassed. I told her it was fine."
+      },
+      "audio": null
+    },
+    {
+      "id": "1-4-5",
+      "sceneId": "4",
+      "role": "周宁 (Zhōu Níng)",
+      "hanzi": "我们一起走出机场，弟弟和他的朋友已经等了一个多小时。",
+      "pinyin": "Wǒmen yìqǐ zǒuchū jīchǎng, dìdi hé tā de péngyou yǐjīng děngle yí ge duō xiǎoshí.",
+      "translation": {
+        "en": "We walked out together. My brother and his friend had already waited for over an hour."
+      },
+      "audio": null
+    },
+    {
+      "id": "1-4-6",
+      "sceneId": "4",
+      "role": "周宁 (Zhōu Níng)",
+      "hanzi": "晚上，弟弟想带我去哪儿玩儿，我说：“明天吧，今天我太累了！”",
+      "pinyin": "Wǎnshang, dìdi xiǎng dài wǒ qù nǎr wánr, wǒ shuō: “Míngtiān ba, jīntiān wǒ tài lèi le!”",
+      "translation": {
+        "en": "In the evening, my brother wanted to take me out somewhere. I said, “Tomorrow! I’m too tired today!”"
       },
       "audio": null
     }
   ],
-  "grammarNotes": [],
+  "grammarNotes": [
+    {
+      "point": "固定短语“看上去 / 看起来” · Set phrases “look; seem”",
+      "bookPage": 3,
+      "pattern": "Person / thing + 看上去 / 看起来 + description",
+      "explanation": "Use either phrase to say what impression someone or something gives you from the outside. It is a judgement, so the reality may be different.",
+      "examples": [
+        {
+          "hanzi": "你看起来很累，昨天没睡好吗？",
+          "pinyin": "Nǐ kàn qǐlái hěn lèi, zuótiān méi shuìhǎo ma?",
+          "en": "You look tired. Didn’t you sleep well yesterday?"
+        },
+        {
+          "hanzi": "这个箱子看上去很新，但是我三年前就买了。",
+          "pinyin": "Zhège xiāngzi kàn shàngqù hěn xīn, dànshì wǒ sān nián qián jiù mǎi le.",
+          "en": "This suitcase looks new, but I bought it three years ago."
+        }
+      ]
+    },
+    {
+      "point": "疑问代词的非疑问用法（1） · Question words that don’t ask (1)",
+      "bookPage": 4,
+      "pattern": "哪儿 / 什么 / 谁 / 哪 in a statement",
+      "explanation": "In a statement, a question word can mean “some-”: 哪儿 somewhere, 什么 something, 谁 someone. Use it when you don’t know the exact place, thing or person, or don’t need to say.",
+      "examples": [
+        {
+          "hanzi": "我好像在哪儿见过他。",
+          "pinyin": "Wǒ hǎoxiàng zài nǎr jiànguo tā.",
+          "en": "I think I’ve met him somewhere."
+        },
+        {
+          "hanzi": "时间还早，我们吃点儿什么吧。",
+          "pinyin": "Shíjiān hái zǎo, wǒmen chī diǎnr shénme ba.",
+          "en": "It’s still early. Let’s eat something."
+        }
+      ]
+    },
+    {
+      "point": "多项定语 · Several descriptions before a noun",
+      "bookPage": 6,
+      "pattern": "(那个) + time / place + action / state + feature + noun",
+      "explanation": "Everything that describes a noun goes before it. The usual order is time or place, then action or state, then feature. 那个 or 一个 can come before or after the action part.",
+      "examples": [
+        {
+          "hanzi": "那个站在中间的短头发女孩儿是我妹妹。",
+          "pinyin": "Nàge zhàn zài zhōngjiān de duǎn tóufa nǚháir shì wǒ mèimei.",
+          "en": "The short-haired girl standing in the middle is my younger sister."
+        },
+        {
+          "hanzi": "我昨天买的那件红色的衣服不见了。",
+          "pinyin": "Wǒ zuótiān mǎi de nà jiàn hóngsè de yīfu bújiàn le.",
+          "en": "The red top I bought yesterday is missing."
+        }
+      ]
+    }
+  ],
   "culturalNotes": [],
-  "comprehensionQuestions": [],
+  "comprehensionQuestions": [
+    {
+      "section": "text",
+      "sceneId": "1",
+      "question": "照片上十五岁的男孩儿是谁？",
+      "options": [
+        "许安",
+        "周宁",
+        "林然"
+      ],
+      "explanation": "许安说：“是我哥哥周宁，那时候他十五岁。”",
+      "id": "h3-1-1",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "1",
+      "question": "周宁怎么样？",
+      "options": [
+        "他很会打篮球",
+        "他不太高",
+        "他不喜欢运动"
+      ],
+      "explanation": "很多人以为他会打篮球，但是他最不喜欢运动。",
+      "id": "h3-1-2",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "2",
+      "question": "周宁的箱子上写着什么？",
+      "options": [
+        "手机号码",
+        "他的名字",
+        "弟弟的名字"
+      ],
+      "explanation": "“上面写着我的手机号码。”",
+      "id": "h3-1-3",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "2",
+      "question": "周宁的护照在哪儿？",
+      "options": [
+        "在箱子里",
+        "他带着呢",
+        "在飞机上"
+      ],
+      "explanation": "“护照没丢，我带着呢。”",
+      "id": "h3-1-4",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "3",
+      "question": "周宁为什么没出来？",
+      "options": [
+        "飞机还没到",
+        "他在喝咖啡",
+        "行李有点儿问题"
+      ],
+      "explanation": "“他说行李有点儿问题，让我们等等他。”",
+      "id": "h3-1-5",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "3",
+      "question": "哪个人是周宁？",
+      "options": [
+        "穿红衣服的长头发男人",
+        "穿白衣服的高个子男人",
+        "穿白衣服的长头发男人"
+      ],
+      "explanation": "许安说的是“穿着白衣服的高个子男人”。",
+      "id": "h3-1-6",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "4",
+      "question": "谁拿错了周宁的箱子？",
+      "options": [
+        "一个长头发的女孩儿",
+        "服务台的人",
+        "弟弟的朋友"
+      ],
+      "explanation": "日记里写着：“是一个长头发的女孩儿拿错了。”",
+      "id": "h3-1-7",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "4",
+      "question": "晚上周宁为什么不想出去？",
+      "options": [
+        "他很着急",
+        "他太累了",
+        "弟弟没时间"
+      ],
+      "explanation": "“今天我太累了！”",
+      "id": "h3-1-8",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "你的飞机几点到？我去机场＿＿你。",
+      "options": [
+        "站",
+        "接",
+        "丢"
+      ],
+      "explanation": "接 = meet, pick up.",
+      "id": "h3-1-9",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "这些东西很＿＿，你别丢了。",
+      "options": [
+        "重要",
+        "年轻",
+        "着急"
+      ],
+      "explanation": "重要 = important.",
+      "id": "h3-1-10",
+      "answerIndex": 0
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "对不起，我＿＿你是老师呢，你是学生啊！",
+      "options": [
+        "发现",
+        "以为",
+        "帮助"
+      ],
+      "explanation": "以为 = thought (but it turned out to be wrong).",
+      "id": "h3-1-11",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "我弟弟＿＿一米七，比我高。",
+      "options": [
+        "号码",
+        "中间",
+        "身高"
+      ],
+      "explanation": "身高 = height.",
+      "id": "h3-1-12",
+      "answerIndex": 2
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "已经九点了，他＿＿到公司了。",
+      "options": [
+        "应该",
+        "好像是",
+        "不见"
+      ],
+      "explanation": "应该 = should; probably.",
+      "id": "h3-1-13",
+      "answerIndex": 0
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "今天可能下雨，你＿＿件衣服吧。",
+      "options": [
+        "长",
+        "像",
+        "带"
+      ],
+      "explanation": "带 = take, bring.",
+      "id": "h3-1-14",
+      "answerIndex": 2
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "去年她是长头发，现在是＿＿头发。",
+      "options": [
+        "瘦",
+        "短",
+        "高"
+      ],
+      "explanation": "短 is the opposite of 长 (cháng).",
+      "id": "h3-1-15",
+      "answerIndex": 1
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "这个菜＿＿很好吃，我们点一个吧。",
+      "options": [
+        "看起来",
+        "看见",
+        "看到"
+      ],
+      "explanation": "看起来 + adjective: an impression from the outside.",
+      "id": "h3-1-16",
+      "answerIndex": 0
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "“我想去哪儿玩儿两天。”是什么意思？",
+      "options": [
+        "问别人去哪儿",
+        "想去一个地方玩儿",
+        "哪儿都不想去"
+      ],
+      "explanation": "哪儿 here means “somewhere”; it is not a question.",
+      "id": "h3-1-17",
+      "answerIndex": 1
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "哪个是对的？",
+      "options": [
+        "那个穿着黑衣服的年轻人是我哥哥。",
+        "年轻人穿着黑衣服的那个是我哥哥。",
+        "那个年轻人的穿着黑衣服是我哥哥。"
+      ],
+      "explanation": "All descriptions go before the noun 年轻人.",
+      "id": "h3-1-18",
+      "answerIndex": 0
+    }
+  ],
   "shadowingPractice": {
     "enabled": true,
     "mode": "line-by-line"
   },
-  "authoringNote": "Original dialogue aligned to the lesson topic; translations and tone-marked pinyin are supplied for every turn.",
-  "curriculum": "hsk3"
+  "authoringNote": "Original texts and exercises. Lesson order, word list and grammar points follow New HSK Course 3 (FLTRP), Lesson 1.",
+  "curriculum": "hsk3",
+  "textbook": {
+    "name": "新HSK教程3",
+    "lesson": 1,
+    "page": 1
+  },
+  "scenes": [
+    {
+      "id": "1",
+      "title": {
+        "zh": "看照片",
+        "en": "Looking at photos"
+      }
+    },
+    {
+      "id": "2",
+      "title": {
+        "zh": "在服务台",
+        "en": "At the service desk"
+      }
+    },
+    {
+      "id": "3",
+      "title": {
+        "zh": "在机场门口接人",
+        "en": "Meeting someone at arrivals"
+      }
+    },
+    {
+      "id": "4",
+      "title": {
+        "zh": "周宁的日记",
+        "en": "Zhou Ning’s diary"
+      }
+    }
+  ]
 }
