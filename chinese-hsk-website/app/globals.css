@@ -11,8 +11,9 @@
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --font-sans:
-    "Aptos", "Segoe UI", "Noto Sans Arabic", "Noto Sans SC", sans-serif;
-  --font-serif: "Georgia", "Noto Serif SC", serif;
+    "Hanzi Kai", "Aptos", "Segoe UI", "Noto Sans Arabic", "Noto Sans SC",
+    sans-serif;
+  --font-serif: "Hanzi Kai", "Georgia", "Noto Serif SC", serif;
 }
 
 * {
@@ -32,8 +33,11 @@ body {
   min-height: 100vh;
   background: #f7f8fb;
   color: var(--foreground);
+  /* The Chinese font has one weight; do not let the browser fake a bold. */
+  font-synthesis-weight: none;
   font-family:
-    "Aptos", "Segoe UI", "Noto Sans Arabic", "Noto Sans SC", sans-serif;
+    "Hanzi Kai", "Aptos", "Segoe UI", "Noto Sans Arabic", "Noto Sans SC",
+    sans-serif;
 }
 
 select,
@@ -46,7 +50,7 @@ option {
 }
 
 .hanzi-display {
-  font-family: "Noto Serif SC", "Songti SC", "SimSun", serif;
+  font-family: "Hanzi Kai", "Kaiti SC", "KaiTi", "Noto Serif SC", serif;
 }
 
 .text-balance {

@@ -30,6 +30,9 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en" className="h-full scroll-smooth">
+      <head>
+        <link rel="stylesheet" href="/fonts/hanzi-kai/hanzi-kai.css" />
+      </head>
       <body className="min-h-full bg-[#f7f8fb] text-slate-900 antialiased">
         <LanguageProvider>
           <AuthProvider>
