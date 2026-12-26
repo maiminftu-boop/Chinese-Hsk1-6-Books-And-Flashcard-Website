@@ -53,10 +53,10 @@
       "id": "1-1-2",
       "sceneId": "1",
       "role": "许安 (Xǔ Ān)",
-      "hanzi": "不是，是我哥哥周宁，那时候他十五岁。",
-      "pinyin": "Bú shì, shì wǒ gēge Zhōu Níng, nà shíhou tā shíwǔ suì.",
+      "hanzi": "不是，是我哥哥许宁，那时候他十五岁。",
+      "pinyin": "Bú shì, shì wǒ gēge Xǔ Níng, nà shíhou tā shíwǔ suì.",
       "translation": {
-        "en": "No, that’s my older brother, Zhou Ning. He was fifteen then."
+        "en": "No, that’s my older brother, Xu Ning. He was fifteen then."
       },
       "audio": null
     },
@@ -129,7 +129,7 @@
     {
       "id": "1-2-1",
       "sceneId": "2",
-      "role": "周宁 (Zhōu Níng)",
+      "role": "许宁 (Xǔ Níng)",
       "hanzi": "您好，这个箱子不是我的，我的好像不见了。",
       "pinyin": "Nín hǎo, zhège xiāngzi bú shì wǒ de, wǒ de hǎoxiàng bújiàn le.",
       "translation": {
@@ -151,7 +151,7 @@
     {
       "id": "1-2-3",
       "sceneId": "2",
-      "role": "周宁 (Zhōu Níng)",
+      "role": "许宁 (Xǔ Níng)",
       "hanzi": "也是红色的，上面写着我的手机号码。",
       "pinyin": "Yě shì hóngsè de, shàngmian xiězhe wǒ de shǒujī hàomǎ.",
       "translation": {
@@ -173,7 +173,7 @@
     {
       "id": "1-2-5",
       "sceneId": "2",
-      "role": "周宁 (Zhōu Níng)",
+      "role": "许宁 (Xǔ Níng)",
       "hanzi": "有我给弟弟买的衣服。护照没丢，我带着呢。",
       "pinyin": "Yǒu wǒ gěi dìdi mǎi de yīfu. Hùzhào méi diū, wǒ dàizhe ne.",
       "translation": {
@@ -195,7 +195,7 @@
     {
       "id": "1-2-7",
       "sceneId": "2",
-      "role": "周宁 (Zhōu Níng)",
+      "role": "许宁 (Xǔ Níng)",
       "hanzi": "是我的！太谢谢您了。我真想在哪儿坐一坐，喝点儿什么。",
       "pinyin": "Shì wǒ de! Tài xièxie nín le. Wǒ zhēn xiǎng zài nǎr zuò yi zuò, hē diǎnr shénme.",
       "translation": {
@@ -305,7 +305,7 @@
     {
       "id": "1-4-1",
       "sceneId": "4",
-      "role": "周宁 (Zhōu Níng)",
+      "role": "许宁 (Xǔ Níng)",
       "hanzi": "今天下午我坐飞机来看弟弟。",
       "pinyin": "Jīntiān xiàwǔ wǒ zuò fēijī lái kàn dìdi.",
       "translation": {
@@ -316,7 +316,7 @@
     {
       "id": "1-4-2",
       "sceneId": "4",
-      "role": "周宁 (Zhōu Níng)",
+      "role": "许宁 (Xǔ Níng)",
       "hanzi": "到机场的时候，我发现行李箱不见了，非常着急。",
       "pinyin": "Dào jīchǎng de shíhou, wǒ fāxiàn xínglixiāng bújiàn le, fēicháng zháojí.",
       "translation": {
@@ -327,7 +327,7 @@
     {
       "id": "1-4-3",
       "sceneId": "4",
-      "role": "周宁 (Zhōu Níng)",
+      "role": "许宁 (Xǔ Níng)",
       "hanzi": "服务台的人帮助我找到了箱子，是一个长头发的女孩儿拿错了。",
       "pinyin": "Fúwùtái de rén bāngzhù wǒ zhǎodào le xiāngzi, shì yí ge cháng tóufa de nǚháir nácuò le.",
       "translation": {
@@ -338,7 +338,7 @@
     {
       "id": "1-4-4",
       "sceneId": "4",
-      "role": "周宁 (Zhōu Níng)",
+      "role": "许宁 (Xǔ Níng)",
       "hanzi": "她说了很多次“对不起”，看起来很不好意思，我说没关系。",
       "pinyin": "Tā shuōle hěn duō cì “duìbuqǐ”, kàn qǐlái hěn bù hǎoyìsi, wǒ shuō méi guānxi.",
       "translation": {
@@ -349,7 +349,7 @@
     {
       "id": "1-4-5",
       "sceneId": "4",
-      "role": "周宁 (Zhōu Níng)",
+      "role": "许宁 (Xǔ Níng)",
       "hanzi": "我们一起走出机场，弟弟和他的朋友已经等了一个多小时。",
       "pinyin": "Wǒmen yìqǐ zǒuchū jīchǎng, dìdi hé tā de péngyou yǐjīng děngle yí ge duō xiǎoshí.",
       "translation": {
@@ -360,7 +360,7 @@
     {
       "id": "1-4-6",
       "sceneId": "4",
-      "role": "周宁 (Zhōu Níng)",
+      "role": "许宁 (Xǔ Níng)",
       "hanzi": "晚上，弟弟想带我去哪儿玩儿，我说：“明天吧，今天我太累了！”",
       "pinyin": "Wǎnshang, dìdi xiǎng dài wǒ qù nǎr wánr, wǒ shuō: “Míngtiān ba, jīntiān wǒ tài lèi le!”",
       "translation": {
@@ -433,17 +433,17 @@
       "question": "照片上十五岁的男孩儿是谁？",
       "options": [
         "许安",
-        "周宁",
+        "许宁",
         "林然"
       ],
-      "explanation": "许安说：“是我哥哥周宁，那时候他十五岁。”",
+      "explanation": "许安说：“是我哥哥许宁，那时候他十五岁。”",
       "id": "h3-1-1",
       "answerIndex": 1
     },
     {
       "section": "text",
       "sceneId": "1",
-      "question": "周宁怎么样？",
+      "question": "许宁怎么样？",
       "options": [
         "他很会打篮球",
         "他不太高",
@@ -456,7 +456,7 @@
     {
       "section": "text",
       "sceneId": "2",
-      "question": "周宁的箱子上写着什么？",
+      "question": "许宁的箱子上写着什么？",
       "options": [
         "手机号码",
         "他的名字",
@@ -469,7 +469,7 @@
     {
       "section": "text",
       "sceneId": "2",
-      "question": "周宁的护照在哪儿？",
+      "question": "许宁的护照在哪儿？",
       "options": [
         "在箱子里",
         "他带着呢",
@@ -482,7 +482,7 @@
     {
       "section": "text",
       "sceneId": "3",
-      "question": "周宁为什么没出来？",
+      "question": "许宁为什么没出来？",
       "options": [
         "飞机还没到",
         "他在喝咖啡",
@@ -495,7 +495,7 @@
     {
       "section": "text",
       "sceneId": "3",
-      "question": "哪个人是周宁？",
+      "question": "哪个人是许宁？",
       "options": [
         "穿红衣服的长头发男人",
         "穿白衣服的高个子男人",
@@ -508,7 +508,7 @@
     {
       "section": "text",
       "sceneId": "4",
-      "question": "谁拿错了周宁的箱子？",
+      "question": "谁拿错了许宁的箱子？",
       "options": [
         "一个长头发的女孩儿",
         "服务台的人",
@@ -521,7 +521,7 @@
     {
       "section": "text",
       "sceneId": "4",
-      "question": "晚上周宁为什么不想出去？",
+      "question": "晚上许宁为什么不想出去？",
       "options": [
         "他很着急",
         "他太累了",
@@ -698,8 +698,8 @@
     {
       "id": "4",
       "title": {
-        "zh": "周宁的日记",
-        "en": "Zhou Ning’s diary"
+        "zh": "许宁的日记",
+        "en": "Xu Ning’s diary"
       }
     }
   ]

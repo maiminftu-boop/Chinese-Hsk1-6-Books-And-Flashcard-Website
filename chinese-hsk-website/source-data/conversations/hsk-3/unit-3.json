@@ -5,63 +5,677 @@
   "status": "ready",
   "title": {
     "zh": "第3课：这个小区挺好的",
-    "en": "Lesson 3: This neighborhood is lovely",
+    "en": "Lesson 3: This neighborhood is pretty nice",
     "ar": "الدرس 3: هذا الحي جميل جداً"
   },
-  "targetVocabularyIds": ["fangzi", "xiaoqu"],
+  "targetVocabularyIds": [
+    "chuzhong",
+    "zanmen",
+    "huan-2",
+    "fangzi",
+    "xiaoqu",
+    "huanjing",
+    "ting",
+    "huan",
+    "huayuan",
+    "kongtiao",
+    "bingxiang",
+    "ceng",
+    "guan",
+    "deng",
+    "weishengjian",
+    "dasao",
+    "xiyiji",
+    "tingshuo",
+    "xinyongka",
+    "ban",
+    "xuyao",
+    "yinhang",
+    "cai",
+    "bān",
+    "banjia",
+    "zhi-2"
+  ],
   "dialogue": [
     {
       "id": "3-1-1",
-      "role": "林然 (Lín Rán)",
-      "hanzi": "这个小区看起来挺安静的，离地铁也近。",
-      "pinyin": "Zhège xiǎoqū kànqǐlái tǐng ānjìng de, lí dìtiě yě jìn.",
+      "sceneId": "1",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "乐乐上初中了，学校离咱们家太远，每天坐车要一个小时。",
+      "pinyin": "Lèle shàng chūzhōng le, xuéxiào lí zánmen jiā tài yuǎn, měi tiān zuò chē yào yí ge xiǎoshí.",
       "translation": {
-        "en": "This neighborhood looks quite peaceful, and it’s close to the subway.",
-        "ar": "يبدو هذا الحي هادئاً، كما أنه قريب من المترو."
+        "en": "Lele has started middle school. It’s too far from our home, an hour by bus every day."
       },
       "audio": null
     },
     {
       "id": "3-1-2",
-      "role": "许安 (Xǔ Ān)",
-      "hanzi": "是啊，楼下有超市，旁边还有一个公园。",
-      "pinyin": "Shì a, lóuxià yǒu chāoshì, pángbiān hái yǒu yí ge gōngyuán.",
+      "sceneId": "1",
+      "role": "高明 (Gāo Míng)",
+      "hanzi": "那咱们换个房子吧，住得离学校近一点儿。",
+      "pinyin": "Nà zánmen huàn ge fángzi ba, zhù de lí xuéxiào jìn yìdiǎnr.",
       "translation": {
-        "en": "It is. There’s a supermarket downstairs and a park nearby.",
-        "ar": "صحيح، فهناك متجر في الطابق الأرضي وحديقة قريبة."
+        "en": "Let’s change homes, then, and live a bit closer to the school."
       },
       "audio": null
     },
     {
       "id": "3-1-3",
-      "role": "林然 (Lín Rán)",
-      "hanzi": "房子虽然不大，住两个人应该够了。",
-      "pinyin": "Fángzi suīrán bú dà, zhù liǎng ge rén yīnggāi gòu le.",
+      "sceneId": "1",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "你看手机上这个小区怎么样？",
+      "pinyin": "Nǐ kàn shǒujī shang zhège xiǎoqū zěnmeyàng?",
       "translation": {
-        "en": "The apartment isn’t big, but it should be enough for two people.",
-        "ar": "الشقة ليست كبيرة، لكنها تكفي لشخصين على ما أظن."
+        "en": "Look at this neighborhood on my phone. What do you think?"
       },
       "audio": null
     },
     {
       "id": "3-1-4",
-      "role": "许安 (Xǔ Ān)",
-      "hanzi": "我也觉得合适，明天我们再来看看里面。",
-      "pinyin": "Wǒ yě juéde héshì, míngtiān wǒmen zài lái kànkan lǐmiàn.",
+      "sceneId": "1",
+      "role": "高明 (Gāo Míng)",
+      "hanzi": "环境挺好的，还有一个大花园。",
+      "pinyin": "Huánjìng tǐng hǎo de, hái yǒu yí ge dà huāyuán.",
       "translation": {
-        "en": "I think it suits us too. Let’s come back tomorrow to look inside.",
-        "ar": "أراها مناسبة أيضاً. لنعد غداً ونلقي نظرة على الداخل."
+        "en": "The surroundings are pretty nice, and there’s a big garden."
+      },
+      "audio": null
+    },
+    {
+      "id": "3-1-5",
+      "sceneId": "1",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "房子也不错，空调和冰箱都是新的。",
+      "pinyin": "Fángzi yě búcuò, kōngtiáo hé bīngxiāng dōu shì xīn de.",
+      "translation": {
+        "en": "The apartment is good too. The air conditioner and fridge are both new."
+      },
+      "audio": null
+    },
+    {
+      "id": "3-1-6",
+      "sceneId": "1",
+      "role": "高明 (Gāo Míng)",
+      "hanzi": "房子在几层？",
+      "pinyin": "Fángzi zài jǐ céng?",
+      "translation": {
+        "en": "Which floor is it on?"
+      },
+      "audio": null
+    },
+    {
+      "id": "3-1-7",
+      "sceneId": "1",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "六层。我挺喜欢住得高一点儿的。",
+      "pinyin": "Liù céng. Wǒ tǐng xǐhuan zhù de gāo yìdiǎnr de.",
+      "translation": {
+        "en": "The sixth. I quite like living higher up."
+      },
+      "audio": null
+    },
+    {
+      "id": "3-1-8",
+      "sceneId": "1",
+      "role": "高明 (Gāo Míng)",
+      "hanzi": "好，星期天咱们去看看。",
+      "pinyin": "Hǎo, xīngqītiān zánmen qù kànkan.",
+      "translation": {
+        "en": "OK, let’s go and see it on Sunday."
+      },
+      "audio": null
+    },
+    {
+      "id": "3-2-1",
+      "sceneId": "2",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "昨天你来新家，走的时候没关灯。",
+      "pinyin": "Zuótiān nǐ lái xīn jiā, zǒu de shíhou méi guān dēng.",
+      "translation": {
+        "en": "You came to the new place yesterday and didn’t turn off the light when you left."
+      },
+      "audio": null
+    },
+    {
+      "id": "3-2-2",
+      "sceneId": "2",
+      "role": "高明 (Gāo Míng)",
+      "hanzi": "真的吗？我昨天忙坏了，什么都忘了。",
+      "pinyin": "Zhēn de ma? Wǒ zuótiān máng huài le, shénme dōu wàng le.",
+      "translation": {
+        "en": "Really? I was so busy yesterday that I forgot everything."
+      },
+      "audio": null
+    },
+    {
+      "id": "3-2-3",
+      "sceneId": "2",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "空调好像也坏了，开了半个小时，房间里还是很热。",
+      "pinyin": "Kōngtiáo hǎoxiàng yě huài le, kāile bàn ge xiǎoshí, fángjiān li háishi hěn rè.",
+      "translation": {
+        "en": "The air conditioner seems broken too. It’s been on for half an hour and the room is still hot."
+      },
+      "audio": null
+    },
+    {
+      "id": "3-2-4",
+      "sceneId": "2",
+      "role": "高明 (Gāo Míng)",
+      "hanzi": "我看看……没坏，是你没关门。",
+      "pinyin": "Wǒ kànkan… Méi huài, shì nǐ méi guān mén.",
+      "translation": {
+        "en": "Let me see… It’s not broken. You didn’t close the door."
+      },
+      "audio": null
+    },
+    {
+      "id": "3-2-5",
+      "sceneId": "2",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "是我不好，我也累坏了。卫生间打扫了吗？",
+      "pinyin": "Shì wǒ bù hǎo, wǒ yě lèi huài le. Wèishēngjiān dǎsǎo le ma?",
+      "translation": {
+        "en": "My fault. I’m exhausted too. Has the bathroom been cleaned?"
+      },
+      "audio": null
+    },
+    {
+      "id": "3-2-6",
+      "sceneId": "2",
+      "role": "高明 (Gāo Míng)",
+      "hanzi": "还没有，我现在就去。你休息一下，冰箱里有饮料。",
+      "pinyin": "Hái méiyǒu, wǒ xiànzài jiù qù. Nǐ xiūxi yíxià, bīngxiāng li yǒu yǐnliào.",
+      "translation": {
+        "en": "Not yet, I’ll go now. You take a rest. There are drinks in the fridge."
+      },
+      "audio": null
+    },
+    {
+      "id": "3-2-7",
+      "sceneId": "2",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "太好了，我渴坏了！",
+      "pinyin": "Tài hǎo le, wǒ kě huài le!",
+      "translation": {
+        "en": "Great, I’m so thirsty!"
+      },
+      "audio": null
+    },
+    {
+      "id": "3-3-1",
+      "sceneId": "3",
+      "role": "高明 (Gāo Míng)",
+      "hanzi": "咱们买了洗衣机和两张床，这个月的钱快用完了。",
+      "pinyin": "Zánmen mǎile xǐyījī hé liǎng zhāng chuáng, zhège yuè de qián kuài yòng wán le.",
+      "translation": {
+        "en": "We bought a washing machine and two beds. This month’s money is almost gone."
+      },
+      "audio": null
+    },
+    {
+      "id": "3-3-2",
+      "sceneId": "3",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "我听说很多人买东西都用信用卡，下个月再还钱。",
+      "pinyin": "Wǒ tīngshuō hěn duō rén mǎi dōngxi dōu yòng xìnyòngkǎ, xià ge yuè zài hái qián.",
+      "translation": {
+        "en": "I hear many people shop with a credit card and pay the money back next month."
+      },
+      "audio": null
+    },
+    {
+      "id": "3-3-3",
+      "sceneId": "3",
+      "role": "高明 (Gāo Míng)",
+      "hanzi": "那咱们也办一张吧。需要多长时间？",
+      "pinyin": "Nà zánmen yě bàn yì zhāng ba. Xūyào duō cháng shíjiān?",
+      "translation": {
+        "en": "Let’s get one too, then. How long does it take?"
+      },
+      "audio": null
+    },
+    {
+      "id": "3-3-4",
+      "sceneId": "3",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "我同学说她十分钟就办好了。",
+      "pinyin": "Wǒ tóngxué shuō tā shí fēnzhōng jiù bàn hǎo le.",
+      "translation": {
+        "en": "My classmate said she got hers in just ten minutes."
+      },
+      "audio": null
+    },
+    {
+      "id": "3-3-5",
+      "sceneId": "3",
+      "role": "高明 (Gāo Míng)",
+      "hanzi": "这么快？上次我在银行等了一个小时才办完。",
+      "pinyin": "Zhème kuài? Shàng cì wǒ zài yínháng děngle yí ge xiǎoshí cái bàn wán.",
+      "translation": {
+        "en": "That fast? Last time I waited an hour at the bank before I was done."
+      },
+      "audio": null
+    },
+    {
+      "id": "3-3-6",
+      "sceneId": "3",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "那咱们早点儿去，银行九点就开门了。",
+      "pinyin": "Nà zánmen zǎo diǎnr qù, yínháng jiǔ diǎn jiù kāi mén le.",
+      "translation": {
+        "en": "Then let’s go early. The bank opens at nine."
+      },
+      "audio": null
+    },
+    {
+      "id": "3-3-7",
+      "sceneId": "3",
+      "role": "高明 (Gāo Míng)",
+      "hanzi": "好，明天早上去。",
+      "pinyin": "Hǎo, míngtiān zǎoshang qù.",
+      "translation": {
+        "en": "OK, let’s go tomorrow morning."
+      },
+      "audio": null
+    },
+    {
+      "id": "3-4-1",
+      "sceneId": "4",
+      "role": "高明 (Gāo Míng)",
+      "hanzi": "星期六咱们就搬家吧！",
+      "pinyin": "Xīngqīliù zánmen jiù bānjiā ba!",
+      "translation": {
+        "en": "Let’s move on Saturday!"
+      },
+      "audio": null
+    },
+    {
+      "id": "3-4-2",
+      "sceneId": "4",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "太快了！东西这么多，我觉得两个星期才能准备好。",
+      "pinyin": "Tài kuài le! Dōngxi zhème duō, wǒ juéde liǎng ge xīngqī cái néng zhǔnbèi hǎo.",
+      "translation": {
+        "en": "Too soon! We have so many things. I think it will take two weeks to get ready."
+      },
+      "audio": null
+    },
+    {
+      "id": "3-4-3",
+      "sceneId": "4",
+      "role": "高明 (Gāo Míng)",
+      "hanzi": "没问题，我买了十个大纸箱，书今天晚上就能放好。",
+      "pinyin": "Méi wèntí, wǒ mǎile shí ge dà zhǐxiāng, shū jīntiān wǎnshang jiù néng fàng hǎo.",
+      "translation": {
+        "en": "No problem. I bought ten big cardboard boxes. The books can be packed tonight."
+      },
+      "audio": null
+    },
+    {
+      "id": "3-4-4",
+      "sceneId": "4",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "新家还没打扫完呢，还需要两天。",
+      "pinyin": "Xīn jiā hái méi dǎsǎo wán ne, hái xūyào liǎng tiān.",
+      "translation": {
+        "en": "The new place isn’t fully cleaned yet. It needs two more days."
+      },
+      "audio": null
+    },
+    {
+      "id": "3-4-5",
+      "sceneId": "4",
+      "role": "高明 (Gāo Míng)",
+      "hanzi": "我请几个朋友来帮忙，一个上午就打扫完了。",
+      "pinyin": "Wǒ qǐng jǐ ge péngyou lái bāngmáng, yí ge shàngwǔ jiù dǎsǎo wán le.",
+      "translation": {
+        "en": "I’ll ask some friends to help. It’ll be done in one morning."
+      },
+      "audio": null
+    },
+    {
+      "id": "3-4-6",
+      "sceneId": "4",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "你每次都说得很简单。上次搬家，咱们晚上十一点才吃饭。",
+      "pinyin": "Nǐ měi cì dōu shuō de hěn jiǎndān. Shàng cì bānjiā, zánmen wǎnshang shíyī diǎn cái chī fàn.",
+      "translation": {
+        "en": "You always make it sound easy. Last time we moved, we didn’t eat until 11 p.m."
+      },
+      "audio": null
+    },
+    {
+      "id": "3-4-7",
+      "sceneId": "4",
+      "role": "高明 (Gāo Míng)",
+      "hanzi": "这次不会了，咱们六点就点外卖！",
+      "pinyin": "Zhè cì bú huì le, zánmen liù diǎn jiù diǎn wàimài!",
+      "translation": {
+        "en": "Not this time. We’ll order delivery at six!"
       },
       "audio": null
     }
   ],
-  "grammarNotes": [],
+  "grammarNotes": [
+    {
+      "point": "程度副词“挺” · 挺 “pretty; quite”",
+      "bookPage": 21,
+      "pattern": "挺 + adjective / feeling verb + 的",
+      "explanation": "挺 is a spoken way to say “quite”. It often goes with 的 at the end.",
+      "examples": [
+        {
+          "hanzi": "这个手机挺好用的。",
+          "pinyin": "Zhège shǒujī tǐng hǎo yòng de.",
+          "en": "This phone is pretty easy to use."
+        },
+        {
+          "hanzi": "我挺喜欢这个小区的。",
+          "pinyin": "Wǒ tǐng xǐhuan zhège xiǎoqū de.",
+          "en": "I quite like this neighborhood."
+        }
+      ]
+    },
+    {
+      "point": "程度补语（1）“坏了” · 坏了 “terribly”",
+      "bookPage": 22,
+      "pattern": "adjective + 坏了",
+      "explanation": "After an adjective, 坏了 means “extremely”, with some exaggeration. It’s mostly used for things that feel bad. Nothing is actually broken.",
+      "examples": [
+        {
+          "hanzi": "走了两个小时，我累坏了。",
+          "pinyin": "Zǒule liǎng ge xiǎoshí, wǒ lèi huài le.",
+          "en": "I walked for two hours and I’m exhausted."
+        },
+        {
+          "hanzi": "他一天没吃饭，饿坏了。",
+          "pinyin": "Tā yì tiān méi chī fàn, è huài le.",
+          "en": "He hasn’t eaten all day and is starving."
+        }
+      ]
+    },
+    {
+      "point": "“就”和“才” · 就 and 才 with time",
+      "bookPage": 24,
+      "pattern": "time / amount + 就 + verb；time / amount + 才 + verb",
+      "explanation": "就 says that something happens early, quickly or easily. 才 says that it happens late, slowly or with difficulty. Sentences with 才 usually don’t take 了 at the end.",
+      "examples": [
+        {
+          "hanzi": "她六点就起床了。",
+          "pinyin": "Tā liù diǎn jiù qǐchuáng le.",
+          "en": "She got up as early as six."
+        },
+        {
+          "hanzi": "他十点才起床。",
+          "pinyin": "Tā shí diǎn cái qǐchuáng.",
+          "en": "He didn’t get up until ten."
+        }
+      ]
+    }
+  ],
   "culturalNotes": [],
-  "comprehensionQuestions": [],
+  "comprehensionQuestions": [
+    {
+      "section": "text",
+      "sceneId": "1",
+      "question": "他们为什么要换房子？",
+      "options": [
+        "学校太远了",
+        "房子太小了",
+        "空调坏了"
+      ],
+      "explanation": "“学校离咱们家太远。”",
+      "id": "h3-3-1",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "1",
+      "question": "新房子在几层？",
+      "options": [
+        "一层",
+        "十层",
+        "六层"
+      ],
+      "explanation": "何静说：“六层。”",
+      "id": "h3-3-2",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "2",
+      "question": "房间里为什么还是很热？",
+      "options": [
+        "空调坏了",
+        "何静没关门",
+        "没开空调"
+      ],
+      "explanation": "高明说空调没坏，是何静没关门。",
+      "id": "h3-3-3",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "2",
+      "question": "高明现在要做什么？",
+      "options": [
+        "买饮料",
+        "打扫卫生间",
+        "关灯"
+      ],
+      "explanation": "卫生间还没打扫，他现在就去。",
+      "id": "h3-3-4",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "3",
+      "question": "他们为什么想办信用卡？",
+      "options": [
+        "这个月的钱快用完了",
+        "银行送他们礼物",
+        "他们想买房子"
+      ],
+      "explanation": "“这个月的钱快用完了。”",
+      "id": "h3-3-5",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "3",
+      "question": "高明上次在银行等了多长时间？",
+      "options": [
+        "十分钟",
+        "两天",
+        "一个小时"
+      ],
+      "explanation": "“等了一个小时才办完。”",
+      "id": "h3-3-6",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "4",
+      "question": "何静觉得什么时候能准备好？",
+      "options": [
+        "星期六",
+        "今天晚上",
+        "两个星期"
+      ],
+      "explanation": "“两个星期才能准备好。”",
+      "id": "h3-3-7",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "4",
+      "question": "上次搬家，他们几点吃的饭？",
+      "options": [
+        "晚上六点",
+        "晚上十一点",
+        "上午十一点"
+      ],
+      "explanation": "“晚上十一点才吃饭。”",
+      "id": "h3-3-8",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "出门的时候别忘了＿＿灯。",
+      "options": [
+        "关",
+        "换",
+        "还"
+      ],
+      "explanation": "关 = turn off.",
+      "id": "h3-3-9",
+      "answerIndex": 0
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "我用了你一百块钱，明天＿＿给你。",
+      "options": [
+        "还",
+        "办",
+        "搬"
+      ],
+      "explanation": "还 (huán) = give back.",
+      "id": "h3-3-10",
+      "answerIndex": 0
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "朋友要来，我们＿＿一下吧。",
+      "options": [
+        "搬家",
+        "需要",
+        "打扫"
+      ],
+      "explanation": "打扫 = clean, sweep.",
+      "id": "h3-3-11",
+      "answerIndex": 2
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "我＿＿那家饭馆的菜很好吃，但是没去过。",
+      "options": [
+        "需要",
+        "听说",
+        "打扫"
+      ],
+      "explanation": "听说 = hear that.",
+      "id": "h3-3-12",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "这个＿＿有很多花，环境很好。",
+      "options": [
+        "冰箱",
+        "小区",
+        "银行"
+      ],
+      "explanation": "小区 = residential neighborhood.",
+      "id": "h3-3-13",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "菜和水果都在＿＿里。",
+      "options": [
+        "冰箱",
+        "空调",
+        "洗衣机"
+      ],
+      "explanation": "冰箱 = fridge.",
+      "id": "h3-3-14",
+      "answerIndex": 0
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "公司很近，我走五分钟＿＿到了。",
+      "options": [
+        "才",
+        "挺",
+        "就"
+      ],
+      "explanation": "Five minutes is short, so use 就.",
+      "id": "h3-3-15",
+      "answerIndex": 2
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "昨天工作太多，我十二点＿＿睡觉。",
+      "options": [
+        "就",
+        "都",
+        "才"
+      ],
+      "explanation": "Twelve is late, so use 才.",
+      "id": "h3-3-16",
+      "answerIndex": 2
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "“我忙坏了”是什么意思？",
+      "options": [
+        "我的东西坏了",
+        "我非常忙",
+        "我不忙了"
+      ],
+      "explanation": "坏了 after an adjective = extremely.",
+      "id": "h3-3-17",
+      "answerIndex": 1
+    }
+  ],
   "shadowingPractice": {
     "enabled": true,
     "mode": "line-by-line"
   },
-  "authoringNote": "Original dialogue aligned to the lesson topic; translations and tone-marked pinyin are supplied for every turn.",
-  "curriculum": "hsk3"
+  "authoringNote": "Original texts and exercises. Lesson order, word list and grammar points follow New HSK Course 3 (FLTRP), Lesson 3.",
+  "curriculum": "hsk3",
+  "textbook": {
+    "name": "新HSK教程3",
+    "lesson": 3,
+    "page": 19
+  },
+  "scenes": [
+    {
+      "id": "1",
+      "title": {
+        "zh": "换房子",
+        "en": "Changing homes"
+      }
+    },
+    {
+      "id": "2",
+      "title": {
+        "zh": "在新家",
+        "en": "In the new home"
+      }
+    },
+    {
+      "id": "3",
+      "title": {
+        "zh": "去银行办卡",
+        "en": "Getting a card at the bank"
+      }
+    },
+    {
+      "id": "4",
+      "title": {
+        "zh": "什么时候搬家",
+        "en": "When to move"
+      }
+    }
+  ]
 }

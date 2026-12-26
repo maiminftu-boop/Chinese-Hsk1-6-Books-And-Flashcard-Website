@@ -5,63 +5,707 @@
   "status": "ready",
   "title": {
     "zh": "第5课：这样的照片才好看",
-    "en": "Lesson 5: That’s how you get a good photo",
+    "en": "Lesson 5: Photos like these are the best",
     "ar": "الدرس 5: هكذا تبدو الصور أجمل"
   },
-  "targetVocabularyIds": ["paizhao"],
+  "targetVocabularyIds": [
+    "taiyang",
+    "zhongyu",
+    "pa",
+    "shan",
+    "duanlian",
+    "paizhao",
+    "zhao",
+    "bijiao",
+    "dayi",
+    "xie",
+    "zongshi",
+    "dian-2",
+    "gan",
+    "zhaoxiang",
+    "gan-xingqu",
+    "xingqu",
+    "nankan",
+    "haha",
+    "shuiping",
+    "shu",
+    "feng-2",
+    "youjian",
+    "shoudao",
+    "nanguo",
+    "yinyue",
+    "hui-2",
+    "jieshu"
+  ],
   "dialogue": [
     {
       "id": "5-1-1",
-      "role": "林然 (Lín Rán)",
-      "hanzi": "你站到树旁边去，这样拍出来才好看。",
-      "pinyin": "Nǐ zhàn dào shù pángbiān qù, zhèyàng pāi chūlái cái hǎokàn.",
+      "sceneId": "1",
+      "role": "马克 (Mǎkè)",
+      "hanzi": "你看，太阳终于出来了！下了三天雨，在家里没意思得很。",
+      "pinyin": "Nǐ kàn, tàiyáng zhōngyú chūlai le! Xiàle sān tiān yǔ, zài jiā li méi yìsi de hěn.",
       "translation": {
-        "en": "Stand by the tree; the photo will look better that way.",
-        "ar": "قف بجانب الشجرة، فالصورة ستبدو أجمل هكذا."
+        "en": "Look, the sun is finally out! It rained for three days, and staying home was really boring."
       },
       "audio": null
     },
     {
       "id": "5-1-2",
-      "role": "许安 (Xǔ Ān)",
-      "hanzi": "我往左边一点儿，还是站在这里？",
-      "pinyin": "Wǒ wǎng zuǒbian yìdiǎnr, háishi zhàn zài zhèlǐ?",
+      "sceneId": "1",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "今天天气好得很，咱们去爬山吧。",
+      "pinyin": "Jīntiān tiānqì hǎo de hěn, zánmen qù pá shān ba.",
       "translation": {
-        "en": "Should I move a little to the left, or stay here?",
-        "ar": "هل أتحرك قليلاً إلى اليسار أم أبقى هنا؟"
+        "en": "The weather is wonderful today. Let’s go hiking."
       },
       "audio": null
     },
     {
       "id": "5-1-3",
-      "role": "林然 (Lín Rán)",
-      "hanzi": "再往左一点儿，好，就这样，别动。",
-      "pinyin": "Zài wǎng zuǒ yìdiǎnr, hǎo, jiù zhèyàng, bié dòng.",
+      "sceneId": "1",
+      "role": "马克 (Mǎkè)",
+      "hanzi": "好主意！又能锻炼，又能拍照。",
+      "pinyin": "Hǎo zhǔyi! Yòu néng duànliàn, yòu néng pāizhào.",
       "translation": {
-        "en": "A little farther left. Good, right there—don’t move.",
-        "ar": "إلى اليسار قليلاً بعد. جيد، هكذا تماماً، لا تتحرك."
+        "en": "Good idea! We can exercise and take photos."
       },
       "audio": null
     },
     {
       "id": "5-1-4",
-      "role": "许安 (Xǔ Ān)",
-      "hanzi": "这张照片很好看，你能再帮我拍照吗？",
-      "pinyin": "Zhè zhāng zhàopiàn hěn hǎokàn, nǐ néng zài bāng wǒ pāizhào ma?",
+      "sceneId": "1",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "山上比较冷，你带一件大衣。",
+      "pinyin": "Shān shang bǐjiào lěng, nǐ dài yí jiàn dàyī.",
       "translation": {
-        "en": "This photo looks great. Could you take another one for me?",
-        "ar": "هذه الصورة جميلة. هل يمكنك التقاط صورة أخرى لي؟"
+        "en": "It’s rather cold on the mountain. Bring a coat."
+      },
+      "audio": null
+    },
+    {
+      "id": "5-1-5",
+      "sceneId": "1",
+      "role": "马克 (Mǎkè)",
+      "hanzi": "你穿这双鞋不能爬山，换一双吧。",
+      "pinyin": "Nǐ chuān zhè shuāng xié bù néng pá shān, huàn yì shuāng ba.",
+      "translation": {
+        "en": "You can’t climb in those shoes. Change into another pair."
+      },
+      "audio": null
+    },
+    {
+      "id": "5-1-6",
+      "sceneId": "1",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "好，我换了鞋就出来。",
+      "pinyin": "Hǎo, wǒ huànle xié jiù chūlai.",
+      "translation": {
+        "en": "OK, I’ll come out as soon as I’ve changed my shoes."
+      },
+      "audio": null
+    },
+    {
+      "id": "5-1-7",
+      "sceneId": "1",
+      "role": "马克 (Mǎkè)",
+      "hanzi": "叫林然一起去吧，她总是说想锻炼。",
+      "pinyin": "Jiào Lín Rán yìqǐ qù ba, tā zǒngshì shuō xiǎng duànliàn.",
+      "translation": {
+        "en": "Let’s ask Lin Ran too. She’s always saying she wants to exercise."
+      },
+      "audio": null
+    },
+    {
+      "id": "5-1-8",
+      "sceneId": "1",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "我给她打电话，看看她在干什么。",
+      "pinyin": "Wǒ gěi tā dǎ diànhuà, kànkan tā zài gàn shénme.",
+      "translation": {
+        "en": "I’ll call her and see what she’s doing."
+      },
+      "audio": null
+    },
+    {
+      "id": "5-2-1",
+      "sceneId": "2",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "林然，这些照片是谁照的？张张都好看！",
+      "pinyin": "Lín Rán, zhèxiē zhàopiàn shì shéi zhào de? Zhāng zhāng dōu hǎokàn!",
+      "translation": {
+        "en": "Lin Ran, who took these photos? Every one of them is beautiful!"
+      },
+      "audio": null
+    },
+    {
+      "id": "5-2-2",
+      "sceneId": "2",
+      "role": "林然 (Lín Rán)",
+      "hanzi": "是我妹妹。她对照相很感兴趣，天天都给我们照。",
+      "pinyin": "Shì wǒ mèimei. Tā duì zhàoxiàng hěn gǎnxìngqù, tiāntiān dōu gěi wǒmen zhào.",
+      "translation": {
+        "en": "My younger sister. She’s very interested in photography and takes photos of us every day."
+      },
+      "audio": null
+    },
+    {
+      "id": "5-2-3",
+      "sceneId": "2",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "我最喜欢这张，你笑得真高兴。",
+      "pinyin": "Wǒ zuì xǐhuan zhè zhāng, nǐ xiào de zhēn gāoxìng.",
+      "translation": {
+        "en": "I like this one best. You’re smiling so happily."
+      },
+      "audio": null
+    },
+    {
+      "id": "5-2-4",
+      "sceneId": "2",
+      "role": "林然 (Lín Rán)",
+      "hanzi": "这张难看得很！那时候我在吃东西呢。",
+      "pinyin": "Zhè zhāng nánkàn de hěn! Nà shíhou wǒ zài chī dōngxi ne.",
+      "translation": {
+        "en": "This one is so ugly! I was eating at the time."
+      },
+      "audio": null
+    },
+    {
+      "id": "5-2-5",
+      "sceneId": "2",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "哈哈，这样的照片才有意思。",
+      "pinyin": "Hāhā, zhèyàng de zhàopiàn cái yǒu yìsi.",
+      "translation": {
+        "en": "Haha, photos like this are the fun ones."
+      },
+      "audio": null
+    },
+    {
+      "id": "5-2-6",
+      "sceneId": "2",
+      "role": "林然 (Lín Rán)",
+      "hanzi": "你也喜欢照相吗？",
+      "pinyin": "Nǐ yě xǐhuan zhàoxiàng ma?",
+      "translation": {
+        "en": "Do you like taking photos too?"
+      },
+      "audio": null
+    },
+    {
+      "id": "5-2-7",
+      "sceneId": "2",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "这是我最大的兴趣。到了山上，我给你照几张。",
+      "pinyin": "Zhè shì wǒ zuì dà de xìngqù. Dàole shān shang, wǒ gěi nǐ zhào jǐ zhāng.",
+      "translation": {
+        "en": "It’s my biggest interest. When we get to the mountain, I’ll take some of you."
+      },
+      "audio": null
+    },
+    {
+      "id": "5-2-8",
+      "sceneId": "2",
+      "role": "林然 (Lín Rán)",
+      "hanzi": "好，看看你和我妹妹谁的水平高。",
+      "pinyin": "Hǎo, kànkan nǐ hé wǒ mèimei shéi de shuǐpíng gāo.",
+      "translation": {
+        "en": "OK, let’s see who’s better, you or my sister."
+      },
+      "audio": null
+    },
+    {
+      "id": "5-3-1",
+      "sceneId": "3",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "你站到那些树中间去，那儿有太阳。",
+      "pinyin": "Nǐ zhàn dào nàxiē shù zhōngjiān qù, nàr yǒu tàiyáng.",
+      "translation": {
+        "en": "Go and stand among those trees. There’s sunlight there."
+      },
+      "audio": null
+    },
+    {
+      "id": "5-3-2",
+      "sceneId": "3",
+      "role": "林然 (Lín Rán)",
+      "hanzi": "这儿怎么样？可以照了吗？",
+      "pinyin": "Zhèr zěnmeyàng? Kěyǐ zhào le ma?",
+      "translation": {
+        "en": "How’s this? Can you take it now?"
+      },
+      "audio": null
+    },
+    {
+      "id": "5-3-3",
+      "sceneId": "3",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "等一下，后面走过来两个人。",
+      "pinyin": "Děng yíxià, hòumian zǒu guòlai liǎng ge rén.",
+      "translation": {
+        "en": "Wait, two people are walking up behind you."
+      },
+      "audio": null
+    },
+    {
+      "id": "5-3-4",
+      "sceneId": "3",
+      "role": "林然 (Lín Rán)",
+      "hanzi": "现在呢？",
+      "pinyin": "Xiànzài ne?",
+      "translation": {
+        "en": "And now?"
+      },
+      "audio": null
+    },
+    {
+      "id": "5-3-5",
+      "sceneId": "3",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "他们走了……你看，树下边跑来了一只小狗！",
+      "pinyin": "Tāmen zǒu le… Nǐ kàn, shù xiàbian pǎo láile yì zhǐ xiǎo gǒu!",
+      "translation": {
+        "en": "They’re gone… Look, a little dog has run over under the tree!"
+      },
+      "audio": null
+    },
+    {
+      "id": "5-3-6",
+      "sceneId": "3",
+      "role": "林然 (Lín Rán)",
+      "hanzi": "真有意思！快给我和小狗照一张。",
+      "pinyin": "Zhēn yǒu yìsi! Kuài gěi wǒ hé xiǎo gǒu zhào yì zhāng.",
+      "translation": {
+        "en": "How fun! Quick, take one of the two of us."
+      },
+      "audio": null
+    },
+    {
+      "id": "5-3-7",
+      "sceneId": "3",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "别看我，看小狗。一、二、三……手机没电了！",
+      "pinyin": "Bié kàn wǒ, kàn xiǎo gǒu. Yī, èr, sān… Shǒujī méi diàn le!",
+      "translation": {
+        "en": "Don’t look at me, look at the dog. One, two, three… my phone is dead!"
+      },
+      "audio": null
+    },
+    {
+      "id": "5-3-8",
+      "sceneId": "3",
+      "role": "林然 (Lín Rán)",
+      "hanzi": "没关系，你的手机有了电，咱们就再来爬一次。",
+      "pinyin": "Méi guānxi, nǐ de shǒujī yǒule diàn, zánmen jiù zài lái pá yí cì.",
+      "translation": {
+        "en": "Never mind. Once your phone is charged, we’ll come and climb again."
+      },
+      "audio": null
+    },
+    {
+      "id": "5-4-1",
+      "sceneId": "4",
+      "role": "林然 (Lín Rán)",
+      "hanzi": "安娜，你写的两封邮件我都收到了。",
+      "pinyin": "Ānnà, nǐ xiě de liǎng fēng yóujiàn wǒ dōu shōudào le.",
+      "translation": {
+        "en": "Anna, I got both of the emails you wrote."
+      },
+      "audio": null
+    },
+    {
+      "id": "5-4-2",
+      "sceneId": "4",
+      "role": "林然 (Lín Rán)",
+      "hanzi": "那些照片张张都漂亮，我和小狗的那张最有意思。",
+      "pinyin": "Nàxiē zhàopiàn zhāng zhāng dōu piàoliang, wǒ hé xiǎo gǒu de nà zhāng zuì yǒu yìsi.",
+      "translation": {
+        "en": "Every one of those photos is beautiful. The one of me and the dog is the most fun."
+      },
+      "audio": null
+    },
+    {
+      "id": "5-4-3",
+      "sceneId": "4",
+      "role": "林然 (Lín Rán)",
+      "hanzi": "我妹妹看了你的照片就难过了，因为她觉得自己的水平没有你高，哈哈。",
+      "pinyin": "Wǒ mèimei kànle nǐ de zhàopiàn jiù nánguò le, yīnwèi tā juéde zìjǐ de shuǐpíng méiyǒu nǐ gāo, hāhā.",
+      "translation": {
+        "en": "When my sister saw your photos, she got sad, because she thinks she isn’t as good as you. Haha."
+      },
+      "audio": null
+    },
+    {
+      "id": "5-4-4",
+      "sceneId": "4",
+      "role": "林然 (Lín Rán)",
+      "hanzi": "你对音乐感兴趣吗？我有两张星期六音乐会的票。",
+      "pinyin": "Nǐ duì yīnyuè gǎnxìngqù ma? Wǒ yǒu liǎng zhāng xīngqīliù yīnyuèhuì de piào.",
+      "translation": {
+        "en": "Are you interested in music? I have two tickets for a concert on Saturday."
+      },
+      "audio": null
+    },
+    {
+      "id": "5-4-5",
+      "sceneId": "4",
+      "role": "林然 (Lín Rán)",
+      "hanzi": "音乐会晚上七点开始，九点结束。",
+      "pinyin": "Yīnyuèhuì wǎnshang qī diǎn kāishǐ, jiǔ diǎn jiéshù.",
+      "translation": {
+        "en": "The concert starts at seven in the evening and ends at nine."
+      },
+      "audio": null
+    },
+    {
+      "id": "5-4-6",
+      "sceneId": "4",
+      "role": "林然 (Lín Rán)",
+      "hanzi": "咱们听完了音乐会就去吃饭，怎么样？",
+      "pinyin": "Zánmen tīng wánle yīnyuèhuì jiù qù chī fàn, zěnmeyàng?",
+      "translation": {
+        "en": "Let’s go and eat right after the concert. What do you think?"
       },
       "audio": null
     }
   ],
-  "grammarNotes": [],
+  "grammarNotes": [
+    {
+      "point": "程度补语（2）“得很” · 得很 “very”",
+      "bookPage": 40,
+      "pattern": "adjective + 得很",
+      "explanation": "得很 after an adjective means “very”. It’s common in speech and sounds stronger than 很 before the adjective.",
+      "examples": [
+        {
+          "hanzi": "山上的花好看得很。",
+          "pinyin": "Shān shang de huā hǎokàn de hěn.",
+          "en": "The flowers on the mountain are beautiful."
+        },
+        {
+          "hanzi": "这几天我忙得很。",
+          "pinyin": "Zhè jǐ tiān wǒ máng de hěn.",
+          "en": "I’m very busy these days."
+        }
+      ]
+    },
+    {
+      "point": "量词重叠 · Repeating a measure word",
+      "bookPage": 41,
+      "pattern": "measure word × 2 + 都 + …",
+      "explanation": "Say a measure word twice to mean “every single one”. 都 usually follows it.",
+      "examples": [
+        {
+          "hanzi": "她买的衣服件件都很贵。",
+          "pinyin": "Tā mǎi de yīfu jiàn jiàn dōu hěn guì.",
+          "en": "Every piece of clothing she bought is expensive."
+        },
+        {
+          "hanzi": "他天天都去跑步。",
+          "pinyin": "Tā tiāntiān dōu qù pǎobù.",
+          "en": "He goes running every day."
+        }
+      ]
+    },
+    {
+      "point": "存现句（3） · Something appears or disappears",
+      "bookPage": 43,
+      "pattern": "place + verb + (direction) + 了 / 来 + number + measure word + noun",
+      "explanation": "Start with the place, then say what appeared there or went away. The person or thing is new information, so it comes last with a number.",
+      "examples": [
+        {
+          "hanzi": "前面走过来一个孩子。",
+          "pinyin": "Qiánmian zǒu guòlai yí ge háizi.",
+          "en": "A child is walking towards us."
+        },
+        {
+          "hanzi": "我们班来了一个新同学。",
+          "pinyin": "Wǒmen bān láile yí ge xīn tóngxué.",
+          "en": "A new classmate has joined our class."
+        }
+      ]
+    },
+    {
+      "point": "紧缩复句“……了……就……” · As soon as",
+      "bookPage": 44,
+      "pattern": "verb 1 + 了 + … + 就 + verb 2",
+      "explanation": "One action follows right after another. If the second action has already happened too, add 了 at the end.",
+      "examples": [
+        {
+          "hanzi": "我下了课就回家。",
+          "pinyin": "Wǒ xiàle kè jiù huí jiā.",
+          "en": "I’ll go home right after class."
+        },
+        {
+          "hanzi": "他吃了饭就走了。",
+          "pinyin": "Tā chīle fàn jiù zǒu le.",
+          "en": "He left right after eating."
+        }
+      ]
+    }
+  ],
   "culturalNotes": [],
-  "comprehensionQuestions": [],
+  "comprehensionQuestions": [
+    {
+      "section": "text",
+      "sceneId": "1",
+      "question": "今天天气怎么样？",
+      "options": [
+        "下雨了",
+        "非常冷",
+        "出太阳了"
+      ],
+      "explanation": "“太阳终于出来了！”",
+      "id": "h3-5-1",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "1",
+      "question": "安娜要换什么？",
+      "options": [
+        "大衣",
+        "鞋",
+        "手机"
+      ],
+      "explanation": "“我换了鞋就出来。”",
+      "id": "h3-5-2",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "2",
+      "question": "照片是谁照的？",
+      "options": [
+        "林然的妹妹",
+        "安娜",
+        "林然"
+      ],
+      "explanation": "“是我妹妹。”",
+      "id": "h3-5-3",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "2",
+      "question": "林然为什么觉得那张照片难看？",
+      "options": [
+        "她在吃东西",
+        "她没笑",
+        "她穿得不好看"
+      ],
+      "explanation": "“那时候我在吃东西呢。”",
+      "id": "h3-5-4",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "3",
+      "question": "林然后面走过来了谁？",
+      "options": [
+        "她妹妹",
+        "一个孩子",
+        "两个人"
+      ],
+      "explanation": "“后面走过来两个人。”",
+      "id": "h3-5-5",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "3",
+      "question": "为什么没照好？",
+      "options": [
+        "小狗跑了",
+        "手机没电了",
+        "下雨了"
+      ],
+      "explanation": "“手机没电了！”",
+      "id": "h3-5-6",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "4",
+      "question": "林然的妹妹为什么难过？",
+      "options": [
+        "她没有音乐会的票",
+        "她觉得安娜照得更好",
+        "她的手机没电了"
+      ],
+      "explanation": "她觉得自己的水平没有安娜高。",
+      "id": "h3-5-7",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "4",
+      "question": "音乐会几点结束？",
+      "options": [
+        "九点",
+        "七点",
+        "六点"
+      ],
+      "explanation": "“九点结束。”",
+      "id": "h3-5-8",
+      "answerIndex": 0
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "我＿＿了你的邮件，谢谢！",
+      "options": [
+        "结束",
+        "照相",
+        "收到"
+      ],
+      "explanation": "收到 = receive.",
+      "id": "h3-5-9",
+      "answerIndex": 2
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "他每天去跑步，＿＿身体。",
+      "options": [
+        "感兴趣",
+        "拍照",
+        "锻炼"
+      ],
+      "explanation": "锻炼 = exercise.",
+      "id": "h3-5-10",
+      "answerIndex": 2
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "等了一个小时，车＿＿来了。",
+      "options": [
+        "总是",
+        "终于",
+        "比较"
+      ],
+      "explanation": "终于 = finally.",
+      "id": "h3-5-11",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "她汉语＿＿很高，说得跟中国人一样。",
+      "options": [
+        "水平",
+        "兴趣",
+        "音乐"
+      ],
+      "explanation": "水平 = level.",
+      "id": "h3-5-12",
+      "answerIndex": 0
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "他＿＿忘带书，老师不太高兴。",
+      "options": [
+        "总是",
+        "终于",
+        "结束"
+      ],
+      "explanation": "总是 = always.",
+      "id": "h3-5-13",
+      "answerIndex": 0
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "电影几点＿＿？我去接你。",
+      "options": [
+        "锻炼",
+        "收到",
+        "结束"
+      ],
+      "explanation": "结束 = end.",
+      "id": "h3-5-14",
+      "answerIndex": 2
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "这些苹果＿＿都很大。",
+      "options": [
+        "个",
+        "个个",
+        "一个"
+      ],
+      "explanation": "Repeat the measure word: every one.",
+      "id": "h3-5-15",
+      "answerIndex": 1
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "前面＿＿。",
+      "options": [
+        "一个人来了那儿",
+        "来了一个人",
+        "那个人来一个了"
+      ],
+      "explanation": "Place + verb + 了 + number + noun.",
+      "id": "h3-5-16",
+      "answerIndex": 1
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "我＿＿给你打电话。",
+      "options": [
+        "到了家就",
+        "就到了家",
+        "到家才了"
+      ],
+      "explanation": "verb 1 + 了 + 就 + verb 2.",
+      "id": "h3-5-17",
+      "answerIndex": 0
+    }
+  ],
   "shadowingPractice": {
     "enabled": true,
     "mode": "line-by-line"
   },
-  "authoringNote": "Original dialogue aligned to the lesson topic; translations and tone-marked pinyin are supplied for every turn.",
-  "curriculum": "hsk3"
+  "authoringNote": "Original texts and exercises. Lesson order, word list and grammar points follow New HSK Course 3 (FLTRP), Lesson 5.",
+  "curriculum": "hsk3",
+  "textbook": {
+    "name": "新HSK教程3",
+    "lesson": 5,
+    "page": 38
+  },
+  "scenes": [
+    {
+      "id": "1",
+      "title": {
+        "zh": "去爬山吧",
+        "en": "Let’s go hiking"
+      }
+    },
+    {
+      "id": "2",
+      "title": {
+        "zh": "看照片",
+        "en": "Looking at photos"
+      }
+    },
+    {
+      "id": "3",
+      "title": {
+        "zh": "在山上照相",
+        "en": "Taking photos on the mountain"
+      }
+    },
+    {
+      "id": "4",
+      "title": {
+        "zh": "林然的邮件",
+        "en": "Lin Ran’s email"
+      }
+    }
+  ]
 }

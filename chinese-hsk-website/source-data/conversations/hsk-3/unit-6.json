@@ -5,63 +5,689 @@
   "status": "ready",
   "title": {
     "zh": "第6课：高铁上还可以点外卖",
-    "en": "Lesson 6: Takeout on the high-speed train",
+    "en": "Lesson 6: You can even order takeout on a high-speed train",
     "ar": "الدرس 6: يمكن طلب الطعام في القطار السريع"
   },
-  "targetVocabularyIds": ["gaotie"],
+  "targetVocabularyIds": [
+    "fangjia",
+    "dasuan",
+    "xing",
+    "gaotie",
+    "yiqian",
+    "gai",
+    "xuanze",
+    "lukou",
+    "beijing-nan-zhan",
+    "yue",
+    "chidao",
+    "ji-3",
+    "hong-ludeng",
+    "houlai",
+    "ruguo",
+    "xiaoxin",
+    "fenkai",
+    "jiancha",
+    "erji",
+    "chongdianbao",
+    "chang-yong",
+    "jianpiao",
+    "bixu",
+    "shua",
+    "dianti",
+    "ānjìng",
+    "shafa"
+  ],
   "dialogue": [
     {
       "id": "6-1-1",
-      "role": "林然 (Lín Rán)",
-      "hanzi": "高铁上也能点外卖吗？我有点儿饿了。",
-      "pinyin": "Gāotiě shàng yě néng diǎn wàimài ma? Wǒ yǒudiǎnr è le.",
+      "sceneId": "1",
+      "role": "马克 (Mǎkè)",
+      "hanzi": "下个星期放假，你有什么打算？",
+      "pinyin": "Xià ge xīngqī fàngjià, nǐ yǒu shénme dǎsuàn?",
       "translation": {
-        "en": "Can we order takeout on the high-speed train? I’m getting hungry.",
-        "ar": "هل يمكننا طلب طعام جاهز في القطار السريع؟ لقد بدأت أشعر بالجوع."
+        "en": "We’re off next week. What are your plans?"
       },
       "audio": null
     },
     {
       "id": "6-1-2",
-      "role": "许安 (Xǔ Ān)",
-      "hanzi": "可以，把车厢和座位号填上就行。",
-      "pinyin": "Kěyǐ, bǎ chēxiāng hé zuòwèi hào tián shàng jiù xíng.",
+      "sceneId": "1",
+      "role": "林然 (Lín Rán)",
+      "hanzi": "我打算去上海看同学。你想一起去吗？",
+      "pinyin": "Wǒ dǎsuàn qù Shànghǎi kàn tóngxué. Nǐ xiǎng yìqǐ qù ma?",
       "translation": {
-        "en": "Yes. Just enter the carriage and seat numbers.",
-        "ar": "نعم، ما عليك إلا إدخال رقم العربة والمقعد."
+        "en": "I’m planning to go to Shanghai to see a classmate. Do you want to come?"
       },
       "audio": null
     },
     {
       "id": "6-1-3",
-      "role": "林然 (Lín Rán)",
-      "hanzi": "那我点米饭和鸡蛋，你想吃什么？",
-      "pinyin": "Nà wǒ diǎn mǐfàn hé jīdàn, nǐ xiǎng chī shénme?",
+      "sceneId": "1",
+      "role": "马克 (Mǎkè)",
+      "hanzi": "行！咱们怎么去？",
+      "pinyin": "Xíng! Zánmen zěnme qù?",
       "translation": {
-        "en": "I’ll get rice and eggs, then. What would you like?",
-        "ar": "سأطلب الأرز والبيض إذن. ماذا تريد أن تأكل؟"
+        "en": "Sure! How will we get there?"
       },
       "audio": null
     },
     {
       "id": "6-1-4",
-      "role": "许安 (Xǔ Ān)",
-      "hanzi": "给我点一碗面吧，送到以后我们一起吃。",
-      "pinyin": "Gěi wǒ diǎn yì wǎn miàn ba, sòng dào yǐhòu wǒmen yìqǐ chī.",
+      "sceneId": "1",
+      "role": "林然 (Lín Rán)",
+      "hanzi": "坐高铁吧，又快又舒服。",
+      "pinyin": "Zuò gāotiě ba, yòu kuài yòu shūfu.",
       "translation": {
-        "en": "Order me a bowl of noodles; we can eat together when it arrives.",
-        "ar": "اطلب لي وعاءً من المعكرونة، ونتناول الطعام معاً حين يصل."
+        "en": "Let’s take the high-speed train. It’s fast and comfortable."
+      },
+      "audio": null
+    },
+    {
+      "id": "6-1-5",
+      "sceneId": "1",
+      "role": "马克 (Mǎkè)",
+      "hanzi": "我以前没坐过高铁。什么时候买票？",
+      "pinyin": "Wǒ yǐqián méi zuòguo gāotiě. Shénme shíhou mǎi piào?",
+      "translation": {
+        "en": "I haven’t taken one before. When do we buy the tickets?"
+      },
+      "audio": null
+    },
+    {
+      "id": "6-1-6",
+      "sceneId": "1",
+      "role": "林然 (Lín Rán)",
+      "hanzi": "现在就该买了，放假的时候人特别多。",
+      "pinyin": "Xiànzài jiù gāi mǎi le, fàngjià de shíhou rén tèbié duō.",
+      "translation": {
+        "en": "It’s time to buy them now. There are lots of people during the holiday."
+      },
+      "audio": null
+    },
+    {
+      "id": "6-1-7",
+      "sceneId": "1",
+      "role": "马克 (Mǎkè)",
+      "hanzi": "这么多车，怎么选择？",
+      "pinyin": "Zhème duō chē, zěnme xuǎnzé?",
+      "translation": {
+        "en": "There are so many trains. How do we choose?"
+      },
+      "audio": null
+    },
+    {
+      "id": "6-1-8",
+      "sceneId": "1",
+      "role": "林然 (Lín Rán)",
+      "hanzi": "选上午九点的吧，下午一点多就到上海了。",
+      "pinyin": "Xuǎn shàngwǔ jiǔ diǎn de ba, xiàwǔ yī diǎn duō jiù dào Shànghǎi le.",
+      "translation": {
+        "en": "Let’s choose the 9 a.m. one. We’ll be in Shanghai just after one."
+      },
+      "audio": null
+    },
+    {
+      "id": "6-2-1",
+      "sceneId": "2",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "过了前面那个路口，就到北京南站了。",
+      "pinyin": "Guòle qiánmian nàge lùkǒu, jiù dào Běijīng Nán Zhàn le.",
+      "translation": {
+        "en": "After the intersection ahead, we’ll be at Beijing South Station."
+      },
+      "audio": null
+    },
+    {
+      "id": "6-2-2",
+      "sceneId": "2",
+      "role": "林然 (Lín Rán)",
+      "hanzi": "路上的车越来越多了，我们会迟到吗？",
+      "pinyin": "Lùshang de chē yuè lái yuè duō le, wǒmen huì chídào ma?",
+      "translation": {
+        "en": "There are more and more cars on the road. Will we be late?"
+      },
+      "audio": null
+    },
+    {
+      "id": "6-2-3",
+      "sceneId": "2",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "别急，还有一个小时呢。",
+      "pinyin": "Bié jí, hái yǒu yí ge xiǎoshí ne.",
+      "translation": {
+        "en": "Don’t worry. We still have an hour."
+      },
+      "audio": null
+    },
+    {
+      "id": "6-2-4",
+      "sceneId": "2",
+      "role": "马克 (Mǎkè)",
+      "hanzi": "这条路上的红绿灯真多！你以前常走吗？",
+      "pinyin": "Zhè tiáo lùshang de hóng-lǜdēng zhēn duō! Nǐ yǐqián cháng zǒu ma?",
+      "translation": {
+        "en": "There are so many traffic lights on this road! Did you use to take it often?"
+      },
+      "audio": null
+    },
+    {
+      "id": "6-2-5",
+      "sceneId": "2",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "以前常走，后来我坐地铁上班，就不走了。",
+      "pinyin": "Yǐqián cháng zǒu, hòulái wǒ zuò dìtiě shàngbān, jiù bù zǒu le.",
+      "translation": {
+        "en": "I used to, but later I started taking the subway to work, so I stopped."
+      },
+      "audio": null
+    },
+    {
+      "id": "6-2-6",
+      "sceneId": "2",
+      "role": "林然 (Lín Rán)",
+      "hanzi": "如果坐地铁，我们现在就到了吧？",
+      "pinyin": "Rúguǒ zuò dìtiě, wǒmen xiànzài jiù dào le ba?",
+      "translation": {
+        "en": "If we’d taken the subway, we’d be there by now, right?"
+      },
+      "audio": null
+    },
+    {
+      "id": "6-2-7",
+      "sceneId": "2",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "如果坐地铁，这些箱子你们就要自己拿了！",
+      "pinyin": "Rúguǒ zuò dìtiě, zhèxiē xiāngzi nǐmen jiù yào zìjǐ ná le!",
+      "translation": {
+        "en": "If you’d taken the subway, you’d be carrying these suitcases yourselves!"
+      },
+      "audio": null
+    },
+    {
+      "id": "6-2-8",
+      "sceneId": "2",
+      "role": "林然 (Lín Rán)",
+      "hanzi": "哈哈，谢谢你！小心开车。",
+      "pinyin": "Hāhā, xièxie nǐ! Xiǎoxīn kāichē.",
+      "translation": {
+        "en": "Haha, thank you! Drive carefully."
+      },
+      "audio": null
+    },
+    {
+      "id": "6-3-1",
+      "sceneId": "3",
+      "role": "马克 (Mǎkè)",
+      "hanzi": "进站的人越来越多了，咱们别分开。",
+      "pinyin": "Jìn zhàn de rén yuè lái yuè duō le, zánmen bié fēnkāi.",
+      "translation": {
+        "en": "More and more people are going in. Let’s not get separated."
+      },
+      "audio": null
+    },
+    {
+      "id": "6-3-2",
+      "sceneId": "3",
+      "role": "林然 (Lín Rán)",
+      "hanzi": "好。先检查一下东西：护照、手机，都带了吗？",
+      "pinyin": "Hǎo. Xiān jiǎnchá yíxià dōngxi: hùzhào, shǒujī, dōu dài le ma?",
+      "translation": {
+        "en": "OK. Let’s check our things first. Passport, phone: do you have them all?"
+      },
+      "audio": null
+    },
+    {
+      "id": "6-3-3",
+      "sceneId": "3",
+      "role": "马克 (Mǎkè)",
+      "hanzi": "都带了，但是我的耳机没电了。你有充电宝吗？",
+      "pinyin": "Dōu dài le, dànshì wǒ de ěrjī méi diàn le. Nǐ yǒu chōngdiànbǎo ma?",
+      "translation": {
+        "en": "Yes, but my earphones are dead. Do you have a power bank?"
+      },
+      "audio": null
+    },
+    {
+      "id": "6-3-4",
+      "sceneId": "3",
+      "role": "林然 (Lín Rán)",
+      "hanzi": "有，常用的东西我都带着呢，给你。",
+      "pinyin": "Yǒu, chángyòng de dōngxi wǒ dōu dàizhe ne, gěi nǐ.",
+      "translation": {
+        "en": "Yes, I have all the everyday things with me. Here you are."
+      },
+      "audio": null
+    },
+    {
+      "id": "6-3-5",
+      "sceneId": "3",
+      "role": "马克 (Mǎkè)",
+      "hanzi": "检票的时候，必须拿着车票吗？",
+      "pinyin": "Jiǎnpiào de shíhou, bìxū názhe chē piào ma?",
+      "translation": {
+        "en": "Do we have to show a paper ticket at the gate?"
+      },
+      "audio": null
+    },
+    {
+      "id": "6-3-6",
+      "sceneId": "3",
+      "role": "林然 (Lín Rán)",
+      "hanzi": "不用，刷一下护照就行。",
+      "pinyin": "Búyòng, shuā yíxià hùzhào jiù xíng.",
+      "translation": {
+        "en": "No, just scan your passport."
+      },
+      "audio": null
+    },
+    {
+      "id": "6-3-7",
+      "sceneId": "3",
+      "role": "马克 (Mǎkè)",
+      "hanzi": "该检票了！检票口在哪儿？",
+      "pinyin": "Gāi jiǎnpiào le! Jiǎnpiàokǒu zài nǎr?",
+      "translation": {
+        "en": "It’s time for the ticket check! Where’s the gate?"
+      },
+      "audio": null
+    },
+    {
+      "id": "6-3-8",
+      "sceneId": "3",
+      "role": "林然 (Lín Rán)",
+      "hanzi": "在二层，坐电梯上去吧。",
+      "pinyin": "Zài èr céng, zuò diàntī shàngqu ba.",
+      "translation": {
+        "en": "On the second floor. Let’s take the elevator up."
+      },
+      "audio": null
+    },
+    {
+      "id": "6-4-1",
+      "sceneId": "4",
+      "role": "马克 (Mǎkè)",
+      "hanzi": "今天我第一次坐高铁，从北京南站到上海只用了四个多小时。",
+      "pinyin": "Jīntiān wǒ dì-yī cì zuò gāotiě, cóng Běijīng Nán Zhàn dào Shànghǎi zhǐ yòngle sì ge duō xiǎoshí.",
+      "translation": {
+        "en": "Today I took a high-speed train for the first time. It took just over four hours from Beijing South to Shanghai."
+      },
+      "audio": null
+    },
+    {
+      "id": "6-4-2",
+      "sceneId": "4",
+      "role": "马克 (Mǎkè)",
+      "hanzi": "车上很安静，坐着跟家里的沙发一样舒服。",
+      "pinyin": "Chē shang hěn ānjìng, zuòzhe gēn jiā li de shāfā yíyàng shūfu.",
+      "translation": {
+        "en": "It was quiet on board, and the seat was as comfortable as my sofa at home."
+      },
+      "audio": null
+    },
+    {
+      "id": "6-4-3",
+      "sceneId": "4",
+      "role": "马克 (Mǎkè)",
+      "hanzi": "我以为车上没有热饭，后来林然告诉我，可以在手机上点外卖。",
+      "pinyin": "Wǒ yǐwéi chē shang méiyǒu rè fàn, hòulái Lín Rán gàosu wǒ, kěyǐ zài shǒujī shang diǎn wàimài.",
+      "translation": {
+        "en": "I thought there was no hot food on the train, but then Lin Ran told me you can order takeout on your phone."
+      },
+      "audio": null
+    },
+    {
+      "id": "6-4-4",
+      "sceneId": "4",
+      "role": "马克 (Mǎkè)",
+      "hanzi": "我选择了一碗面，车到下一站，服务员就送来了。",
+      "pinyin": "Wǒ xuǎnzéle yì wǎn miàn, chē dào xià yí zhàn, fúwùyuán jiù sòng lái le.",
+      "translation": {
+        "en": "I chose a bowl of noodles, and at the next stop the attendant brought it to me."
+      },
+      "audio": null
+    },
+    {
+      "id": "6-4-5",
+      "sceneId": "4",
+      "role": "马克 (Mǎkè)",
+      "hanzi": "我越来越喜欢坐高铁了。",
+      "pinyin": "Wǒ yuè lái yuè xǐhuan zuò gāotiě le.",
+      "translation": {
+        "en": "I like taking high-speed trains more and more."
+      },
+      "audio": null
+    },
+    {
+      "id": "6-4-6",
+      "sceneId": "4",
+      "role": "马克 (Mǎkè)",
+      "hanzi": "如果下次放假的时间长，我就坐高铁去西安。",
+      "pinyin": "Rúguǒ xià cì fàngjià de shíjiān cháng, wǒ jiù zuò gāotiě qù Xī’ān.",
+      "translation": {
+        "en": "If the next holiday is long, I’ll take one to Xi’an."
       },
       "audio": null
     }
   ],
-  "grammarNotes": [],
+  "grammarNotes": [
+    {
+      "point": "固定格式“该……了” · It’s time to …",
+      "bookPage": 49,
+      "pattern": "(subject) + 该 + verb + 了",
+      "explanation": "Use this in speech to say that the time has come to do something.",
+      "examples": [
+        {
+          "hanzi": "十一点了，该睡觉了。",
+          "pinyin": "Shíyī diǎn le, gāi shuìjiào le.",
+          "en": "It’s eleven. Time for bed."
+        },
+        {
+          "hanzi": "你该给妈妈打电话了。",
+          "pinyin": "Nǐ gāi gěi māma dǎ diànhuà le.",
+          "en": "It’s time you called your mum."
+        }
+      ]
+    },
+    {
+      "point": "假设复句“如果……，就……” · If …, then …",
+      "bookPage": 50,
+      "pattern": "如果 + condition，(subject) + 就 + result",
+      "explanation": "如果 introduces a condition and 就 introduces the result. If the second part has its own subject, put it before 就.",
+      "examples": [
+        {
+          "hanzi": "如果明天下雨，我就不去了。",
+          "pinyin": "Rúguǒ míngtiān xià yǔ, wǒ jiù bú qù le.",
+          "en": "If it rains tomorrow, I won’t go."
+        },
+        {
+          "hanzi": "如果你喜欢，我就送给你。",
+          "pinyin": "Rúguǒ nǐ xǐhuan, wǒ jiù sòng gěi nǐ.",
+          "en": "If you like it, I’ll give it to you."
+        }
+      ]
+    },
+    {
+      "point": "固定短语“越来越” · More and more",
+      "bookPage": 52,
+      "pattern": "越来越 + adjective / feeling verb + (了)",
+      "explanation": "越来越 shows a change over time. Don’t add 很 or another degree word before the adjective.",
+      "examples": [
+        {
+          "hanzi": "天气越来越热了。",
+          "pinyin": "Tiānqì yuè lái yuè rè le.",
+          "en": "It’s getting hotter and hotter."
+        },
+        {
+          "hanzi": "我越来越喜欢吃中国菜。",
+          "pinyin": "Wǒ yuè lái yuè xǐhuan chī Zhōngguó cài.",
+          "en": "I like Chinese food more and more."
+        }
+      ]
+    }
+  ],
   "culturalNotes": [],
-  "comprehensionQuestions": [],
+  "comprehensionQuestions": [
+    {
+      "section": "text",
+      "sceneId": "1",
+      "question": "林然为什么去上海？",
+      "options": [
+        "看同学",
+        "工作",
+        "买东西"
+      ],
+      "explanation": "“我打算去上海看同学。”",
+      "id": "h3-6-1",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "1",
+      "question": "他们选了几点的车？",
+      "options": [
+        "下午一点",
+        "中午十二点",
+        "上午九点"
+      ],
+      "explanation": "“选上午九点的吧。”",
+      "id": "h3-6-2",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "2",
+      "question": "许安现在怎么上班？",
+      "options": [
+        "开车",
+        "坐地铁",
+        "走路"
+      ],
+      "explanation": "“后来我坐地铁上班。”",
+      "id": "h3-6-3",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "2",
+      "question": "路上怎么样？",
+      "options": [
+        "一个红绿灯也没有",
+        "车越来越多",
+        "车很少"
+      ],
+      "explanation": "“路上的车越来越多了。”",
+      "id": "h3-6-4",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "3",
+      "question": "马克的耳机怎么了？",
+      "options": [
+        "没电了",
+        "丢了",
+        "忘带了"
+      ],
+      "explanation": "“我的耳机没电了。”",
+      "id": "h3-6-5",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "3",
+      "question": "检票的时候要用什么？",
+      "options": [
+        "车票",
+        "信用卡",
+        "护照"
+      ],
+      "explanation": "“刷一下护照就行。”",
+      "id": "h3-6-6",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "4",
+      "question": "从北京到上海用了多长时间？",
+      "options": [
+        "两个小时",
+        "九个小时",
+        "四个多小时"
+      ],
+      "explanation": "“只用了四个多小时。”",
+      "id": "h3-6-7",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "4",
+      "question": "马克在车上吃了什么？",
+      "options": [
+        "方便面",
+        "一碗面",
+        "什么都没吃"
+      ],
+      "explanation": "“我选择了一碗面。”",
+      "id": "h3-6-8",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "别着急，还早呢，我们不会＿＿。",
+      "options": [
+        "迟到",
+        "分开",
+        "放假"
+      ],
+      "explanation": "迟到 = be late.",
+      "id": "h3-6-9",
+      "answerIndex": 0
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "孩子睡觉了，请＿＿一点儿。",
+      "options": [
+        "安静",
+        "小心",
+        "方便"
+      ],
+      "explanation": "安静 = quiet.",
+      "id": "h3-6-10",
+      "answerIndex": 0
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "路上车多，过路口要＿＿。",
+      "options": [
+        "安静",
+        "选择",
+        "小心"
+      ],
+      "explanation": "小心 = be careful.",
+      "id": "h3-6-11",
+      "answerIndex": 2
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "出门前＿＿一下，看看东西都带了没有。",
+      "options": [
+        "检票",
+        "检查",
+        "打算"
+      ],
+      "explanation": "检查 = check.",
+      "id": "h3-6-12",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "我住在十二层，每天坐＿＿上去。",
+      "options": [
+        "高铁",
+        "电梯",
+        "沙发"
+      ],
+      "explanation": "电梯 = elevator.",
+      "id": "h3-6-13",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "下个星期你＿＿做什么？",
+      "options": [
+        "打算",
+        "选择",
+        "必须"
+      ],
+      "explanation": "打算 = plan.",
+      "id": "h3-6-14",
+      "answerIndex": 0
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "已经六点了，＿＿起床了。",
+      "options": [
+        "越",
+        "如果",
+        "该"
+      ],
+      "explanation": "该……了 = it’s time to.",
+      "id": "h3-6-15",
+      "answerIndex": 2
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "如果有时间，＿＿。",
+      "options": [
+        "就我去看你",
+        "我去就看你",
+        "我就去看你"
+      ],
+      "explanation": "The subject goes before 就.",
+      "id": "h3-6-16",
+      "answerIndex": 2
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "他的汉语说得＿＿好了。",
+      "options": [
+        "越来越很",
+        "越来越",
+        "很越来越"
+      ],
+      "explanation": "Don’t use 很 with 越来越.",
+      "id": "h3-6-17",
+      "answerIndex": 1
+    }
+  ],
   "shadowingPractice": {
     "enabled": true,
     "mode": "line-by-line"
   },
-  "authoringNote": "Original dialogue aligned to the lesson topic; translations and tone-marked pinyin are supplied for every turn.",
-  "curriculum": "hsk3"
+  "authoringNote": "Original texts and exercises. Lesson order, word list and grammar points follow New HSK Course 3 (FLTRP), Lesson 6.",
+  "curriculum": "hsk3",
+  "textbook": {
+    "name": "新HSK教程3",
+    "lesson": 6,
+    "page": 47
+  },
+  "scenes": [
+    {
+      "id": "1",
+      "title": {
+        "zh": "买高铁票",
+        "en": "Buying train tickets"
+      }
+    },
+    {
+      "id": "2",
+      "title": {
+        "zh": "去车站的路上",
+        "en": "On the way to the station"
+      }
+    },
+    {
+      "id": "3",
+      "title": {
+        "zh": "在北京南站",
+        "en": "At Beijing South Station"
+      }
+    },
+    {
+      "id": "4",
+      "title": {
+        "zh": "马克的日记",
+        "en": "Mark’s diary"
+      }
+    }
+  ]
 }

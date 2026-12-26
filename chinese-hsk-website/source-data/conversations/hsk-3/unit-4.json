@@ -4,64 +4,657 @@
   "unitId": 4,
   "status": "ready",
   "title": {
-    "zh": "第4课：这家宾馆跟别的不一样",
-    "en": "Lesson 4: This hotel is different",
+    "zh": "第4课：这家宾馆跟别的都不一样",
+    "en": "Lesson 4: This hotel is unlike any other",
     "ar": "الدرس 4: هذا الفندق مختلف عن غيره"
   },
-  "targetVocabularyIds": ["biede", "binguan", "chule", "yiyang", "yiwai"],
+  "targetVocabularyIds": [
+    "jiaqi",
+    "hai",
+    "zhuyi",
+    "caoyuan",
+    "qi",
+    "ma",
+    "xian",
+    "yueliang",
+    "yiding",
+    "tebie",
+    "ke-3",
+    "qifei",
+    "binguan",
+    "biede",
+    "yiyang",
+    "ganjing",
+    "manyi",
+    "xiangji",
+    "chule",
+    "huanying",
+    "siji",
+    "wandian",
+    "jiu",
+    "yiwai",
+    "niu",
+    "yang",
+    "yizhi"
+  ],
   "dialogue": [
     {
       "id": "4-1-1",
-      "role": "林然 (Lín Rán)",
-      "hanzi": "这家宾馆跟我们上次住的那家不一样。",
-      "pinyin": "Zhè jiā bīnguǎn gēn wǒmen shàngcì zhù de nà jiā bù yíyàng.",
+      "sceneId": "1",
+      "role": "方华 (Fāng Huá)",
+      "hanzi": "假期快到了，你想去哪儿玩儿？",
+      "pinyin": "Jiàqī kuài dào le, nǐ xiǎng qù nǎr wánr?",
       "translation": {
-        "en": "This hotel is different from the one we stayed at last time.",
-        "ar": "هذا الفندق مختلف عن الفندق الذي أقمنا فيه المرة الماضية."
+        "en": "The vacation is almost here. Where do you want to go?"
       },
       "audio": null
     },
     {
       "id": "4-1-2",
-      "role": "许安 (Xǔ Ān)",
-      "hanzi": "对，房间比照片上看起来大多了。",
-      "pinyin": "Duì, fángjiān bǐ zhàopiàn shàng kànqǐlái dà duō le.",
+      "sceneId": "1",
+      "role": "许宁 (Xǔ Níng)",
+      "hanzi": "去看海怎么样？我一次也没看过。",
+      "pinyin": "Qù kàn hǎi zěnmeyàng? Wǒ yí cì yě méi kànguo.",
       "translation": {
-        "en": "Right. The room looks much bigger than it did in the photos.",
-        "ar": "صحيح، تبدو الغرفة أكبر بكثير مما ظهرت في الصور."
+        "en": "How about going to see the sea? I’ve never seen it, not even once."
       },
       "audio": null
     },
     {
       "id": "4-1-3",
-      "role": "林然 (Lín Rán)",
-      "hanzi": "除了离车站远一点儿以外，别的都很好。",
-      "pinyin": "Chúle lí chēzhàn yuǎn yìdiǎnr yǐwài, biéde dōu hěn hǎo.",
+      "sceneId": "1",
+      "role": "方华 (Fāng Huá)",
+      "hanzi": "海边现在人太多了。我有一个好主意，咱们去草原吧！",
+      "pinyin": "Hǎi biān xiànzài rén tài duō le. Wǒ yǒu yí ge hǎo zhǔyi, zánmen qù cǎoyuán ba!",
       "translation": {
-        "en": "Apart from being a little far from the station, everything else is great.",
-        "ar": "باستثناء بعدها قليلاً عن المحطة، كل شيء فيها جيد."
+        "en": "There are too many people at the seaside now. I have a good idea. Let’s go to the grasslands!"
       },
       "audio": null
     },
     {
       "id": "4-1-4",
-      "role": "许安 (Xǔ Ān)",
-      "hanzi": "那我们坐公交车过去，应该用不了半个小时。",
-      "pinyin": "Nà wǒmen zuò gōngjiāochē guòqu, yīnggāi yòng bu liǎo bàn ge xiǎoshí.",
+      "sceneId": "1",
+      "role": "许宁 (Xǔ Níng)",
+      "hanzi": "草原远不远？",
+      "pinyin": "Cǎoyuán yuǎn bu yuǎn?",
       "translation": {
-        "en": "Then let’s take the bus; it shouldn’t take half an hour.",
-        "ar": "فلنذهب بالحافلة، ولن يستغرق الطريق نصف ساعة على الأرجح."
+        "en": "Are the grasslands far?"
+      },
+      "audio": null
+    },
+    {
+      "id": "4-1-5",
+      "sceneId": "1",
+      "role": "方华 (Fāng Huá)",
+      "hanzi": "一点儿也不远，坐飞机两个小时就到了。",
+      "pinyin": "Yìdiǎnr yě bù yuǎn, zuò fēijī liǎng ge xiǎoshí jiù dào le.",
+      "translation": {
+        "en": "Not at all. It’s only two hours by plane."
+      },
+      "audio": null
+    },
+    {
+      "id": "4-1-6",
+      "sceneId": "1",
+      "role": "许宁 (Xǔ Níng)",
+      "hanzi": "我一点儿也不会骑马。",
+      "pinyin": "Wǒ yìdiǎnr yě bú huì qí mǎ.",
+      "translation": {
+        "en": "I can’t ride a horse at all."
+      },
+      "audio": null
+    },
+    {
+      "id": "4-1-7",
+      "sceneId": "1",
+      "role": "方华 (Fāng Huá)",
+      "hanzi": "没关系，可以先学一学。白天骑马，晚上看月亮，一定特别有意思。",
+      "pinyin": "Méi guānxi, kěyǐ xiān xué yi xué. Báitiān qí mǎ, wǎnshang kàn yuèliang, yídìng tèbié yǒu yìsi.",
+      "translation": {
+        "en": "That’s fine, we can learn first. Riding horses by day and watching the moon at night must be really fun."
+      },
+      "audio": null
+    },
+    {
+      "id": "4-2-1",
+      "sceneId": "2",
+      "role": "许宁 (Xǔ Níng)",
+      "hanzi": "飞机票买好了吗？",
+      "pinyin": "Fēijī piào mǎi hǎo le ma?",
+      "translation": {
+        "en": "Have you bought the plane tickets?"
+      },
+      "audio": null
+    },
+    {
+      "id": "4-2-2",
+      "sceneId": "2",
+      "role": "方华 (Fāng Huá)",
+      "hanzi": "买好了，星期五下午三点一刻起飞。",
+      "pinyin": "Mǎi hǎo le, xīngqīwǔ xiàwǔ sān diǎn yí kè qǐfēi.",
+      "translation": {
+        "en": "Yes. We take off at a quarter past three on Friday afternoon."
+      },
+      "audio": null
+    },
+    {
+      "id": "4-2-3",
+      "sceneId": "2",
+      "role": "许宁 (Xǔ Níng)",
+      "hanzi": "宾馆呢？",
+      "pinyin": "Bīnguǎn ne?",
+      "translation": {
+        "en": "And the hotel?"
+      },
+      "audio": null
+    },
+    {
+      "id": "4-2-4",
+      "sceneId": "2",
+      "role": "方华 (Fāng Huá)",
+      "hanzi": "也选好了。这家跟别的宾馆不一样，在床上就能看见月亮。",
+      "pinyin": "Yě xuǎn hǎo le. Zhè jiā gēn biéde bīnguǎn bù yíyàng, zài chuáng shang jiù néng kànjiàn yuèliang.",
+      "translation": {
+        "en": "I’ve chosen one. It’s different from other hotels. You can see the moon from your bed."
+      },
+      "audio": null
+    },
+    {
+      "id": "4-2-5",
+      "sceneId": "2",
+      "role": "许宁 (Xǔ Níng)",
+      "hanzi": "太好了！房间跟照片上一样干净吗？",
+      "pinyin": "Tài hǎo le! Fángjiān gēn zhàopiàn shang yíyàng gānjìng ma?",
+      "translation": {
+        "en": "Great! Are the rooms as clean as in the photos?"
+      },
+      "audio": null
+    },
+    {
+      "id": "4-2-6",
+      "sceneId": "2",
+      "role": "方华 (Fāng Huá)",
+      "hanzi": "去过的人都很满意。你别忘了带相机。",
+      "pinyin": "Qùguo de rén dōu hěn mǎnyì. Nǐ bié wàngle dài xiàngjī.",
+      "translation": {
+        "en": "Everyone who has been there was satisfied. Don’t forget to bring the camera."
+      },
+      "audio": null
+    },
+    {
+      "id": "4-2-7",
+      "sceneId": "2",
+      "role": "许宁 (Xǔ Níng)",
+      "hanzi": "一定不会忘。除了相机，我还要带几本书。",
+      "pinyin": "Yídìng bú huì wàng. Chúle xiàngjī, wǒ hái yào dài jǐ běn shū.",
+      "translation": {
+        "en": "I definitely won’t. Besides the camera, I’ll bring a few books too."
+      },
+      "audio": null
+    },
+    {
+      "id": "4-3-1",
+      "sceneId": "3",
+      "role": "司机 (Sījī)",
+      "hanzi": "欢迎你们来草原！我是司机，姓马。",
+      "pinyin": "Huānyíng nǐmen lái cǎoyuán! Wǒ shì sījī, xìng mǎ.",
+      "translation": {
+        "en": "Welcome to the grasslands! I’m your driver. My surname is Ma."
+      },
+      "audio": null
+    },
+    {
+      "id": "4-3-2",
+      "sceneId": "3",
+      "role": "许宁 (Xǔ Níng)",
+      "hanzi": "您好！飞机晚点了，您等了很久吧？",
+      "pinyin": "Nín hǎo! Fēijī wǎndiǎn le, nín děngle hěn jiǔ ba?",
+      "translation": {
+        "en": "Hello! Our flight was late. You must have waited a long time."
+      },
+      "audio": null
+    },
+    {
+      "id": "4-3-3",
+      "sceneId": "3",
+      "role": "司机 (Sījī)",
+      "hanzi": "没关系。除了这个箱子以外，还有别的东西吗？",
+      "pinyin": "Méi guānxi. Chúle zhège xiāngzi yǐwài, hái yǒu biéde dōngxi ma?",
+      "translation": {
+        "en": "It’s all right. Besides this suitcase, is there anything else?"
+      },
+      "audio": null
+    },
+    {
+      "id": "4-3-4",
+      "sceneId": "3",
+      "role": "方华 (Fāng Huá)",
+      "hanzi": "还有一个包，我自己拿。宾馆离这儿远吗？",
+      "pinyin": "Hái yǒu yí ge bāo, wǒ zìjǐ ná. Bīnguǎn lí zhèr yuǎn ma?",
+      "translation": {
+        "en": "There’s one bag, I’ll carry it myself. Is the hotel far from here?"
+      },
+      "audio": null
+    },
+    {
+      "id": "4-3-5",
+      "sceneId": "3",
+      "role": "司机 (Sījī)",
+      "hanzi": "开车四十分钟，路上能看见很多牛和羊。",
+      "pinyin": "Kāichē sìshí fēnzhōng, lùshang néng kànjiàn hěn duō niú hé yáng.",
+      "translation": {
+        "en": "Forty minutes by car. You’ll see lots of cows and sheep on the way."
+      },
+      "audio": null
+    },
+    {
+      "id": "4-3-6",
+      "sceneId": "3",
+      "role": "许宁 (Xǔ Níng)",
+      "hanzi": "您姓马，一定很会骑马吧？",
+      "pinyin": "Nín xìng mǎ, yídìng hěn huì qí mǎ ba?",
+      "translation": {
+        "en": "Your surname is Ma, “horse”, so you must be good at riding?"
+      },
+      "audio": null
+    },
+    {
+      "id": "4-3-7",
+      "sceneId": "3",
+      "role": "司机 (Sījī)",
+      "hanzi": "除了我以外，我们家的人都会骑。我只会开车！",
+      "pinyin": "Chúle wǒ yǐwài, wǒmen jiā de rén dōu huì qí. Wǒ zhǐ huì kāichē!",
+      "translation": {
+        "en": "Everyone in my family can ride except me. I can only drive!"
+      },
+      "audio": null
+    },
+    {
+      "id": "4-4-1",
+      "sceneId": "4",
+      "role": "方华 (Fāng Huá)",
+      "hanzi": "今天是我们假期的第一天。",
+      "pinyin": "Jīntiān shì wǒmen jiàqī de dì-yī tiān.",
+      "translation": {
+        "en": "Today is the first day of our vacation."
+      },
+      "audio": null
+    },
+    {
+      "id": "4-4-2",
+      "sceneId": "4",
+      "role": "方华 (Fāng Huá)",
+      "hanzi": "飞机晚点了一个小时，我们到的时候，天已经黑了。",
+      "pinyin": "Fēijī wǎndiǎnle yí ge xiǎoshí, wǒmen dào de shíhou, tiān yǐjīng hēi le.",
+      "translation": {
+        "en": "Our flight was an hour late. When we arrived, it was already dark."
+      },
+      "audio": null
+    },
+    {
+      "id": "4-4-3",
+      "sceneId": "4",
+      "role": "方华 (Fāng Huá)",
+      "hanzi": "司机一直在等我们，还帮我们拿箱子。",
+      "pinyin": "Sījī yìzhí zài děng wǒmen, hái bāng wǒmen ná xiāngzi.",
+      "translation": {
+        "en": "The driver had been waiting for us the whole time, and he helped us with our suitcases too."
+      },
+      "audio": null
+    },
+    {
+      "id": "4-4-4",
+      "sceneId": "4",
+      "role": "方华 (Fāng Huá)",
+      "hanzi": "宾馆跟照片上一样漂亮，房间又大又干净，我非常满意。",
+      "pinyin": "Bīnguǎn gēn zhàopiàn shang yíyàng piàoliang, fángjiān yòu dà yòu gānjìng, wǒ fēicháng mǎnyì.",
+      "translation": {
+        "en": "The hotel is as beautiful as in the photos. The room is big and clean, and I’m very satisfied."
+      },
+      "audio": null
+    },
+    {
+      "id": "4-4-5",
+      "sceneId": "4",
+      "role": "方华 (Fāng Huá)",
+      "hanzi": "晚上，除了月亮，我们什么都没看见。",
+      "pinyin": "Wǎnshang, chúle yuèliang, wǒmen shénme dōu méi kànjiàn.",
+      "translation": {
+        "en": "At night, we saw nothing but the moon."
+      },
+      "audio": null
+    },
+    {
+      "id": "4-4-6",
+      "sceneId": "4",
+      "role": "方华 (Fāng Huá)",
+      "hanzi": "许宁说他明天五点就起床，因为他想先跟马做朋友！",
+      "pinyin": "Xǔ Níng shuō tā míngtiān wǔ diǎn jiù qǐchuáng, yīnwèi tā xiǎng xiān gēn mǎ zuò péngyou!",
+      "translation": {
+        "en": "Xu Ning says he’ll get up at five tomorrow, because he wants to make friends with the horses first!"
       },
       "audio": null
     }
   ],
-  "grammarNotes": [],
+  "grammarNotes": [
+    {
+      "point": "固定格式“一……也 / 都 + 不 / 没……” · Not even one",
+      "bookPage": 31,
+      "pattern": "一 + measure word + (noun) + 也 / 都 + 不 / 没 + verb",
+      "explanation": "This pattern means “not a single one”. With 一点儿, it means “not at all” and can go before an adjective.",
+      "examples": [
+        {
+          "hanzi": "教室里一个人也没有。",
+          "pinyin": "Jiàoshì li yí ge rén yě méiyǒu.",
+          "en": "There isn’t a single person in the classroom."
+        },
+        {
+          "hanzi": "今天一点儿也不冷。",
+          "pinyin": "Jīntiān yìdiǎnr yě bù lěng.",
+          "en": "It’s not cold at all today."
+        }
+      ]
+    },
+    {
+      "point": "比较句（9）“跟……一样” · The same as",
+      "bookPage": 32,
+      "pattern": "A + 跟 + B + (不)一样 + (adjective)",
+      "explanation": "Use 跟……一样 to say that two things are the same. Add an adjective after 一样 to say in what way. For “different”, put 不 before 一样.",
+      "examples": [
+        {
+          "hanzi": "我的手机跟你的一样。",
+          "pinyin": "Wǒ de shǒujī gēn nǐ de yíyàng.",
+          "en": "My phone is the same as yours."
+        },
+        {
+          "hanzi": "弟弟跟哥哥一样高。",
+          "pinyin": "Dìdi gēn gēge yíyàng gāo.",
+          "en": "The younger brother is as tall as his older brother."
+        }
+      ]
+    },
+    {
+      "point": "固定格式“除了……（以外），……” · Except; besides",
+      "bookPage": 34,
+      "pattern": "除了 A (以外)，… 都 …；除了 A (以外)，… 还 / 也 …",
+      "explanation": "With 都, 除了 means “except”: A is not included. With 还 or 也, it means “besides”: A is included and there is more. You can leave out 以外.",
+      "examples": [
+        {
+          "hanzi": "除了他以外，大家都来了。",
+          "pinyin": "Chúle tā yǐwài, dàjiā dōu lái le.",
+          "en": "Everyone came except him."
+        },
+        {
+          "hanzi": "除了汉语，她还会说英语。",
+          "pinyin": "Chúle Hànyǔ, tā hái huì shuō Yīngyǔ.",
+          "en": "Besides Chinese, she also speaks English."
+        }
+      ]
+    }
+  ],
   "culturalNotes": [],
-  "comprehensionQuestions": [],
+  "comprehensionQuestions": [
+    {
+      "section": "text",
+      "sceneId": "1",
+      "question": "方华为什么不想去海边？",
+      "options": [
+        "太远了",
+        "人太多了",
+        "她去过了"
+      ],
+      "explanation": "“海边现在人太多了。”",
+      "id": "h3-4-1",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "1",
+      "question": "去草原坐飞机要多长时间？",
+      "options": [
+        "两个小时",
+        "一个小时",
+        "一刻钟"
+      ],
+      "explanation": "“坐飞机两个小时就到了。”",
+      "id": "h3-4-2",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "2",
+      "question": "飞机几点起飞？",
+      "options": [
+        "三点半",
+        "五点",
+        "三点一刻"
+      ],
+      "explanation": "“星期五下午三点一刻起飞。”",
+      "id": "h3-4-3",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "2",
+      "question": "这家宾馆有什么特别的？",
+      "options": [
+        "房间特别便宜",
+        "旁边就是海",
+        "在床上能看见月亮"
+      ],
+      "explanation": "“在床上就能看见月亮。”",
+      "id": "h3-4-4",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "3",
+      "question": "他们为什么到晚了？",
+      "options": [
+        "司机来晚了",
+        "飞机晚点了",
+        "他们没买到票"
+      ],
+      "explanation": "“飞机晚点了。”",
+      "id": "h3-4-5",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "3",
+      "question": "司机家里谁不会骑马？",
+      "options": [
+        "司机自己",
+        "大家都不会",
+        "司机的爸爸"
+      ],
+      "explanation": "“除了我以外，我们家的人都会骑。”",
+      "id": "h3-4-6",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "4",
+      "question": "他们到的时候怎么样？",
+      "options": [
+        "天已经黑了",
+        "天气很冷",
+        "司机还没来"
+      ],
+      "explanation": "“天已经黑了。”",
+      "id": "h3-4-7",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "4",
+      "question": "方华觉得宾馆怎么样？",
+      "options": [
+        "不太干净",
+        "房间太小",
+        "很满意"
+      ],
+      "explanation": "“我非常满意。”",
+      "id": "h3-4-8",
+      "answerIndex": 2
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "现在是八点一＿＿。",
+      "options": [
+        "久",
+        "刻",
+        "先"
+      ],
+      "explanation": "一刻 = a quarter of an hour.",
+      "id": "h3-4-9",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "对不起，让你等＿＿了。",
+      "options": [
+        "先",
+        "久",
+        "刻"
+      ],
+      "explanation": "久 = long (time).",
+      "id": "h3-4-10",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "这个＿＿不错，我们就这么做！",
+      "options": [
+        "主意",
+        "假期",
+        "月亮"
+      ],
+      "explanation": "主意 = idea.",
+      "id": "h3-4-11",
+      "answerIndex": 0
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "飞机＿＿了，十点才起飞。",
+      "options": [
+        "欢迎",
+        "满意",
+        "晚点"
+      ],
+      "explanation": "晚点 = be late (planes, trains).",
+      "id": "h3-4-12",
+      "answerIndex": 2
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "外面＿＿在下雨，我们不能出去。",
+      "options": [
+        "一定",
+        "一样",
+        "一直"
+      ],
+      "explanation": "一直 = the whole time.",
+      "id": "h3-4-13",
+      "answerIndex": 2
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "这件太小了，你看看＿＿的吧。",
+      "options": [
+        "特别",
+        "别的",
+        "干净"
+      ],
+      "explanation": "别的 = other, another.",
+      "id": "h3-4-14",
+      "answerIndex": 1
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "我＿＿汉字＿＿不会写。",
+      "options": [
+        "一个……也……",
+        "一个……就……",
+        "一点儿……还……"
+      ],
+      "explanation": "一 + measure word + noun + 也 + 不: not even one.",
+      "id": "h3-4-15",
+      "answerIndex": 0
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "哥哥一米八，弟弟也一米八，他们＿＿。",
+      "options": [
+        "一样高",
+        "不一样高",
+        "都不高"
+      ],
+      "explanation": "A 跟 B 一样 + adjective.",
+      "id": "h3-4-16",
+      "answerIndex": 0
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "除了星期天，我＿＿上班。",
+      "options": [
+        "还",
+        "一天也不",
+        "每天都"
+      ],
+      "explanation": "With 都, 除了 means “except”.",
+      "id": "h3-4-17",
+      "answerIndex": 2
+    }
+  ],
   "shadowingPractice": {
     "enabled": true,
     "mode": "line-by-line"
   },
-  "authoringNote": "Original dialogue aligned to the lesson topic; translations and tone-marked pinyin are supplied for every turn.",
-  "curriculum": "hsk3"
+  "authoringNote": "Original texts and exercises. Lesson order, word list and grammar points follow New HSK Course 3 (FLTRP), Lesson 4.",
+  "curriculum": "hsk3",
+  "textbook": {
+    "name": "新HSK教程3",
+    "lesson": 4,
+    "page": 29
+  },
+  "scenes": [
+    {
+      "id": "1",
+      "title": {
+        "zh": "假期去哪儿",
+        "en": "Where to go on vacation"
+      }
+    },
+    {
+      "id": "2",
+      "title": {
+        "zh": "出门前的准备",
+        "en": "Getting ready"
+      }
+    },
+    {
+      "id": "3",
+      "title": {
+        "zh": "见到司机",
+        "en": "Meeting the driver"
+      }
+    },
+    {
+      "id": "4",
+      "title": {
+        "zh": "方华的日记",
+        "en": "Fang Hua’s diary"
+      }
+    }
+  ]
 }

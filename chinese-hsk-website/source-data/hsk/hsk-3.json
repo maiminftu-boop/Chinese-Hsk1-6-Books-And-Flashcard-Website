@@ -12152,9 +12152,9 @@
     "tags": [
       "hsk3.0",
       "level-3",
-      "lesson-12"
+      "lesson-9"
     ],
-    "lesson": "12",
+    "lesson": "9",
     "starred": false,
     "slug": "243-lianxi",
     "generatedContent": {
@@ -12202,9 +12202,9 @@
     "tags": [
       "hsk3.0",
       "level-3",
-      "lesson-7"
+      "lesson-12"
     ],
-    "lesson": "7",
+    "lesson": "12",
     "starred": false,
     "slug": "244-liangkuai",
     "generatedContent": {
@@ -12252,9 +12252,9 @@
     "tags": [
       "hsk3.0",
       "level-3",
-      "lesson-15"
+      "lesson-7"
     ],
-    "lesson": "15",
+    "lesson": "7",
     "starred": false,
     "slug": "245-liang",
     "generatedContent": {
@@ -12302,9 +12302,9 @@
     "tags": [
       "hsk3.0",
       "level-3",
-      "lesson-13"
+      "lesson-15"
     ],
-    "lesson": "13",
+    "lesson": "15",
     "starred": false,
     "slug": "246-liao",
     "generatedContent": {
@@ -12352,9 +12352,9 @@
     "tags": [
       "hsk3.0",
       "level-3",
-      "lesson-15"
+      "lesson-13"
     ],
-    "lesson": "15",
+    "lesson": "13",
     "starred": false,
     "slug": "247-liaotianr",
     "generatedContent": {
@@ -12402,9 +12402,9 @@
     "tags": [
       "hsk3.0",
       "level-3",
-      "lesson-13"
+      "lesson-15"
     ],
-    "lesson": "13",
+    "lesson": "15",
     "starred": false,
     "slug": "248-liaojie",
     "generatedContent": {
@@ -12452,9 +12452,9 @@
     "tags": [
       "hsk3.0",
       "level-3",
-      "lesson-17"
+      "lesson-13"
     ],
-    "lesson": "17",
+    "lesson": "13",
     "starred": false,
     "slug": "249-linju",
     "generatedContent": {
@@ -12502,9 +12502,9 @@
     "tags": [
       "hsk3.0",
       "level-3",
-      "lesson-14"
+      "lesson-17"
     ],
-    "lesson": "14",
+    "lesson": "17",
     "starred": false,
     "slug": "250-liuxue",
     "generatedContent": {
@@ -12552,9 +12552,9 @@
     "tags": [
       "hsk3.0",
       "level-3",
-      "lesson-17"
+      "lesson-14"
     ],
-    "lesson": "17",
+    "lesson": "14",
     "starred": false,
     "slug": "251-liuxuesheng",
     "generatedContent": {
@@ -12602,9 +12602,9 @@
     "tags": [
       "hsk3.0",
       "level-3",
-      "lesson-6"
+      "lesson-17"
     ],
-    "lesson": "6",
+    "lesson": "17",
     "starred": false,
     "slug": "252-louti",
     "generatedContent": {
@@ -12652,9 +12652,9 @@
     "tags": [
       "hsk3.0",
       "level-3",
-      "lesson-4"
+      "lesson-6"
     ],
-    "lesson": "4",
+    "lesson": "6",
     "starred": false,
     "slug": "253-lukou",
     "generatedContent": {
@@ -12702,9 +12702,9 @@
     "tags": [
       "hsk3.0",
       "level-3",
-      "lesson-15"
+      "lesson-4"
     ],
-    "lesson": "15",
+    "lesson": "4",
     "starred": false,
     "slug": "254-ma",
     "generatedContent": {
@@ -12752,9 +12752,9 @@
     "tags": [
       "hsk3.0",
       "level-3",
-      "lesson-2"
+      "lesson-15"
     ],
-    "lesson": "2",
+    "lesson": "15",
     "starred": false,
     "slug": "255-malu",
     "generatedContent": {
@@ -12802,9 +12802,9 @@
     "tags": [
       "hsk3.0",
       "level-3",
-      "lesson-4"
+      "lesson-2"
     ],
-    "lesson": "4",
+    "lesson": "2",
     "starred": false,
     "slug": "256-mashang",
     "generatedContent": {
@@ -12852,9 +12852,9 @@
     "tags": [
       "hsk3.0",
       "level-3",
-      "lesson-7"
+      "lesson-4"
     ],
-    "lesson": "7",
+    "lesson": "4",
     "starred": false,
     "slug": "257-manyi",
     "generatedContent": {
@@ -12902,9 +12902,9 @@
     "tags": [
       "hsk3.0",
       "level-3",
-      "lesson-1"
+      "lesson-7"
     ],
-    "lesson": "1",
+    "lesson": "7",
     "starred": false,
     "slug": "258-mao",
     "generatedContent": {
@@ -21407,9 +21407,8 @@
     "tags": [
       "hsk3.0",
       "level-3",
-      "lesson-2"
+      "supplementary"
     ],
-    "lesson": "2",
     "starred": false,
     "slug": "428-yuan",
     "generatedContent": {
@@ -24696,7 +24695,7 @@
     "tags": [
       "hsk3.0",
       "level-3",
-      "official-syllabus"
+      "lesson-2"
     ],
     "examples": [
       {
@@ -24709,7 +24708,8 @@
     "generatedContent": {
       "arabic": "human-curated HSK 3.0",
       "examples": "human-curated HSK 3.0"
-    }
+    },
+    "lesson": "2"
   },
   {
     "id": "kū",
@@ -25136,7 +25136,7 @@
     "tags": [
       "hsk3.0",
       "level-3",
-      "official-syllabus"
+      "lesson-6"
     ],
     "examples": [
       {
@@ -25149,7 +25149,8 @@
     "generatedContent": {
       "arabic": "human-curated HSK 3.0",
       "examples": "human-curated HSK 3.0"
-    }
+    },
+    "lesson": "6"
   },
   {
     "id": "jiā",
@@ -25296,7 +25297,7 @@
     "tags": [
       "hsk3.0",
       "level-3",
-      "official-syllabus"
+      "lesson-10, 12"
     ],
     "examples": [
       {
@@ -25309,7 +25310,8 @@
     "generatedContent": {
       "arabic": "human-curated HSK 3.0",
       "examples": "human-curated HSK 3.0"
-    }
+    },
+    "lesson": "10, 12"
   },
   {
     "id": "bān",
@@ -25336,7 +25338,7 @@
     "tags": [
       "hsk3.0",
       "level-3",
-      "official-syllabus"
+      "lesson-3"
     ],
     "examples": [
       {
@@ -25349,7 +25351,8 @@
     "generatedContent": {
       "arabic": "human-curated HSK 3.0",
       "examples": "human-curated HSK 3.0"
-    }
+    },
+    "lesson": "3"
   },
   {
     "id": "qìchē",
@@ -25576,7 +25579,7 @@
     "tags": [
       "hsk3.0",
       "level-3",
-      "official-syllabus"
+      "lesson-14"
     ],
     "examples": [
       {
@@ -25589,7 +25592,8 @@
     "generatedContent": {
       "arabic": "human-curated HSK 3.0",
       "examples": "human-curated HSK 3.0"
-    }
+    },
+    "lesson": "14"
   },
   {
     "id": "píngzi",
@@ -25696,7 +25700,7 @@
     "tags": [
       "hsk3.0",
       "level-3",
-      "official-syllabus"
+      "lesson-7"
     ],
     "examples": [
       {
@@ -25709,7 +25713,8 @@
     "generatedContent": {
       "arabic": "human-curated HSK 3.0",
       "examples": "human-curated HSK 3.0"
-    }
+    },
+    "lesson": "7"
   },
   {
     "id": "táng",
@@ -26296,7 +26301,7 @@
     "tags": [
       "hsk3.0",
       "level-3",
-      "official-syllabus"
+      "lesson-18"
     ],
     "examples": [
       {
@@ -26309,7 +26314,8 @@
     "generatedContent": {
       "arabic": "human-curated HSK 3.0",
       "examples": "human-curated HSK 3.0"
-    }
+    },
+    "lesson": "18"
   },
   {
     "id": "nántīng",
