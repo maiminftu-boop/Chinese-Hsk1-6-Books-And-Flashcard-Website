@@ -2,61 +2,722 @@
   "id": "hsk-4-unit-7-conversation-1",
   "hskLevel": 4,
   "unitId": 7,
-  "status": "needs-authoring",
+  "status": "ready",
   "title": {
     "zh": "第7课：在工作中学习",
     "en": "Lesson 7: Learning on the job",
     "ar": ""
   },
   "targetVocabularyIds": [
-    "bi",
-    "bianyu",
+    "darao",
+    "yixia",
+    "shichang",
+    "diaocha",
+    "jihua",
+    "neirong",
+    "kehu",
+    "gai",
+    "xixin",
+    "dian",
+    "zhenzheng",
+    "xiangfa",
+    "renwu",
+    "jishi",
+    "chuchai",
     "caifang",
     "chanpin",
-    "chuchai",
-    "darao",
-    "dian",
-    "diaocha",
-    "fen",
-    "gai",
-    "guanli",
-    "jilei",
-    "jichu",
-    "jishi",
-    "jihua",
-    "jiran",
-    "jinhou",
-    "jinru",
-    "jingyan",
     "kanfa",
-    "kehu",
-    "kunnan",
-    "neirong",
-    "nengli",
-    "quedian",
-    "renwu",
-    "shehui",
-    "shengyi",
-    "shiji",
-    "shi",
-    "shichang",
-    "tan",
     "tiqian",
-    "xixin",
-    "xiangfa",
-    "xiaoguo",
-    "yixia",
+    "jingyan",
+    "bianyu",
+    "jiran",
+    "tan",
+    "shengyi",
+    "kunnan",
     "youdian",
-    "zhenzheng"
+    "quedian",
+    "shiji",
+    "xiaoguo",
+    "bi",
+    "jinru",
+    "shehui",
+    "fen",
+    "jilei",
+    "guanli",
+    "shi",
+    "nengli",
+    "jichu",
+    "jinhou"
   ],
-  "dialogue": [],
-  "grammarNotes": [],
+  "dialogue": [
+    {
+      "id": "7-1-1",
+      "sceneId": "1",
+      "role": "方华 (Fāng Huá)",
+      "hanzi": "经理，打扰一下，您现在有时间吗？",
+      "pinyin": "Jīnglǐ, dǎrǎo yíxià, nín xiànzài yǒu shíjiān ma?",
+      "translation": {
+        "en": "Excuse me, do you have a moment?"
+      },
+      "audio": null
+    },
+    {
+      "id": "7-1-2",
+      "sceneId": "1",
+      "role": "经理 (Jīnglǐ)",
+      "hanzi": "有，请坐。是市场调查的事吧？",
+      "pinyin": "Yǒu, qǐng zuò. Shì shìchǎng diàochá de shì ba?",
+      "translation": {
+        "en": "Yes, have a seat. It’s about the market survey, right?"
+      },
+      "audio": null
+    },
+    {
+      "id": "7-1-3",
+      "sceneId": "1",
+      "role": "方华 (Fāng Huá)",
+      "hanzi": "是的。这是我写的计划，您看看内容怎么样？",
+      "pinyin": "Shì de. Zhè shì wǒ xiě de jìhuà, nín kànkan nèiróng zěnmeyàng?",
+      "translation": {
+        "en": "Yes. This is the plan I wrote. What do you think of the content?"
+      },
+      "audio": null
+    },
+    {
+      "id": "7-1-4",
+      "sceneId": "1",
+      "role": "经理 (Jīnglǐ)",
+      "hanzi": "在时间安排方面，做得很好。不过，你要问的问题太多了，客户不一定愿意回答。",
+      "pinyin": "Zài shíjiān ānpái fāngmiàn, zuò de hěn hǎo. Búguò, nǐ yào wèn de wèntí tài duō le, kèhù bù yídìng yuànyì huídá.",
+      "translation": {
+        "en": "The schedule is very good. But you have too many questions, and customers may not want to answer them."
+      },
+      "audio": null
+    },
+    {
+      "id": "7-1-5",
+      "sceneId": "1",
+      "role": "方华 (Fāng Huá)",
+      "hanzi": "那我改一下，只留下最重要的十个。",
+      "pinyin": "Nà wǒ gǎi yíxià, zhǐ liúxia zuì zhòngyào de shí ge.",
+      "translation": {
+        "en": "Then I’ll change it and keep only the ten most important ones."
+      },
+      "audio": null
+    },
+    {
+      "id": "7-1-6",
+      "sceneId": "1",
+      "role": "经理 (Jīnglǐ)",
+      "hanzi": "对。你要细心一点儿，多听他们说，才能知道客户真正的想法。",
+      "pinyin": "Duì. Nǐ yào xìxīn yìdiǎnr, duō tīng tāmen shuō, cái néng zhīdào kèhù zhēnzhèng de xiǎngfǎ.",
+      "translation": {
+        "en": "Right. Be attentive and let them do more of the talking. That’s how you find out what customers really think."
+      },
+      "audio": null
+    },
+    {
+      "id": "7-1-7",
+      "sceneId": "1",
+      "role": "方华 (Fāng Huá)",
+      "hanzi": "好，这个任务我一定按时完成！",
+      "pinyin": "Hǎo, zhège rènwu wǒ yídìng ànshí wánchéng!",
+      "translation": {
+        "en": "OK. I’ll definitely finish this task on time!"
+      },
+      "audio": null
+    },
+    {
+      "id": "7-1-8",
+      "sceneId": "1",
+      "role": "经理 (Jīnglǐ)",
+      "hanzi": "有什么问题，及时告诉我。",
+      "pinyin": "Yǒu shénme wèntí, jíshí gàosu wǒ.",
+      "translation": {
+        "en": "If there’s any problem, let me know right away."
+      },
+      "audio": null
+    },
+    {
+      "id": "7-2-1",
+      "sceneId": "2",
+      "role": "方华 (Fāng Huá)",
+      "hanzi": "何静，我下个星期要去南京出差，你以前也去过吧？",
+      "pinyin": "Hé Jìng, wǒ xià ge xīngqī yào qù Nánjīng chūchāi, nǐ yǐqián yě qùguo ba?",
+      "translation": {
+        "en": "He Jing, I’m going to Nanjing on business next week. You’ve been there before, haven’t you?"
+      },
+      "audio": null
+    },
+    {
+      "id": "7-2-2",
+      "sceneId": "2",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "对，去过三次。你去做什么？",
+      "pinyin": "Duì, qùguo sān cì. Nǐ qù zuò shénme?",
+      "translation": {
+        "en": "Yes, three times. What are you going for?"
+      },
+      "audio": null
+    },
+    {
+      "id": "7-2-3",
+      "sceneId": "2",
+      "role": "方华 (Fāng Huá)",
+      "hanzi": "采访几位老客户，问问他们对新产品的看法。",
+      "pinyin": "Cǎifǎng jǐ wèi lǎo kèhù, wènwen tāmen duì xīn chǎnpǐn de kànfǎ.",
+      "translation": {
+        "en": "To interview a few long-time customers and ask what they think of the new product."
+      },
+      "audio": null
+    },
+    {
+      "id": "7-2-4",
+      "sceneId": "2",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "那你要提前打电话，跟他们说好时间。",
+      "pinyin": "Nà nǐ yào tíqián dǎ diànhuà, gēn tāmen shuō hǎo shíjiān.",
+      "translation": {
+        "en": "Then you should call ahead and agree on a time with them."
+      },
+      "audio": null
+    },
+    {
+      "id": "7-2-5",
+      "sceneId": "2",
+      "role": "方华 (Fāng Huá)",
+      "hanzi": "好，我今天就打。你还有什么经验，快告诉我！",
+      "pinyin": "Hǎo, wǒ jīntiān jiù dǎ. Nǐ hái yǒu shénme jīngyàn, kuài gàosu wǒ!",
+      "translation": {
+        "en": "OK, I’ll call today. Come on, tell me what else you’ve learned!"
+      },
+      "audio": null
+    },
+    {
+      "id": "7-2-6",
+      "sceneId": "2",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "最好带上产品的照片，便于客户了解。",
+      "pinyin": "Zuìhǎo dài shàng chǎnpǐn de zhàopiàn, biànyú kèhù liǎojiě.",
+      "translation": {
+        "en": "You’d better bring photos of the product, so customers can understand it easily."
+      },
+      "audio": null
+    },
+    {
+      "id": "7-2-7",
+      "sceneId": "2",
+      "role": "方华 (Fāng Huá)",
+      "hanzi": "这个办法好！要是有时间，我还想看看南京的老街。",
+      "pinyin": "Zhège bànfǎ hǎo! Yàoshi yǒu shíjiān, wǒ hái xiǎng kànkan Nánjīng de lǎo jiē.",
+      "translation": {
+        "en": "Good idea! If there’s time, I’d also like to see Nanjing’s old streets."
+      },
+      "audio": null
+    },
+    {
+      "id": "7-2-8",
+      "sceneId": "2",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "既然去了，就多住一天吧，周末好好玩儿！",
+      "pinyin": "Jìrán qù le, jiù duō zhù yì tiān ba, zhōumò hǎohāo wánr!",
+      "translation": {
+        "en": "Since you’re going anyway, stay an extra day and have some fun at the weekend!"
+      },
+      "audio": null
+    },
+    {
+      "id": "7-3-1",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "方华刚开始工作的时候，觉得跟客户谈生意很困难。",
+      "pinyin": "Fāng Huá gāng kāishǐ gōngzuò de shíhou, juéde gēn kèhù tán shēngyi hěn kùnnan.",
+      "translation": {
+        "en": "When Fang Hua first started working, she found it hard to talk business with customers."
+      },
+      "audio": null
+    },
+    {
+      "id": "7-3-2",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "她记住了产品所有的优点和缺点，可是说了很久，客户还是不买。",
+      "pinyin": "Tā jì zhùle chǎnpǐn suǒyǒu de yōudiǎn hé quēdiǎn, kěshì shuōle hěn jiǔ, kèhù háishi bù mǎi.",
+      "translation": {
+        "en": "She memorized all the strengths and weaknesses of the product, but however long she talked, customers still didn’t buy."
+      },
+      "audio": null
+    },
+    {
+      "id": "7-3-3",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "有一次，一位老人对她说：“你讲得很好，可是我用不到这些。”",
+      "pinyin": "Yǒu yí cì, yí wèi lǎorén duì tā shuō: “Nǐ jiǎng de hěn hǎo, kěshì wǒ yòng bu dào zhèxiē.”",
+      "translation": {
+        "en": "Once an old man told her, “You explain it very well, but I have no use for these things.”"
+      },
+      "audio": null
+    },
+    {
+      "id": "7-3-4",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "方华一下明白了：不同的人，关心的点是不一样的。",
+      "pinyin": "Fāng Huá yíxià míngbai le: bùtóng de rén, guānxīn de diǎn shì bù yíyàng de.",
+      "translation": {
+        "en": "Fang Hua understood at once: different people care about different points."
+      },
+      "audio": null
+    },
+    {
+      "id": "7-3-5",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "拿手机来说，老人喜欢字大的，年轻人喜欢速度快的。",
+      "pinyin": "Ná shǒujī lái shuō, lǎorén xǐhuan zì dà de, niánqīngrén xǐhuan sùdù kuài de.",
+      "translation": {
+        "en": "Take phones, for example. Older people like large text, and young people like speed."
+      },
+      "audio": null
+    },
+    {
+      "id": "7-3-6",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "从那以后，她总是先问客户的实际需要，再介绍产品，效果好多了。",
+      "pinyin": "Cóng nà yǐhòu, tā zǒngshì xiān wèn kèhù de shíjì xūyào, zài jièshào chǎnpǐn, xiàoguǒ hǎoduō le.",
+      "translation": {
+        "en": "From then on, she always asked about the customer’s actual needs before introducing the product, and it worked much better."
+      },
+      "audio": null
+    },
+    {
+      "id": "7-3-7",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "上个月，她还谈成了一笔大生意呢！",
+      "pinyin": "Shàng ge yuè, tā hái tán chéngle yì bǐ dà shēngyi ne!",
+      "translation": {
+        "en": "Last month she even closed a big deal!"
+      },
+      "audio": null
+    },
+    {
+      "id": "7-4-1",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "大学毕业以后，年轻人进入社会，开始了自己的第一份工作。",
+      "pinyin": "Dàxué bìyè yǐhòu, niánqīngrén jìnrù shèhuì, kāishǐle zìjǐ de dì-yī fèn gōngzuò.",
+      "translation": {
+        "en": "After graduating, young people enter society and start their first job."
+      },
+      "audio": null
+    },
+    {
+      "id": "7-4-2",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "有的人做了几个月就想换，觉得别的公司更好。",
+      "pinyin": "Yǒude rén zuòle jǐ ge yuè jiù xiǎng huàn, juéde biéde gōngsī gèng hǎo.",
+      "translation": {
+        "en": "Some want to change after a few months, thinking other companies are better."
+      },
+      "audio": null
+    },
+    {
+      "id": "7-4-3",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "可是，换得太快，很难积累经验。",
+      "pinyin": "Kěshì, huàn de tài kuài, hěn nán jīlěi jīngyàn.",
+      "translation": {
+        "en": "But if you change too quickly, it’s hard to build up experience."
+      },
+      "audio": null
+    },
+    {
+      "id": "7-4-4",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "其实，第一份工作就像一所学校，能教给我们很多课本上没有的知识。",
+      "pinyin": "Qíshí, dì-yī fèn gōngzuò jiù xiàng yì suǒ xuéxiào, néng jiāo gěi wǒmen hěn duō kèběn shang méiyǒu de zhīshi.",
+      "translation": {
+        "en": "In fact, a first job is like a school. It can teach us many things that aren’t in textbooks."
+      },
+      "audio": null
+    },
+    {
+      "id": "7-4-5",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "比如，怎么管理自己的时间，怎么跟不同的人交流。",
+      "pinyin": "Bǐrú, zěnme guǎnlǐ zìjǐ de shíjiān, zěnme gēn bùtóng de rén jiāoliú.",
+      "translation": {
+        "en": "For example, how to manage our time and how to communicate with different people."
+      },
+      "audio": null
+    },
+    {
+      "id": "7-4-6",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "这些小事，会使我们的能力慢慢提高。",
+      "pinyin": "Zhèxiē xiǎo shì, huì shǐ wǒmen de nénglì mànmàn tígāo.",
+      "translation": {
+        "en": "These small things gradually improve our abilities."
+      },
+      "audio": null
+    },
+    {
+      "id": "7-4-7",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "先打好基础，今后的路才会越走越好走。",
+      "pinyin": "Xiān dǎ hǎo jīchǔ, jīnhòu de lù cái huì yuè zǒu yuè hǎo zǒu.",
+      "translation": {
+        "en": "Lay a good foundation first, and the road ahead will get easier and easier."
+      },
+      "audio": null
+    }
+  ],
+  "grammarNotes": [
+    {
+      "point": "固定格式“在……方面” · In terms of",
+      "bookPage": 73,
+      "pattern": "在 + noun / topic + 方面，…",
+      "explanation": "This pattern names the area you’re talking about.",
+      "examples": [
+        {
+          "hanzi": "在学习方面，他不让妈妈担心。",
+          "pinyin": "Zài xuéxí fāngmiàn, tā bú ràng māma dānxīn.",
+          "en": "When it comes to studying, he doesn’t make his mother worry."
+        },
+        {
+          "hanzi": "这两个城市在文化方面有很多不同。",
+          "pinyin": "Zhè liǎng ge chéngshì zài wénhuà fāngmiàn yǒu hěn duō bùtóng.",
+          "en": "The two cities differ in many ways culturally."
+        }
+      ]
+    },
+    {
+      "point": "因果复句“既然……，就……” · Since; now that",
+      "bookPage": 75,
+      "pattern": "既然 + known fact，(subject) + 就 + conclusion",
+      "explanation": "既然 gives a fact both people already know, and 就 brings in what follows from it. Unlike 因为, it leads to advice or a decision.",
+      "examples": [
+        {
+          "hanzi": "既然你累了，就早点儿休息吧。",
+          "pinyin": "Jìrán nǐ lèi le, jiù zǎo diǎnr xiūxi ba.",
+          "en": "Since you’re tired, get some rest early."
+        },
+        {
+          "hanzi": "既然来了，就吃了饭再走。",
+          "pinyin": "Jìrán lái le, jiù chīle fàn zài zǒu.",
+          "en": "Now that you’re here, eat before you go."
+        }
+      ]
+    },
+    {
+      "point": "固定格式“拿……来说” · Take … for example",
+      "bookPage": 77,
+      "pattern": "拿 + example + 来说，…",
+      "explanation": "This picks out one example to support a more general statement.",
+      "examples": [
+        {
+          "hanzi": "我们班同学都很努力。拿安娜来说，她每天学习六个小时。",
+          "pinyin": "Wǒmen bān tóngxué dōu hěn nǔlì. Ná Ānnà lái shuō, tā měi tiān xuéxí liù ge xiǎoshí.",
+          "en": "Everyone in our class works hard. Take Anna: she studies six hours a day."
+        },
+        {
+          "hanzi": "这里的东西很便宜。拿水果来说，苹果三块钱一斤。",
+          "pinyin": "Zhèlǐ de dōngxi hěn piányi. Ná shuǐguǒ lái shuō, píngguǒ sān kuài qián yì jīn.",
+          "en": "Things are cheap here. Take fruit: apples are three yuan a jin."
+        }
+      ]
+    },
+    {
+      "point": "兼语句“使” · Make; cause",
+      "bookPage": 78,
+      "pattern": "A + 使 + B + verb / adjective",
+      "explanation": "使 says that A causes a change in B. It’s more formal than 让, and it isn’t used for telling someone to do something.",
+      "examples": [
+        {
+          "hanzi": "考试结果使大家非常高兴。",
+          "pinyin": "Kǎoshì jiéguǒ shǐ dàjiā fēicháng gāoxìng.",
+          "en": "The exam results made everyone very happy."
+        },
+        {
+          "hanzi": "运动使人更健康。",
+          "pinyin": "Yùndòng shǐ rén gèng jiànkāng.",
+          "en": "Exercise makes people healthier."
+        }
+      ]
+    }
+  ],
   "culturalNotes": [],
-  "comprehensionQuestions": [],
+  "comprehensionQuestions": [
+    {
+      "section": "text",
+      "sceneId": "1",
+      "question": "经理觉得方华的计划有什么问题？",
+      "options": [
+        "时间太短",
+        "问题太多",
+        "客户太少"
+      ],
+      "explanation": "“你要问的问题太多了。”",
+      "id": "h4-7-1",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "1",
+      "question": "方华打算怎么改？",
+      "options": [
+        "只留十个问题",
+        "多加十个问题",
+        "换别的客户"
+      ],
+      "explanation": "“只留下最重要的十个。”",
+      "id": "h4-7-2",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "2",
+      "question": "方华去南京做什么？",
+      "options": [
+        "看朋友",
+        "找工作",
+        "采访老客户"
+      ],
+      "explanation": "“采访几位老客户。”",
+      "id": "h4-7-3",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "2",
+      "question": "何静让方华带上什么？",
+      "options": [
+        "给客户的礼物",
+        "新产品",
+        "产品的照片"
+      ],
+      "explanation": "“最好带上产品的照片。”",
+      "id": "h4-7-4",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "3",
+      "question": "客户刚开始为什么不买？",
+      "options": [
+        "产品太贵",
+        "方华说的他们用不到",
+        "方华说得不清楚"
+      ],
+      "explanation": "老人说：“你讲得很好，可是我用不到这些。”",
+      "id": "h4-7-5",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "3",
+      "question": "后来方华先做什么？",
+      "options": [
+        "问客户需要什么",
+        "介绍优点",
+        "说价格"
+      ],
+      "explanation": "“她总是先问客户的实际需要。”",
+      "id": "h4-7-6",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "4",
+      "question": "换工作太快有什么不好？",
+      "options": [
+        "很难积累经验",
+        "工资会变低",
+        "没有朋友"
+      ],
+      "explanation": "“换得太快，很难积累经验。”",
+      "id": "h4-7-7",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "4",
+      "question": "短文说，第一份工作像什么？",
+      "options": [
+        "家",
+        "考试",
+        "学校"
+      ],
+      "explanation": "“第一份工作就像一所学校。”",
+      "id": "h4-7-8",
+      "answerIndex": 2
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "对不起，这么晚还＿＿您。",
+      "options": [
+        "采访",
+        "打扰",
+        "管理"
+      ],
+      "explanation": "打扰 = disturb.",
+      "id": "h4-7-9",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "他下个星期要去上海＿＿。",
+      "options": [
+        "谈",
+        "出差",
+        "进入"
+      ],
+      "explanation": "出差 = go on a business trip.",
+      "id": "h4-7-10",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "这个词写错了，你＿＿一下。",
+      "options": [
+        "改",
+        "使",
+        "谈"
+      ],
+      "explanation": "改 = correct, change.",
+      "id": "h4-7-11",
+      "answerIndex": 0
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "去之前，你最好＿＿买票。",
+      "options": [
+        "今后",
+        "实际",
+        "提前"
+      ],
+      "explanation": "提前 = in advance.",
+      "id": "h4-7-12",
+      "answerIndex": 2
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "他在这家公司工作了十年，很有＿＿。",
+      "options": [
+        "任务",
+        "市场",
+        "经验"
+      ],
+      "explanation": "经验 = experience.",
+      "id": "h4-7-13",
+      "answerIndex": 2
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "学外语，先要打好＿＿。",
+      "options": [
+        "生意",
+        "基础",
+        "缺点"
+      ],
+      "explanation": "打基础 = lay a foundation.",
+      "id": "h4-7-14",
+      "answerIndex": 1
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "＿＿大家都同意，我们就这么办吧。",
+      "options": [
+        "既然",
+        "甚至",
+        "使"
+      ],
+      "explanation": "既然……就…… = since …, then ….",
+      "id": "h4-7-15",
+      "answerIndex": 0
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "在这儿出门很方便，＿＿地铁来说，有十几条线。",
+      "options": [
+        "拿",
+        "在",
+        "对着"
+      ],
+      "explanation": "拿……来说 introduces an example.",
+      "id": "h4-7-16",
+      "answerIndex": 0
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "他的话＿＿我明白了很多。",
+      "options": [
+        "拿",
+        "既然",
+        "使"
+      ],
+      "explanation": "使 = make, cause.",
+      "id": "h4-7-17",
+      "answerIndex": 2
+    }
+  ],
   "shadowingPractice": {
     "enabled": true,
     "mode": "line-by-line"
   },
-  "authoringNote": "Lesson title, word list and order follow New HSK Course 4 (FLTRP). Texts are being written.",
-  "curriculum": "hsk3"
+  "authoringNote": "Original texts and exercises. Lesson order, word list and grammar points follow New HSK Course 4 (FLTRP), Lesson 7.",
+  "curriculum": "hsk3",
+  "textbook": {
+    "name": "新HSK教程4上",
+    "lesson": 7,
+    "page": 71
+  },
+  "scenes": [
+    {
+      "id": "1",
+      "title": {
+        "zh": "市场调查",
+        "en": "A market survey"
+      }
+    },
+    {
+      "id": "2",
+      "title": {
+        "zh": "出差以前",
+        "en": "Before the business trip"
+      }
+    },
+    {
+      "id": "3",
+      "title": {
+        "zh": "老人的一句话",
+        "en": "What an old man said"
+      }
+    },
+    {
+      "id": "4",
+      "title": {
+        "zh": "第一份工作",
+        "en": "The first job"
+      }
+    }
+  ]
 }

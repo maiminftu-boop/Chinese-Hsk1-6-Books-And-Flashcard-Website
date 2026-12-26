@@ -2,61 +2,722 @@
   "id": "hsk-4-unit-6-conversation-1",
   "hskLevel": 4,
   "unitId": 6,
-  "status": "needs-authoring",
+  "status": "ready",
   "title": {
     "zh": "第6课：我陪你去看病",
     "en": "Lesson 6: I will go with you to see the doctor",
     "ar": ""
   },
   "targetVocabularyIds": [
-    "anshi",
-    "biao",
-    "bu",
-    "bu-2",
-    "dazhen",
-    "dating",
-    "di",
-    "dizhi",
-    "fanyi",
-    "gankuai",
-    "ganjue",
-    "guahao",
-    "guang",
-    "guoji",
-    "guocheng",
-    "han",
-    "hao",
-    "hushi",
-    "jiating",
-    "jiang",
-    "jieguo",
     "ke",
     "kesou",
     "lihai",
-    "nanshou",
-    "ou-er",
-    "paidui",
+    "yanzhong",
     "pei",
-    "qingkuang",
-    "shen",
-    "shoufei",
-    "tiwen",
-    "tong",
-    "xing",
+    "fanyi",
+    "gankuai",
+    "hao",
+    "hushi",
+    "biao",
     "xing-2",
     "xingbie",
-    "yanzhong",
+    "guoji",
+    "jiating",
+    "dizhi",
+    "guahao",
+    "paidui",
+    "dating",
+    "ou-er",
+    "tiwen",
+    "jieguo",
+    "guang",
+    "dazhen",
     "youxiao",
-    "zhiliao"
+    "jiang",
+    "anshi",
+    "shen",
+    "han",
+    "xing",
+    "ganjue",
+    "nanshou",
+    "di",
+    "tong",
+    "guocheng",
+    "bu-2",
+    "shoufei",
+    "qingkuang",
+    "zhiliao",
+    "bu"
   ],
-  "dialogue": [],
-  "grammarNotes": [],
+  "dialogue": [
+    {
+      "id": "6-1-1",
+      "sceneId": "1",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "喂，许安，我今天不能去图书馆了。",
+      "pinyin": "Wéi, Xǔ Ān, wǒ jīntiān bù néng qù túshūguǎn le.",
+      "translation": {
+        "en": "Hello, Xu An. I can’t go to the library today."
+      },
+      "audio": null
+    },
+    {
+      "id": "6-1-2",
+      "sceneId": "1",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "你怎么了？声音听起来跟平常不一样。",
+      "pinyin": "Nǐ zěnme le? Shēngyīn tīng qǐlai gēn píngcháng bù yíyàng.",
+      "translation": {
+        "en": "What’s wrong? You sound different from usual."
+      },
+      "audio": null
+    },
+    {
+      "id": "6-1-3",
+      "sceneId": "1",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "我从昨天晚上开始咳嗽，咳得睡不着觉，头也疼得厉害。",
+      "pinyin": "Wǒ cóng zuótiān wǎnshang kāishǐ késou, ké de shuì bù zháo jué, tóu yě téng de lìhai.",
+      "translation": {
+        "en": "I’ve been coughing since last night. I coughed so much I couldn’t sleep, and my head hurts badly too."
+      },
+      "audio": null
+    },
+    {
+      "id": "6-1-4",
+      "sceneId": "1",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "听起来挺严重的。你吃药了吗？",
+      "pinyin": "Tīng qǐlai tǐng yánzhòng de. Nǐ chī yào le ma?",
+      "translation": {
+        "en": "That sounds quite serious. Have you taken any medicine?"
+      },
+      "audio": null
+    },
+    {
+      "id": "6-1-5",
+      "sceneId": "1",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "还没有。我想去医院，又怕听不懂医生的话。",
+      "pinyin": "Hái méiyǒu. Wǒ xiǎng qù yīyuàn, yòu pà tīng bu dǒng yīshēng de huà.",
+      "translation": {
+        "en": "Not yet. I want to go to the hospital, but I’m afraid I won’t understand the doctor."
+      },
+      "audio": null
+    },
+    {
+      "id": "6-1-6",
+      "sceneId": "1",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "这有什么难的！我陪你去，给你当翻译。",
+      "pinyin": "Zhè yǒu shénme nán de! Wǒ péi nǐ qù, gěi nǐ dāng fānyì.",
+      "translation": {
+        "en": "That’s nothing! I’ll go with you and interpret for you."
+      },
+      "audio": null
+    },
+    {
+      "id": "6-1-7",
+      "sceneId": "1",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "可是你下午还有课呢。",
+      "pinyin": "Kěshì nǐ xiàwǔ hái yǒu kè ne.",
+      "translation": {
+        "en": "But you have class this afternoon."
+      },
+      "audio": null
+    },
+    {
+      "id": "6-1-8",
+      "sceneId": "1",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "我跟老师请个假就行。你赶快穿好衣服，我十分钟以后到楼下！",
+      "pinyin": "Wǒ gēn lǎoshī qǐng ge jiǎ jiù xíng. Nǐ gǎnkuài chuān hǎo yīfu, wǒ shí fēnzhōng yǐhòu dào lóu xià!",
+      "translation": {
+        "en": "I’ll just ask the teacher for leave. Get dressed quickly. I’ll be downstairs in ten minutes!"
+      },
+      "audio": null
+    },
+    {
+      "id": "6-2-1",
+      "sceneId": "2",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "护士，您好！我朋友是留学生，第一次来这儿看病，要先做什么？",
+      "pinyin": "Hùshi, nín hǎo! Wǒ péngyou shì liúxuéshēng, dì-yī cì lái zhèr kànbìng, yào xiān zuò shénme?",
+      "translation": {
+        "en": "Hello, nurse! My friend is an international student and it’s her first time here. What do we do first?"
+      },
+      "audio": null
+    },
+    {
+      "id": "6-2-2",
+      "sceneId": "2",
+      "role": "护士 (Hùshi)",
+      "hanzi": "先写一下这张表：姓名、性别、国籍，还有电话号码。",
+      "pinyin": "Xiān xiě yíxià zhè zhāng biǎo: xìngmíng, xìngbié, guójí, hái yǒu diànhuà hàomǎ.",
+      "translation": {
+        "en": "First fill in this form: name, sex, nationality and phone number."
+      },
+      "audio": null
+    },
+    {
+      "id": "6-2-3",
+      "sceneId": "2",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "家庭地址写学校的，可以吗？",
+      "pinyin": "Jiātíng dìzhǐ xiě xuéxiào de, kěyǐ ma?",
+      "translation": {
+        "en": "Can we put the school’s address as the home address?"
+      },
+      "audio": null
+    },
+    {
+      "id": "6-2-4",
+      "sceneId": "2",
+      "role": "护士 (Hùshi)",
+      "hanzi": "可以。写完以后去那边挂号，别忘了带护照。",
+      "pinyin": "Kěyǐ. Xiě wán yǐhòu qù nàbian guàhào, bié wàngle dài hùzhào.",
+      "translation": {
+        "en": "Yes. Then go over there to register, and don’t forget the passport."
+      },
+      "audio": null
+    },
+    {
+      "id": "6-2-5",
+      "sceneId": "2",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "人真多啊，我跟你一起排队吧。",
+      "pinyin": "Rén zhēn duō a, wǒ gēn nǐ yìqǐ páiduì ba.",
+      "translation": {
+        "en": "There are so many people. I’ll line up with you."
+      },
+      "audio": null
+    },
+    {
+      "id": "6-2-6",
+      "sceneId": "2",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "你去大厅那边坐着，我一个人排就行了。",
+      "pinyin": "Nǐ qù dàtīng nàbian zuòzhe, wǒ yí ge rén pái jiù xíng le.",
+      "translation": {
+        "en": "You go and sit over there in the lobby. I can line up on my own."
+      },
+      "audio": null
+    },
+    {
+      "id": "6-2-7",
+      "sceneId": "2",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "今天真是辛苦你了。",
+      "pinyin": "Jīntiān zhēn shì xīnkǔ nǐ le.",
+      "translation": {
+        "en": "I’m really putting you to a lot of trouble today."
+      },
+      "audio": null
+    },
+    {
+      "id": "6-2-8",
+      "sceneId": "2",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "咱们是朋友，没什么好客气的。",
+      "pinyin": "Zánmen shì péngyou, méi shénme hǎo kèqi de.",
+      "translation": {
+        "en": "We’re friends. There’s no need to be polite."
+      },
+      "audio": null
+    },
+    {
+      "id": "6-3-1",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "安娜很少生病，偶尔感冒一次，喝点儿热水就好了。",
+      "pinyin": "Ānnà hěn shǎo shēngbìng, ǒu'ěr gǎnmào yí cì, hē diǎnr rè shuǐ jiù hǎo le.",
+      "translation": {
+        "en": "Anna rarely gets sick. She catches a cold once in a while, and some hot water is enough to get her well."
+      },
+      "audio": null
+    },
+    {
+      "id": "6-3-2",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "可是这一次，她的体温很高，医生给她做了检查。",
+      "pinyin": "Kěshì zhè yí cì, tā de tǐwēn hěn gāo, yīshēng gěi tā zuòle jiǎnchá.",
+      "translation": {
+        "en": "But this time her temperature was high, and the doctor ran some tests."
+      },
+      "audio": null
+    },
+    {
+      "id": "6-3-3",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "结果出来了，是流行性感冒。",
+      "pinyin": "Jiéguǒ chūlai le, shì liúxíng xìng gǎnmào.",
+      "translation": {
+        "en": "The result came back: it was influenza."
+      },
+      "audio": null
+    },
+    {
+      "id": "6-3-4",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "医生说，光喝热水不行，打针更有效，能让体温快一点儿降下来。",
+      "pinyin": "Yīshēng shuō, guāng hē rè shuǐ bùxíng, dǎzhēn gèng yǒuxiào, néng ràng tǐwēn kuài yìdiǎnr jiàng xiàlai.",
+      "translation": {
+        "en": "The doctor said that hot water alone wouldn’t do. An injection would work better and bring her temperature down faster."
+      },
+      "audio": null
+    },
+    {
+      "id": "6-3-5",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "安娜从小就怕打针，许安在旁边跟她聊天儿，她还没注意，针就打完了。",
+      "pinyin": "Ānnà cóngxiǎo jiù pà dǎzhēn, Xǔ Ān zài pángbiān gēn tā liáotiānr, tā hái méi zhùyì, zhēn jiù dǎ wán le.",
+      "translation": {
+        "en": "Anna has been afraid of injections since she was little. Xu An chatted with her, and it was over before she noticed."
+      },
+      "audio": null
+    },
+    {
+      "id": "6-3-6",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "回家以后，她按时吃了药，很早就睡了，晚上出了一身汗。",
+      "pinyin": "Huí jiā yǐhòu, tā ànshí chīle yào, hěn zǎo jiù shuì le, wǎnshang chūle yì shēn hàn.",
+      "translation": {
+        "en": "Back home, she took her medicine on time and went to bed early. She sweated all over during the night."
+      },
+      "audio": null
+    },
+    {
+      "id": "6-3-7",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "第二天早上醒来，她感觉没那么难受了，体温也低了，还想吃饺子呢！",
+      "pinyin": "Dì-èr tiān zǎoshang xǐng lái, tā gǎnjué méi nàme nánshòu le, tǐwēn yě dī le, hái xiǎng chī jiǎozi ne!",
+      "translation": {
+        "en": "When she woke up the next morning, she felt much less ill, her temperature was lower, and she even wanted jiaozi!"
+      },
+      "audio": null
+    },
+    {
+      "id": "6-4-1",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "第一次在国外看病，很多人都会担心：语言不通怎么办？看病的过程一样吗？",
+      "pinyin": "Dì-yī cì zài guó wài kànbìng, hěn duō rén dōu huì dānxīn: yǔyán bù tōng zěnmebàn? Kànbìng de guòchéng yíyàng ma?",
+      "translation": {
+        "en": "Seeing a doctor abroad for the first time, many people worry: what if I can’t communicate? Is the process the same?"
+      },
+      "audio": null
+    },
+    {
+      "id": "6-4-2",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "在中国的大城市里，有些医院有国际部，那里的医生和护士会说英语。",
+      "pinyin": "Zài Zhōngguó de dà chéngshì li, yǒuxiē yīyuàn yǒu guójì bù, nàlǐ de yīshēng hé hùshi huì shuō Yīngyǔ.",
+      "translation": {
+        "en": "In China’s big cities, some hospitals have an international department where the doctors and nurses speak English."
+      },
+      "audio": null
+    },
+    {
+      "id": "6-4-3",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "不过，国际部收费往往比较高，普通部要便宜一些。",
+      "pinyin": "Búguò, guójì bù shōufèi wǎngwǎng bǐjiào gāo, pǔtōng bù yào piányi yìxiē.",
+      "translation": {
+        "en": "But the international department usually charges more. The regular departments are cheaper."
+      },
+      "audio": null
+    },
+    {
+      "id": "6-4-4",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "去医院以前，可以先把自己的情况写下来，好让医生快点儿了解。",
+      "pinyin": "Qù yīyuàn yǐqián, kěyǐ xiān bǎ zìjǐ de qíngkuàng xiě xiàlai, hǎo ràng yīshēng kuài diǎnr liǎojiě.",
+      "translation": {
+        "en": "Before you go, you can write down your situation so that the doctor can understand it quickly."
+      },
+      "audio": null
+    },
+    {
+      "id": "6-4-5",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "比如，哪儿不舒服，已经几天了，吃过什么药。",
+      "pinyin": "Bǐrú, nǎr bù shūfu, yǐjīng jǐ tiān le, chīguo shénme yào.",
+      "translation": {
+        "en": "For example, where it hurts, how many days it’s been, and what medicine you’ve taken."
+      },
+      "audio": null
+    },
+    {
+      "id": "6-4-6",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "到了医院，先挂号，再去见医生。听不懂的地方，一定要问清楚。",
+      "pinyin": "Dàole yīyuàn, xiān guàhào, zài qù jiàn yīshēng. Tīng bu dǒng de dìfang, yídìng yào wèn qīngchu.",
+      "translation": {
+        "en": "At the hospital, register first and then see the doctor. If you don’t understand something, be sure to ask."
+      },
+      "audio": null
+    },
+    {
+      "id": "6-4-7",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "最后，按照医生说的治疗方法，一步一步来，就可以了。",
+      "pinyin": "Zuìhòu, ànzhào yīshēng shuō de zhìliáo fāngfǎ, yí bù yí bù lái, jiù kěyǐ le.",
+      "translation": {
+        "en": "After that, follow the treatment the doctor gives you, step by step."
+      },
+      "audio": null
+    }
+  ],
+  "grammarNotes": [
+    {
+      "point": "形容词“厉害” · Badly; terribly",
+      "bookPage": 61,
+      "pattern": "verb / adjective + 得 + (很) + 厉害",
+      "explanation": "厉害 after 得 says that something is happening to a very high degree, usually something unpleasant.",
+      "examples": [
+        {
+          "hanzi": "外面的雨下得很厉害。",
+          "pinyin": "Wàimian de yǔ xià de hěn lìhai.",
+          "en": "It’s raining really hard outside."
+        },
+        {
+          "hanzi": "我饿得厉害，咱们快去吃饭吧。",
+          "pinyin": "Wǒ è de lìhai, zánmen kuài qù chī fàn ba.",
+          "en": "I’m terribly hungry. Let’s go and eat."
+        }
+      ]
+    },
+    {
+      "point": "固定格式“(没) 有什么 (好) X 的” · Nothing to …",
+      "bookPage": 63,
+      "pattern": "没有什么 (好) + verb / adjective + 的；有什么 (好) + … + 的",
+      "explanation": "This says there’s no need to do something or feel some way. Without 没, it’s a rhetorical question with the same meaning.",
+      "examples": [
+        {
+          "hanzi": "这件事没什么好担心的。",
+          "pinyin": "Zhè jiàn shì méi shénme hǎo dānxīn de.",
+          "en": "There’s nothing to worry about here."
+        },
+        {
+          "hanzi": "一次考试没考好，有什么好哭的？",
+          "pinyin": "Yí cì kǎoshì méi kǎo hǎo, yǒu shénme hǎo kū de?",
+          "en": "You did badly on one test. What’s there to cry about?"
+        }
+      ]
+    },
+    {
+      "point": "频率副词“偶尔” · Once in a while",
+      "bookPage": 65,
+      "pattern": "偶尔 + (才 / 也 / 会) + verb",
+      "explanation": "偶尔 says that something happens only a few times. It’s the opposite of 经常.",
+      "examples": [
+        {
+          "hanzi": "我不常喝咖啡，偶尔喝一杯。",
+          "pinyin": "Wǒ bù cháng hē kāfēi, ǒu'ěr hē yì bēi.",
+          "en": "I don’t often drink coffee, just a cup once in a while."
+        },
+        {
+          "hanzi": "爸爸平常很忙，偶尔才做一次饭。",
+          "pinyin": "Bàba píngcháng hěn máng, ǒu'ěr cái zuò yí cì fàn.",
+          "en": "Dad is usually busy and only cooks once in a while."
+        }
+      ]
+    },
+    {
+      "point": "目的复句“……，好……” · So as to",
+      "bookPage": 66,
+      "pattern": "action，好 + verb + purpose",
+      "explanation": "好 at the start of the second part gives the purpose of the first: “so that one can …”.",
+      "examples": [
+        {
+          "hanzi": "你早点儿睡，好早点儿起床。",
+          "pinyin": "Nǐ zǎo diǎnr shuì, hǎo zǎo diǎnr qǐchuáng.",
+          "en": "Go to bed early so that you can get up early."
+        },
+        {
+          "hanzi": "把窗户打开，好让房间凉快一点儿。",
+          "pinyin": "Bǎ chuānghu dǎkāi, hǎo ràng fángjiān liángkuai yìdiǎnr.",
+          "en": "Open the window so that the room cools down a bit."
+        }
+      ]
+    }
+  ],
   "culturalNotes": [],
-  "comprehensionQuestions": [],
+  "comprehensionQuestions": [
+    {
+      "section": "text",
+      "sceneId": "1",
+      "question": "安娜为什么睡不着觉？",
+      "options": [
+        "咳得厉害",
+        "在写作业",
+        "喝了咖啡"
+      ],
+      "explanation": "“咳得睡不着觉。”",
+      "id": "h4-6-1",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "1",
+      "question": "许安要给安娜当什么？",
+      "options": [
+        "老师",
+        "医生",
+        "翻译"
+      ],
+      "explanation": "“我陪你去，给你当翻译。”",
+      "id": "h4-6-2",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "2",
+      "question": "家庭地址写了哪里？",
+      "options": [
+        "许安的家",
+        "学校",
+        "医院"
+      ],
+      "explanation": "许安问：“家庭地址写学校的，可以吗？”护士说可以。",
+      "id": "h4-6-3",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "2",
+      "question": "许安让安娜做什么？",
+      "options": [
+        "一起排队",
+        "去大厅坐着",
+        "回家休息"
+      ],
+      "explanation": "“你去大厅那边坐着。”",
+      "id": "h4-6-4",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "3",
+      "question": "医生为什么让安娜打针？",
+      "options": [
+        "打针更有效",
+        "打针更便宜",
+        "她不想吃药"
+      ],
+      "explanation": "“打针更有效，能让体温快一点儿降下来。”",
+      "id": "h4-6-5",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "3",
+      "question": "第二天早上，安娜怎么样？",
+      "options": [
+        "咳得更厉害了",
+        "体温更高了",
+        "没那么难受了"
+      ],
+      "explanation": "“她感觉没那么难受了，体温也低了。”",
+      "id": "h4-6-6",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "4",
+      "question": "关于国际部，哪个是对的？",
+      "options": [
+        "不用挂号",
+        "只给外国人看病",
+        "收费比较高"
+      ],
+      "explanation": "“国际部收费往往比较高。”",
+      "id": "h4-6-7",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "4",
+      "question": "为什么要先把情况写下来？",
+      "options": [
+        "可以不排队",
+        "让医生快点儿了解",
+        "收费更便宜"
+      ],
+      "explanation": "“好让医生快点儿了解。”",
+      "id": "h4-6-8",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "你一个人去我不放心，我＿＿你去吧。",
+      "options": [
+        "陪",
+        "通",
+        "降"
+      ],
+      "explanation": "陪 = go with, keep someone company.",
+      "id": "h4-6-9",
+      "answerIndex": 0
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "快迟到了，咱们＿＿走吧！",
+      "options": [
+        "赶快",
+        "偶尔",
+        "按时"
+      ],
+      "explanation": "赶快 = quickly, at once.",
+      "id": "h4-6-10",
+      "answerIndex": 0
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "买票的人太多，我们＿＿排了半个小时。",
+      "options": [
+        "挂号",
+        "打针",
+        "排队"
+      ],
+      "explanation": "排队 = line up.",
+      "id": "h4-6-11",
+      "answerIndex": 2
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "请把你的＿＿写在这儿，我们给你寄过去。",
+      "options": [
+        "体温",
+        "地址",
+        "过程"
+      ],
+      "explanation": "地址 = address.",
+      "id": "h4-6-12",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "他每天都＿＿起床，从不晚起。",
+      "options": [
+        "严重",
+        "按时",
+        "结果"
+      ],
+      "explanation": "按时 = on time.",
+      "id": "h4-6-13",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "昨天睡得太晚，今天十点才＿＿。",
+      "options": [
+        "醒",
+        "低",
+        "陪"
+      ],
+      "explanation": "醒 = wake up.",
+      "id": "h4-6-14",
+      "answerIndex": 0
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "昨天爬了山，今天我的腿疼得＿＿。",
+      "options": [
+        "偶尔",
+        "有效",
+        "厉害"
+      ],
+      "explanation": "adjective + 得 + 厉害 shows a high degree.",
+      "id": "h4-6-15",
+      "answerIndex": 2
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "都是老朋友，＿＿好客气的。",
+      "options": [
+        "为什么",
+        "怎么",
+        "没什么"
+      ],
+      "explanation": "没什么好…的 = there’s no need to.",
+      "id": "h4-6-16",
+      "answerIndex": 2
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "你把电话给我，＿＿联系你。",
+      "options": [
+        "才",
+        "好",
+        "光"
+      ],
+      "explanation": "好 introduces the purpose.",
+      "id": "h4-6-17",
+      "answerIndex": 1
+    }
+  ],
   "shadowingPractice": {
     "enabled": true,
     "mode": "line-by-line"
   },
-  "authoringNote": "Lesson title, word list and order follow New HSK Course 4 (FLTRP). Texts are being written.",
-  "curriculum": "hsk3"
+  "authoringNote": "Original texts and exercises. Lesson order, word list and grammar points follow New HSK Course 4 (FLTRP), Lesson 6.",
+  "curriculum": "hsk3",
+  "textbook": {
+    "name": "新HSK教程4上",
+    "lesson": 6,
+    "page": 59
+  },
+  "scenes": [
+    {
+      "id": "1",
+      "title": {
+        "zh": "安娜不舒服",
+        "en": "Anna isn’t well"
+      }
+    },
+    {
+      "id": "2",
+      "title": {
+        "zh": "在医院大厅",
+        "en": "In the hospital lobby"
+      }
+    },
+    {
+      "id": "3",
+      "title": {
+        "zh": "安娜看病",
+        "en": "Anna sees the doctor"
+      }
+    },
+    {
+      "id": "4",
+      "title": {
+        "zh": "在中国怎么看病",
+        "en": "Seeing a doctor in China"
+      }
+    }
+  ]
 }

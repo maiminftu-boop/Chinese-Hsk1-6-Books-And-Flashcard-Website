@@ -2,65 +2,715 @@
   "id": "hsk-4-unit-10-conversation-1",
   "hskLevel": 4,
   "unitId": 10,
-  "status": "needs-authoring",
+  "status": "ready",
   "title": {
     "zh": "第10课：南方不懂北方的冷",
     "en": "Lesson 10: Southerners just don’t get the Northern cold",
     "ar": ""
   },
   "targetVocabularyIds": [
-    "chabie",
-    "ciwai",
-    "diyu",
-    "dong",
+    "guangzhou",
+    "xiaohuozi",
+    "ha-erbin",
+    "qiwen",
+    "ling-xia",
     "du",
-    "er",
-    "fangyan",
-    "fenlei",
-    "gezhong",
-    "gongli",
-    "guang",
-    "hanjia",
+    "dong",
     "houhui",
     "hou",
-    "huanbao",
-    "jiao-2",
-    "jieyue",
     "jiushi",
-    "juban",
-    "jujue",
-    "kaizhan",
-    "laji",
-    "langfei",
-    "ling-xia",
-    "luse",
-    "nuanhuo",
-    "putonghua",
-    "qihou",
-    "qiwen",
-    "qin-ai",
-    "richang",
-    "sheshidu",
-    "shiyong",
-    "shoubuliao",
     "wendu",
-    "wuhui",
-    "xiaohuozi",
-    "yinqi",
-    "zaici",
+    "chabie",
+    "hanjia",
+    "nuanhuo",
+    "juban",
+    "diyu",
+    "sheshidu",
+    "shoubuliao",
+    "gezhong",
     "zhiwu",
+    "gongli",
+    "qihou",
+    "er",
+    "ciwai",
+    "fangyan",
+    "putonghua",
+    "jiao-2",
+    "yinqi",
+    "wuhui",
+    "shiyong",
+    "qin-ai",
+    "zaici",
+    "kaizhan",
+    "luse",
+    "jieyue",
     "ziyuan",
-    "guangzhou",
-    "ha-erbin"
+    "jujue",
+    "langfei",
+    "guang",
+    "laji",
+    "fenlei",
+    "huanbao",
+    "richang"
   ],
-  "dialogue": [],
-  "grammarNotes": [],
+  "dialogue": [
+    {
+      "id": "10-1-1",
+      "sceneId": "1",
+      "role": "高明 (Gāo Míng)",
+      "hanzi": "你看，这个广州的小伙子，穿着一件毛衣就去哈尔滨了！",
+      "pinyin": "Nǐ kàn, zhège Guǎngzhōu de xiǎohuǒzi, chuānzhe yí jiàn máoyī jiù qù Hā'ěrbīn le!",
+      "translation": {
+        "en": "Look, this young guy from Guangzhou went to Harbin in just a sweater!"
+      },
+      "audio": null
+    },
+    {
+      "id": "10-1-2",
+      "sceneId": "1",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "啊？那儿现在的气温是零下二十多度呢！",
+      "pinyin": "A? Nàr xiànzài de qìwēn shì língxià èrshí duō dù ne!",
+      "translation": {
+        "en": "What? It’s more than twenty degrees below zero there now!"
+      },
+      "audio": null
+    },
+    {
+      "id": "10-1-3",
+      "sceneId": "1",
+      "role": "高明 (Gāo Míng)",
+      "hanzi": "是啊，他一出机场，就冻得说不出话来。",
+      "pinyin": "Shì a, tā yì chū jīchǎng, jiù dòng de shuō bu chū huà lái.",
+      "translation": {
+        "en": "Yes. The moment he left the airport, he was too frozen to speak."
+      },
+      "audio": null
+    },
+    {
+      "id": "10-1-4",
+      "sceneId": "1",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "哈哈，他一定后悔没带厚衣服。",
+      "pinyin": "Hāhā, tā yídìng hòuhuǐ méi dài hòu yīfu.",
+      "translation": {
+        "en": "Haha, he must regret not bringing thick clothes."
+      },
+      "audio": null
+    },
+    {
+      "id": "10-1-5",
+      "sceneId": "1",
+      "role": "高明 (Gāo Míng)",
+      "hanzi": "他说，在广州，冬天穿毛衣就够了。",
+      "pinyin": "Tā shuō, zài Guǎngzhōu, dōngtiān chuān máoyī jiù gòu le.",
+      "translation": {
+        "en": "He says a sweater is enough for winter in Guangzhou."
+      },
+      "audio": null
+    },
+    {
+      "id": "10-1-6",
+      "sceneId": "1",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "就是，南方和北方的温度差别太大了。",
+      "pinyin": "Jiùshì, nánfāng hé běifāng de wēndù chābié tài dà le.",
+      "translation": {
+        "en": "Exactly. The difference in temperature between north and south is huge."
+      },
+      "audio": null
+    },
+    {
+      "id": "10-1-7",
+      "sceneId": "1",
+      "role": "高明 (Gāo Míng)",
+      "hanzi": "咱们下个月也要带孩子去哈尔滨，得好好准备一下。",
+      "pinyin": "Zánmen xià ge yuè yě yào dài háizi qù Hā'ěrbīn, děi hǎohāo zhǔnbèi yíxià.",
+      "translation": {
+        "en": "We’re taking the kids to Harbin next month too. We need to prepare properly."
+      },
+      "audio": null
+    },
+    {
+      "id": "10-1-8",
+      "sceneId": "1",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "对，说什么也得给他们买两件厚大衣！",
+      "pinyin": "Duì, shuō shénme yě děi gěi tāmen mǎi liǎng jiàn hòu dàyī!",
+      "translation": {
+        "en": "Right. Whatever happens, we have to buy them two thick coats!"
+      },
+      "audio": null
+    },
+    {
+      "id": "10-2-1",
+      "sceneId": "2",
+      "role": "马克 (Mǎkè)",
+      "hanzi": "快放寒假了，你们打算去哪儿？",
+      "pinyin": "Kuài fàng hánjià le, nǐmen dǎsuàn qù nǎr?",
+      "translation": {
+        "en": "It’s almost winter vacation. Where are you planning to go?"
+      },
+      "audio": null
+    },
+    {
+      "id": "10-2-2",
+      "sceneId": "2",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "我想去广州，那儿暖和，过年的时候到处都是花。",
+      "pinyin": "Wǒ xiǎng qù Guǎngzhōu, nàr nuǎnhuo, guò nián de shíhou dàochù dōu shì huā.",
+      "translation": {
+        "en": "I want to go to Guangzhou. It’s warm, and there are flowers everywhere at New Year."
+      },
+      "audio": null
+    },
+    {
+      "id": "10-2-3",
+      "sceneId": "2",
+      "role": "赵阳 (Zhào Yáng)",
+      "hanzi": "我要去哈尔滨看雪！听说那儿每年都举办冰雪节。",
+      "pinyin": "Wǒ yào qù Hā'ěrbīn kàn xuě! Tīngshuō nàr měi nián dōu jǔbàn bīng xuě jié.",
+      "translation": {
+        "en": "I’m going to Harbin to see the snow! I hear they hold an ice and snow festival every year."
+      },
+      "audio": null
+    },
+    {
+      "id": "10-2-4",
+      "sceneId": "2",
+      "role": "马克 (Mǎkè)",
+      "hanzi": "那儿的气温常常低于零下二十摄氏度，你不怕冷吗？",
+      "pinyin": "Nàr de qìwēn chángcháng dīyú língxià èrshí shèshìdù, nǐ bú pà lěng ma?",
+      "translation": {
+        "en": "The temperature there is often below minus twenty Celsius. Aren’t you afraid of the cold?"
+      },
+      "audio": null
+    },
+    {
+      "id": "10-2-5",
+      "sceneId": "2",
+      "role": "赵阳 (Zhào Yáng)",
+      "hanzi": "不怕，我有的是厚衣服！",
+      "pinyin": "Bú pà, wǒ yǒude shì hòu yīfu!",
+      "translation": {
+        "en": "No, I’ve got plenty of thick clothes!"
+      },
+      "audio": null
+    },
+    {
+      "id": "10-2-6",
+      "sceneId": "2",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "我可受不了！我还是去广州看各种植物吧。",
+      "pinyin": "Wǒ kě shòubuliǎo! Wǒ háishi qù Guǎngzhōu kàn gèzhǒng zhíwù ba.",
+      "translation": {
+        "en": "I couldn’t stand it! I’d rather go to Guangzhou and see all kinds of plants."
+      },
+      "audio": null
+    },
+    {
+      "id": "10-2-7",
+      "sceneId": "2",
+      "role": "赵阳 (Zhào Yáng)",
+      "hanzi": "马克，你呢？",
+      "pinyin": "Mǎkè, nǐ ne?",
+      "translation": {
+        "en": "What about you, Mark?"
+      },
+      "audio": null
+    },
+    {
+      "id": "10-2-8",
+      "sceneId": "2",
+      "role": "马克 (Mǎkè)",
+      "hanzi": "我在宿舍睡觉，等着看你们的照片！",
+      "pinyin": "Wǒ zài sùshè shuìjiào, děngzhe kàn nǐmen de zhàopiàn!",
+      "translation": {
+        "en": "I’ll sleep in the dorm and wait for your photos!"
+      },
+      "audio": null
+    },
+    {
+      "id": "10-3-1",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "从广州到哈尔滨，有三千多公里，坐飞机也要四个多小时。",
+      "pinyin": "Cóng Guǎngzhōu dào Hā'ěrbīn, yǒu sān qiān duō gōnglǐ, zuò fēijī yě yào sì ge duō xiǎoshí.",
+      "translation": {
+        "en": "It’s over three thousand kilometers from Guangzhou to Harbin. Even by plane it takes more than four hours."
+      },
+      "audio": null
+    },
+    {
+      "id": "10-3-2",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "这两个城市的气候很不一样。",
+      "pinyin": "Zhè liǎng ge chéngshì de qìhòu hěn bù yíyàng.",
+      "translation": {
+        "en": "The climates of the two cities are very different."
+      },
+      "audio": null
+    },
+    {
+      "id": "10-3-3",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "十二月，有些广州人还穿着衬衫，而哈尔滨人已经在冰上玩儿了。",
+      "pinyin": "Shí'èr yuè, yǒuxiē Guǎngzhōu rén hái chuānzhe chènshān, ér Hā'ěrbīn rén yǐjīng zài bīng shang wánr le.",
+      "translation": {
+        "en": "In December, some people in Guangzhou are still wearing shirts, while people in Harbin are already playing on the ice."
+      },
+      "audio": null
+    },
+    {
+      "id": "10-3-4",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "此外，两个地方的方言也不同。",
+      "pinyin": "Cǐwài, liǎng ge dìfang de fāngyán yě bùtóng.",
+      "translation": {
+        "en": "In addition, the dialects of the two places are different."
+      },
+      "audio": null
+    },
+    {
+      "id": "10-3-5",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "哈尔滨方言和普通话差别较小，而广州方言，很多外地人一句也听不懂。",
+      "pinyin": "Hā'ěrbīn fāngyán hé pǔtōnghuà chābié jiào xiǎo, ér Guǎngzhōu fāngyán, hěn duō wàidì rén yí jù yě tīng bu dǒng.",
+      "translation": {
+        "en": "The Harbin dialect is fairly close to Putonghua, but many people from elsewhere can’t understand a word of the Guangzhou dialect."
+      },
+      "audio": null
+    },
+    {
+      "id": "10-3-6",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "有一次，安娜在广州问路，一位老人用方言回答，引起了一个小误会：老人让她向左走，她听成了向右。",
+      "pinyin": "Yǒu yí cì, Ānnà zài Guǎngzhōu wèn lù, yí wèi lǎorén yòng fāngyán huídá, yǐnqǐle yí ge xiǎo wùhuì: lǎorén ràng tā xiàng zuǒ zǒu, tā tīng chéngle xiàng yòu.",
+      "translation": {
+        "en": "Once Anna asked for directions in Guangzhou, and an old man answered in dialect. It caused a small misunderstanding: he told her to go left, but she heard “right”."
+      },
+      "audio": null
+    },
+    {
+      "id": "10-3-7",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "老人笑了，又使用普通话说了一次，安娜才听明白。",
+      "pinyin": "Lǎorén xiào le, yòu shǐyòng pǔtōnghuà shuōle yí cì, Ānnà cái tīng míngbai.",
+      "translation": {
+        "en": "The old man laughed and said it again in Putonghua, and only then did Anna understand."
+      },
+      "audio": null
+    },
+    {
+      "id": "10-4-1",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "亲爱的同学们：为了保护环境，我们学校下个月再次开展“绿色生活”活动。",
+      "pinyin": "Qīn'ài de tóngxuémen: wèile bǎohù huánjìng, wǒmen xuéxiào xià ge yuè zàicì kāizhǎn “lǜsè shēnghuó” huódòng.",
+      "translation": {
+        "en": "Dear students: To protect the environment, our school is launching the “Green Living” campaign once again next month."
+      },
+      "audio": null
+    },
+    {
+      "id": "10-4-2",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "第一，节约资源。离开教室的时候，请关上灯和空调。",
+      "pinyin": "Dì-yī, jiéyuē zīyuán. Líkāi jiàoshì de shíhou, qǐng guān shàng dēng hé kōngtiáo.",
+      "translation": {
+        "en": "First, save resources. Please turn off the lights and air conditioning when you leave the classroom."
+      },
+      "audio": null
+    },
+    {
+      "id": "10-4-3",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "第二，拒绝浪费。在食堂吃多少就买多少，把饭菜都吃光。",
+      "pinyin": "Dì-èr, jùjué làngfèi. Zài shítáng chī duōshao jiù mǎi duōshao, bǎ fàn cài dōu chī guāng.",
+      "translation": {
+        "en": "Second, say no to waste. In the canteen, buy only as much as you’ll eat, and finish your food."
+      },
+      "audio": null
+    },
+    {
+      "id": "10-4-4",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "第三，做好垃圾分类。不清楚的时候，可以用手机查一下。",
+      "pinyin": "Dì-sān, zuò hǎo lājī fēnlèi. Bù qīngchu de shíhou, kěyǐ yòng shǒujī chá yíxià.",
+      "translation": {
+        "en": "Third, sort your garbage. If you aren’t sure, look it up on your phone."
+      },
+      "audio": null
+    },
+    {
+      "id": "10-4-5",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "第四，少坐车，多走路，也可以骑自行车。",
+      "pinyin": "Dì-sì, shǎo zuò chē, duō zǒulù, yě kěyǐ qí zìxíngchē.",
+      "translation": {
+        "en": "Fourth, ride less and walk more. You can cycle too."
+      },
+      "audio": null
+    },
+    {
+      "id": "10-4-6",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "环保并不难，都是日常生活里的小事。让我们从今天开始吧！",
+      "pinyin": "Huánbǎo bìng bù nán, dōu shì rìcháng shēnghuó li de xiǎo shì. Ràng wǒmen cóng jīntiān kāishǐ ba!",
+      "translation": {
+        "en": "Protecting the environment isn’t hard. It’s all small things in daily life. Let’s start today!"
+      },
+      "audio": null
+    }
+  ],
+  "grammarNotes": [
+    {
+      "point": "固定格式“说什么 / 怎么 (着) 也得 X” · No matter what, must",
+      "bookPage": 109,
+      "pattern": "(subject) + 说什么 / 怎么着 + 也得 (děi) + verb",
+      "explanation": "This spoken pattern says that something must be done whatever happens.",
+      "examples": [
+        {
+          "hanzi": "明天是妈妈的生日，我说什么也得回家。",
+          "pinyin": "Míngtiān shì māma de shēngrì, wǒ shuō shénme yě děi huí jiā.",
+          "en": "Tomorrow is Mum’s birthday. I have to go home no matter what."
+        },
+        {
+          "hanzi": "你帮了我这么多，今天怎么着也得我请客。",
+          "pinyin": "Nǐ bāngle wǒ zhème duō, jīntiān zěnmezhe yě děi wǒ qǐngkè.",
+          "en": "You’ve helped me so much. Today it has to be my treat."
+        }
+      ]
+    },
+    {
+      "point": "固定短语“有的是” · Have plenty of",
+      "bookPage": 111,
+      "pattern": "(subject) + 有的是 + noun",
+      "explanation": "有的是 says that there’s a lot of something, more than enough.",
+      "examples": [
+        {
+          "hanzi": "别急，我们有的是时间。",
+          "pinyin": "Bié jí, wǒmen yǒude shì shíjiān.",
+          "en": "Don’t worry. We’ve got plenty of time."
+        },
+        {
+          "hanzi": "图书馆里有的是中文书。",
+          "pinyin": "Túshūguǎn li yǒude shì Zhōngwén shū.",
+          "en": "There are plenty of Chinese books in the library."
+        }
+      ]
+    },
+    {
+      "point": "连词“而” · But; and",
+      "bookPage": 113,
+      "pattern": "A，而 B；adjective + 而 + adjective；因为 / 为 … 而 + verb",
+      "explanation": "而 is a written-style connector. It can contrast two things, join two adjectives, or link a reason to its result.",
+      "examples": [
+        {
+          "hanzi": "姐姐喜欢安静，而妹妹喜欢热闹。",
+          "pinyin": "Jiějie xǐhuan ānjìng, ér mèimei xǐhuan rènao.",
+          "en": "The older sister likes quiet, while the younger one likes things lively."
+        },
+        {
+          "hanzi": "他因为生病而没来上课。",
+          "pinyin": "Tā yīnwèi shēngbìng ér méi lái shàngkè.",
+          "en": "He didn’t come to class because he was ill."
+        }
+      ]
+    },
+    {
+      "point": "频率副词“再次” · Once again",
+      "bookPage": 116,
+      "pattern": "再次 + verb",
+      "explanation": "再次 means “a second time, again”. It’s more formal than 再 or 又, and it can be used for both past and future.",
+      "examples": [
+        {
+          "hanzi": "欢迎您再次来北京！",
+          "pinyin": "Huānyíng nín zàicì lái Běijīng!",
+          "en": "We hope to welcome you to Beijing again!"
+        },
+        {
+          "hanzi": "他再次获得了第一名。",
+          "pinyin": "Tā zàicì huòdéle dì-yī míng.",
+          "en": "He won first place once again."
+        }
+      ]
+    }
+  ],
   "culturalNotes": [],
-  "comprehensionQuestions": [],
+  "comprehensionQuestions": [
+    {
+      "section": "text",
+      "sceneId": "1",
+      "question": "小伙子为什么冻坏了？",
+      "options": [
+        "在机场等了很久",
+        "只穿了一件毛衣",
+        "没坐上车"
+      ],
+      "explanation": "“穿着一件毛衣就去哈尔滨了！”",
+      "id": "h4-10-1",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "1",
+      "question": "何静想给孩子买什么？",
+      "options": [
+        "厚大衣",
+        "毛衣",
+        "帽子"
+      ],
+      "explanation": "“说什么也得给他们买两件厚大衣！”",
+      "id": "h4-10-2",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "2",
+      "question": "安娜为什么想去广州？",
+      "options": [
+        "那儿有冰雪节",
+        "那儿东西便宜",
+        "那儿暖和，有很多花"
+      ],
+      "explanation": "“那儿暖和，过年的时候到处都是花。”",
+      "id": "h4-10-3",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "2",
+      "question": "马克寒假做什么？",
+      "options": [
+        "去看雪",
+        "跟安娜去广州",
+        "在宿舍休息"
+      ],
+      "explanation": "“我在宿舍睡觉，等着看你们的照片！”",
+      "id": "h4-10-4",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "3",
+      "question": "哪个城市的方言跟普通话更像？",
+      "options": [
+        "广州",
+        "哈尔滨",
+        "两个一样"
+      ],
+      "explanation": "“哈尔滨方言和普通话差别较小。”",
+      "id": "h4-10-5",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "3",
+      "question": "安娜为什么走错了？",
+      "options": [
+        "没听懂方言",
+        "老人说错了",
+        "手机没电了"
+      ],
+      "explanation": "“老人用方言回答，引起了一个小误会。”",
+      "id": "h4-10-6",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "4",
+      "question": "这是谁写的信？",
+      "options": [
+        "学校",
+        "食堂",
+        "安娜"
+      ],
+      "explanation": "“我们学校下个月再次开展‘绿色生活’活动。”",
+      "id": "h4-10-7",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "4",
+      "question": "哪个信里没说？",
+      "options": [
+        "离开时关灯",
+        "做好垃圾分类",
+        "少买衣服"
+      ],
+      "explanation": "信里没说到买衣服。",
+      "id": "h4-10-8",
+      "answerIndex": 2
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "今天很冷，你穿＿＿一点儿。",
+      "options": [
+        "冻",
+        "厚",
+        "较"
+      ],
+      "explanation": "厚 = thick.",
+      "id": "h4-10-9",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "没买那本书，我现在很＿＿。",
+      "options": [
+        "暖和",
+        "后悔",
+        "拒绝"
+      ],
+      "explanation": "后悔 = regret.",
+      "id": "h4-10-10",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "别＿＿水，洗完手要关好。",
+      "options": [
+        "浪费",
+        "节约",
+        "引起"
+      ],
+      "explanation": "浪费 = waste.",
+      "id": "h4-10-11",
+      "answerIndex": 0
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "我不是生你的气，这是个＿＿。",
+      "options": [
+        "气候",
+        "资源",
+        "误会"
+      ],
+      "explanation": "误会 = misunderstanding.",
+      "id": "h4-10-12",
+      "answerIndex": 2
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "下个月学校要＿＿运动会。",
+      "options": [
+        "冻",
+        "使用",
+        "举办"
+      ],
+      "explanation": "举办 = hold (an event).",
+      "id": "h4-10-13",
+      "answerIndex": 2
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "他想帮我付钱，我＿＿了。",
+      "options": [
+        "分类",
+        "拒绝",
+        "低于"
+      ],
+      "explanation": "拒绝 = refuse.",
+      "id": "h4-10-14",
+      "answerIndex": 1
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "不用着急，我＿＿时间。",
+      "options": [
+        "有的是",
+        "是有的",
+        "有是的"
+      ],
+      "explanation": "有的是 = have plenty of.",
+      "id": "h4-10-15",
+      "answerIndex": 0
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "哥哥很高，＿＿弟弟不高。",
+      "options": [
+        "而",
+        "并",
+        "再次"
+      ],
+      "explanation": "而 contrasts the two.",
+      "id": "h4-10-16",
+      "answerIndex": 0
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "这么重要的会，我＿＿也得去。",
+      "options": [
+        "说没什么",
+        "有什么",
+        "说什么"
+      ],
+      "explanation": "说什么也得 = must, no matter what.",
+      "id": "h4-10-17",
+      "answerIndex": 2
+    }
+  ],
   "shadowingPractice": {
     "enabled": true,
     "mode": "line-by-line"
   },
-  "authoringNote": "Lesson title, word list and order follow New HSK Course 4 (FLTRP). Texts are being written.",
-  "curriculum": "hsk3"
+  "authoringNote": "Original texts and exercises. Lesson order, word list and grammar points follow New HSK Course 4 (FLTRP), Lesson 10.",
+  "curriculum": "hsk3",
+  "textbook": {
+    "name": "新HSK教程4上",
+    "lesson": 10,
+    "page": 107
+  },
+  "scenes": [
+    {
+      "id": "1",
+      "title": {
+        "zh": "只穿一件毛衣",
+        "en": "Only a sweater"
+      }
+    },
+    {
+      "id": "2",
+      "title": {
+        "zh": "寒假的计划",
+        "en": "Plans for the winter vacation"
+      }
+    },
+    {
+      "id": "3",
+      "title": {
+        "zh": "广州和哈尔滨",
+        "en": "Guangzhou and Harbin"
+      }
+    },
+    {
+      "id": "4",
+      "title": {
+        "zh": "给同学们的一封信",
+        "en": "A letter to students"
+      }
+    }
+  ]
 }

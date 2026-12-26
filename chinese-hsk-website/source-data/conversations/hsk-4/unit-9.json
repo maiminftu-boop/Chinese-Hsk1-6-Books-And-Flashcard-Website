@@ -2,62 +2,734 @@
   "id": "hsk-4-unit-9-conversation-1",
   "hskLevel": 4,
   "unitId": 9,
-  "status": "needs-authoring",
+  "status": "ready",
   "title": {
     "zh": "第9课：遇见你，刚刚好",
     "en": "Lesson 9: Meeting you, just perfect",
     "ar": ""
   },
   "targetVocabularyIds": [
-    "aiqing",
-    "chansheng",
-    "ci",
-    "congci",
-    "conglai",
-    "cuoguo",
-    "dangshi",
-    "duifang",
-    "fuze",
-    "gandong",
-    "ganqing",
-    "ganshou",
-    "gongtong",
-    "jiji",
-    "jian",
-    "jinguan",
-    "jingying",
-    "jingcai",
-    "langman",
-    "lijie",
-    "meihao",
-    "naixin",
+    "zhu-2",
     "qiaokeli",
-    "rensheng",
-    "rizi",
-    "shen-2",
-    "shizai",
-    "xiyin",
-    "xianghu",
-    "xingfu",
-    "xingyun",
-    "xingge",
-    "yangguang",
-    "yinxiang",
+    "gandong",
+    "langman",
+    "dangshi",
+    "naixin",
     "youmo",
-    "youqi",
-    "youqing",
+    "xiyin",
+    "cuoguo",
+    "xingyun",
+    "xingfu",
+    "jinguan",
+    "xingge",
+    "gongtong",
     "zeren",
     "zhichi",
-    "zhu-2"
+    "xianghu",
+    "lijie",
+    "yinxiang",
+    "shizai",
+    "yangguang",
+    "fuze",
+    "jiji",
+    "ci",
+    "congci",
+    "jian",
+    "chansheng",
+    "aiqing",
+    "youqing",
+    "meihao",
+    "jingcai",
+    "rensheng",
+    "rizi",
+    "duifang",
+    "ganshou",
+    "youqi",
+    "ganqing",
+    "shen-2",
+    "conglai",
+    "jingying"
   ],
-  "dialogue": [],
-  "grammarNotes": [],
+  "dialogue": [
+    {
+      "id": "9-1-1",
+      "sceneId": "1",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "安娜，祝你生日快乐！打开看看，喜欢吗？",
+      "pinyin": "Ānnà, zhù nǐ shēngrì kuàilè! Dǎkāi kànkan, xǐhuan ma?",
+      "translation": {
+        "en": "Happy birthday, Anna! Open it. Do you like it?"
+      },
+      "audio": null
+    },
+    {
+      "id": "9-1-2",
+      "sceneId": "1",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "是巧克力！还是我最爱吃的那种！你怎么知道的？",
+      "pinyin": "Shì qiǎokèlì! Háishi wǒ zuì ài chī de nà zhǒng! Nǐ zěnme zhīdào de?",
+      "translation": {
+        "en": "Chocolate! And it’s my favourite kind! How did you know?"
+      },
+      "audio": null
+    },
+    {
+      "id": "9-1-3",
+      "sceneId": "1",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "你不说我也知道，每次去超市，你都要看它很久。",
+      "pinyin": "Nǐ bù shuō wǒ yě zhīdào, měi cì qù chāoshì, nǐ dōu yào kàn tā hěn jiǔ.",
+      "translation": {
+        "en": "I’d know even if you didn’t say. Every time we go to the supermarket, you look at it for ages."
+      },
+      "audio": null
+    },
+    {
+      "id": "9-1-4",
+      "sceneId": "1",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "太让我感动了！没想到你这么浪漫。",
+      "pinyin": "Tài ràng wǒ gǎndòng le! Méi xiǎng dào nǐ zhème làngmàn.",
+      "translation": {
+        "en": "I’m so touched! I didn’t know you were so romantic."
+      },
+      "audio": null
+    },
+    {
+      "id": "9-1-5",
+      "sceneId": "1",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "还有呢！这张照片，是你刚来的时候我给你照的。",
+      "pinyin": "Hái yǒu ne! Zhè zhāng zhàopiàn, shì nǐ gāng lái de shíhou wǒ gěi nǐ zhào de.",
+      "translation": {
+        "en": "There’s more! I took this photo of you when you had just arrived."
+      },
+      "audio": null
+    },
+    {
+      "id": "9-1-6",
+      "sceneId": "1",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "当时我谁都不认识，是你每天耐心地教我说中文。",
+      "pinyin": "Dāngshí wǒ shéi dōu bú rènshi, shì nǐ měi tiān nàixīn de jiāo wǒ shuō Zhōngwén.",
+      "translation": {
+        "en": "I didn’t know anyone back then. You taught me Chinese patiently every day."
+      },
+      "audio": null
+    },
+    {
+      "id": "9-1-7",
+      "sceneId": "1",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "你又聪明又幽默，一下就吸引了我。",
+      "pinyin": "Nǐ yòu cōngmíng yòu yōumò, yíxià jiù xīyǐnle wǒ.",
+      "translation": {
+        "en": "You were smart and funny. I was drawn to you at once."
+      },
+      "audio": null
+    },
+    {
+      "id": "9-1-8",
+      "sceneId": "1",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "要是那天我没去图书馆，咱们就错过了！",
+      "pinyin": "Yàoshi nà tiān wǒ méi qù túshūguǎn, zánmen jiù cuòguò le!",
+      "translation": {
+        "en": "If I hadn’t gone to the library that day, we would have missed each other!"
+      },
+      "audio": null
+    },
+    {
+      "id": "9-1-9",
+      "sceneId": "1",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "是啊，能遇见你，我真幸运！",
+      "pinyin": "Shì a, néng yùjiàn nǐ, wǒ zhēn xìngyùn!",
+      "translation": {
+        "en": "Yes. I’m so lucky to have met you!"
+      },
+      "audio": null
+    },
+    {
+      "id": "9-2-1",
+      "sceneId": "2",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "你看，方华发来了他们旅游的照片，笑得多幸福！",
+      "pinyin": "Nǐ kàn, Fāng Huá fā láile tāmen lǚyóu de zhàopiàn, xiào de duō xìngfú!",
+      "translation": {
+        "en": "Look, Fang Hua sent photos of their trip. See how happily they’re smiling!"
+      },
+      "audio": null
+    },
+    {
+      "id": "9-2-2",
+      "sceneId": "2",
+      "role": "高明 (Gāo Míng)",
+      "hanzi": "他们刚认识的时候，我还有点儿担心呢。一个爱热闹，一个爱安静。",
+      "pinyin": "Tāmen gāng rènshi de shíhou, wǒ hái yǒu diǎnr dānxīn ne. Yí ge ài rènao, yí ge ài ānjìng.",
+      "translation": {
+        "en": "When they first met, I was a bit worried. One likes things lively and the other likes quiet."
+      },
+      "audio": null
+    },
+    {
+      "id": "9-2-3",
+      "sceneId": "2",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "尽管性格不同，但是他们有共同的爱好啊，都喜欢旅游。",
+      "pinyin": "Jǐnguǎn xìnggé bùtóng, dànshì tāmen yǒu gòngtóng de àihào a, dōu xǐhuan lǚyóu.",
+      "translation": {
+        "en": "Although their personalities are different, they share a hobby: they both love travelling."
+      },
+      "audio": null
+    },
+    {
+      "id": "9-2-4",
+      "sceneId": "2",
+      "role": "高明 (Gāo Míng)",
+      "hanzi": "也对。许宁很有责任感，家里的事都会做。",
+      "pinyin": "Yě duì. Xǔ Níng hěn yǒu zérèn gǎn, jiā li de shì dōu huì zuò.",
+      "translation": {
+        "en": "True. Xu Ning has a strong sense of responsibility and does everything around the house."
+      },
+      "audio": null
+    },
+    {
+      "id": "9-2-5",
+      "sceneId": "2",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "方华工作忙，他也很支持。",
+      "pinyin": "Fāng Huá gōngzuò máng, tā yě hěn zhīchí.",
+      "translation": {
+        "en": "Fang Hua is busy with work, and he supports her in that too."
+      },
+      "audio": null
+    },
+    {
+      "id": "9-2-6",
+      "sceneId": "2",
+      "role": "高明 (Gāo Míng)",
+      "hanzi": "两个人在一起，最重要的就是相互理解。",
+      "pinyin": "Liǎng ge rén zài yìqǐ, zuì zhòngyào de jiùshì xiānghù lǐjiě.",
+      "translation": {
+        "en": "When two people are together, understanding each other matters most."
+      },
+      "audio": null
+    },
+    {
+      "id": "9-2-7",
+      "sceneId": "2",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "那你理解我吗？今天该谁洗碗了？",
+      "pinyin": "Nà nǐ lǐjiě wǒ ma? Jīntiān gāi shéi xǐ wǎn le?",
+      "translation": {
+        "en": "Then do you understand me? Whose turn is it to wash the dishes today?"
+      },
+      "audio": null
+    },
+    {
+      "id": "9-2-8",
+      "sceneId": "2",
+      "role": "高明 (Gāo Míng)",
+      "hanzi": "理解，理解！我马上去洗！",
+      "pinyin": "Lǐjiě, lǐjiě! Wǒ mǎshàng qù xǐ!",
+      "translation": {
+        "en": "I do, I do! I’ll wash them right now!"
+      },
+      "audio": null
+    },
+    {
+      "id": "9-3-1",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "高明和许宁是踢足球的时候认识的。",
+      "pinyin": "Gāo Míng hé Xǔ Níng shì tī zúqiú de shíhou rènshi de.",
+      "translation": {
+        "en": "Gao Ming and Xu Ning met playing football."
+      },
+      "audio": null
+    },
+    {
+      "id": "9-3-2",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "许宁给高明的印象很好：人很实在，性格阳光，做事负责，每次活动都很积极。",
+      "pinyin": "Xǔ Níng gěi Gāo Míng de yìnxiàng hěn hǎo: rén hěn shízài, xìnggé yángguāng, zuò shì fùzé, měi cì huódòng dōu hěn jījí.",
+      "translation": {
+        "en": "Xu Ning made a good impression on Gao Ming: he was honest, cheerful and responsible, and always took an active part."
+      },
+      "audio": null
+    },
+    {
+      "id": "9-3-3",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "有一次，高明的腿疼得走不了路，许宁把他送到医院，陪了他一个晚上。",
+      "pinyin": "Yǒu yí cì, Gāo Míng de tuǐ téng de zǒu bu liǎo lù, Xǔ Níng bǎ tā sòng dào yīyuàn, péile tā yí ge wǎnshang.",
+      "translation": {
+        "en": "Once, Gao Ming’s leg hurt so much he couldn’t walk. Xu Ning took him to hospital and stayed with him all night."
+      },
+      "audio": null
+    },
+    {
+      "id": "9-3-4",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "此事让高明非常感动，从此，两个人成了最好的朋友。",
+      "pinyin": "Cǐ shì ràng Gāo Míng fēicháng gǎndòng, cóngcǐ, liǎng ge rén chéngle zuìhǎo de péngyou.",
+      "translation": {
+        "en": "This moved Gao Ming deeply, and from then on they were best friends."
+      },
+      "audio": null
+    },
+    {
+      "id": "9-3-5",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "后来，何静把同事方华介绍给许宁，他们第一次见面就聊了三个小时。",
+      "pinyin": "Hòulái, Hé Jìng bǎ tóngshì Fāng Huá jièshào gěi Xǔ Níng, tāmen dì-yī cì jiànmiàn jiù liáole sān ge xiǎoshí.",
+      "translation": {
+        "en": "Later, He Jing introduced her colleague Fang Hua to Xu Ning. They talked for three hours the first time they met."
+      },
+      "audio": null
+    },
+    {
+      "id": "9-3-6",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "慢慢地，两人之间产生了爱情，第二年就结婚了。",
+      "pinyin": "Mànmàn de, liǎng rén zhījiān chǎnshēngle àiqíng, dì-èr nián jiù jiéhūn le.",
+      "translation": {
+        "en": "Little by little, love grew between them, and they married the following year."
+      },
+      "audio": null
+    },
+    {
+      "id": "9-3-7",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "许宁常说：“踢足球，让我得到了友情，也找到了妻子，生活真美好！”",
+      "pinyin": "Xǔ Níng cháng shuō: “Tī zúqiú, ràng wǒ dédàole yǒuqíng, yě zhǎo dàole qīzi, shēnghuó zhēn měihǎo!”",
+      "translation": {
+        "en": "Xu Ning often says, “Football gave me friendship and a wife too. Life is wonderful!”"
+      },
+      "audio": null
+    },
+    {
+      "id": "9-4-1",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "两个人遇见了，相爱了，结婚了，故事就结束了吗？",
+      "pinyin": "Liǎng ge rén yùjiàn le, xiāng'ài le, jiéhūn le, gùshi jiù jiéshù le ma?",
+      "translation": {
+        "en": "Two people meet, fall in love and get married. Is that the end of the story?"
+      },
+      "audio": null
+    },
+    {
+      "id": "9-4-2",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "其实，精彩的人生才刚刚开始。",
+      "pinyin": "Qíshí, jīngcǎi de rénshēng cái gānggāng kāishǐ.",
+      "translation": {
+        "en": "In fact, a wonderful life is only just beginning."
+      },
+      "audio": null
+    },
+    {
+      "id": "9-4-3",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "结婚以后的日子，不是每天都有鲜花和巧克力，更多的是做饭、洗衣服这样的小事。",
+      "pinyin": "Jiéhūn yǐhòu de rìzi, bú shì měi tiān dōu yǒu xiānhuā hé qiǎokèlì, gèng duō de shì zuò fàn, xǐ yīfu zhèyàng de xiǎo shì.",
+      "translation": {
+        "en": "Life after marriage isn’t flowers and chocolate every day. It’s mostly small things like cooking and laundry."
+      },
+      "audio": null
+    },
+    {
+      "id": "9-4-4",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "这时候，更要关心对方的感受，尤其是在对方累了的时候。",
+      "pinyin": "Zhè shíhou, gèng yào guānxīn duìfāng de gǎnshòu, yóuqí shì zài duìfāng lèi le de shíhou.",
+      "translation": {
+        "en": "That’s when you need to care even more about how the other person feels, especially when they’re tired."
+      },
+      "audio": null
+    },
+    {
+      "id": "9-4-5",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "一杯热茶，一句“辛苦了”，都能让两个人的感情更深。",
+      "pinyin": "Yì bēi rè chá, yí jù “xīnkǔ le”, dōu néng ràng liǎng ge rén de gǎnqíng gèng shēn.",
+      "translation": {
+        "en": "A cup of hot tea or a simple “you’ve worked hard” can deepen the love between two people."
+      },
+      "audio": null
+    },
+    {
+      "id": "9-4-6",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "何静和高明结婚十五年了，不管多忙，从来没有一天不说话。",
+      "pinyin": "Hé Jìng hé Gāo Míng jiéhūn shíwǔ nián le, bùguǎn duō máng, cónglái méiyǒu yì tiān bù shuōhuà.",
+      "translation": {
+        "en": "He Jing and Gao Ming have been married for fifteen years. However busy they are, there’s never been a day when they didn’t talk."
+      },
+      "audio": null
+    },
+    {
+      "id": "9-4-7",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "何静说：“爱就像种花，要用心经营，每天都得给它水和阳光。”",
+      "pinyin": "Hé Jìng shuō: “Ài jiù xiàng zhòng huā, yào yòng xīn jīngyíng, měi tiān dōu děi gěi tā shuǐ hé yángguāng.”",
+      "translation": {
+        "en": "He Jing says, “Love is like growing flowers. You have to tend it with care and give it water and sunshine every day.”"
+      },
+      "audio": null
+    }
+  ],
+  "grammarNotes": [
+    {
+      "point": "紧缩复句“不……也……” · Even without",
+      "bookPage": 97,
+      "pattern": "(subject) + 不 + verb，(subject) + 也 + result",
+      "explanation": "This short spoken pattern means “even if … not …, still …”.",
+      "examples": [
+        {
+          "hanzi": "你不来我也不生气。",
+          "pinyin": "Nǐ bù lái wǒ yě bù shēngqì.",
+          "en": "I won’t be angry even if you don’t come."
+        },
+        {
+          "hanzi": "这么近，不坐车也能到。",
+          "pinyin": "Zhème jìn, bú zuò chē yě néng dào.",
+          "en": "It’s so close that you can get there even without taking a bus."
+        }
+      ]
+    },
+    {
+      "point": "转折复句“尽管……，但是 / 可是……” · Although",
+      "bookPage": 99,
+      "pattern": "尽管 + fact，但是 / 可是 / 还是 + …",
+      "explanation": "尽管 means the same as 虽然, but it’s a little stronger.",
+      "examples": [
+        {
+          "hanzi": "尽管外面很冷，但是孩子们玩儿得很高兴。",
+          "pinyin": "Jǐnguǎn wàimian hěn lěng, dànshì háizimen wánr de hěn gāoxìng.",
+          "en": "Although it was cold outside, the children had a great time."
+        },
+        {
+          "hanzi": "尽管他没说，可是我知道他不高兴。",
+          "pinyin": "Jǐnguǎn tā méi shuō, kěshì wǒ zhīdào tā bù gāoxìng.",
+          "en": "He didn’t say so, but I know he’s unhappy."
+        }
+      ]
+    },
+    {
+      "point": "指示代词“此” · This (formal)",
+      "bookPage": 101,
+      "pattern": "此 + (measure word) + noun",
+      "explanation": "此 means “this” in writing and formal speech. In everyday speech, use 这.",
+      "examples": [
+        {
+          "hanzi": "此书介绍了北京的历史。",
+          "pinyin": "Cǐ shū jièshàole Běijīng de lìshǐ.",
+          "en": "This book introduces the history of Beijing."
+        },
+        {
+          "hanzi": "此次会议非常重要。",
+          "pinyin": "Cǐcì huìyì fēicháng zhòngyào.",
+          "en": "This meeting is very important."
+        }
+      ]
+    },
+    {
+      "point": "时间副词“从来” · Always; never",
+      "bookPage": 103,
+      "pattern": "从来 + 不 + verb；从来 + 没 + verb + 过；从来 + 都 + …",
+      "explanation": "从来 means “from the past until now”. It’s mostly used with 不 (a habit) or 没…过 (an experience).",
+      "examples": [
+        {
+          "hanzi": "他从来不迟到。",
+          "pinyin": "Tā cónglái bù chídào.",
+          "en": "He’s never late."
+        },
+        {
+          "hanzi": "我从来没吃过这么好吃的饺子。",
+          "pinyin": "Wǒ cónglái méi chīguo zhème hǎochī de jiǎozi.",
+          "en": "I’ve never eaten jiaozi this good."
+        }
+      ]
+    }
+  ],
   "culturalNotes": [],
-  "comprehensionQuestions": [],
+  "comprehensionQuestions": [
+    {
+      "section": "text",
+      "sceneId": "1",
+      "question": "许安怎么知道安娜喜欢这种巧克力？",
+      "options": [
+        "看见她在超市看了很久",
+        "安娜告诉他的",
+        "别的同学说的"
+      ],
+      "explanation": "“每次去超市，你都要看它很久。”",
+      "id": "h4-9-1",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "1",
+      "question": "安娜和许安是在哪儿认识的？",
+      "options": [
+        "超市",
+        "饭馆",
+        "图书馆"
+      ],
+      "explanation": "“要是那天我没去图书馆，咱们就错过了！”",
+      "id": "h4-9-2",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "2",
+      "question": "高明当时为什么担心？",
+      "options": [
+        "他们工作太忙",
+        "他们的性格不同",
+        "他们不喜欢旅游"
+      ],
+      "explanation": "“一个爱热闹，一个爱安静。”",
+      "id": "h4-9-3",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "2",
+      "question": "高明觉得两个人在一起，什么最重要？",
+      "options": [
+        "性格相同",
+        "相互理解",
+        "常常旅游"
+      ],
+      "explanation": "“最重要的就是相互理解。”",
+      "id": "h4-9-4",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "3",
+      "question": "谁介绍方华和许宁认识的？",
+      "options": [
+        "何静",
+        "许安",
+        "高明的同事"
+      ],
+      "explanation": "“何静把同事方华介绍给许宁。”",
+      "id": "h4-9-5",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "3",
+      "question": "什么事让高明很感动？",
+      "options": [
+        "许宁教他踢足球",
+        "许宁请他吃饭",
+        "许宁在医院陪他"
+      ],
+      "explanation": "“许宁把他送到医院，陪了他一个晚上。”",
+      "id": "h4-9-6",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "4",
+      "question": "短文说，什么时候尤其要关心对方？",
+      "options": [
+        "对方过生日的时候",
+        "刚认识的时候",
+        "对方累了的时候"
+      ],
+      "explanation": "“尤其是在对方累了的时候。”",
+      "id": "h4-9-7",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "4",
+      "question": "何静觉得爱像什么？",
+      "options": [
+        "喝茶",
+        "种花",
+        "洗衣服"
+      ],
+      "explanation": "“爱就像种花。”",
+      "id": "h4-9-8",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "他说话很＿＿，大家都爱跟他聊天儿。",
+      "options": [
+        "幽默",
+        "共同",
+        "感动"
+      ],
+      "explanation": "幽默 = humorous.",
+      "id": "h4-9-9",
+      "answerIndex": 0
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "王老师很有＿＿，一个问题讲了三遍。",
+      "options": [
+        "耐心",
+        "印象",
+        "友情"
+      ],
+      "explanation": "耐心 = patience.",
+      "id": "h4-9-10",
+      "answerIndex": 0
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "快走吧，别＿＿了飞机。",
+      "options": [
+        "吸引",
+        "理解",
+        "错过"
+      ],
+      "explanation": "错过 = miss.",
+      "id": "h4-9-11",
+      "answerIndex": 2
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "北京给我留下了很深的＿＿。",
+      "options": [
+        "责任",
+        "印象",
+        "日子"
+      ],
+      "explanation": "印象 = impression.",
+      "id": "h4-9-12",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "我喜欢运动，＿＿喜欢打篮球。",
+      "options": [
+        "从此",
+        "尤其",
+        "当时"
+      ],
+      "explanation": "尤其 = especially.",
+      "id": "h4-9-13",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "不管我做什么决定，爸爸妈妈都＿＿我。",
+      "options": [
+        "支持",
+        "经营",
+        "产生"
+      ],
+      "explanation": "支持 = support.",
+      "id": "h4-9-14",
+      "answerIndex": 0
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "这个字很简单，＿＿查词典我也认识。",
+      "options": [
+        "没有",
+        "从来",
+        "不"
+      ],
+      "explanation": "不……也…… = even without.",
+      "id": "h4-9-15",
+      "answerIndex": 2
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "＿＿他很累，但是还是来帮忙了。",
+      "options": [
+        "既然",
+        "不管",
+        "尽管"
+      ],
+      "explanation": "尽管……但是…… = although.",
+      "id": "h4-9-16",
+      "answerIndex": 2
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "我＿＿没去过上海，这是第一次。",
+      "options": [
+        "从此",
+        "从来",
+        "当时"
+      ],
+      "explanation": "从来没……过 = never have.",
+      "id": "h4-9-17",
+      "answerIndex": 1
+    }
+  ],
   "shadowingPractice": {
     "enabled": true,
     "mode": "line-by-line"
   },
-  "authoringNote": "Lesson title, word list and order follow New HSK Course 4 (FLTRP). Texts are being written.",
-  "curriculum": "hsk3"
+  "authoringNote": "Original texts and exercises. Lesson order, word list and grammar points follow New HSK Course 4 (FLTRP), Lesson 9.",
+  "curriculum": "hsk3",
+  "textbook": {
+    "name": "新HSK教程4上",
+    "lesson": 9,
+    "page": 95
+  },
+  "scenes": [
+    {
+      "id": "1",
+      "title": {
+        "zh": "安娜的生日",
+        "en": "Anna’s birthday"
+      }
+    },
+    {
+      "id": "2",
+      "title": {
+        "zh": "说说方华和许宁",
+        "en": "Talking about Fang Hua and Xu Ning"
+      }
+    },
+    {
+      "id": "3",
+      "title": {
+        "zh": "踢足球踢来的幸福",
+        "en": "Happiness from football"
+      }
+    },
+    {
+      "id": "4",
+      "title": {
+        "zh": "爱像种花",
+        "en": "Love is like growing flowers"
+      }
+    }
+  ]
 }
