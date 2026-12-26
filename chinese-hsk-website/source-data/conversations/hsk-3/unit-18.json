@@ -5,64 +5,721 @@
   "contentType": "dialogue",
   "title": {
     "zh": "第18课：我学会了包饺子",
-    "en": "Lesson 18: I learned to make dumplings",
+    "en": "Lesson 18: I’ve learned how to make jiaozi",
     "ar": "الدرس 18: تعلمت إعداد الزلابية"
   },
   "dialogue": [
     {
       "id": "18-1-1",
-      "role": "林然 (Lín Rán)",
-      "hanzi": "你从什么时候开始学包饺子的？",
-      "pinyin": "Nǐ cóng shénme shíhou kāishǐ xué bāo jiǎozi de?",
+      "sceneId": "1",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "这是我第一次在中国过春节，太高兴了！咱们几点到？",
+      "pinyin": "Zhè shì wǒ dì-yī cì zài Zhōngguó guò Chūnjié, tài gāoxìng le! Zánmen jǐ diǎn dào?",
       "translation": {
-        "en": "When did you start learning to make dumplings?",
-        "ar": "متى بدأت تعلم إعداد الزلابية؟"
+        "en": "This is my first Spring Festival in China. I’m so happy! When do we arrive?"
       },
       "audio": null
     },
     {
       "id": "18-1-2",
+      "sceneId": "1",
       "role": "许安 (Xǔ Ān)",
-      "hanzi": "从去年冬天开始，奶奶教了我好几次。",
-      "pinyin": "Cóng qùnián dōngtiān kāishǐ, nǎinai jiāo le wǒ hǎo jǐ cì.",
+      "hanzi": "飞机刚刚起飞，大概还要三四个小时。",
+      "pinyin": "Fēijī gānggāng qǐfēi, dàgài hái yào sān-sì ge xiǎoshí.",
       "translation": {
-        "en": "Last winter. Grandma taught me several times.",
-        "ar": "بدأت الشتاء الماضي، فقد علمتني جدتي عدة مرات."
+        "en": "We’ve only just taken off. It’ll be about three or four more hours."
       },
       "audio": null
     },
     {
       "id": "18-1-3",
-      "role": "林然 (Lín Rán)",
-      "hanzi": "你包得真快，刚才还说自己不太会呢。",
-      "pinyin": "Nǐ bāo de zhēn kuài, gāngcái hái shuō zìjǐ bú tài huì ne.",
+      "sceneId": "1",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "你们家怎样过节？",
+      "pinyin": "Nǐmen jiā zěnyàng guòjié?",
       "translation": {
-        "en": "You’re making them so quickly. You said you weren’t very good just now.",
-        "ar": "تعدها بسرعة كبيرة، مع أنك قلت قبل قليل إنك لا تجيد ذلك كثيراً."
+        "en": "How does your family celebrate?"
       },
       "audio": null
     },
     {
       "id": "18-1-4",
+      "sceneId": "1",
       "role": "许安 (Xǔ Ān)",
-      "hanzi": "只要坚持练习，就能完成今天的目标；等会儿你也来试试。",
-      "pinyin": "Zhǐyào jiānchí liànxí, jiù néng wánchéng jīntiān de mùbiāo; děnghuìr nǐ yě lái shìshi.",
+      "hanzi": "春节是我们最重要的节日，全家人一起包饺子，看春节联欢晚会。",
+      "pinyin": "Chūnjié shì wǒmen zuì zhòngyào de jiérì, quán jiārén yìqǐ bāo jiǎozi, kàn Chūnjié liánhuān wǎnhuì.",
       "translation": {
-        "en": "If you keep practising, you can reach today’s goal. You can try in a minute too.",
-        "ar": "إذا واصلت التدريب، فستحقق هدف اليوم. جرب أنت أيضاً بعد قليل."
+        "en": "Spring Festival is our most important holiday. The whole family makes jiaozi and watches the Spring Festival Gala together."
+      },
+      "audio": null
+    },
+    {
+      "id": "18-1-5",
+      "sceneId": "1",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "几点睡觉？",
+      "pinyin": "Jǐ diǎn shuìjiào?",
+      "translation": {
+        "en": "What time do you go to bed?"
+      },
+      "audio": null
+    },
+    {
+      "id": "18-1-6",
+      "sceneId": "1",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "十二点以后。那天，孩子们都不想睡。",
+      "pinyin": "Shí'èr diǎn yǐhòu. Nà tiān, háizimen dōu bù xiǎng shuì.",
+      "translation": {
+        "en": "After twelve. No child wants to sleep that night."
+      },
+      "audio": null
+    },
+    {
+      "id": "18-1-7",
+      "sceneId": "1",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "放几天假？",
+      "pinyin": "Fàng jǐ tiān jiǎ?",
+      "translation": {
+        "en": "How many days off do you get?"
+      },
+      "audio": null
+    },
+    {
+      "id": "18-1-8",
+      "sceneId": "1",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "七八天吧。",
+      "pinyin": "Qī-bā tiān ba.",
+      "translation": {
+        "en": "Seven or eight."
+      },
+      "audio": null
+    },
+    {
+      "id": "18-1-9",
+      "sceneId": "1",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "太好了，我可以吃七八天饺子了！",
+      "pinyin": "Tài hǎo le, wǒ kěyǐ chī qī-bā tiān jiǎozi le!",
+      "translation": {
+        "en": "Great, I can eat jiaozi for seven or eight days!"
+      },
+      "audio": null
+    },
+    {
+      "id": "18-2-1",
+      "sceneId": "2",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "叔叔、阿姨，过年好！这是送给你们的礼物，请收下。",
+      "pinyin": "Shūshu, āyí, guò nián hǎo! Zhè shì sòng gěi nǐmen de lǐwù, qǐng shōu xià.",
+      "translation": {
+        "en": "Uncle, Auntie, Happy New Year! This is a present for you. Please take it."
+      },
+      "audio": null
+    },
+    {
+      "id": "18-2-2",
+      "sceneId": "2",
+      "role": "许爸爸 (Xǔ bàba)",
+      "hanzi": "谢谢你，安娜！路上累不累？",
+      "pinyin": "Xièxie nǐ, Ānnà! Lùshang lèi bu lèi?",
+      "translation": {
+        "en": "Thank you, Anna! Was the journey tiring?"
+      },
+      "audio": null
+    },
+    {
+      "id": "18-2-3",
+      "sceneId": "2",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "不累，我们早上六点就出发了，车上人不多。",
+      "pinyin": "Bú lèi, wǒmen zǎoshang liù diǎn jiù chūfā le, chē shang rén bù duō.",
+      "translation": {
+        "en": "Not at all. We set off at six in the morning, and it wasn’t crowded."
+      },
+      "audio": null
+    },
+    {
+      "id": "18-2-4",
+      "sceneId": "2",
+      "role": "许妈妈 (Xǔ māma)",
+      "hanzi": "许安总说起你，今天终于见面了！喝茶还是喝矿泉水？",
+      "pinyin": "Xǔ Ān zǒng shuō qǐ nǐ, jīntiān zhōngyú jiànmiàn le! Hē chá háishi hē kuàngquánshuǐ?",
+      "translation": {
+        "en": "Xu An is always talking about you, and today we finally meet! Would you like tea or mineral water?"
+      },
+      "audio": null
+    },
+    {
+      "id": "18-2-5",
+      "sceneId": "2",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "矿泉水就行。阿姨，您刚才在忙什么呢？",
+      "pinyin": "Kuàngquánshuǐ jiù xíng. Āyí, nín gāngcái zài máng shénme ne?",
+      "translation": {
+        "en": "Mineral water is fine. Auntie, what were you busy with just now?"
+      },
+      "audio": null
+    },
+    {
+      "id": "18-2-6",
+      "sceneId": "2",
+      "role": "许妈妈 (Xǔ māma)",
+      "hanzi": "在包饺子。你会包吗？",
+      "pinyin": "Zài bāo jiǎozi. Nǐ huì bāo ma?",
+      "translation": {
+        "en": "Making jiaozi. Do you know how?"
+      },
+      "audio": null
+    },
+    {
+      "id": "18-2-7",
+      "sceneId": "2",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "会，我刚刚看视频学会的！",
+      "pinyin": "Huì, wǒ gānggāng kàn shìpín xué huì de!",
+      "translation": {
+        "en": "Yes, I’ve just learned from a video!"
+      },
+      "audio": null
+    },
+    {
+      "id": "18-2-8",
+      "sceneId": "2",
+      "role": "许妈妈 (Xǔ māma)",
+      "hanzi": "那快来帮我吧！",
+      "pinyin": "Nà kuài lái bāng wǒ ba!",
+      "translation": {
+        "en": "Then come and help me!"
+      },
+      "audio": null
+    },
+    {
+      "id": "18-3-1",
+      "sceneId": "3",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "阿姨，这张照片是什么时候照的？",
+      "pinyin": "Āyí, zhè zhāng zhàopiàn shì shénme shíhou zhào de?",
+      "translation": {
+        "en": "Auntie, when was this photo taken?"
+      },
+      "audio": null
+    },
+    {
+      "id": "18-3-2",
+      "sceneId": "3",
+      "role": "许妈妈 (Xǔ māma)",
+      "hanzi": "许安刚上大学的时候，大概是三四年前。",
+      "pinyin": "Xǔ Ān gāng shàng dàxué de shíhou, dàgài shì sān-sì nián qián.",
+      "translation": {
+        "en": "When Xu An had just started university, about three or four years ago."
+      },
+      "audio": null
+    },
+    {
+      "id": "18-3-3",
+      "sceneId": "3",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "他那时候真瘦！",
+      "pinyin": "Tā nà shíhou zhēn shòu!",
+      "translation": {
+        "en": "He was so thin then!"
+      },
+      "audio": null
+    },
+    {
+      "id": "18-3-4",
+      "sceneId": "3",
+      "role": "许妈妈 (Xǔ māma)",
+      "hanzi": "是啊。他刚离开家的时候，我很不习惯。",
+      "pinyin": "Shì a. Tā gāng líkāi jiā de shíhou, wǒ hěn bù xíguàn.",
+      "translation": {
+        "en": "Yes. When he first left home, I really wasn’t used to it."
+      },
+      "audio": null
+    },
+    {
+      "id": "18-3-5",
+      "sceneId": "3",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "您一定很想他吧？",
+      "pinyin": "Nín yídìng hěn xiǎng tā ba?",
+      "translation": {
+        "en": "You must have missed him a lot."
+      },
+      "audio": null
+    },
+    {
+      "id": "18-3-6",
+      "sceneId": "3",
+      "role": "许妈妈 (Xǔ māma)",
+      "hanzi": "对。过去，只要两三天没打电话，我就担心。",
+      "pinyin": "Duì. Guòqu, zhǐyào liǎng-sān tiān méi dǎ diànhuà, wǒ jiù dānxīn.",
+      "translation": {
+        "en": "Yes. In the past, I’d worry if we didn’t talk on the phone for just two or three days."
+      },
+      "audio": null
+    },
+    {
+      "id": "18-3-7",
+      "sceneId": "3",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "再有一个学期，他就毕业了。",
+      "pinyin": "Zài yǒu yí ge xuéqī, tā jiù bìyè le.",
+      "translation": {
+        "en": "One more semester and he’ll graduate."
+      },
+      "audio": null
+    },
+    {
+      "id": "18-3-8",
+      "sceneId": "3",
+      "role": "许妈妈 (Xǔ māma)",
+      "hanzi": "只要他开心，在哪儿工作我都高兴。",
+      "pinyin": "Zhǐyào tā kāixīn, zài nǎr gōngzuò wǒ dōu gāoxìng.",
+      "translation": {
+        "en": "As long as he’s happy, I’m glad wherever he works."
+      },
+      "audio": null
+    },
+    {
+      "id": "18-4-1",
+      "sceneId": "4",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "这个春节，我在许安家过得非常开心。",
+      "pinyin": "Zhège Chūnjié, wǒ zài Xǔ Ān jiā guò de fēicháng kāixīn.",
+      "translation": {
+        "en": "I had a wonderful Spring Festival at Xu An’s home."
+      },
+      "audio": null
+    },
+    {
+      "id": "18-4-2",
+      "sceneId": "4",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "叔叔给我讲了很多许安小时候发生的事儿。",
+      "pinyin": "Shūshu gěi wǒ jiǎngle hěn duō Xǔ Ān xiǎoshíhou fāshēng de shìr.",
+      "translation": {
+        "en": "His father told me many things that happened when Xu An was little."
+      },
+      "audio": null
+    },
+    {
+      "id": "18-4-3",
+      "sceneId": "4",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "他出生不久，全家就搬到了北京。",
+      "pinyin": "Tā chūshēng bùjiǔ, quán jiā jiù bān dàole Běijīng.",
+      "translation": {
+        "en": "Not long after he was born, the family moved to Beijing."
+      },
+      "audio": null
+    },
+    {
+      "id": "18-4-4",
+      "sceneId": "4",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "从上初中起，他每天坚持看书，因为他有一个目标：当医生。",
+      "pinyin": "Cóng shàng chūzhōng qǐ, tā měi tiān jiānchí kàn shū, yīnwèi tā yǒu yí ge mùbiāo: dāng yīshēng.",
+      "translation": {
+        "en": "From middle school on, he kept reading every day because he had a goal: to become a doctor."
+      },
+      "audio": null
+    },
+    {
+      "id": "18-4-5",
+      "sceneId": "4",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "我懂得了，只要坚持，就能完成目标，也会有好的发展。",
+      "pinyin": "Wǒ dǒngde le, zhǐyào jiānchí, jiù néng wánchéng mùbiāo, yě huì yǒu hǎo de fāzhǎn.",
+      "translation": {
+        "en": "I’ve come to understand that if you persevere, you can reach your goals and go far."
+      },
+      "audio": null
+    },
+    {
+      "id": "18-4-6",
+      "sceneId": "4",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "从今天起，我也要坚持写中文日记！",
+      "pinyin": "Cóng jīntiān qǐ, wǒ yě yào jiānchí xiě Zhōngwén rìjì!",
+      "translation": {
+        "en": "Starting today, I’ll keep up my Chinese diary too!"
       },
       "audio": null
     }
   ],
-  "grammarNotes": [],
+  "grammarNotes": [
+    {
+      "point": "概数表达法 · Approximate numbers",
+      "bookPage": 165,
+      "pattern": "two neighboring numbers + measure word",
+      "explanation": "Put two neighboring numbers together to give a rough number: 三四个 “three or four”. The smaller number comes first.",
+      "examples": [
+        {
+          "hanzi": "我每天睡七八个小时。",
+          "pinyin": "Wǒ měi tiān shuì qī-bā ge xiǎoshí.",
+          "en": "I sleep seven or eight hours a day."
+        },
+        {
+          "hanzi": "教室里有五六个人。",
+          "pinyin": "Jiàoshì li yǒu wǔ-liù ge rén.",
+          "en": "There are five or six people in the classroom."
+        }
+      ]
+    },
+    {
+      "point": "“刚才”和“刚刚” · Just now and only just",
+      "bookPage": 166,
+      "pattern": "刚才 (time word)；subject + 刚刚 / 刚 + verb",
+      "explanation": "刚才 is a time: a few minutes ago. It can start the sentence. 刚刚 says that the speaker feels something happened recently, even days or months ago. It goes right before the verb.",
+      "examples": [
+        {
+          "hanzi": "刚才下雨了，现在不下了。",
+          "pinyin": "Gāngcái xià yǔ le, xiànzài bú xià le.",
+          "en": "It was raining just now, but it has stopped."
+        },
+        {
+          "hanzi": "她刚刚来中国两个月。",
+          "pinyin": "Tā gānggāng lái Zhōngguó liǎng ge yuè.",
+          "en": "She came to China only two months ago."
+        }
+      ]
+    },
+    {
+      "point": "条件复句“只要……，就……” · As long as",
+      "bookPage": 168,
+      "pattern": "只要 + condition，(subject) + 就 + result",
+      "explanation": "只要 gives a condition that is enough for the result. Compare 只有……才……, where the condition is the only one that works.",
+      "examples": [
+        {
+          "hanzi": "只要不下雨，我们就去。",
+          "pinyin": "Zhǐyào bú xià yǔ, wǒmen jiù qù.",
+          "en": "We’ll go as long as it doesn’t rain."
+        },
+        {
+          "hanzi": "只要你喜欢，我就买。",
+          "pinyin": "Zhǐyào nǐ xǐhuan, wǒ jiù mǎi.",
+          "en": "If you like it, I’ll buy it."
+        }
+      ]
+    },
+    {
+      "point": "固定格式“从……起” · Starting from",
+      "bookPage": 170,
+      "pattern": "从 + time + 起，…",
+      "explanation": "This means the same as 从……开始. It gives the starting point and usually comes at the start of the sentence.",
+      "examples": [
+        {
+          "hanzi": "从明天起，我要早睡早起。",
+          "pinyin": "Cóng míngtiān qǐ, wǒ yào zǎo shuì zǎo qǐ.",
+          "en": "From tomorrow on, I’ll go to bed early and get up early."
+        },
+        {
+          "hanzi": "从那天起，我们就是朋友了。",
+          "pinyin": "Cóng nà tiān qǐ, wǒmen jiù shì péngyou le.",
+          "en": "We’ve been friends since that day."
+        }
+      ]
+    }
+  ],
   "culturalNotes": [],
-  "comprehensionQuestions": [],
+  "comprehensionQuestions": [
+    {
+      "section": "text",
+      "sceneId": "1",
+      "question": "安娜以前在中国过过春节吗？",
+      "options": [
+        "没有",
+        "过过一次",
+        "每年都过"
+      ],
+      "explanation": "“这是我第一次在中国过春节。”",
+      "id": "h3-18-1",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "1",
+      "question": "许安一家人春节晚上做什么？",
+      "options": [
+        "很早就睡觉",
+        "去朋友家",
+        "包饺子，看晚会"
+      ],
+      "explanation": "“全家人一起包饺子，看春节联欢晚会。”",
+      "id": "h3-18-2",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "2",
+      "question": "安娜想喝什么？",
+      "options": [
+        "茶",
+        "矿泉水",
+        "饮料"
+      ],
+      "explanation": "“矿泉水就行。”",
+      "id": "h3-18-3",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "2",
+      "question": "安娜怎么学会包饺子的？",
+      "options": [
+        "许安教她的",
+        "看视频",
+        "阿姨教她的"
+      ],
+      "explanation": "“我刚刚看视频学会的！”",
+      "id": "h3-18-4",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "3",
+      "question": "照片是什么时候照的？",
+      "options": [
+        "许安刚上大学的时候",
+        "许安毕业的时候",
+        "今年春节"
+      ],
+      "explanation": "“许安刚上大学的时候。”",
+      "id": "h3-18-5",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "3",
+      "question": "许安什么时候毕业？",
+      "options": [
+        "三四年以后",
+        "已经毕业了",
+        "一个学期以后"
+      ],
+      "explanation": "“再有一个学期，他就毕业了。”",
+      "id": "h3-18-6",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "4",
+      "question": "许安的目标是什么？",
+      "options": [
+        "当老师",
+        "去留学",
+        "当医生"
+      ],
+      "explanation": "“他有一个目标：当医生。”",
+      "id": "h3-18-7",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "4",
+      "question": "从今天起，安娜要做什么？",
+      "options": [
+        "包饺子",
+        "写中文日记",
+        "搬到北京"
+      ],
+      "explanation": "“从今天起，我也要坚持写中文日记！”",
+      "id": "h3-18-8",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "他大学＿＿以后就开始工作了。",
+      "options": [
+        "毕业",
+        "出生",
+        "出发"
+      ],
+      "explanation": "毕业 = graduate.",
+      "id": "h3-18-9",
+      "answerIndex": 0
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "明天早上六点＿＿，别迟到。",
+      "options": [
+        "出发",
+        "出生",
+        "发生"
+      ],
+      "explanation": "出发 = set off.",
+      "id": "h3-18-10",
+      "answerIndex": 0
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "这儿＿＿什么事了？怎么这么多人？",
+      "options": [
+        "出发",
+        "完成",
+        "发生"
+      ],
+      "explanation": "发生 = happen.",
+      "id": "h3-18-11",
+      "answerIndex": 2
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "他每天跑步，已经＿＿了三年。",
+      "options": [
+        "发生",
+        "坚持",
+        "见面"
+      ],
+      "explanation": "坚持 = keep on, persist.",
+      "id": "h3-18-12",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "我们好久没＿＿了，一起吃饭吧。",
+      "options": [
+        "过节",
+        "见面",
+        "出生"
+      ],
+      "explanation": "见面 = meet up.",
+      "id": "h3-18-13",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "作业太多了，我今天＿＿不了。",
+      "options": [
+        "完成",
+        "懂得",
+        "发展"
+      ],
+      "explanation": "完成 = finish.",
+      "id": "h3-18-14",
+      "answerIndex": 0
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "“来了八九个人”是什么意思？",
+      "options": [
+        "八十九个人",
+        "第八和第九个人",
+        "八个或者九个人"
+      ],
+      "explanation": "Two neighboring numbers give a rough number.",
+      "id": "h3-18-15",
+      "answerIndex": 2
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "＿＿谁给你打电话了？",
+      "options": [
+        "马上",
+        "刚",
+        "刚才"
+      ],
+      "explanation": "刚才 is a time word and can start the sentence.",
+      "id": "h3-18-16",
+      "answerIndex": 2
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "＿＿有时间，我＿＿去看你。",
+      "options": [
+        "只有……才能……",
+        "只要……就……",
+        "虽然……但是……"
+      ],
+      "explanation": "只要 … 就 …: the condition is enough.",
+      "id": "h3-18-17",
+      "answerIndex": 1
+    }
+  ],
   "shadowingPractice": {
     "enabled": true,
     "mode": "line-by-line"
   },
   "status": "ready",
   "curriculum": "hsk3",
-  "targetVocabularyIds": ["jianchi", "mubiao", "wancheng", "zhiyao"],
-  "authoringNote": "Original dialogue aligned to the lesson topic; translations and tone-marked pinyin are supplied for every turn."
+  "targetVocabularyIds": [
+    "chunjie",
+    "jie-3",
+    "gang",
+    "ganggang",
+    "qi-2",
+    "dagai",
+    "zenyang",
+    "guojie",
+    "jieri",
+    "lianhuan",
+    "shushu",
+    "āyí",
+    "shou",
+    "chufa",
+    "zong",
+    "jianmian",
+    "kuangquanshui",
+    "guoqu",
+    "zhiyao",
+    "xueqi",
+    "biye",
+    "fasheng",
+    "chusheng",
+    "bujiu",
+    "jianchi",
+    "mubiao",
+    "dongde",
+    "wancheng",
+    "fazhan"
+  ],
+  "authoringNote": "Original texts and exercises. Lesson order, word list and grammar points follow New HSK Course 3 (FLTRP), Lesson 18.",
+  "textbook": {
+    "name": "新HSK教程3",
+    "lesson": 18,
+    "page": 163
+  },
+  "scenes": [
+    {
+      "id": "1",
+      "title": {
+        "zh": "飞机上",
+        "en": "On the plane"
+      }
+    },
+    {
+      "id": "2",
+      "title": {
+        "zh": "在许安家",
+        "en": "At Xu An’s home"
+      }
+    },
+    {
+      "id": "3",
+      "title": {
+        "zh": "许安的照片",
+        "en": "Xu An’s photos"
+      }
+    },
+    {
+      "id": "4",
+      "title": {
+        "zh": "安娜的日记",
+        "en": "Anna’s diary"
+      }
+    }
+  ]
 }

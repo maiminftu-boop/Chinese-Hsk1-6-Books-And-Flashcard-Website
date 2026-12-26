@@ -5,64 +5,686 @@
   "contentType": "dialogue",
   "title": {
     "zh": "第12课：这个季节天气变化很快",
-    "en": "Lesson 12: The weather changes quickly",
+    "en": "Lesson 12: The weather changes rapidly in this season",
     "ar": "الدرس 12: يتغير الطقس بسرعة في هذا الفصل"
   },
   "dialogue": [
     {
       "id": "12-1-1",
-      "role": "林然 (Lín Rán)",
-      "hanzi": "这个季节天气变化很快，早上还挺暖和。",
-      "pinyin": "Zhège jìjié tiānqì biànhuà hěn kuài, zǎoshang hái tǐng nuǎnhuo.",
+      "sceneId": "1",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "陈老师，您看，这条街上的树都开花了！",
+      "pinyin": "Chén lǎoshī, nín kàn, zhè tiáo jiē shang de shù dōu kāihuā le!",
       "translation": {
-        "en": "The weather changes quickly this season; it was warm this morning.",
-        "ar": "يتغير الطقس بسرعة في هذا الفصل، وكان الصباح دافئاً."
+        "en": "Ms. Chen, look, the trees on this street are all in bloom!"
       },
       "audio": null
     },
     {
       "id": "12-1-2",
-      "role": "许安 (Xǔ Ān)",
-      "hanzi": "是啊，刚才下雨，现在又出太阳了。",
-      "pinyin": "Shì a, gāngcái xiàyǔ, xiànzài yòu chū tàiyáng le.",
+      "sceneId": "1",
+      "role": "陈老师 (Chén lǎoshī)",
+      "hanzi": "春天来了。公园里的花更多，我上个星期去看了。",
+      "pinyin": "Chūntiān lái le. Gōngyuán li de huā gèng duō, wǒ shàng ge xīngqī qù kàn le.",
       "translation": {
-        "en": "It does. It was raining a moment ago, and now the sun is out.",
-        "ar": "صحيح، كانت تمطر قبل قليل، والآن ظهرت الشمس."
+        "en": "Spring is here. There are even more flowers in the park. I went last week."
       },
       "audio": null
     },
     {
       "id": "12-1-3",
-      "role": "林然 (Lín Rán)",
-      "hanzi": "我本来想骑车去超市，还是带把伞吧。",
-      "pinyin": "Wǒ běnlái xiǎng qí chē qù chāoshì, háishi dài bǎ sǎn ba.",
+      "sceneId": "1",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "公园里能坐船吗？",
+      "pinyin": "Gōngyuán li néng zuò chuán ma?",
       "translation": {
-        "en": "I was going to cycle to the supermarket, but I’ll take an umbrella.",
-        "ar": "كنت أنوي الذهاب بالدراجة إلى المتجر، لكنني سأحمل مظلة."
+        "en": "Can you take a boat in the park?"
       },
       "audio": null
     },
     {
       "id": "12-1-4",
-      "role": "许安 (Xǔ Ān)",
-      "hanzi": "带上吧，天气预报说晚上可能还会下雨。",
-      "pinyin": "Dài shàng ba, tiānqì yùbào shuō wǎnshang kěnéng hái huì xiàyǔ.",
+      "sceneId": "1",
+      "role": "陈老师 (Chén lǎoshī)",
+      "hanzi": "能。工作日人少，不用等。",
+      "pinyin": "Néng. Gōngzuòrì rén shǎo, búyòng děng.",
       "translation": {
-        "en": "Take it. The forecast says it may rain again tonight.",
-        "ar": "خذها معك، فتوقعات الطقس تقول إن المطر قد يعود مساءً."
+        "en": "Yes. On weekdays there are few people, so there’s no wait."
+      },
+      "audio": null
+    },
+    {
+      "id": "12-1-5",
+      "sceneId": "1",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "我想跟您一起去，您哪天有时间？",
+      "pinyin": "Wǒ xiǎng gēn nín yìqǐ qù, nín nǎ tiān yǒu shíjiān?",
+      "translation": {
+        "en": "I’d like to go with you. Which day are you free?"
+      },
+      "audio": null
+    },
+    {
+      "id": "12-1-6",
+      "sceneId": "1",
+      "role": "陈老师 (Chén lǎoshī)",
+      "hanzi": "或者星期三下午，或者星期四下午，都可以。",
+      "pinyin": "Huòzhě xīngqīsān xiàwǔ, huòzhě xīngqīsì xiàwǔ, dōu kěyǐ.",
+      "translation": {
+        "en": "Either Wednesday afternoon or Thursday afternoon. Both are fine."
+      },
+      "audio": null
+    },
+    {
+      "id": "12-1-7",
+      "sceneId": "1",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "那就星期三吧！",
+      "pinyin": "Nà jiù xīngqīsān ba!",
+      "translation": {
+        "en": "Then let’s make it Wednesday!"
+      },
+      "audio": null
+    },
+    {
+      "id": "12-2-1",
+      "sceneId": "2",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "刚才还有太阳，怎么突然刮起风来了？",
+      "pinyin": "Gāngcái hái yǒu tàiyáng, zěnme tūrán guā qǐ fēng lái le?",
+      "translation": {
+        "en": "It was sunny just now. Why has it suddenly got windy?"
+      },
+      "audio": null
+    },
+    {
+      "id": "12-2-2",
+      "sceneId": "2",
+      "role": "陈老师 (Chén lǎoshī)",
+      "hanzi": "这个季节天气变化快，新闻里说下午有雨。",
+      "pinyin": "Zhège jìjié tiānqì biànhuà kuài, xīnwén li shuō xiàwǔ yǒu yǔ.",
+      "translation": {
+        "en": "The weather changes quickly in this season. The news said there’d be rain this afternoon."
+      },
+      "audio": null
+    },
+    {
+      "id": "12-2-3",
+      "sceneId": "2",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "我没看新闻，也没带伞。",
+      "pinyin": "Wǒ méi kàn xīnwén, yě méi dài sǎn.",
+      "translation": {
+        "en": "I didn’t watch the news, and I didn’t bring an umbrella."
+      },
+      "audio": null
+    },
+    {
+      "id": "12-2-4",
+      "sceneId": "2",
+      "role": "陈老师 (Chén lǎoshī)",
+      "hanzi": "我有一把伞，还有一件雨衣，可以把伞借给你。",
+      "pinyin": "Wǒ yǒu yì bǎ sǎn, hái yǒu yí jiàn yǔyī, kěyǐ bǎ sǎn jiè gěi nǐ.",
+      "translation": {
+        "en": "I have an umbrella and a raincoat. I can lend you the umbrella."
+      },
+      "audio": null
+    },
+    {
+      "id": "12-2-5",
+      "sceneId": "2",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "太好了，谢谢您！",
+      "pinyin": "Tài hǎo le, xièxie nín!",
+      "translation": {
+        "en": "Great, thank you!"
+      },
+      "audio": null
+    },
+    {
+      "id": "12-2-6",
+      "sceneId": "2",
+      "role": "陈老师 (Chén lǎoshī)",
+      "hanzi": "你看，下起雨来了，快走吧！",
+      "pinyin": "Nǐ kàn, xià qǐ yǔ lái le, kuài zǒu ba!",
+      "translation": {
+        "en": "Look, it’s starting to rain. Let’s go, quick!"
+      },
+      "audio": null
+    },
+    {
+      "id": "12-2-7",
+      "sceneId": "2",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "咱们去前面的教室等一等吧。",
+      "pinyin": "Zánmen qù qiánmian de jiàoshì děng yi děng ba.",
+      "translation": {
+        "en": "Let’s wait in the classroom ahead."
+      },
+      "audio": null
+    },
+    {
+      "id": "12-3-1",
+      "sceneId": "3",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "老师，您来这儿一年多了，都习惯了吗？",
+      "pinyin": "Lǎoshī, nín lái zhèr yì nián duō le, dōu xíguàn le ma?",
+      "translation": {
+        "en": "Ms. Chen, you’ve been here over a year. Are you used to everything?"
+      },
+      "audio": null
+    },
+    {
+      "id": "12-3-2",
+      "sceneId": "3",
+      "role": "陈老师 (Chén lǎoshī)",
+      "hanzi": "差不多都习惯了，就天气还不太习惯。",
+      "pinyin": "Chàbuduō dōu xíguàn le, jiù tiānqì hái bú tài xíguàn.",
+      "translation": {
+        "en": "Almost everything. It’s just the weather I’m not used to yet."
+      },
+      "audio": null
+    },
+    {
+      "id": "12-3-3",
+      "sceneId": "3",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "您觉得冬天太冷了吗？",
+      "pinyin": "Nín juéde dōngtiān tài lěng le ma?",
+      "translation": {
+        "en": "Do you find the winter too cold?"
+      },
+      "audio": null
+    },
+    {
+      "id": "12-3-4",
+      "sceneId": "3",
+      "role": "陈老师 (Chén lǎoshī)",
+      "hanzi": "对，我以前住的地方，冬天一点儿也不冷。",
+      "pinyin": "Duì, wǒ yǐqián zhù de dìfang, dōngtiān yìdiǎnr yě bù lěng.",
+      "translation": {
+        "en": "Yes. Where I used to live, winter isn’t cold at all."
+      },
+      "audio": null
+    },
+    {
+      "id": "12-3-5",
+      "sceneId": "3",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "那儿下雪吗？",
+      "pinyin": "Nàr xià xuě ma?",
+      "translation": {
+        "en": "Does it snow there?"
+      },
+      "audio": null
+    },
+    {
+      "id": "12-3-6",
+      "sceneId": "3",
+      "role": "陈老师 (Chén lǎoshī)",
+      "hanzi": "几乎不下。来这儿以前，我就见过一次雪。",
+      "pinyin": "Jīhū bú xià. Lái zhèr yǐqián, wǒ jiù jiànguo yí cì xuě.",
+      "translation": {
+        "en": "Hardly ever. Before I came here, I had only seen snow once."
+      },
+      "audio": null
+    },
+    {
+      "id": "12-3-7",
+      "sceneId": "3",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "那您现在每年冬天都能看见了！",
+      "pinyin": "Nà nín xiànzài měi nián dōngtiān dōu néng kànjiàn le!",
+      "translation": {
+        "en": "Now you can see it every winter!"
+      },
+      "audio": null
+    },
+    {
+      "id": "12-3-8",
+      "sceneId": "3",
+      "role": "陈老师 (Chén lǎoshī)",
+      "hanzi": "是啊，一下雪我就跑出去拍照，跟孩子一样。",
+      "pinyin": "Shì a, yí xià xuě wǒ jiù pǎo chūqu pāizhào, gēn háizi yíyàng.",
+      "translation": {
+        "en": "Yes. Whenever it snows I run out to take photos, just like a child."
+      },
+      "audio": null
+    },
+    {
+      "id": "12-4-1",
+      "sceneId": "4",
+      "role": "陈老师 (Chén lǎoshī)",
+      "hanzi": "一年了，工作虽然忙，但是我都做下来了。",
+      "pinyin": "Yì nián le, gōngzuò suīrán máng, dànshì wǒ dōu zuò xiàlai le.",
+      "translation": {
+        "en": "It’s been a year. The work was busy, but I got through it all."
+      },
+      "audio": null
+    },
+    {
+      "id": "12-4-2",
+      "sceneId": "4",
+      "role": "陈老师 (Chén lǎoshī)",
+      "hanzi": "我也越来越喜欢这里的四季。",
+      "pinyin": "Wǒ yě yuè lái yuè xǐhuan zhèlǐ de sìjì.",
+      "translation": {
+        "en": "I also like the four seasons here more and more."
+      },
+      "audio": null
+    },
+    {
+      "id": "12-4-3",
+      "sceneId": "4",
+      "role": "陈老师 (Chén lǎoshī)",
+      "hanzi": "春天花很多；夏天白天热，但是晚上很凉快。",
+      "pinyin": "Chūntiān huā hěn duō; xiàtiān báitiān rè, dànshì wǎnshang hěn liángkuai.",
+      "translation": {
+        "en": "There are lots of flowers in spring. In summer the days are hot, but the evenings are nice and cool."
+      },
+      "audio": null
+    },
+    {
+      "id": "12-4-4",
+      "sceneId": "4",
+      "role": "陈老师 (Chén lǎoshī)",
+      "hanzi": "秋天，树上的叶子变成黄色和红色，漂亮极了。",
+      "pinyin": "Qiūtiān, shù shang de yèzi biànchéng huángsè hé hóngsè, piàoliang jí le.",
+      "translation": {
+        "en": "In autumn, the leaves on the trees turn yellow and red. It’s so beautiful."
+      },
+      "audio": null
+    },
+    {
+      "id": "12-4-5",
+      "sceneId": "4",
+      "role": "陈老师 (Chén lǎoshī)",
+      "hanzi": "冬天常常刮大风，我就在家里看书。",
+      "pinyin": "Dōngtiān chángcháng guā dà fēng, wǒ jiù zài jiā li kàn shū.",
+      "translation": {
+        "en": "In winter there’s often a strong wind, so I read at home."
+      },
+      "audio": null
+    },
+    {
+      "id": "12-4-6",
+      "sceneId": "4",
+      "role": "陈老师 (Chén lǎoshī)",
+      "hanzi": "现在我每天都关注天气新闻，因为这里的天气变得太快了！",
+      "pinyin": "Xiànzài wǒ měi tiān dōu guānzhù tiānqì xīnwén, yīnwèi zhèlǐ de tiānqì biàn de tài kuài le!",
+      "translation": {
+        "en": "Now I follow the weather news every day, because the weather here changes so fast!"
       },
       "audio": null
     }
   ],
-  "grammarNotes": [],
+  "grammarNotes": [
+    {
+      "point": "选择复句“或者……，或者……” · Either … or",
+      "bookPage": 106,
+      "pattern": "或者 A，或者 B",
+      "explanation": "Use this pattern in statements to give two or more choices. For questions, use 还是.",
+      "examples": [
+        {
+          "hanzi": "我们或者坐车去，或者走着去。",
+          "pinyin": "Wǒmen huòzhě zuò chē qù, huòzhě zǒuzhe qù.",
+          "en": "We can either go by car or walk."
+        },
+        {
+          "hanzi": "或者你来，或者我去，都行。",
+          "pinyin": "Huòzhě nǐ lái, huòzhě wǒ qù, dōu xíng.",
+          "en": "Either you come or I go. Both are fine."
+        }
+      ]
+    },
+    {
+      "point": "趋向补语的引申用法（2）“起来” · Start to",
+      "bookPage": 107,
+      "pattern": "verb / adjective + 起来；verb + 起 + object + 来",
+      "explanation": "起来 shows that something begins or changes into a new state. If the verb has an object, put it between 起 and 来.",
+      "examples": [
+        {
+          "hanzi": "天气热起来了。",
+          "pinyin": "Tiānqì rè qǐlai le.",
+          "en": "It’s getting hot."
+        },
+        {
+          "hanzi": "孩子们唱起歌来。",
+          "pinyin": "Háizimen chàng qǐ gē lái.",
+          "en": "The children began to sing."
+        }
+      ]
+    },
+    {
+      "point": "范围副词“就” · 就 “only; just”",
+      "bookPage": 109,
+      "pattern": "就 + verb + number；就 + noun / person",
+      "explanation": "Before a verb with a number, 就 means “only” and says the amount is small. Before a noun, it marks the one exception. Say it with stress.",
+      "examples": [
+        {
+          "hanzi": "我就有十块钱。",
+          "pinyin": "Wǒ jiù yǒu shí kuài qián.",
+          "en": "I only have ten yuan."
+        },
+        {
+          "hanzi": "大家都到了，就他没来。",
+          "pinyin": "Dàjiā dōu dào le, jiù tā méi lái.",
+          "en": "Everyone’s here except him."
+        }
+      ]
+    },
+    {
+      "point": "趋向补语的引申用法（3）“下来” · Manage to the end",
+      "bookPage": 110,
+      "pattern": "verb + 下来",
+      "explanation": "下来 after a verb says that someone got through something that took time or effort.",
+      "examples": [
+        {
+          "hanzi": "三个小时的考试，他考下来了。",
+          "pinyin": "Sān ge xiǎoshí de kǎoshì, tā kǎo xiàlai le.",
+          "en": "He got through the three-hour exam."
+        },
+        {
+          "hanzi": "这本书很难，但是我看下来了。",
+          "pinyin": "Zhè běn shū hěn nán, dànshì wǒ kàn xiàlai le.",
+          "en": "The book was hard, but I got through it."
+        }
+      ]
+    }
+  ],
   "culturalNotes": [],
-  "comprehensionQuestions": [],
+  "comprehensionQuestions": [
+    {
+      "section": "text",
+      "sceneId": "1",
+      "question": "什么时候去公园人少？",
+      "options": [
+        "工作日",
+        "星期天",
+        "晚上"
+      ],
+      "explanation": "“工作日人少，不用等。”",
+      "id": "h3-12-1",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "1",
+      "question": "他们决定哪天去？",
+      "options": [
+        "星期四",
+        "今天",
+        "星期三"
+      ],
+      "explanation": "“那就星期三吧！”",
+      "id": "h3-12-2",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "2",
+      "question": "安娜为什么没带伞？",
+      "options": [
+        "伞坏了",
+        "没看新闻",
+        "觉得雨很小"
+      ],
+      "explanation": "“我没看新闻，也没带伞。”",
+      "id": "h3-12-3",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "2",
+      "question": "陈老师把什么借给安娜？",
+      "options": [
+        "雨衣",
+        "伞",
+        "书"
+      ],
+      "explanation": "“可以把伞借给你。”",
+      "id": "h3-12-4",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "3",
+      "question": "陈老师还不习惯什么？",
+      "options": [
+        "天气",
+        "工作",
+        "吃的东西"
+      ],
+      "explanation": "“就天气还不太习惯。”",
+      "id": "h3-12-5",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "3",
+      "question": "来这儿以前，陈老师见过几次雪？",
+      "options": [
+        "一次也没有",
+        "很多次",
+        "一次"
+      ],
+      "explanation": "“我就见过一次雪。”",
+      "id": "h3-12-6",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "4",
+      "question": "这里的夏天怎么样？",
+      "options": [
+        "每天都下雨",
+        "常常刮大风",
+        "白天热，晚上凉快"
+      ],
+      "explanation": "“夏天白天热，但是晚上很凉快。”",
+      "id": "h3-12-7",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "4",
+      "question": "陈老师为什么每天看天气新闻？",
+      "options": [
+        "她要去旅游",
+        "天气变得快",
+        "她喜欢看电视"
+      ],
+      "explanation": "“因为这里的天气变得太快了！”",
+      "id": "h3-12-8",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "＿＿到了，树上的叶子都黄了。",
+      "options": [
+        "秋天",
+        "春天",
+        "夏天"
+      ],
+      "explanation": "Leaves turn yellow in autumn.",
+      "id": "h3-12-9",
+      "answerIndex": 0
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "外面下雨了，你带＿＿了吗？",
+      "options": [
+        "伞",
+        "船",
+        "街"
+      ],
+      "explanation": "伞 = umbrella.",
+      "id": "h3-12-10",
+      "answerIndex": 0
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "我能＿＿你的笔用一下吗？",
+      "options": [
+        "变",
+        "刮",
+        "借"
+      ],
+      "explanation": "借 = borrow.",
+      "id": "h3-12-11",
+      "answerIndex": 2
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "＿＿谁给我打电话了？我没听见。",
+      "options": [
+        "常常",
+        "刚才",
+        "四季"
+      ],
+      "explanation": "刚才 = just now.",
+      "id": "h3-12-12",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "几年没来，这里的＿＿真大。",
+      "options": [
+        "关注",
+        "变化",
+        "新闻"
+      ],
+      "explanation": "变化 = change.",
+      "id": "h3-12-13",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "晚上有风，比白天＿＿多了。",
+      "options": [
+        "凉快",
+        "开花",
+        "变成"
+      ],
+      "explanation": "凉快 = nice and cool.",
+      "id": "h3-12-14",
+      "answerIndex": 0
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "哪个是对的？",
+      "options": [
+        "外面下起来雪了。",
+        "外面起来下雪了。",
+        "外面下起雪来了。"
+      ],
+      "explanation": "The object goes between 起 and 来.",
+      "id": "h3-12-15",
+      "answerIndex": 2
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "“我就去过一次北京。”是什么意思？",
+      "options": [
+        "马上要去北京",
+        "去过很多次",
+        "只去过一次，很少"
+      ],
+      "explanation": "就 + number = only.",
+      "id": "h3-12-16",
+      "answerIndex": 2
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "我们＿＿今天去，＿＿明天去。",
+      "options": [
+        "还是……还是……",
+        "或者……或者……",
+        "越……越……"
+      ],
+      "explanation": "It’s a statement, so use 或者.",
+      "id": "h3-12-17",
+      "answerIndex": 1
+    }
+  ],
   "shadowingPractice": {
     "enabled": true,
     "mode": "line-by-line"
   },
   "status": "ready",
   "curriculum": "hsk3",
-  "targetVocabularyIds": ["bianhua", "gangcai", "jijie"],
-  "authoringNote": "Original dialogue aligned to the lesson topic; translations and tone-marked pinyin are supplied for every turn."
+  "targetVocabularyIds": [
+    "jie-2",
+    "kaihua",
+    "chuntian",
+    "gongyuan",
+    "chuan",
+    "gongzuori",
+    "gangcai",
+    "gua",
+    "feng",
+    "jijie",
+    "bian",
+    "bianhua",
+    "xinwen",
+    "san",
+    "bǎ",
+    "yuyi",
+    "jie-4",
+    "dongtian",
+    "difang",
+    "siji-2",
+    "xiatian",
+    "liangkuai",
+    "qiutian",
+    "yezi",
+    "biancheng",
+    "changchang",
+    "guanzhu"
+  ],
+  "authoringNote": "Original texts and exercises. Lesson order, word list and grammar points follow New HSK Course 3 (FLTRP), Lesson 12.",
+  "textbook": {
+    "name": "新HSK教程3",
+    "lesson": 12,
+    "page": 104
+  },
+  "scenes": [
+    {
+      "id": "1",
+      "title": {
+        "zh": "春天来了",
+        "en": "Spring is here"
+      }
+    },
+    {
+      "id": "2",
+      "title": {
+        "zh": "天气变了",
+        "en": "The weather turns"
+      }
+    },
+    {
+      "id": "3",
+      "title": {
+        "zh": "在教室里等雨停",
+        "en": "Waiting for the rain to stop"
+      }
+    },
+    {
+      "id": "4",
+      "title": {
+        "zh": "陈老师的日记",
+        "en": "Ms. Chen’s diary"
+      }
+    }
+  ]
 }

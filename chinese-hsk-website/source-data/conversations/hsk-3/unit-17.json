@@ -5,64 +5,708 @@
   "contentType": "dialogue",
   "title": {
     "zh": "第17课：我要多向认真的人学习",
-    "en": "Lesson 17: Learning from careful people",
+    "en": "Lesson 17: I will learn from people who are careful",
     "ar": "الدرس 17: أريد أن أتعلم من الأشخاص المجتهدين"
   },
   "dialogue": [
     {
       "id": "17-1-1",
-      "role": "林然 (Lín Rán)",
-      "hanzi": "你做事这么认真，我应该多向你学习。",
-      "pinyin": "Nǐ zuòshì zhème rènzhēn, wǒ yīnggāi duō xiàng nǐ xuéxí.",
+      "sceneId": "1",
+      "role": "乐乐 (Lèle)",
+      "hanzi": "上了楼梯，向前走就是陈老师的办公室。",
+      "pinyin": "Shàngle lóutī, xiàng qián zǒu jiù shì Chén lǎoshī de bàngōngshì.",
       "translation": {
-        "en": "You’re so careful with your work. I should learn from you.",
-        "ar": "أنت دقيق جداً في عملك، وينبغي أن أتعلم منك."
+        "en": "Up the stairs and straight ahead is Ms. Chen’s office."
       },
       "audio": null
     },
     {
       "id": "17-1-2",
-      "role": "许安 (Xǔ Ān)",
-      "hanzi": "我只是习惯先把事情安排好，再继续做。",
-      "pinyin": "Wǒ zhǐshì xíguàn xiān bǎ shìqing ānpái hǎo, zài jìxù zuò.",
+      "sceneId": "1",
+      "role": "同学 (Tóngxué)",
+      "hanzi": "你去吧，我在楼梯这儿等你。",
+      "pinyin": "Nǐ qù ba, wǒ zài lóutī zhèr děng nǐ.",
       "translation": {
-        "en": "I’m just used to planning things before I continue.",
-        "ar": "اعتدت فحسب أن أرتب الأمور قبل أن أواصل العمل."
+        "en": "You go. I’ll wait for you here by the stairs."
       },
       "audio": null
     },
     {
       "id": "17-1-3",
-      "role": "林然 (Lín Rán)",
-      "hanzi": "要是我每天也这样准备，工作就不会这么乱了。",
-      "pinyin": "Yàoshi wǒ měitiān yě zhèyàng zhǔnbèi, gōngzuò jiù bú huì zhème luàn le.",
+      "sceneId": "1",
+      "role": "乐乐 (Lèle)",
+      "hanzi": "你不是有问题要问老师吗？",
+      "pinyin": "Nǐ bú shì yǒu wèntí yào wèn lǎoshī ma?",
       "translation": {
-        "en": "If I prepared like that every day, my work wouldn’t be so chaotic.",
-        "ar": "لو استعددت كل يوم بهذه الطريقة، لما كان عملي فوضوياً."
+        "en": "Don’t you have questions for the teacher?"
       },
       "audio": null
     },
     {
       "id": "17-1-4",
-      "role": "许安 (Xǔ Ān)",
-      "hanzi": "慢慢来，先从写下每天要做的事开始吧，遇到难题再问我。",
-      "pinyin": "Mànmàn lái, xiān cóng xiěxià měitiān yào zuò de shì kāishǐ ba, yùdào nántí zài wèn wǒ.",
+      "sceneId": "1",
+      "role": "同学 (Tóngxué)",
+      "hanzi": "我有点儿害怕。这次考试，很多容易的题我都做错了。",
+      "pinyin": "Wǒ yǒudiǎnr hàipà. Zhè cì kǎoshì, hěn duō róngyì de tí wǒ dōu zuò cuò le.",
       "translation": {
-        "en": "Take it step by step. Write down your daily tasks, and ask me when you run into a problem.",
-        "ar": "ابدأ بالتدريج، واكتب مهامك اليومية، واسألني إن واجهت مسألة صعبة."
+        "en": "I’m a bit scared. In this exam I got lots of easy questions wrong."
+      },
+      "audio": null
+    },
+    {
+      "id": "17-1-5",
+      "sceneId": "1",
+      "role": "乐乐 (Lèle)",
+      "hanzi": "这有什么！谁都有做错的时候。",
+      "pinyin": "Zhè yǒu shénme! Shéi dōu yǒu zuò cuò de shíhou.",
+      "translation": {
+        "en": "That’s nothing! Everyone gets things wrong sometimes."
+      },
+      "audio": null
+    },
+    {
+      "id": "17-1-6",
+      "sceneId": "1",
+      "role": "同学 (Tóngxué)",
+      "hanzi": "陈老师可能生气了，她会认为我不认真。",
+      "pinyin": "Chén lǎoshī kěnéng shēngqì le, tā huì rènwéi wǒ bù rènzhēn.",
+      "translation": {
+        "en": "Ms. Chen may be angry. She’ll think I’m not careful."
+      },
+      "audio": null
+    },
+    {
+      "id": "17-1-7",
+      "sceneId": "1",
+      "role": "乐乐 (Lèle)",
+      "hanzi": "你很聪明，就是做题太快了。",
+      "pinyin": "Nǐ hěn cōngmíng, jiù shì zuò tí tài kuài le.",
+      "translation": {
+        "en": "You’re smart. You just do the questions too fast."
+      },
+      "audio": null
+    },
+    {
+      "id": "17-1-8",
+      "sceneId": "1",
+      "role": "同学 (Tóngxué)",
+      "hanzi": "你说得对，我要多向认真的人学习，比如你！",
+      "pinyin": "Nǐ shuō de duì, wǒ yào duō xiàng rènzhēn de rén xuéxí, bǐrú nǐ!",
+      "translation": {
+        "en": "You’re right. I should learn more from careful people, like you!"
+      },
+      "audio": null
+    },
+    {
+      "id": "17-2-1",
+      "sceneId": "2",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "赵阳？你不是要找工作吗？怎么在这儿？",
+      "pinyin": "Zhào Yáng? Nǐ bú shì yào zhǎo gōngzuò ma? Zěnme zài zhèr?",
+      "translation": {
+        "en": "Zhao Yang? Aren’t you looking for a job? What are you doing here?"
+      },
+      "audio": null
+    },
+    {
+      "id": "17-2-2",
+      "sceneId": "2",
+      "role": "赵阳 (Zhào Yáng)",
+      "hanzi": "我还不想工作，打算继续学习。",
+      "pinyin": "Wǒ hái bù xiǎng gōngzuò, dǎsuàn jìxù xuéxí.",
+      "translation": {
+        "en": "I don’t want to work yet. I’m planning to go on studying."
+      },
+      "audio": null
+    },
+    {
+      "id": "17-2-3",
+      "sceneId": "2",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "你爸爸妈妈同意吗？",
+      "pinyin": "Nǐ bàba māma tóngyì ma?",
+      "translation": {
+        "en": "Do your parents agree?"
+      },
+      "audio": null
+    },
+    {
+      "id": "17-2-4",
+      "sceneId": "2",
+      "role": "赵阳 (Zhào Yáng)",
+      "hanzi": "他们同意，但是学什么，我还没想好。",
+      "pinyin": "Tāmen tóngyì, dànshì xué shénme, wǒ hái méi xiǎng hǎo.",
+      "translation": {
+        "en": "Yes, but I haven’t decided what to study."
+      },
+      "audio": null
+    },
+    {
+      "id": "17-2-5",
+      "sceneId": "2",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "你不是喜欢电脑吗？可以看看跟电脑有关的书。",
+      "pinyin": "Nǐ bú shì xǐhuan diànnǎo ma? Kěyǐ kànkan gēn diànnǎo yǒuguān de shū.",
+      "translation": {
+        "en": "Don’t you like computers? You could look at books about computers."
+      },
+      "audio": null
+    },
+    {
+      "id": "17-2-6",
+      "sceneId": "2",
+      "role": "赵阳 (Zhào Yáng)",
+      "hanzi": "好主意！这样的书在哪个屋子？",
+      "pinyin": "Hǎo zhǔyi! Zhèyàng de shū zài nǎge wūzi?",
+      "translation": {
+        "en": "Good idea! Which room are they in?"
+      },
+      "audio": null
+    },
+    {
+      "id": "17-2-7",
+      "sceneId": "2",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "上了楼梯，第二个屋子就是。",
+      "pinyin": "Shàngle lóutī, dì-èr ge wūzi jiù shì.",
+      "translation": {
+        "en": "Up the stairs, the second room."
+      },
+      "audio": null
+    },
+    {
+      "id": "17-2-8",
+      "sceneId": "2",
+      "role": "赵阳 (Zhào Yáng)",
+      "hanzi": "谢谢，我去查一查！",
+      "pinyin": "Xièxie, wǒ qù chá yi chá!",
+      "translation": {
+        "en": "Thanks, I’ll go and look them up!"
+      },
+      "audio": null
+    },
+    {
+      "id": "17-3-1",
+      "sceneId": "3",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "赵阳，昨天你怎么关机了？",
+      "pinyin": "Zhào Yáng, zuótiān nǐ zěnme guānjī le?",
+      "translation": {
+        "en": "Zhao Yang, why was your phone off yesterday?"
+      },
+      "audio": null
+    },
+    {
+      "id": "17-3-2",
+      "sceneId": "3",
+      "role": "赵阳 (Zhào Yáng)",
+      "hanzi": "手机没电了。有事吗？",
+      "pinyin": "Shǒujī méi diàn le. Yǒu shì ma?",
+      "translation": {
+        "en": "It was out of battery. Is something up?"
+      },
+      "audio": null
+    },
+    {
+      "id": "17-3-3",
+      "sceneId": "3",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "前天我听安娜说，你想去留学。",
+      "pinyin": "Qiántiān wǒ tīng Ānnà shuō, nǐ xiǎng qù liúxué.",
+      "translation": {
+        "en": "The day before yesterday, Anna told me you want to study abroad."
+      },
+      "audio": null
+    },
+    {
+      "id": "17-3-4",
+      "sceneId": "3",
+      "role": "赵阳 (Zhào Yáng)",
+      "hanzi": "对，但是我还不知道学什么，更不知道去哪个国家。",
+      "pinyin": "Duì, dànshì wǒ hái bù zhīdào xué shénme, gèng bù zhīdào qù nǎge guójiā.",
+      "translation": {
+        "en": "Yes, but I don’t know what to study yet, let alone which country to go to."
+      },
+      "audio": null
+    },
+    {
+      "id": "17-3-5",
+      "sceneId": "3",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "先想好方向，再选国家，这样就容易多了。",
+      "pinyin": "Xiān xiǎng hǎo fāngxiàng, zài xuǎn guójiā, zhèyàng jiù róngyì duō le.",
+      "translation": {
+        "en": "Decide on your field first and then choose the country. That makes it much easier."
+      },
+      "audio": null
+    },
+    {
+      "id": "17-3-6",
+      "sceneId": "3",
+      "role": "赵阳 (Zhào Yáng)",
+      "hanzi": "你说得有用！",
+      "pinyin": "Nǐ shuō de yǒuyòng!",
+      "translation": {
+        "en": "That’s useful advice!"
+      },
+      "audio": null
+    },
+    {
+      "id": "17-3-7",
+      "sceneId": "3",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "我知道几个常见的留学网站，一会儿发给你。",
+      "pinyin": "Wǒ zhīdào jǐ ge chángjiàn de liúxué wǎngzhàn, yíhuìr fā gěi nǐ.",
+      "translation": {
+        "en": "I know a few common websites for studying abroad. I’ll send them to you in a bit."
+      },
+      "audio": null
+    },
+    {
+      "id": "17-3-8",
+      "sceneId": "3",
+      "role": "赵阳 (Zhào Yáng)",
+      "hanzi": "那可太好了，谢谢你！",
+      "pinyin": "Nà kě tài hǎo le, xièxie nǐ!",
+      "translation": {
+        "en": "That would be great, thank you!"
+      },
+      "audio": null
+    },
+    {
+      "id": "17-4-1",
+      "sceneId": "4",
+      "role": "赵阳 (Zhào Yáng)",
+      "hanzi": "最近，到处都有人问我：“你以后想做什么？”",
+      "pinyin": "Zuìjìn, dàochù dōu yǒu rén wèn wǒ: “Nǐ yǐhòu xiǎng zuò shénme?”",
+      "translation": {
+        "en": "Lately, people everywhere have been asking me, “What do you want to do in the future?”"
+      },
+      "audio": null
+    },
+    {
+      "id": "17-4-2",
+      "sceneId": "4",
+      "role": "赵阳 (Zhào Yáng)",
+      "hanzi": "这个问题看起来容易，回答起来可是一个难题。",
+      "pinyin": "Zhège wèntí kàn qǐlai róngyì, huídá qǐlai kěshì yí ge nántí.",
+      "translation": {
+        "en": "The question looks easy, but answering it is a real challenge."
+      },
+      "audio": null
+    },
+    {
+      "id": "17-4-3",
+      "sceneId": "4",
+      "role": "赵阳 (Zhào Yáng)",
+      "hanzi": "有的同学要工作，有的同学要留学，大家的选择都不同。",
+      "pinyin": "Yǒude tóngxué yào gōngzuò, yǒude tóngxué yào liúxué, dàjiā de xuǎnzé dōu bùtóng.",
+      "translation": {
+        "en": "Some classmates are going to work and some are going abroad. Everyone’s choice is different."
+      },
+      "audio": null
+    },
+    {
+      "id": "17-4-4",
+      "sceneId": "4",
+      "role": "赵阳 (Zhào Yáng)",
+      "hanzi": "我认为，只有找到自己真正喜欢的事，才能一直做下去。",
+      "pinyin": "Wǒ rènwéi, zhǐyǒu zhǎo dào zìjǐ zhēnzhèng xǐhuan de shì, cái néng yìzhí zuò xiàqu.",
+      "translation": {
+        "en": "I think you can only keep going if you find something you truly like."
+      },
+      "audio": null
+    },
+    {
+      "id": "17-4-5",
+      "sceneId": "4",
+      "role": "赵阳 (Zhào Yáng)",
+      "hanzi": "我喜欢电脑，更喜欢用电脑帮别人解决问题。",
+      "pinyin": "Wǒ xǐhuan diànnǎo, gèng xǐhuan yòng diànnǎo bāng biérén jiějué wèntí.",
+      "translation": {
+        "en": "I like computers, and even more, I like using them to solve problems for others."
+      },
+      "audio": null
+    },
+    {
+      "id": "17-4-6",
+      "sceneId": "4",
+      "role": "赵阳 (Zhào Yáng)",
+      "hanzi": "现在，我有方向了！",
+      "pinyin": "Xiànzài, wǒ yǒu fāngxiàng le!",
+      "translation": {
+        "en": "Now I have a direction!"
       },
       "audio": null
     }
   ],
-  "grammarNotes": [],
+  "grammarNotes": [
+    {
+      "point": "介词“向” · Towards; from (a person)",
+      "bookPage": 156,
+      "pattern": "向 + direction / person + verb",
+      "explanation": "向 shows the direction of a movement or the person an action is aimed at. “Learn from someone” is 向……学习.",
+      "examples": [
+        {
+          "hanzi": "从这儿向东走五分钟就到了。",
+          "pinyin": "Cóng zhèr xiàng dōng zǒu wǔ fēnzhōng jiù dào le.",
+          "en": "Walk east from here for five minutes and you’ll be there."
+        },
+        {
+          "hanzi": "孩子向妈妈跑过去。",
+          "pinyin": "Háizi xiàng māma pǎo guòqu.",
+          "en": "The child ran towards his mum."
+        }
+      ]
+    },
+    {
+      "point": "反问句“不是……吗？” · Isn’t it true that …?",
+      "bookPage": 157,
+      "pattern": "subject + 不是 + … + 吗？",
+      "explanation": "This isn’t a real question. The speaker thinks the fact is clear, and is surprised or wants to remind the other person.",
+      "examples": [
+        {
+          "hanzi": "你不是会游泳吗？教教我吧。",
+          "pinyin": "Nǐ bú shì huì yóuyǒng ma? Jiāojiao wǒ ba.",
+          "en": "You can swim, can’t you? Teach me."
+        },
+        {
+          "hanzi": "我不是告诉你了吗？",
+          "pinyin": "Wǒ bú shì gàosu nǐ le ma?",
+          "en": "Didn’t I tell you?"
+        }
+      ]
+    },
+    {
+      "point": "递进复句“……，更……” · And even more",
+      "bookPage": 159,
+      "pattern": "part 1，更 + part 2",
+      "explanation": "更 shows that the second part goes further than the first. With negatives, it means “let alone”.",
+      "examples": [
+        {
+          "hanzi": "我喜欢听歌，更喜欢唱歌。",
+          "pinyin": "Wǒ xǐhuan tīng gē, gèng xǐhuan chàng gē.",
+          "en": "I like listening to songs, and I like singing even more."
+        },
+        {
+          "hanzi": "他不会说汉语，更不会写汉字。",
+          "pinyin": "Tā bú huì shuō Hànyǔ, gèng bú huì xiě Hànzì.",
+          "en": "He can’t speak Chinese, let alone write characters."
+        }
+      ]
+    },
+    {
+      "point": "条件复句“只有……，才……” · Only if",
+      "bookPage": 160,
+      "pattern": "只有 + condition，(subject) + 才 + result",
+      "explanation": "只有 gives the one condition that is needed. Without it, the result won’t happen.",
+      "examples": [
+        {
+          "hanzi": "只有多练习，才能学好汉语。",
+          "pinyin": "Zhǐyǒu duō liànxí, cái néng xué hǎo Hànyǔ.",
+          "en": "Only by practising a lot can you learn Chinese well."
+        },
+        {
+          "hanzi": "只有星期天，他才有时间。",
+          "pinyin": "Zhǐyǒu xīngqītiān, tā cái yǒu shíjiān.",
+          "en": "He only has time on Sundays."
+        }
+      ]
+    }
+  ],
   "culturalNotes": [],
-  "comprehensionQuestions": [],
+  "comprehensionQuestions": [
+    {
+      "section": "text",
+      "sceneId": "1",
+      "question": "同学为什么害怕？",
+      "options": [
+        "她忘带作业了",
+        "她迟到了",
+        "容易的题做错了"
+      ],
+      "explanation": "“很多容易的题我都做错了。”",
+      "id": "h3-17-1",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "1",
+      "question": "乐乐觉得同学有什么问题？",
+      "options": [
+        "不聪明",
+        "做题太快",
+        "不喜欢老师"
+      ],
+      "explanation": "“就是做题太快了。”",
+      "id": "h3-17-2",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "2",
+      "question": "赵阳现在有什么打算？",
+      "options": [
+        "继续学习",
+        "马上工作",
+        "去旅游"
+      ],
+      "explanation": "“打算继续学习。”",
+      "id": "h3-17-3",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "2",
+      "question": "赵阳要找什么书？",
+      "options": [
+        "跟电脑有关的",
+        "跟历史有关的",
+        "跟体育有关的"
+      ],
+      "explanation": "“可以看看跟电脑有关的书。”",
+      "id": "h3-17-4",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "3",
+      "question": "赵阳的手机昨天怎么了？",
+      "options": [
+        "丢了",
+        "坏了",
+        "没电了"
+      ],
+      "explanation": "“手机没电了。”",
+      "id": "h3-17-5",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "3",
+      "question": "许安说应该先做什么？",
+      "options": [
+        "选好国家",
+        "想好方向",
+        "去找安娜"
+      ],
+      "explanation": "“先想好方向，再选国家。”",
+      "id": "h3-17-6",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "4",
+      "question": "赵阳觉得什么是难题？",
+      "options": [
+        "怎么学电脑",
+        "以后想做什么",
+        "去哪儿找同学"
+      ],
+      "explanation": "“回答起来可是一个难题。”",
+      "id": "h3-17-7",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "4",
+      "question": "赵阳喜欢用电脑做什么？",
+      "options": [
+        "帮别人解决问题",
+        "看电影",
+        "玩儿游戏"
+      ],
+      "explanation": "“更喜欢用电脑帮别人解决问题。”",
+      "id": "h3-17-8",
+      "answerIndex": 0
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "这个问题很＿＿，小学生都会。",
+      "options": [
+        "聪明",
+        "有用",
+        "容易"
+      ],
+      "explanation": "容易 = easy.",
+      "id": "h3-17-9",
+      "answerIndex": 2
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "他没＿＿我的问题，只是笑了笑。",
+      "options": [
+        "同意",
+        "害怕",
+        "回答"
+      ],
+      "explanation": "回答 = answer.",
+      "id": "h3-17-10",
+      "answerIndex": 2
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "妈妈＿＿我去朋友家住一天。",
+      "options": [
+        "回答",
+        "同意",
+        "生气"
+      ],
+      "explanation": "同意 = agree.",
+      "id": "h3-17-11",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "我弟弟＿＿一个人在家。",
+      "options": [
+        "害怕",
+        "认为",
+        "同意"
+      ],
+      "explanation": "害怕 = be afraid.",
+      "id": "h3-17-12",
+      "answerIndex": 0
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "休息了十分钟，我们＿＿上课。",
+      "options": [
+        "继续",
+        "关机",
+        "认为"
+      ],
+      "explanation": "继续 = continue.",
+      "id": "h3-17-13",
+      "answerIndex": 0
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "这种花很＿＿，路边都有。",
+      "options": [
+        "聪明",
+        "生气",
+        "常见"
+      ],
+      "explanation": "常见 = common.",
+      "id": "h3-17-14",
+      "answerIndex": 2
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "我们要＿＿他学习。",
+      "options": [
+        "对",
+        "向",
+        "从"
+      ],
+      "explanation": "“Learn from someone” is 向……学习.",
+      "id": "h3-17-15",
+      "answerIndex": 1
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "＿＿努力，＿＿能有好成绩。",
+      "options": [
+        "虽然……但是……",
+        "只有……才……",
+        "一……就……"
+      ],
+      "explanation": "只有 … 才 … gives the necessary condition.",
+      "id": "h3-17-16",
+      "answerIndex": 1
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "“你不是知道吗？”是什么意思？",
+      "options": [
+        "你知道",
+        "你不知道",
+        "我不知道"
+      ],
+      "explanation": "不是……吗 states something the speaker thinks is true.",
+      "id": "h3-17-17",
+      "answerIndex": 0
+    }
+  ],
   "shadowingPractice": {
     "enabled": true,
     "mode": "line-by-line"
   },
   "status": "ready",
   "curriculum": "hsk3",
-  "targetVocabularyIds": ["jixu", "nanti"],
-  "authoringNote": "Original dialogue aligned to the lesson topic; translations and tone-marked pinyin are supplied for every turn."
+  "targetVocabularyIds": [
+    "louti",
+    "xiang",
+    "haipa",
+    "rongyi",
+    "cuo",
+    "ke",
+    "shengqi",
+    "renwei",
+    "congming",
+    "biru",
+    "jixu",
+    "tongyi",
+    "youguan",
+    "wuzi",
+    "cha",
+    "guanji",
+    "qiantian",
+    "liuxue",
+    "guojia",
+    "fangxiang",
+    "youyong",
+    "chang-jian",
+    "daochu",
+    "huida",
+    "nanti",
+    "zhiyou",
+    "zhenzheng"
+  ],
+  "authoringNote": "Original texts and exercises. Lesson order, word list and grammar points follow New HSK Course 3 (FLTRP), Lesson 17.",
+  "textbook": {
+    "name": "新HSK教程3",
+    "lesson": 17,
+    "page": 154
+  },
+  "scenes": [
+    {
+      "id": "1",
+      "title": {
+        "zh": "在老师办公室外面",
+        "en": "Outside the teacher’s office"
+      }
+    },
+    {
+      "id": "2",
+      "title": {
+        "zh": "在图书馆门口",
+        "en": "At the library entrance"
+      }
+    },
+    {
+      "id": "3",
+      "title": {
+        "zh": "去哪个国家留学",
+        "en": "Which country to study in"
+      }
+    },
+    {
+      "id": "4",
+      "title": {
+        "zh": "赵阳的日记",
+        "en": "Zhao Yang’s diary"
+      }
+    }
+  ]
 }

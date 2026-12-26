@@ -5,64 +5,680 @@
   "contentType": "dialogue",
   "title": {
     "zh": "第13课：我的新邻居来自英国",
-    "en": "Lesson 13: My new neighbor is from the UK",
+    "en": "Lesson 13: My new neighbors come from the UK",
     "ar": "الدرس 13: جاري الجديد من بريطانيا"
   },
   "dialogue": [
     {
       "id": "13-1-1",
-      "role": "林然 (Lín Rán)",
-      "hanzi": "我新邻居来自英国，昨天刚搬进来。",
-      "pinyin": "Wǒ de xīn línjū láizì Yīngguó, zuótiān gāng bān jìnlái.",
+      "sceneId": "1",
+      "role": "方华 (Fāng Huá)",
+      "hanzi": "今天我请客，你们想吃什么就点什么！",
+      "pinyin": "Jīntiān wǒ qǐngkè, nǐmen xiǎng chī shénme jiù diǎn shénme!",
       "translation": {
-        "en": "My new neighbor is from the UK and just moved in yesterday.",
-        "ar": "جاري الجديد من بريطانيا، وقد انتقل إلى هنا أمس."
+        "en": "It’s my treat today. Order whatever you like!"
       },
       "audio": null
     },
     {
       "id": "13-1-2",
-      "role": "许安 (Xǔ Ān)",
-      "hanzi": "你们见过面了吗？他会说中文吗？",
-      "pinyin": "Nǐmen jiànguò miàn le ma? Tā huì shuō Zhōngwén ma?",
+      "sceneId": "1",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "那我不客气了。听说这儿的鱼很特别。",
+      "pinyin": "Nà wǒ bú kèqi le. Tīngshuō zhèr de yú hěn tèbié.",
       "translation": {
-        "en": "Have you met? Can he speak Chinese?",
-        "ar": "هل التقيتما؟ وهل يتحدث الصينية؟"
+        "en": "Then I won’t be shy. I hear the fish here is quite special."
       },
       "audio": null
     },
     {
       "id": "13-1-3",
-      "role": "林然 (Lín Rán)",
-      "hanzi": "见过了，他说得不错，还问我附近哪儿有超市。",
-      "pinyin": "Jiànguò le, tā shuō de búcuò, hái wèn wǒ fùjìn nǎr yǒu chāoshì.",
+      "sceneId": "1",
+      "role": "老张 (Lǎo Zhāng)",
+      "hanzi": "我是北方人，鱼吃得不多。南方的鱼怎么做？",
+      "pinyin": "Wǒ shì běifāng rén, yú chī de bù duō. Nánfāng de yú zěnme zuò?",
       "translation": {
-        "en": "Yes. He speaks well and asked where the nearest supermarket is.",
-        "ar": "نعم، يتحدث جيداً وسألني عن أقرب متجر."
+        "en": "I’m a northerner and don’t eat much fish. How is fish cooked in the south?"
       },
       "audio": null
     },
     {
       "id": "13-1-4",
-      "role": "许安 (Xǔ Ān)",
-      "hanzi": "下次你带他一起吃饭，我也想认识他。",
-      "pinyin": "Xiàcì nǐ dài tā yìqǐ chīfàn, wǒ yě xiǎng rènshi tā.",
+      "sceneId": "1",
+      "role": "方华 (Fāng Huá)",
+      "hanzi": "做法不同，南方人喜欢做得甜一点儿。",
+      "pinyin": "Zuòfǎ bùtóng, nánfāng rén xǐhuan zuò de tián yìdiǎnr.",
       "translation": {
-        "en": "Bring him to dinner next time; I’d like to meet him too.",
-        "ar": "أحضره معك إلى العشاء المرة القادمة، فأنا أود التعرف إليه أيضاً."
+        "en": "It’s cooked differently. Southerners like to make it a little sweeter."
+      },
+      "audio": null
+    },
+    {
+      "id": "13-1-5",
+      "sceneId": "1",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "那来一个尝尝。好吃的话，咱们就再加一个。",
+      "pinyin": "Nà lái yí ge chángchang. Hǎochī dehuà, zánmen jiù zài jiā yí ge.",
+      "translation": {
+        "en": "Let’s order one and try it. If it’s good, we’ll add another."
+      },
+      "audio": null
+    },
+    {
+      "id": "13-1-6",
+      "sceneId": "1",
+      "role": "老张 (Lǎo Zhāng)",
+      "hanzi": "咱们才三个人，吃不完吧？",
+      "pinyin": "Zánmen cái sān ge rén, chī bu wán ba?",
+      "translation": {
+        "en": "There are only three of us. We can’t finish it all, can we?"
+      },
+      "audio": null
+    },
+    {
+      "id": "13-1-7",
+      "sceneId": "1",
+      "role": "方华 (Fāng Huá)",
+      "hanzi": "吃不完的话，我就拿回家给许宁吃！",
+      "pinyin": "Chī bu wán dehuà, wǒ jiù ná huí jiā gěi Xǔ Níng chī!",
+      "translation": {
+        "en": "If we can’t, I’ll take it home for Xu Ning!"
+      },
+      "audio": null
+    },
+    {
+      "id": "13-1-8",
+      "sceneId": "1",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "星期六小天过生日，你们有时间的话，就来我家做客吧。",
+      "pinyin": "Xīngqīliù Xiǎo Tiān guò shēngrì, nǐmen yǒu shíjiān dehuà, jiù lái wǒ jiā zuòkè ba.",
+      "translation": {
+        "en": "Xiao Tian’s birthday is on Saturday. If you’re free, come to our home."
+      },
+      "audio": null
+    },
+    {
+      "id": "13-2-1",
+      "sceneId": "2",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "新邻居第一次来，我有点儿紧张。",
+      "pinyin": "Xīn línjū dì-yī cì lái, wǒ yǒudiǎnr jǐnzhāng.",
+      "translation": {
+        "en": "Our new neighbors are coming for the first time. I’m a bit nervous."
+      },
+      "audio": null
+    },
+    {
+      "id": "13-2-2",
+      "sceneId": "2",
+      "role": "高明 (Gāo Míng)",
+      "hanzi": "放心吧，东西我都准备好了。",
+      "pinyin": "Fàngxīn ba, dōngxi wǒ dōu zhǔnbèi hǎo le.",
+      "translation": {
+        "en": "Don’t worry. I’ve got everything ready."
+      },
+      "audio": null
+    },
+    {
+      "id": "13-2-3",
+      "sceneId": "2",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "你把蛋糕放进冰箱里了吗？",
+      "pinyin": "Nǐ bǎ dàngāo fàng jìn bīngxiāng li le ma?",
+      "translation": {
+        "en": "Did you put the cake in the fridge?"
+      },
+      "audio": null
+    },
+    {
+      "id": "13-2-4",
+      "sceneId": "2",
+      "role": "高明 (Gāo Míng)",
+      "hanzi": "放进去了，酒和饮料也都在里面。",
+      "pinyin": "Fàng jìnqu le, jiǔ hé yǐnliào yě dōu zài lǐmian.",
+      "translation": {
+        "en": "Yes. The alcohol and drinks are in there too."
+      },
+      "audio": null
+    },
+    {
+      "id": "13-2-5",
+      "sceneId": "2",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "盘子呢？怎么不见了？",
+      "pinyin": "Pánzi ne? Zěnme bújiàn le?",
+      "translation": {
+        "en": "And the plates? Why aren’t they here?"
+      },
+      "audio": null
+    },
+    {
+      "id": "13-2-6",
+      "sceneId": "2",
+      "role": "高明 (Gāo Míng)",
+      "hanzi": "我把它们洗得很干净，放在桌子上了。",
+      "pinyin": "Wǒ bǎ tāmen xǐ de hěn gānjìng, fàng zài zhuōzi shang le.",
+      "translation": {
+        "en": "I’ve washed them nice and clean and put them on the table."
+      },
+      "audio": null
+    },
+    {
+      "id": "13-2-7",
+      "sceneId": "2",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "音乐是不是有点儿大？",
+      "pinyin": "Yīnyuè shì bu shì yǒudiǎnr dà?",
+      "translation": {
+        "en": "Is the music a bit loud?"
+      },
+      "audio": null
+    },
+    {
+      "id": "13-2-8",
+      "sceneId": "2",
+      "role": "高明 (Gāo Míng)",
+      "hanzi": "是你把声音开得太大了！我去关小一点儿，客人马上就到。",
+      "pinyin": "Shì nǐ bǎ shēngyīn kāi de tài dà le! Wǒ qù guān xiǎo yìdiǎnr, kèrén mǎshàng jiù dào.",
+      "translation": {
+        "en": "You turned it up too loud! I’ll turn it down a bit. The guests will be here any minute."
+      },
+      "audio": null
+    },
+    {
+      "id": "13-3-1",
+      "sceneId": "3",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "欢迎大家来参加小天的生日晚会！",
+      "pinyin": "Huānyíng dàjiā lái cānjiā Xiǎo Tiān de shēngrì wǎnhuì!",
+      "translation": {
+        "en": "Welcome to Xiao Tian’s birthday party!"
+      },
+      "audio": null
+    },
+    {
+      "id": "13-3-2",
+      "sceneId": "3",
+      "role": "方华 (Fāng Huá)",
+      "hanzi": "小天，生日快乐！这是给你的礼物。",
+      "pinyin": "Xiǎo Tiān, shēngrì kuàilè! Zhè shì gěi nǐ de lǐwù.",
+      "translation": {
+        "en": "Happy birthday, Xiao Tian! This is a present for you."
+      },
+      "audio": null
+    },
+    {
+      "id": "13-3-3",
+      "sceneId": "3",
+      "role": "小天 (Xiǎo Tiān)",
+      "hanzi": "谢谢您！我能打开看看吗？",
+      "pinyin": "Xièxie nín! Wǒ néng dǎkāi kànkan ma?",
+      "translation": {
+        "en": "Thank you! May I open it?"
+      },
+      "audio": null
+    },
+    {
+      "id": "13-3-4",
+      "sceneId": "3",
+      "role": "方华 (Fāng Huá)",
+      "hanzi": "当然。听说你以后想当画家，是吗？",
+      "pinyin": "Dāngrán. Tīngshuō nǐ yǐhòu xiǎng dāng huàjiā, shì ma?",
+      "translation": {
+        "en": "Of course. I hear you want to be a painter someday. Is that right?"
+      },
+      "audio": null
+    },
+    {
+      "id": "13-3-5",
+      "sceneId": "3",
+      "role": "小天 (Xiǎo Tiān)",
+      "hanzi": "对！是画画儿的笔，我太喜欢了！",
+      "pinyin": "Duì! Shì huà huàr de bǐ, wǒ tài xǐhuan le!",
+      "translation": {
+        "en": "Yes! They’re drawing pens. I love them!"
+      },
+      "audio": null
+    },
+    {
+      "id": "13-3-6",
+      "sceneId": "3",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "他常常一边吃饭一边画画儿，把桌子也画了！",
+      "pinyin": "Tā chángcháng yìbiān chī fàn yìbiān huà huàr, bǎ zhuōzi yě huà le!",
+      "translation": {
+        "en": "He often draws while eating. He’s even drawn on the table!"
+      },
+      "audio": null
+    },
+    {
+      "id": "13-3-7",
+      "sceneId": "3",
+      "role": "方华 (Fāng Huá)",
+      "hanzi": "哈哈，那一定是最漂亮的桌子。",
+      "pinyin": "Hāhā, nà yídìng shì zuì piàoliang de zhuōzi.",
+      "translation": {
+        "en": "Haha, then it must be the most beautiful table."
+      },
+      "audio": null
+    },
+    {
+      "id": "13-4-1",
+      "sceneId": "4",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "我的新邻居是一对夫妻，他们来自英国。",
+      "pinyin": "Wǒ de xīn línjū shì yí duì fūqī, tāmen láizì Yīngguó.",
+      "translation": {
+        "en": "My new neighbors are a married couple. They come from the UK."
+      },
+      "audio": null
+    },
+    {
+      "id": "13-4-2",
+      "sceneId": "4",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "上个星期，我去他们家做客，我们一边喝茶一边聊天儿。",
+      "pinyin": "Shàng ge xīngqī, wǒ qù tāmen jiā zuòkè, wǒmen yìbiān hē chá yìbiān liáotiānr.",
+      "translation": {
+        "en": "Last week I visited their home, and we chatted over tea."
+      },
+      "audio": null
+    },
+    {
+      "id": "13-4-3",
+      "sceneId": "4",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "他们家有一张中国地图，去过的城市都有一个红点。",
+      "pinyin": "Tāmen jiā yǒu yì zhāng Zhōngguó dìtú, qùguo de chéngshì dōu yǒu yí ge hóng diǎn.",
+      "translation": {
+        "en": "They have a map of China at home, with a red dot for every city they’ve been to."
+      },
+      "audio": null
+    },
+    {
+      "id": "13-4-4",
+      "sceneId": "4",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "他们对东方文化很感兴趣，正在学中文。",
+      "pinyin": "Tāmen duì dōngfāng wénhuà hěn gǎnxìngqù, zhèngzài xué Zhōngwén.",
+      "translation": {
+        "en": "They’re very interested in Eastern culture and are learning Chinese."
+      },
+      "audio": null
+    },
+    {
+      "id": "13-4-5",
+      "sceneId": "4",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "我们聊得很开心，直到十一点我才回家。",
+      "pinyin": "Wǒmen liáo de hěn kāixīn, zhídào shíyī diǎn wǒ cái huí jiā.",
+      "translation": {
+        "en": "We had such a good chat that I didn’t go home until eleven."
+      },
+      "audio": null
+    },
+    {
+      "id": "13-4-6",
+      "sceneId": "4",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "今天他们来参加小天的生日晚会，我感到特别高兴。",
+      "pinyin": "Jīntiān tāmen lái cānjiā Xiǎo Tiān de shēngrì wǎnhuì, wǒ gǎndào tèbié gāoxìng.",
+      "translation": {
+        "en": "Today they came to Xiao Tian’s birthday party, and I felt really happy."
       },
       "audio": null
     }
   ],
-  "grammarNotes": [],
+  "grammarNotes": [
+    {
+      "point": "假设复句“……的话，就……” · If (spoken)",
+      "bookPage": 117,
+      "pattern": "condition + 的话，(subject) + 就 + result",
+      "explanation": "的话 comes at the end of the condition and means “if”. It’s more casual than 如果, and you can use both together: 如果……的话.",
+      "examples": [
+        {
+          "hanzi": "你累的话，就休息一下。",
+          "pinyin": "Nǐ lèi dehuà, jiù xiūxi yíxià.",
+          "en": "If you’re tired, have a rest."
+        },
+        {
+          "hanzi": "明天天气好的话，我们就去爬山。",
+          "pinyin": "Míngtiān tiānqì hǎo dehuà, wǒmen jiù qù pá shān.",
+          "en": "If the weather is good tomorrow, we’ll go hiking."
+        }
+      ]
+    },
+    {
+      "point": "“把”字句（4） · 把: how, or in which direction",
+      "bookPage": 119,
+      "pattern": "把 + object + verb + 得 + description；把 + object + verb + direction (进去 / 出来 …)",
+      "explanation": "After the verb, you can also say how the action turned out, with 得, or which way the object moved.",
+      "examples": [
+        {
+          "hanzi": "他把字写得很大。",
+          "pinyin": "Tā bǎ zì xiě de hěn dà.",
+          "en": "He wrote the characters very large."
+        },
+        {
+          "hanzi": "请把书拿出来。",
+          "pinyin": "Qǐng bǎ shū ná chūlai.",
+          "en": "Please take out your books."
+        }
+      ]
+    },
+    {
+      "point": "并列复句“一边……，一边……” · While doing",
+      "bookPage": 120,
+      "pattern": "一边 + verb 1，一边 + verb 2",
+      "explanation": "One person does two actions at the same time. In speech, you can say 边……边…….",
+      "examples": [
+        {
+          "hanzi": "她一边走路，一边打电话。",
+          "pinyin": "Tā yìbiān zǒulù, yìbiān dǎ diànhuà.",
+          "en": "She’s talking on the phone while walking."
+        },
+        {
+          "hanzi": "别一边吃饭一边看手机。",
+          "pinyin": "Bié yìbiān chī fàn yìbiān kàn shǒujī.",
+          "en": "Don’t look at your phone while eating."
+        }
+      ]
+    }
+  ],
   "culturalNotes": [],
-  "comprehensionQuestions": [],
+  "comprehensionQuestions": [
+    {
+      "section": "text",
+      "sceneId": "1",
+      "question": "老张为什么鱼吃得不多？",
+      "options": [
+        "他不喜欢甜的",
+        "他是北方人",
+        "鱼太贵了"
+      ],
+      "explanation": "“我是北方人，鱼吃得不多。”",
+      "id": "h3-13-1",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "1",
+      "question": "吃不完的话，方华会怎么做？",
+      "options": [
+        "拿回家",
+        "请别人吃",
+        "再点一个"
+      ],
+      "explanation": "“我就拿回家给许宁吃。”",
+      "id": "h3-13-2",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "2",
+      "question": "蛋糕在哪儿？",
+      "options": [
+        "桌子上",
+        "还没买",
+        "冰箱里"
+      ],
+      "explanation": "高明把蛋糕放进冰箱里了。",
+      "id": "h3-13-3",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "2",
+      "question": "谁把声音开得太大了？",
+      "options": [
+        "高明",
+        "小天",
+        "何静"
+      ],
+      "explanation": "高明说：“是你把声音开得太大了！”",
+      "id": "h3-13-4",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "3",
+      "question": "方华送了小天什么？",
+      "options": [
+        "桌子",
+        "画画儿的笔",
+        "蛋糕"
+      ],
+      "explanation": "“是画画儿的笔。”",
+      "id": "h3-13-5",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "3",
+      "question": "小天以后想做什么？",
+      "options": [
+        "当画家",
+        "当老师",
+        "当司机"
+      ],
+      "explanation": "“听说你以后想当画家。”",
+      "id": "h3-13-6",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "4",
+      "question": "新邻居对什么感兴趣？",
+      "options": [
+        "东方文化",
+        "做中国菜",
+        "历史"
+      ],
+      "explanation": "“他们对东方文化很感兴趣。”",
+      "id": "h3-13-7",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "4",
+      "question": "那天何静几点回家的？",
+      "options": [
+        "十点",
+        "一点",
+        "十一点"
+      ],
+      "explanation": "“直到十一点我才回家。”",
+      "id": "h3-13-8",
+      "answerIndex": 2
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "他＿＿南方，不太习惯这儿的冬天。",
+      "options": [
+        "感到",
+        "来自",
+        "直到"
+      ],
+      "explanation": "来自 = come from.",
+      "id": "h3-13-9",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "＿＿吧，我会小心的。",
+      "options": [
+        "做客",
+        "放心",
+        "请客"
+      ],
+      "explanation": "放心 = don’t worry.",
+      "id": "h3-13-10",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "今天我＿＿，你们别带钱。",
+      "options": [
+        "请客",
+        "做客",
+        "放心"
+      ],
+      "explanation": "请客 = treat others to a meal.",
+      "id": "h3-13-11",
+      "answerIndex": 0
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "昨天他工作＿＿晚上十点。",
+      "options": [
+        "来自",
+        "一边",
+        "直到"
+      ],
+      "explanation": "直到 = until.",
+      "id": "h3-13-12",
+      "answerIndex": 2
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "他们两个人的爱好＿＿，一个喜欢音乐，一个喜欢体育。",
+      "options": [
+        "一样",
+        "放心",
+        "不同"
+      ],
+      "explanation": "不同 = different.",
+      "id": "h3-13-13",
+      "answerIndex": 2
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "我去北京的时候，买了一张北京＿＿。",
+      "options": [
+        "礼物",
+        "地图",
+        "盘子"
+      ],
+      "explanation": "地图 = map.",
+      "id": "h3-13-14",
+      "answerIndex": 1
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "你不想去＿＿，就在家休息吧。",
+      "options": [
+        "的话",
+        "的时候",
+        "以后"
+      ],
+      "explanation": "condition + 的话，就 …",
+      "id": "h3-13-15",
+      "answerIndex": 0
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "哪个是对的？",
+      "options": [
+        "他把球踢进去了。",
+        "他把踢进去球了。",
+        "他把球进去踢了。"
+      ],
+      "explanation": "把 + object + verb + direction.",
+      "id": "h3-13-16",
+      "answerIndex": 0
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "他＿＿听音乐＿＿写作业。",
+      "options": [
+        "或者……或者……",
+        "越……越……",
+        "一边……一边……"
+      ],
+      "explanation": "Two actions at the same time.",
+      "id": "h3-13-17",
+      "answerIndex": 2
+    }
+  ],
   "shadowingPractice": {
     "enabled": true,
     "mode": "line-by-line"
   },
   "status": "ready",
   "curriculum": "hsk3",
-  "targetVocabularyIds": ["laizi", "yingguo"],
-  "authoringNote": "Original dialogue aligned to the lesson topic; translations and tone-marked pinyin are supplied for every turn."
+  "targetVocabularyIds": [
+    "qingke",
+    "dian",
+    "beifang",
+    "nanfang",
+    "zuofa",
+    "bu-tong",
+    "dehua",
+    "jia",
+    "zuoke",
+    "linju",
+    "fang",
+    "fangxin",
+    "jiu-2",
+    "panzi",
+    "keren",
+    "wanhui",
+    "liwu",
+    "huajia",
+    "yibian",
+    "fuqi",
+    "laizi",
+    "yingguo",
+    "liaotianr",
+    "ditu",
+    "dongfang",
+    "wenhua",
+    "zhidao",
+    "gandao"
+  ],
+  "authoringNote": "Original texts and exercises. Lesson order, word list and grammar points follow New HSK Course 3 (FLTRP), Lesson 13.",
+  "textbook": {
+    "name": "新HSK教程3",
+    "lesson": 13,
+    "page": 115
+  },
+  "scenes": [
+    {
+      "id": "1",
+      "title": {
+        "zh": "方华请客",
+        "en": "Fang Hua’s treat"
+      }
+    },
+    {
+      "id": "2",
+      "title": {
+        "zh": "客人快来了",
+        "en": "Guests are coming soon"
+      }
+    },
+    {
+      "id": "3",
+      "title": {
+        "zh": "小天的生日",
+        "en": "Xiao Tian’s birthday"
+      }
+    },
+    {
+      "id": "4",
+      "title": {
+        "zh": "我的新邻居",
+        "en": "My new neighbors"
+      }
+    }
+  ]
 }

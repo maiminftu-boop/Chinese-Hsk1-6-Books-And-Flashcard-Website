@@ -5,63 +5,679 @@
   "status": "ready",
   "title": {
     "zh": "第9课：打不好没关系",
-    "en": "Lesson 9: It’s fine if you don’t play well",
+    "en": "Lesson 9: It doesn’t matter if you don’t play well",
     "ar": "الدرس 9: لا بأس إن لم تلعب جيداً"
   },
-  "targetVocabularyIds": ["bisai", "canjia", "chengji", "jinzhang", "wangqiu"],
+  "targetVocabularyIds": [
+    "xiaoyuan",
+    "ka",
+    "qiuchang",
+    "jihu",
+    "weile",
+    "canjia",
+    "yundonghui",
+    "lian-2",
+    "wangqiu",
+    "bisai",
+    "jinzhang",
+    "nansheng",
+    "haoduo",
+    "zhishi",
+    "dedao",
+    "lianxi",
+    "hui",
+    "pijiu",
+    "zhuyao",
+    "yundongyuan",
+    "shoudao-2",
+    "yingxiang",
+    "defen",
+    "tiyu",
+    "aoyunhui",
+    "shijie",
+    "liu-changchun",
+    "chengji"
+  ],
   "dialogue": [
     {
       "id": "9-1-1",
-      "role": "林然 (Lín Rán)",
-      "hanzi": "今天的网球比赛我能参加吗？我有点儿紧张。",
-      "pinyin": "Jīntiān de wǎngqiú bǐsài wǒ néng cānjiā ma? Wǒ yǒudiǎnr jǐnzhāng.",
+      "sceneId": "1",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "安娜，这是你的校园卡吧？你忘在球场了。",
+      "pinyin": "Ānnà, zhè shì nǐ de xiàoyuán kǎ ba? Nǐ wàng zài qiúchǎng le.",
       "translation": {
-        "en": "Can I join today’s tennis match? I’m a little nervous.",
-        "ar": "هل يمكنني المشاركة في مباراة التنس اليوم؟ أشعر ببعض التوتر."
+        "en": "Anna, this is your campus card, isn’t it? You left it at the court."
       },
       "audio": null
     },
     {
       "id": "9-1-2",
-      "role": "许安 (Xǔ Ān)",
-      "hanzi": "当然能，成绩不重要，大家出来锻炼就好。",
-      "pinyin": "Dāngrán néng, chéngjì bù zhòngyào, dàjiā chūlái duànliàn jiù hǎo.",
+      "sceneId": "1",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "太谢谢了！没有这张卡，我几乎哪儿都进不去。",
+      "pinyin": "Tài xièxie le! Méiyǒu zhè zhāng kǎ, wǒ jīhū nǎr dōu jìn bu qù.",
       "translation": {
-        "en": "Of course. The score doesn’t matter; we’re here to exercise.",
-        "ar": "بالطبع، فالنتيجة ليست مهمة، نحن هنا لممارسة الرياضة."
+        "en": "Thank you so much! Without this card, I can hardly get in anywhere."
       },
       "audio": null
     },
     {
       "id": "9-1-3",
-      "role": "林然 (Lín Rán)",
-      "hanzi": "那我先热身，要是打不好也没关系。",
-      "pinyin": "Nà wǒ xiān rèshēn, yàoshi dǎ bù hǎo yě méi guānxi.",
+      "sceneId": "1",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "你最近每天都去球场吗？",
+      "pinyin": "Nǐ zuìjìn měi tiān dōu qù qiúchǎng ma?",
       "translation": {
-        "en": "I’ll warm up first. It’s fine if I don’t play well.",
-        "ar": "سأبدأ بالإحماء، ولا بأس إن لم ألعب جيداً."
+        "en": "Have you been going to the court every day lately?"
       },
       "audio": null
     },
     {
       "id": "9-1-4",
-      "role": "许安 (Xǔ Ān)",
-      "hanzi": "对，等比赛结束我们再一起看分数。",
-      "pinyin": "Duì, děng bǐsài jiéshù wǒmen zài yìqǐ kàn fēnshù.",
+      "sceneId": "1",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "对，为了参加运动会，我天天都练网球。",
+      "pinyin": "Duì, wèile cānjiā yùndònghuì, wǒ tiāntiān dōu liàn wǎngqiú.",
       "translation": {
-        "en": "Right. We can look at the score together after the match.",
-        "ar": "صحيح، سنراجع النتيجة معاً بعد انتهاء المباراة."
+        "en": "Yes. I’ve been practising tennis every day for the sports meet."
+      },
+      "audio": null
+    },
+    {
+      "id": "9-1-5",
+      "sceneId": "1",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "你以前参加过比赛吗？",
+      "pinyin": "Nǐ yǐqián cānjiāguo bǐsài ma?",
+      "translation": {
+        "en": "Have you been in a competition before?"
+      },
+      "audio": null
+    },
+    {
+      "id": "9-1-6",
+      "sceneId": "1",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "没有，这是第一次，我有点儿紧张。",
+      "pinyin": "Méiyǒu, zhè shì dì-yī cì, wǒ yǒudiǎnr jǐnzhāng.",
+      "translation": {
+        "en": "No, this is the first time. I’m a bit nervous."
+      },
+      "audio": null
+    },
+    {
+      "id": "9-1-7",
+      "sceneId": "1",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "别紧张，那天我们几个男生都去看你！",
+      "pinyin": "Bié jǐnzhāng, nà tiān wǒmen jǐ ge nánshēng dōu qù kàn nǐ!",
+      "translation": {
+        "en": "Don’t be nervous. A few of us guys will all come and watch you that day!"
+      },
+      "audio": null
+    },
+    {
+      "id": "9-1-8",
+      "sceneId": "1",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "那我就更紧张了！",
+      "pinyin": "Nà wǒ jiù gèng jǐnzhāng le!",
+      "translation": {
+        "en": "Then I’ll be even more nervous!"
+      },
+      "audio": null
+    },
+    {
+      "id": "9-2-1",
+      "sceneId": "2",
+      "role": "林然 (Lín Rán)",
+      "hanzi": "安娜，下午跟我们打羽毛球吧。",
+      "pinyin": "Ānnà, xiàwǔ gēn wǒmen dǎ yǔmáoqiú ba.",
+      "translation": {
+        "en": "Anna, come and play badminton with us this afternoon."
+      },
+      "audio": null
+    },
+    {
+      "id": "9-2-2",
+      "sceneId": "2",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "我好多年没打了，可能打不好。",
+      "pinyin": "Wǒ hǎoduō nián méi dǎ le, kěnéng dǎ bu hǎo.",
+      "translation": {
+        "en": "I haven’t played for years. I may not play well."
+      },
+      "audio": null
+    },
+    {
+      "id": "9-2-3",
+      "sceneId": "2",
+      "role": "林然 (Lín Rán)",
+      "hanzi": "没关系，我们只是玩儿，不是比赛。",
+      "pinyin": "Méi guānxi, wǒmen zhǐshì wánr, bú shì bǐsài.",
+      "translation": {
+        "en": "It doesn’t matter. We’re just playing. It’s not a competition."
+      },
+      "audio": null
+    },
+    {
+      "id": "9-2-4",
+      "sceneId": "2",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "你打得那么快，我接得到吗？",
+      "pinyin": "Nǐ dǎ de nàme kuài, wǒ jiē de dào ma?",
+      "translation": {
+        "en": "You hit so fast. Will I be able to return it?"
+      },
+      "audio": null
+    },
+    {
+      "id": "9-2-5",
+      "sceneId": "2",
+      "role": "林然 (Lín Rán)",
+      "hanzi": "我打慢一点儿，你一定接得到。",
+      "pinyin": "Wǒ dǎ màn yìdiǎnr, nǐ yídìng jiē de dào.",
+      "translation": {
+        "en": "I’ll hit more slowly. You’ll be able to for sure."
+      },
+      "audio": null
+    },
+    {
+      "id": "9-2-6",
+      "sceneId": "2",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "那我先跟你练习两回。",
+      "pinyin": "Nà wǒ xiān gēn nǐ liànxí liǎng huí.",
+      "translation": {
+        "en": "Then I’ll practise with you a couple of times first."
+      },
+      "audio": null
+    },
+    {
+      "id": "9-2-7",
+      "sceneId": "2",
+      "role": "林然 (Lín Rán)",
+      "hanzi": "咱们四点就去吧，晚了就找不到球场了。",
+      "pinyin": "Zánmen sì diǎn jiù qù ba, wǎnle jiù zhǎo bu dào qiúchǎng le.",
+      "translation": {
+        "en": "Let’s go at four. If we’re late, we won’t be able to find a court."
+      },
+      "audio": null
+    },
+    {
+      "id": "9-3-1",
+      "sceneId": "3",
+      "role": "赵阳 (Zhào Yáng)",
+      "hanzi": "比赛开始了，你们快来！",
+      "pinyin": "Bǐsài kāishǐ le, nǐmen kuài lái!",
+      "translation": {
+        "en": "The match has started. Come quickly!"
+      },
+      "audio": null
+    },
+    {
+      "id": "9-3-2",
+      "sceneId": "3",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "你们先看，我去拿几瓶啤酒。",
+      "pinyin": "Nǐmen xiān kàn, wǒ qù ná jǐ píng píjiǔ.",
+      "translation": {
+        "en": "You start watching. I’ll get a few bottles of beer."
+      },
+      "audio": null
+    },
+    {
+      "id": "9-3-3",
+      "sceneId": "3",
+      "role": "林然 (Lín Rán)",
+      "hanzi": "他们今天怎么了？踢了半个小时，一分也没得到。",
+      "pinyin": "Tāmen jīntiān zěnme le? Tīle bàn ge xiǎoshí, yì fēn yě méi dédào.",
+      "translation": {
+        "en": "What’s wrong with them today? Half an hour and they haven’t got a single point."
+      },
+      "audio": null
+    },
+    {
+      "id": "9-3-4",
+      "sceneId": "3",
+      "role": "赵阳 (Zhào Yáng)",
+      "hanzi": "两个主要的运动员病了，没参加。",
+      "pinyin": "Liǎng ge zhǔyào de yùndòngyuán bìng le, méi cānjiā.",
+      "translation": {
+        "en": "Two of the main players are ill and aren’t playing."
+      },
+      "audio": null
+    },
+    {
+      "id": "9-3-5",
+      "sceneId": "3",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "其他人也受到了影响，越踢越慢。",
+      "pinyin": "Qítā rén yě shòudàole yǐngxiǎng, yuè tī yuè màn.",
+      "translation": {
+        "en": "The others are affected too. They’re getting slower and slower."
+      },
+      "audio": null
+    },
+    {
+      "id": "9-3-6",
+      "sceneId": "3",
+      "role": "林然 (Lín Rán)",
+      "hanzi": "我越看越着急，看不下去了。",
+      "pinyin": "Wǒ yuè kàn yuè zháojí, kàn bu xiàqu le.",
+      "translation": {
+        "en": "The more I watch, the more worried I get. I can’t go on watching."
+      },
+      "audio": null
+    },
+    {
+      "id": "9-3-7",
+      "sceneId": "3",
+      "role": "赵阳 (Zhào Yáng)",
+      "hanzi": "快看，十号！进了！",
+      "pinyin": "Kuài kàn, shí hào! Jìn le!",
+      "translation": {
+        "en": "Look, number ten! It’s in!"
+      },
+      "audio": null
+    },
+    {
+      "id": "9-3-8",
+      "sceneId": "3",
+      "role": "林然 (Lín Rán)",
+      "hanzi": "终于得分了！",
+      "pinyin": "Zhōngyú défēn le!",
+      "translation": {
+        "en": "They’ve finally scored!"
+      },
+      "audio": null
+    },
+    {
+      "id": "9-4-1",
+      "sceneId": "4",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "我喜欢看体育比赛，最喜欢的是奥运会。",
+      "pinyin": "Wǒ xǐhuan kàn tǐyù bǐsài, zuì xǐhuan de shì Àoyùnhuì.",
+      "translation": {
+        "en": "I like watching sports, and the Olympics are my favourite."
+      },
+      "audio": null
+    },
+    {
+      "id": "9-4-2",
+      "sceneId": "4",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "奥运会四年一次，世界上好多运动员都想参加。",
+      "pinyin": "Àoyùnhuì sì nián yí cì, shìjiè shang hǎoduō yùndòngyuán dōu xiǎng cānjiā.",
+      "translation": {
+        "en": "The Olympics are held every four years, and a great many athletes in the world want to take part."
+      },
+      "audio": null
+    },
+    {
+      "id": "9-4-3",
+      "sceneId": "4",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "一九三二年，刘长春参加了奥运会，他是第一个参加奥运会的中国运动员。",
+      "pinyin": "Yī jiǔ sān èr nián, Liú Chángchūn cānjiāle Àoyùnhuì, tā shì dì-yī ge cānjiā Àoyùnhuì de Zhōngguó yùndòngyuán.",
+      "translation": {
+        "en": "In 1932, Liu Changchun took part in the Olympics. He was the first Chinese athlete to do so."
+      },
+      "audio": null
+    },
+    {
+      "id": "9-4-4",
+      "sceneId": "4",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "为了参加比赛，他在路上走了二十多天，几乎没休息好。",
+      "pinyin": "Wèile cānjiā bǐsài, tā zài lùshang zǒule èrshí duō tiān, jīhū méi xiūxi hǎo.",
+      "translation": {
+        "en": "To take part, he travelled for more than twenty days and hardly got any proper rest."
+      },
+      "audio": null
+    },
+    {
+      "id": "9-4-5",
+      "sceneId": "4",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "他的成绩不太好，但是大家都记住了他。",
+      "pinyin": "Tā de chéngjì bú tài hǎo, dànshì dàjiā dōu jì zhùle tā.",
+      "translation": {
+        "en": "His results were not very good, but everyone remembered him."
+      },
+      "audio": null
+    },
+    {
+      "id": "9-4-6",
+      "sceneId": "4",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "我觉得成绩不是最主要的，去参加就很好！",
+      "pinyin": "Wǒ juéde chéngjì bú shì zuì zhǔyào de, qù cānjiā jiù hěn hǎo!",
+      "translation": {
+        "en": "I think results aren’t the main thing. Taking part is already great!"
       },
       "audio": null
     }
   ],
-  "grammarNotes": [],
+  "grammarNotes": [
+    {
+      "point": "目的复句“为了……，……” · In order to",
+      "bookPage": 78,
+      "pattern": "为了 + purpose，action",
+      "explanation": "为了 introduces the purpose, and the second part says what someone does to reach it.",
+      "examples": [
+        {
+          "hanzi": "为了学好汉语，他每天都听中文歌。",
+          "pinyin": "Wèile xué hǎo Hànyǔ, tā měi tiān dōu tīng Zhōngwén gē.",
+          "en": "To learn Chinese well, he listens to Chinese songs every day."
+        },
+        {
+          "hanzi": "为了健康，爸爸开始跑步了。",
+          "pinyin": "Wèile jiànkāng, bàba kāishǐ pǎobù le.",
+          "en": "Dad has started running for his health."
+        }
+      ]
+    },
+    {
+      "point": "可能补语 · Can or can’t manage to",
+      "bookPage": 79,
+      "pattern": "verb + 得 + result / direction；verb + 不 + result / direction",
+      "explanation": "Put 得 or 不 between a verb and its result to say whether something can be done. For a question, add 吗 or use both forms: 听得懂听不懂.",
+      "examples": [
+        {
+          "hanzi": "字太小了，我看不见。",
+          "pinyin": "Zì tài xiǎo le, wǒ kàn bu jiàn.",
+          "en": "The characters are too small. I can’t see them."
+        },
+        {
+          "hanzi": "这么多菜，你吃得完吗？",
+          "pinyin": "Zhème duō cài, nǐ chī de wán ma?",
+          "en": "So many dishes! Can you finish them?"
+        }
+      ]
+    },
+    {
+      "point": "固定格式“越 A 越 B” · The more …, the more",
+      "bookPage": 81,
+      "pattern": "越 + A + 越 + B",
+      "explanation": "B changes together with A. A and B can be verbs or adjectives.",
+      "examples": [
+        {
+          "hanzi": "雨越下越大。",
+          "pinyin": "Yǔ yuè xià yuè dà.",
+          "en": "It’s raining harder and harder."
+        },
+        {
+          "hanzi": "朋友越多越好。",
+          "pinyin": "Péngyou yuè duō yuè hǎo.",
+          "en": "The more friends, the better."
+        }
+      ]
+    }
+  ],
   "culturalNotes": [],
-  "comprehensionQuestions": [],
+  "comprehensionQuestions": [
+    {
+      "section": "text",
+      "sceneId": "1",
+      "question": "许安给了安娜什么？",
+      "options": [
+        "校园卡",
+        "网球",
+        "比赛的票"
+      ],
+      "explanation": "“这是你的校园卡吧？”",
+      "id": "h3-9-1",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "1",
+      "question": "安娜为什么天天练网球？",
+      "options": [
+        "想锻炼身体",
+        "许安让她练",
+        "要参加运动会"
+      ],
+      "explanation": "“为了参加运动会。”",
+      "id": "h3-9-2",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "2",
+      "question": "安娜担心什么？",
+      "options": [
+        "找不到林然",
+        "自己打不好",
+        "天气不好"
+      ],
+      "explanation": "“我可能打不好。”",
+      "id": "h3-9-3",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "2",
+      "question": "他们为什么四点就去？",
+      "options": [
+        "五点要上课",
+        "晚了没有球场",
+        "林然晚上有事"
+      ],
+      "explanation": "“晚了就找不到球场了。”",
+      "id": "h3-9-4",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "3",
+      "question": "他们为什么踢得不好？",
+      "options": [
+        "主要的运动员没参加",
+        "天气太热了",
+        "球场不好"
+      ],
+      "explanation": "“两个主要的运动员病了。”",
+      "id": "h3-9-5",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "3",
+      "question": "他们喜欢的运动员得分了吗？",
+      "options": [
+        "一直没得分",
+        "比赛还没开始",
+        "得分了"
+      ],
+      "explanation": "“终于得分了！”",
+      "id": "h3-9-6",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "4",
+      "question": "许安最喜欢看什么？",
+      "options": [
+        "网球比赛",
+        "学校的运动会",
+        "奥运会"
+      ],
+      "explanation": "“最喜欢的是奥运会。”",
+      "id": "h3-9-7",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "4",
+      "question": "刘长春是谁？",
+      "options": [
+        "网球成绩最好的运动员",
+        "第一个参加奥运会的中国运动员",
+        "许安的老师"
+      ],
+      "explanation": "“他是第一个参加奥运会的中国运动员。”",
+      "id": "h3-9-8",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "这次考试，他的＿＿非常好。",
+      "options": [
+        "成绩",
+        "比赛",
+        "影响"
+      ],
+      "explanation": "成绩 = result, grade.",
+      "id": "h3-9-9",
+      "answerIndex": 0
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "明天要考试，我有点儿＿＿。",
+      "options": [
+        "紧张",
+        "主要",
+        "开心"
+      ],
+      "explanation": "紧张 = nervous.",
+      "id": "h3-9-10",
+      "answerIndex": 0
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "他＿＿每天都来，只有星期天不来。",
+      "options": [
+        "只是",
+        "为了",
+        "几乎"
+      ],
+      "explanation": "几乎 = almost.",
+      "id": "h3-9-11",
+      "answerIndex": 2
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "我没生病，＿＿有点儿累。",
+      "options": [
+        "几乎",
+        "只是",
+        "主要"
+      ],
+      "explanation": "只是 = just, only.",
+      "id": "h3-9-12",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "昨天没睡好，＿＿了今天的学习。",
+      "options": [
+        "参加",
+        "影响",
+        "得到"
+      ],
+      "explanation": "影响 = affect.",
+      "id": "h3-9-13",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "你想＿＿学校的运动会吗？",
+      "options": [
+        "参加",
+        "受到",
+        "得分"
+      ],
+      "explanation": "参加 = take part in.",
+      "id": "h3-9-14",
+      "answerIndex": 0
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "＿＿早点儿到家，他坐了飞机。",
+      "options": [
+        "因为了",
+        "越",
+        "为了"
+      ],
+      "explanation": "为了 introduces the purpose.",
+      "id": "h3-9-15",
+      "answerIndex": 2
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "他说得太快，我＿＿。",
+      "options": [
+        "不听懂",
+        "听懂不",
+        "听不懂"
+      ],
+      "explanation": "verb + 不 + result: not able to.",
+      "id": "h3-9-16",
+      "answerIndex": 2
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "这本书我＿＿看＿＿喜欢。",
+      "options": [
+        "又……又……",
+        "越……越……",
+        "一……就……"
+      ],
+      "explanation": "越 A 越 B: B grows with A.",
+      "id": "h3-9-17",
+      "answerIndex": 1
+    }
+  ],
   "shadowingPractice": {
     "enabled": true,
     "mode": "line-by-line"
   },
-  "authoringNote": "Original dialogue aligned to the lesson topic; translations and tone-marked pinyin are supplied for every turn.",
-  "curriculum": "hsk3"
+  "authoringNote": "Original texts and exercises. Lesson order, word list and grammar points follow New HSK Course 3 (FLTRP), Lesson 9.",
+  "curriculum": "hsk3",
+  "textbook": {
+    "name": "新HSK教程3",
+    "lesson": 9,
+    "page": 76
+  },
+  "scenes": [
+    {
+      "id": "1",
+      "title": {
+        "zh": "校园卡",
+        "en": "The campus card"
+      }
+    },
+    {
+      "id": "2",
+      "title": {
+        "zh": "一起打球吧",
+        "en": "Let’s play together"
+      }
+    },
+    {
+      "id": "3",
+      "title": {
+        "zh": "看足球比赛",
+        "en": "Watching a football match"
+      }
+    },
+    {
+      "id": "4",
+      "title": {
+        "zh": "许安的演讲",
+        "en": "Xu An’s talk"
+      }
+    }
+  ]
 }

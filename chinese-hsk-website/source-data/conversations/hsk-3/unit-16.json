@@ -5,64 +5,696 @@
   "contentType": "dialogue",
   "title": {
     "zh": "第16课：我听说有的熊猫出国了",
-    "en": "Lesson 16: Some pandas have gone abroad",
+    "en": "Lesson 16: I heard that some pandas have gone abroad",
     "ar": "الدرس 16: سمعت أن بعض الباندا سافرت إلى الخارج"
   },
   "dialogue": [
     {
       "id": "16-1-1",
-      "role": "林然 (Lín Rán)",
-      "hanzi": "我听说有的熊猫去国外生活了，是真的吗？",
-      "pinyin": "Wǒ tīngshuō yǒude xióngmāo qù guówài shēnghuó le, shì zhēn de ma?",
+      "sceneId": "1",
+      "role": "乐乐 (Lèle)",
+      "hanzi": "这只小猫真可爱！你们照顾它多长时间了？",
+      "pinyin": "Zhè zhǐ xiǎo māo zhēn kě'ài! Nǐmen zhàogù tā duō cháng shíjiān le?",
       "translation": {
-        "en": "I heard some pandas have gone to live abroad. Is that true?",
-        "ar": "سمعت أن بعض حيوانات الباندا تعيش في الخارج. هل هذا صحيح؟"
+        "en": "This kitten is so cute! How long have you been looking after it?"
       },
       "audio": null
     },
     {
       "id": "16-1-2",
-      "role": "许安 (Xǔ Ān)",
-      "hanzi": "是真的，它们会住在动物园里，也会得到照顾。",
-      "pinyin": "Shì zhēn de, tāmen huì zhù zài dòngwùyuán lǐ, yě huì dédào zhàogù.",
+      "sceneId": "1",
+      "role": "服务员 (Fúwùyuán)",
+      "hanzi": "半年多了。它来的时候又脏又瘦。",
+      "pinyin": "Bàn nián duō le. Tā lái de shíhou yòu zàng yòu shòu.",
       "translation": {
-        "en": "Yes. They live in zoos and are cared for there.",
-        "ar": "نعم، تعيش في حدائق الحيوان وتحظى بالعناية هناك."
+        "en": "More than half a year. It was dirty and thin when it came."
       },
       "audio": null
     },
     {
       "id": "16-1-3",
-      "role": "林然 (Lín Rán)",
-      "hanzi": "那人们还能常常去看它们吗？",
-      "pinyin": "Nà rénmen hái néng chángcháng qù kàn tāmen ma?",
+      "sceneId": "1",
+      "role": "乐乐 (Lèle)",
+      "hanzi": "现在一点儿也不脏了，四只脚全是白的！",
+      "pinyin": "Xiànzài yìdiǎnr yě bú zàng le, sì zhǐ jiǎo quán shì bái de!",
       "translation": {
-        "en": "Can people still visit them often?",
-        "ar": "وهل يستطيع الناس زيارتها كثيراً؟"
+        "en": "It’s not dirty at all now. All four of its paws are white!"
       },
       "audio": null
     },
     {
       "id": "16-1-4",
-      "role": "许安 (Xǔ Ān)",
-      "hanzi": "当然可以，很多人专门去动物园看熊猫。",
-      "pinyin": "Dāngrán kěyǐ, hěn duō rén zhuānmén qù dòngwùyuán kàn xióngmāo.",
+      "sceneId": "1",
+      "role": "服务员 (Fúwùyuán)",
+      "hanzi": "它现在认得我了，我一来，它就跑到我身边。",
+      "pinyin": "Tā xiànzài rènde wǒ le, wǒ yì lái, tā jiù pǎo dào wǒ shēnbiān.",
       "translation": {
-        "en": "Of course. Many people go to the zoo just to see pandas.",
-        "ar": "بالطبع، فكثير من الناس يذهبون إلى حديقة الحيوان لرؤية الباندا."
+        "en": "It knows me now. As soon as I come, it runs to my side."
+      },
+      "audio": null
+    },
+    {
+      "id": "16-1-5",
+      "sceneId": "1",
+      "role": "乐乐 (Lèle)",
+      "hanzi": "它一会儿爬到椅子上，一会儿爬到我身上！",
+      "pinyin": "Tā yíhuìr pá dào yǐzi shang, yíhuìr pá dào wǒ shēn shang!",
+      "translation": {
+        "en": "One moment it’s climbing on the chair, the next it’s climbing on me!"
+      },
+      "audio": null
+    },
+    {
+      "id": "16-1-6",
+      "sceneId": "1",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "看来它很喜欢你。",
+      "pinyin": "Kànlái tā hěn xǐhuan nǐ.",
+      "translation": {
+        "en": "It seems to like you a lot."
+      },
+      "audio": null
+    },
+    {
+      "id": "16-1-7",
+      "sceneId": "1",
+      "role": "乐乐 (Lèle)",
+      "hanzi": "妈妈，咱们也养一只吧！",
+      "pinyin": "Māma, zánmen yě yǎng yì zhǐ ba!",
+      "translation": {
+        "en": "Mum, let’s get one too!"
+      },
+      "audio": null
+    },
+    {
+      "id": "16-1-8",
+      "sceneId": "1",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "你们上学，我们上班，谁照顾它呢？周末我带你们去动物园吧。",
+      "pinyin": "Nǐmen shàngxué, wǒmen shàngbān, shéi zhàogù tā ne? Zhōumò wǒ dài nǐmen qù dòngwùyuán ba.",
+      "translation": {
+        "en": "You’re at school and we’re at work. Who would look after it? I’ll take you to the zoo this weekend instead."
+      },
+      "audio": null
+    },
+    {
+      "id": "16-2-1",
+      "sceneId": "2",
+      "role": "小天 (Xiǎo Tiān)",
+      "hanzi": "妈妈，大熊猫是猫吗？",
+      "pinyin": "Māma, dàxióngmāo shì māo ma?",
+      "translation": {
+        "en": "Mum, is the giant panda a cat?"
+      },
+      "audio": null
+    },
+    {
+      "id": "16-2-2",
+      "sceneId": "2",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "不是，其实它跟猫没有关系。",
+      "pinyin": "Bú shì, qíshí tā gēn māo méiyǒu guānxì.",
+      "translation": {
+        "en": "No. Actually, it has nothing to do with cats."
+      },
+      "audio": null
+    },
+    {
+      "id": "16-2-3",
+      "sceneId": "2",
+      "role": "小天 (Xiǎo Tiān)",
+      "hanzi": "真奇怪！那为什么叫“猫”？",
+      "pinyin": "Zhēn qíguài! Nà wèishénme jiào “māo”?",
+      "translation": {
+        "en": "How strange! Then why is it called a “cat”?"
+      },
+      "audio": null
+    },
+    {
+      "id": "16-2-4",
+      "sceneId": "2",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "关于这个名字，有一个小故事，我回家再给你讲。",
+      "pinyin": "Guānyú zhège míngzi, yǒu yí ge xiǎo gùshi, wǒ huí jiā zài gěi nǐ jiǎng.",
+      "translation": {
+        "en": "There’s a little story about the name. I’ll tell you at home."
+      },
+      "audio": null
+    },
+    {
+      "id": "16-2-5",
+      "sceneId": "2",
+      "role": "小天 (Xiǎo Tiān)",
+      "hanzi": "它为什么是国宝？",
+      "pinyin": "Tā wèishénme shì guóbǎo?",
+      "translation": {
+        "en": "Why is it a national treasure?"
+      },
+      "audio": null
+    },
+    {
+      "id": "16-2-6",
+      "sceneId": "2",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "因为只有中国有野生大熊猫，全世界的人都喜爱它。",
+      "pinyin": "Yīnwèi zhǐyǒu Zhōngguó yǒu yěshēng dàxióngmāo, quán shìjiè de rén dōu xǐ'ài tā.",
+      "translation": {
+        "en": "Because only China has wild giant pandas, and people all over the world love them."
+      },
+      "audio": null
+    },
+    {
+      "id": "16-2-7",
+      "sceneId": "2",
+      "role": "小天 (Xiǎo Tiān)",
+      "hanzi": "我听说有的熊猫出国了，它们会想家吗？",
+      "pinyin": "Wǒ tīngshuō yǒude xióngmāo chūguó le, tāmen huì xiǎng jiā ma?",
+      "translation": {
+        "en": "I heard some pandas have gone abroad. Do they miss home?"
+      },
+      "audio": null
+    },
+    {
+      "id": "16-2-8",
+      "sceneId": "2",
+      "role": "乐乐 (Lèle)",
+      "hanzi": "小天，你今天比平时多问了十个问题！",
+      "pinyin": "Xiǎo Tiān, nǐ jīntiān bǐ píngshí duō wènle shí ge wèntí!",
+      "translation": {
+        "en": "Xiao Tian, you’ve asked ten more questions than usual today!"
+      },
+      "audio": null
+    },
+    {
+      "id": "16-3-1",
+      "sceneId": "3",
+      "role": "乐乐 (Lèle)",
+      "hanzi": "你们看，它一会儿爬上去，一会儿爬下来，真可爱！",
+      "pinyin": "Nǐmen kàn, tā yíhuìr pá shàngqu, yíhuìr pá xiàlai, zhēn kě'ài!",
+      "translation": {
+        "en": "Look, it climbs up and then climbs down. So cute!"
+      },
+      "audio": null
+    },
+    {
+      "id": "16-3-2",
+      "sceneId": "3",
+      "role": "小天 (Xiǎo Tiān)",
+      "hanzi": "它张着嘴，好像还没吃饱。",
+      "pinyin": "Tā zhāngzhe zuǐ, hǎoxiàng hái méi chī bǎo.",
+      "translation": {
+        "en": "Its mouth is open. It seems it’s still hungry."
+      },
+      "audio": null
+    },
+    {
+      "id": "16-3-3",
+      "sceneId": "3",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "一般来说，大熊猫一天要吃十几个小时竹子。",
+      "pinyin": "Yìbān lái shuō, dàxióngmāo yì tiān yào chī shí jǐ ge xiǎoshí zhúzi.",
+      "translation": {
+        "en": "Generally, giant pandas eat bamboo for more than ten hours a day."
+      },
+      "audio": null
+    },
+    {
+      "id": "16-3-4",
+      "sceneId": "3",
+      "role": "小天 (Xiǎo Tiān)",
+      "hanzi": "那只怎么半天都没起来？",
+      "pinyin": "Nà zhǐ zěnme bàntiān dōu méi qǐlai?",
+      "translation": {
+        "en": "Why hasn’t that one got up for so long?"
+      },
+      "audio": null
+    },
+    {
+      "id": "16-3-5",
+      "sceneId": "3",
+      "role": "乐乐 (Lèle)",
+      "hanzi": "看不见它的脸，可能在睡觉吧。",
+      "pinyin": "Kàn bu jiàn tā de liǎn, kěnéng zài shuìjiào ba.",
+      "translation": {
+        "en": "I can’t see its face. Maybe it’s sleeping."
+      },
+      "audio": null
+    },
+    {
+      "id": "16-3-6",
+      "sceneId": "3",
+      "role": "小天 (Xiǎo Tiān)",
+      "hanzi": "吃了就睡，睡了就吃，我也想当大熊猫！",
+      "pinyin": "Chīle jiù shuì, shuìle jiù chī, wǒ yě xiǎng dāng dàxióngmāo!",
+      "translation": {
+        "en": "Eat and sleep, sleep and eat. I want to be a panda too!"
+      },
+      "audio": null
+    },
+    {
+      "id": "16-3-7",
+      "sceneId": "3",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "那你的作业谁写？",
+      "pinyin": "Nà nǐ de zuòyè shéi xiě?",
+      "translation": {
+        "en": "Then who’ll do your homework?"
+      },
+      "audio": null
+    },
+    {
+      "id": "16-4-1",
+      "sceneId": "4",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "这个周末，我带乐乐和小天去了动物园。",
+      "pinyin": "Zhège zhōumò, wǒ dài Lèle hé Xiǎo Tiān qùle dòngwùyuán.",
+      "translation": {
+        "en": "This weekend, I took Lele and Xiao Tian to the zoo."
+      },
+      "audio": null
+    },
+    {
+      "id": "16-4-2",
+      "sceneId": "4",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "周末的游客多，所以我们比别人早到了半个小时。",
+      "pinyin": "Zhōumò de yóukè duō, suǒyǐ wǒmen bǐ biérén zǎo dàole bàn ge xiǎoshí.",
+      "translation": {
+        "en": "There are many visitors on weekends, so we got there half an hour earlier than others."
+      },
+      "audio": null
+    },
+    {
+      "id": "16-4-3",
+      "sceneId": "4",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "那儿有很多动物，但是大人和孩子都最喜欢大熊猫。",
+      "pinyin": "Nàr yǒu hěn duō dòngwù, dànshì dàren hé háizi dōu zuì xǐhuan dàxióngmāo.",
+      "translation": {
+        "en": "There are many animals there, but adults and children alike love the giant pandas most."
+      },
+      "audio": null
+    },
+    {
+      "id": "16-4-4",
+      "sceneId": "4",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "小天看了半天，叫他吃饭他也不走。",
+      "pinyin": "Xiǎo Tiān kànle bàntiān, jiào tā chī fàn tā yě bù zǒu.",
+      "translation": {
+        "en": "Xiao Tian watched for ages and wouldn’t leave even when I called him to eat."
+      },
+      "audio": null
+    },
+    {
+      "id": "16-4-5",
+      "sceneId": "4",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "在回家的路上，他一直在问关于大熊猫的问题。",
+      "pinyin": "Zài huí jiā de lùshang, tā yìzhí zài wèn guānyú dàxióngmāo de wèntí.",
+      "translation": {
+        "en": "On the way home, he kept asking questions about giant pandas."
+      },
+      "audio": null
+    },
+    {
+      "id": "16-4-6",
+      "sceneId": "4",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "一般来说，孩子的问题我都能回答，但是今天，我也得回去看看书了！",
+      "pinyin": "Yìbān lái shuō, háizi de wèntí wǒ dōu néng huídá, dànshì jīntiān, wǒ yě děi huíqu kànkan shū le!",
+      "translation": {
+        "en": "I can usually answer the children’s questions, but today I have to go home and read up too!"
       },
       "audio": null
     }
   ],
-  "grammarNotes": [],
+  "grammarNotes": [
+    {
+      "point": "并列复句“一会儿……，一会儿……” · One moment …, the next",
+      "bookPage": 146,
+      "pattern": "一会儿 + action 1，一会儿 + action 2",
+      "explanation": "Two different actions or states take turns within a short time.",
+      "examples": [
+        {
+          "hanzi": "他一会儿坐，一会儿站。",
+          "pinyin": "Tā yíhuìr zuò, yíhuìr zhàn.",
+          "en": "He sits one moment and stands the next."
+        },
+        {
+          "hanzi": "天气一会儿冷，一会儿热。",
+          "pinyin": "Tiānqì yíhuìr lěng, yíhuìr rè.",
+          "en": "It’s cold one moment and hot the next."
+        }
+      ]
+    },
+    {
+      "point": "介词“关于” · About",
+      "bookPage": 148,
+      "pattern": "关于 + topic，…；关于 + topic + 的 + noun",
+      "explanation": "关于 introduces the topic. It usually comes at the start of the sentence, or before 的 and a noun.",
+      "examples": [
+        {
+          "hanzi": "关于这件事，我什么都不知道。",
+          "pinyin": "Guānyú zhè jiàn shì, wǒ shénme dōu bù zhīdào.",
+          "en": "I don’t know anything about this matter."
+        },
+        {
+          "hanzi": "我想买一本关于茶的书。",
+          "pinyin": "Wǒ xiǎng mǎi yì běn guānyú chá de shū.",
+          "en": "I’d like to buy a book about tea."
+        }
+      ]
+    },
+    {
+      "point": "固定短语“一般来说” · Generally speaking",
+      "bookPage": 149,
+      "pattern": "一般来说，…",
+      "explanation": "Use 一般来说 at the start of a sentence to say what is true in most cases.",
+      "examples": [
+        {
+          "hanzi": "一般来说，我七点起床。",
+          "pinyin": "Yìbān lái shuō, wǒ qī diǎn qǐchuáng.",
+          "en": "I generally get up at seven."
+        },
+        {
+          "hanzi": "一般来说，周末人比较多。",
+          "pinyin": "Yìbān lái shuō, zhōumò rén bǐjiào duō.",
+          "en": "There are generally more people on weekends."
+        }
+      ]
+    },
+    {
+      "point": "比较句（11） · Doing more, less, earlier or later",
+      "bookPage": 151,
+      "pattern": "A + 比 + B + 多 / 少 / 早 / 晚 + verb + amount",
+      "explanation": "Put 多, 少, 早 or 晚 before the verb and the amount at the end.",
+      "examples": [
+        {
+          "hanzi": "我比他早到了十分钟。",
+          "pinyin": "Wǒ bǐ tā zǎo dàole shí fēnzhōng.",
+          "en": "I arrived ten minutes earlier than him."
+        },
+        {
+          "hanzi": "今天我比昨天多睡了一个小时。",
+          "pinyin": "Jīntiān wǒ bǐ zuótiān duō shuìle yí ge xiǎoshí.",
+          "en": "I slept one hour more today than yesterday."
+        }
+      ]
+    }
+  ],
   "culturalNotes": [],
-  "comprehensionQuestions": [],
+  "comprehensionQuestions": [
+    {
+      "section": "text",
+      "sceneId": "1",
+      "question": "小猫来的时候怎么样？",
+      "options": [
+        "又胖又可爱",
+        "又脏又瘦",
+        "病了"
+      ],
+      "explanation": "“它来的时候又脏又瘦。”",
+      "id": "h3-16-1",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "1",
+      "question": "何静为什么不想养猫？",
+      "options": [
+        "没人照顾",
+        "不喜欢猫",
+        "猫太贵了"
+      ],
+      "explanation": "“谁照顾它呢？”",
+      "id": "h3-16-2",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "2",
+      "question": "大熊猫跟猫有关系吗？",
+      "options": [
+        "是一种猫",
+        "何静不知道",
+        "没有关系"
+      ],
+      "explanation": "“其实它跟猫没有关系。”",
+      "id": "h3-16-3",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "2",
+      "question": "为什么说大熊猫是国宝？",
+      "options": [
+        "它吃得很多",
+        "它的名字很特别",
+        "只有中国有野生的"
+      ],
+      "explanation": "“因为只有中国有野生大熊猫。”",
+      "id": "h3-16-4",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "3",
+      "question": "大熊猫一天吃多长时间竹子？",
+      "options": [
+        "半天",
+        "十几个小时",
+        "半个小时"
+      ],
+      "explanation": "“一天要吃十几个小时竹子。”",
+      "id": "h3-16-5",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "3",
+      "question": "小天为什么想当大熊猫？",
+      "options": [
+        "吃了睡，睡了吃",
+        "可以出国",
+        "可以爬树"
+      ],
+      "explanation": "“吃了就睡，睡了就吃，我也想当大熊猫！”",
+      "id": "h3-16-6",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "4",
+      "question": "他们为什么早到了？",
+      "options": [
+        "周末游客多",
+        "离家很近",
+        "动物园关门早"
+      ],
+      "explanation": "“周末的游客多，所以我们比别人早到了半个小时。”",
+      "id": "h3-16-7",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "4",
+      "question": "回家的路上，小天在做什么？",
+      "options": [
+        "睡觉",
+        "看书",
+        "问问题"
+      ],
+      "explanation": "“他一直在问关于大熊猫的问题。”",
+      "id": "h3-16-8",
+      "answerIndex": 2
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "我吃＿＿了，不想吃了。",
+      "options": [
+        "脏",
+        "饱",
+        "全"
+      ],
+      "explanation": "饱 = full.",
+      "id": "h3-16-9",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "手太＿＿了，快去洗洗。",
+      "options": [
+        "饱",
+        "脏",
+        "可爱"
+      ],
+      "explanation": "脏 = dirty.",
+      "id": "h3-16-10",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "妈妈病了，我在家＿＿她。",
+      "options": [
+        "照顾",
+        "喜爱",
+        "认得"
+      ],
+      "explanation": "照顾 = look after.",
+      "id": "h3-16-11",
+      "answerIndex": 0
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "你等我＿＿，我马上回来。",
+      "options": [
+        "半年",
+        "周末",
+        "一会儿"
+      ],
+      "explanation": "一会儿 = a little while.",
+      "id": "h3-16-12",
+      "answerIndex": 2
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "他看起来很小，＿＿已经三十岁了。",
+      "options": [
+        "好像",
+        "一会儿",
+        "其实"
+      ],
+      "explanation": "其实 = actually.",
+      "id": "h3-16-13",
+      "answerIndex": 2
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "这么晚了还没来，真＿＿。",
+      "options": [
+        "可爱",
+        "奇怪",
+        "饱"
+      ],
+      "explanation": "奇怪 = strange.",
+      "id": "h3-16-14",
+      "answerIndex": 1
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "＿＿考试的时间，我明天告诉你们。",
+      "options": [
+        "关于",
+        "除了",
+        "越来越"
+      ],
+      "explanation": "关于 introduces the topic.",
+      "id": "h3-16-15",
+      "answerIndex": 0
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "哪个是对的？",
+      "options": [
+        "我比他多吃了两个饺子。",
+        "我比他吃多了两个饺子。",
+        "我多吃了比他两个饺子。"
+      ],
+      "explanation": "A 比 B 多 + verb + amount.",
+      "id": "h3-16-16",
+      "answerIndex": 0
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "这个孩子＿＿唱歌＿＿跳舞。",
+      "options": [
+        "不但……而且……",
+        "先……再……",
+        "一会儿……一会儿……"
+      ],
+      "explanation": "The two actions take turns.",
+      "id": "h3-16-17",
+      "answerIndex": 2
+    }
+  ],
   "shadowingPractice": {
     "enabled": true,
     "mode": "line-by-line"
   },
   "status": "ready",
   "curriculum": "hsk3",
-  "targetVocabularyIds": ["dongwu", "dongwuyuan", "zhaogu"],
-  "authoringNote": "Original dialogue aligned to the lesson topic; translations and tone-marked pinyin are supplied for every turn."
+  "targetVocabularyIds": [
+    "ke-ai",
+    "zhaogu",
+    "zang",
+    "jiao",
+    "quan",
+    "rende",
+    "shenbian",
+    "yihuir",
+    "zhoumo",
+    "dongwu",
+    "dongwuyuan",
+    "daxiongmao",
+    "qishi",
+    "qiguai",
+    "guanyu",
+    "guobao",
+    "yesheng",
+    "xi-ai",
+    "zhang",
+    "zui",
+    "haoxiang",
+    "bao",
+    "zhuzi",
+    "bantian",
+    "lian",
+    "daren"
+  ],
+  "authoringNote": "Original texts and exercises. Lesson order, word list and grammar points follow New HSK Course 3 (FLTRP), Lesson 16.",
+  "textbook": {
+    "name": "新HSK教程3",
+    "lesson": 16,
+    "page": 144
+  },
+  "scenes": [
+    {
+      "id": "1",
+      "title": {
+        "zh": "可爱的小猫",
+        "en": "A lovely kitten"
+      }
+    },
+    {
+      "id": "2",
+      "title": {
+        "zh": "为什么叫熊猫",
+        "en": "Why “panda”?"
+      }
+    },
+    {
+      "id": "3",
+      "title": {
+        "zh": "看大熊猫",
+        "en": "Watching the pandas"
+      }
+    },
+    {
+      "id": "4",
+      "title": {
+        "zh": "何静的日记",
+        "en": "He Jing’s diary"
+      }
+    }
+  ]
 }

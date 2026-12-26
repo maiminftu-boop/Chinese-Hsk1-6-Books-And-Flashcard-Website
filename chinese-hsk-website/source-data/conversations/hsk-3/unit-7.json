@@ -5,63 +5,696 @@
   "status": "ready",
   "title": {
     "zh": "第7课：那条裙子比短裤更好看",
-    "en": "Lesson 7: The skirt looks better",
+    "en": "Lesson 7: That skirt looks better than the shorts",
     "ar": "الدرس 7: التنورة أجمل من السروال القصير"
   },
-  "targetVocabularyIds": ["duanku", "qunzi"],
+  "targetVocabularyIds": [
+    "zixingche",
+    "jiu-3",
+    "liang",
+    "ǎi",
+    "shi",
+    "huangse",
+    "duanku",
+    "daxiao",
+    "heshi",
+    "qunzi",
+    "geng",
+    "jiehun",
+    "xigua",
+    "xinxian",
+    "jin",
+    "mao",
+    "budan",
+    "erqie",
+    "tian",
+    "ji-2",
+    "bing",
+    "xiangjiao",
+    "gongjin",
+    "yigong",
+    "kaiji",
+    "sheng",
+    "jueding"
+  ],
   "dialogue": [
     {
       "id": "7-1-1",
-      "role": "林然 (Lín Rán)",
-      "hanzi": "你觉得那条裙子和这条短裤，哪件更适合我？",
-      "pinyin": "Nǐ juéde nà tiáo qúnzi hé zhè tiáo duǎnkù, nǎ jiàn gèng shìhé wǒ?",
+      "sceneId": "1",
+      "role": "高明 (Gāo Míng)",
+      "hanzi": "乐乐的自行车太旧了，该换一辆了。",
+      "pinyin": "Lèle de zìxíngchē tài jiù le, gāi huàn yí liàng le.",
       "translation": {
-        "en": "Which suits me better, that skirt or these shorts?",
-        "ar": "أيهما أنسب لي برأيك، تلك التنورة أم هذا السروال القصير؟"
+        "en": "Lele’s bicycle is too old. It’s time to get a new one."
       },
       "audio": null
     },
     {
       "id": "7-1-2",
-      "role": "许安 (Xǔ Ān)",
-      "hanzi": "裙子更好看，颜色也比短裤亮。",
-      "pinyin": "Qúnzi gèng hǎokàn, yánsè yě bǐ duǎnkù liàng.",
+      "sceneId": "1",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "是啊，那是她七岁的时候买的。她长高了，那辆车太矮了。",
+      "pinyin": "Shì a, nà shì tā qī suì de shíhou mǎi de. Tā zhǎng gāo le, nà liàng chē tài ǎi le.",
       "translation": {
-        "en": "The skirt looks better, and its color is brighter than the shorts.",
-        "ar": "التنورة أجمل، ولونها أزهى من السروال القصير."
+        "en": "Yes, we bought it when she was seven. She’s grown, and that bike is too low for her."
       },
       "audio": null
     },
     {
       "id": "7-1-3",
-      "role": "林然 (Lín Rán)",
-      "hanzi": "可是我明天要骑车，穿裙子不太方便。",
-      "pinyin": "Kěshì wǒ míngtiān yào qí chē, chuān qúnzi bú tài fāngbiàn.",
+      "sceneId": "1",
+      "role": "高明 (Gāo Míng)",
+      "hanzi": "前面开了一家自行车商店，今天去看看吧。",
+      "pinyin": "Qiánmian kāile yì jiā zìxíngchē shāngdiàn, jīntiān qù kànkan ba.",
       "translation": {
-        "en": "But I’m cycling tomorrow, so a skirt may not be very practical.",
-        "ar": "لكنني سأركب الدراجة غداً، لذا قد لا تكون التنورة عملية."
+        "en": "A bicycle shop has opened up ahead. Let’s have a look today."
       },
       "audio": null
     },
     {
       "id": "7-1-4",
-      "role": "许安 (Xǔ Ān)",
-      "hanzi": "那就买短裤吧，舒服比好看更重要。",
-      "pinyin": "Nà jiù mǎi duǎnkù ba, shūfu bǐ hǎokàn gèng zhòngyào.",
+      "sceneId": "1",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "好，叫乐乐一起去，让她自己试一试。",
+      "pinyin": "Hǎo, jiào Lèle yìqǐ qù, ràng tā zìjǐ shì yi shì.",
       "translation": {
-        "en": "Then get the shorts; comfort matters more than looks.",
-        "ar": "إذن خذ السروال القصير، فالراحة أهم من المظهر."
+        "en": "OK. Let’s ask Lele to come so she can try one herself."
+      },
+      "audio": null
+    },
+    {
+      "id": "7-1-5",
+      "sceneId": "1",
+      "role": "高明 (Gāo Míng)",
+      "hanzi": "怎么去？开车吗？",
+      "pinyin": "Zěnme qù? Kāichē ma?",
+      "translation": {
+        "en": "How shall we go? By car?"
+      },
+      "audio": null
+    },
+    {
+      "id": "7-1-6",
+      "sceneId": "1",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "不用，咱们走着去吧，十几分钟就到了。",
+      "pinyin": "Búyòng, zánmen zǒuzhe qù ba, shí jǐ fēnzhōng jiù dào le.",
+      "translation": {
+        "en": "No need. Let’s walk. It only takes ten minutes or so."
+      },
+      "audio": null
+    },
+    {
+      "id": "7-1-7",
+      "sceneId": "1",
+      "role": "高明 (Gāo Míng)",
+      "hanzi": "行，回来的时候，乐乐可以骑着新车回家。",
+      "pinyin": "Xíng, huílai de shíhou, Lèle kěyǐ qízhe xīn chē huí jiā.",
+      "translation": {
+        "en": "All right. On the way back, Lele can ride her new bike home."
+      },
+      "audio": null
+    },
+    {
+      "id": "7-2-1",
+      "sceneId": "2",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "这条黄色的短裤怎么样？",
+      "pinyin": "Zhè tiáo huángsè de duǎnkù zěnmeyàng?",
+      "translation": {
+        "en": "How about these yellow shorts?"
+      },
+      "audio": null
+    },
+    {
+      "id": "7-2-2",
+      "sceneId": "2",
+      "role": "高明 (Gāo Míng)",
+      "hanzi": "大小挺合适的，但是我觉得那条裙子更好看。",
+      "pinyin": "Dàxiǎo tǐng héshì de, dànshì wǒ juéde nà tiáo qúnzi gèng hǎokàn.",
+      "translation": {
+        "en": "The size is quite right, but I think that skirt looks better."
+      },
+      "audio": null
+    },
+    {
+      "id": "7-2-3",
+      "sceneId": "2",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "裙子比短裤贵吧？",
+      "pinyin": "Qúnzi bǐ duǎnkù guì ba?",
+      "translation": {
+        "en": "The skirt is more expensive than the shorts, isn’t it?"
+      },
+      "audio": null
+    },
+    {
+      "id": "7-2-4",
+      "sceneId": "2",
+      "role": "高明 (Gāo Míng)",
+      "hanzi": "裙子三百二，短裤三百，裙子不比短裤贵多少。",
+      "pinyin": "Qúnzi sān bǎi èr, duǎnkù sān bǎi, qúnzi bù bǐ duǎnkù guì duōshao.",
+      "translation": {
+        "en": "The skirt is 320 and the shorts are 300. The skirt isn’t much more expensive."
+      },
+      "audio": null
+    },
+    {
+      "id": "7-2-5",
+      "sceneId": "2",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "我上班骑自行车，穿短裤更方便。",
+      "pinyin": "Wǒ shàngbān qí zìxíngchē, chuān duǎnkù gèng fāngbiàn.",
+      "translation": {
+        "en": "I ride my bike to work, so shorts are more convenient."
+      },
+      "audio": null
+    },
+    {
+      "id": "7-2-6",
+      "sceneId": "2",
+      "role": "高明 (Gāo Míng)",
+      "hanzi": "那就都买吧！",
+      "pinyin": "Nà jiù dōu mǎi ba!",
+      "translation": {
+        "en": "Then buy both!"
+      },
+      "audio": null
+    },
+    {
+      "id": "7-2-7",
+      "sceneId": "2",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "今天你怎么这么好？",
+      "pinyin": "Jīntiān nǐ zěnme zhème hǎo?",
+      "translation": {
+        "en": "Why are you so nice today?"
+      },
+      "audio": null
+    },
+    {
+      "id": "7-2-8",
+      "sceneId": "2",
+      "role": "高明 (Gāo Míng)",
+      "hanzi": "咱们结婚十五年了，就是今天，你忘了？",
+      "pinyin": "Zánmen jiéhūn shíwǔ nián le, jiù shì jīntiān, nǐ wàng le?",
+      "translation": {
+        "en": "We got married fifteen years ago today. Did you forget?"
+      },
+      "audio": null
+    },
+    {
+      "id": "7-3-1",
+      "sceneId": "3",
+      "role": "服务员 (Fúwùyuán)",
+      "hanzi": "今天的西瓜又大又新鲜，您看看！",
+      "pinyin": "Jīntiān de xīguā yòu dà yòu xīnxiān, nín kànkan!",
+      "translation": {
+        "en": "Today’s watermelons are big and fresh. Have a look!"
+      },
+      "audio": null
+    },
+    {
+      "id": "7-3-2",
+      "sceneId": "3",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "多少钱一斤？",
+      "pinyin": "Duōshao qián yì jīn?",
+      "translation": {
+        "en": "How much for half a kilo?"
+      },
+      "audio": null
+    },
+    {
+      "id": "7-3-3",
+      "sceneId": "3",
+      "role": "服务员 (Fúwùyuán)",
+      "hanzi": "大的两块五毛，小的三块。",
+      "pinyin": "Dà de liǎng kuài wǔ máo, xiǎo de sān kuài.",
+      "translation": {
+        "en": "The big ones are 2.5 yuan and the small ones are 3 yuan."
+      },
+      "audio": null
+    },
+    {
+      "id": "7-3-4",
+      "sceneId": "3",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "小的怎么更贵？",
+      "pinyin": "Xiǎo de zěnme gèng guì?",
+      "translation": {
+        "en": "Why are the small ones more expensive?"
+      },
+      "audio": null
+    },
+    {
+      "id": "7-3-5",
+      "sceneId": "3",
+      "role": "服务员 (Fúwùyuán)",
+      "hanzi": "小的不但新鲜，而且甜极了。您尝一块，冰的！",
+      "pinyin": "Xiǎo de búdàn xīnxiān, érqiě tián jí le. Nín cháng yí kuài, bīng de!",
+      "translation": {
+        "en": "The small ones are not only fresh but also extremely sweet. Try a piece, it’s ice-cold!"
+      },
+      "audio": null
+    },
+    {
+      "id": "7-3-6",
+      "sceneId": "3",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "真甜！我要这个小的，再来三斤香蕉。",
+      "pinyin": "Zhēn tián! Wǒ yào zhège xiǎo de, zài lái sān jīn xiāngjiāo.",
+      "translation": {
+        "en": "So sweet! I’ll take this small one, and one and a half kilos of bananas."
+      },
+      "audio": null
+    },
+    {
+      "id": "7-3-7",
+      "sceneId": "3",
+      "role": "服务员 (Fúwùyuán)",
+      "hanzi": "西瓜四公斤，二十四块；香蕉九块。一共三十三块。",
+      "pinyin": "Xīguā sì gōngjīn, èrshí sì kuài; xiāngjiāo jiǔ kuài. Yígòng sānshí sān kuài.",
+      "translation": {
+        "en": "The watermelon is four kilos, 24 yuan. The bananas are 9 yuan. That’s 33 yuan altogether."
+      },
+      "audio": null
+    },
+    {
+      "id": "7-3-8",
+      "sceneId": "3",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "好，东西不多，我拿着走回家吧。",
+      "pinyin": "Hǎo, dōngxi bù duō, wǒ názhe zǒu huí jiā ba.",
+      "translation": {
+        "en": "OK. It isn’t much, so I’ll carry it and walk home."
+      },
+      "audio": null
+    },
+    {
+      "id": "7-4-1",
+      "sceneId": "4",
+      "role": "高明 (Gāo Míng)",
+      "hanzi": "搬到新家，我发现电视太小了。",
+      "pinyin": "Bān dào xīn jiā, wǒ fāxiàn diànshì tài xiǎo le.",
+      "translation": {
+        "en": "Since moving into the new home, I’ve noticed that the TV is too small."
+      },
+      "audio": null
+    },
+    {
+      "id": "7-4-2",
+      "sceneId": "4",
+      "role": "高明 (Gāo Míng)",
+      "hanzi": "这个电视是我们结婚的时候买的，已经很旧了，开机要等两分钟。",
+      "pinyin": "Zhège diànshì shì wǒmen jiéhūn de shíhou mǎi de, yǐjīng hěn jiù le, kāijī yào děng liǎng fēnzhōng.",
+      "translation": {
+        "en": "We bought this TV when we got married. It’s old now, and it takes two minutes to turn on."
+      },
+      "audio": null
+    },
+    {
+      "id": "7-4-3",
+      "sceneId": "4",
+      "role": "高明 (Gāo Míng)",
+      "hanzi": "今天我去商店看了看，现在的电视不但更大，而且更便宜。",
+      "pinyin": "Jīntiān wǒ qù shāngdiàn kàn le kàn, xiànzài de diànshì búdàn gèng dà, érqiě gèng piányi.",
+      "translation": {
+        "en": "Today I had a look in a shop. TVs now are not only bigger but also cheaper."
+      },
+      "audio": null
+    },
+    {
+      "id": "7-4-4",
+      "sceneId": "4",
+      "role": "高明 (Gāo Míng)",
+      "hanzi": "有的电视，你说一声“开机”，它就开了。",
+      "pinyin": "Yǒude diànshì, nǐ shuō yì shēng “kāijī”, tā jiù kāi le.",
+      "translation": {
+        "en": "With some TVs, you just say “turn on” and they turn on."
+      },
+      "audio": null
+    },
+    {
+      "id": "7-4-5",
+      "sceneId": "4",
+      "role": "高明 (Gāo Míng)",
+      "hanzi": "我喜欢极了，但是没买。",
+      "pinyin": "Wǒ xǐhuan jí le, dànshì méi mǎi.",
+      "translation": {
+        "en": "I loved them, but I didn’t buy one."
+      },
+      "audio": null
+    },
+    {
+      "id": "7-4-6",
+      "sceneId": "4",
+      "role": "高明 (Gāo Míng)",
+      "hanzi": "买不买，要跟何静一起决定。",
+      "pinyin": "Mǎi bu mǎi, yào gēn Hé Jìng yìqǐ juédìng.",
+      "translation": {
+        "en": "Whether to buy one is something He Jing and I have to decide together."
       },
       "audio": null
     }
   ],
-  "grammarNotes": [],
+  "grammarNotes": [
+    {
+      "point": "连动句（2）“着” · Doing one thing while in a state",
+      "bookPage": 59,
+      "pattern": "verb 1 + 着 + (object) + verb 2 + (object)",
+      "explanation": "着 after the first verb shows the way or state in which the second action is done.",
+      "examples": [
+        {
+          "hanzi": "他喜欢听着音乐跑步。",
+          "pinyin": "Tā xǐhuan tīngzhe yīnyuè pǎobù.",
+          "en": "He likes to run while listening to music."
+        },
+        {
+          "hanzi": "别站着吃，坐下吧。",
+          "pinyin": "Bié zhànzhe chī, zuò xià ba.",
+          "en": "Don’t eat standing up. Sit down."
+        }
+      ]
+    },
+    {
+      "point": "比较句（10）“不比” · No more … than",
+      "bookPage": 61,
+      "pattern": "A + 不比 + B + adjective",
+      "explanation": "A 不比 B means that A and B are about the same. It often corrects what someone else thinks. It is different from 没有, which says that A is less.",
+      "examples": [
+        {
+          "hanzi": "坐地铁不比开车慢。",
+          "pinyin": "Zuò dìtiě bù bǐ kāichē màn.",
+          "en": "The subway is no slower than driving."
+        },
+        {
+          "hanzi": "弟弟不比哥哥矮多少。",
+          "pinyin": "Dìdi bù bǐ gēge ǎi duōshao.",
+          "en": "The younger brother isn’t much shorter than the older one."
+        }
+      ]
+    },
+    {
+      "point": "程度补语（3）“极了” · 极了 “extremely”",
+      "bookPage": 63,
+      "pattern": "adjective / feeling verb + 极了",
+      "explanation": "极了 comes after the word and means “extremely”. Don’t use 很 or 非常 in the same phrase.",
+      "examples": [
+        {
+          "hanzi": "这个蛋糕好吃极了。",
+          "pinyin": "Zhège dàngāo hǎochī jí le.",
+          "en": "This cake is extremely tasty."
+        },
+        {
+          "hanzi": "孩子们高兴极了。",
+          "pinyin": "Háizimen gāoxìng jí le.",
+          "en": "The children were overjoyed."
+        }
+      ]
+    },
+    {
+      "point": "递进复句“不但……，而且……” · Not only … but also",
+      "bookPage": 64,
+      "pattern": "不但 …，而且 …",
+      "explanation": "If both parts have the same subject, put it before 不但. If the subjects are different, 不但 goes before the first one.",
+      "examples": [
+        {
+          "hanzi": "她不但会唱歌，而且会跳舞。",
+          "pinyin": "Tā búdàn huì chàng gē, érqiě huì tiàowǔ.",
+          "en": "She can not only sing but also dance."
+        },
+        {
+          "hanzi": "不但我喜欢，而且我朋友也喜欢。",
+          "pinyin": "Búdàn wǒ xǐhuan, érqiě wǒ péngyou yě xǐhuan.",
+          "en": "Not only I but also my friends like it."
+        }
+      ]
+    }
+  ],
   "culturalNotes": [],
-  "comprehensionQuestions": [],
+  "comprehensionQuestions": [
+    {
+      "section": "text",
+      "sceneId": "1",
+      "question": "为什么要给乐乐换自行车？",
+      "options": [
+        "她的车丢了",
+        "她长高了",
+        "她的车是黄色的"
+      ],
+      "explanation": "“她长高了，那辆车太矮了。”",
+      "id": "h3-7-1",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "1",
+      "question": "他们怎么去商店？",
+      "options": [
+        "走着去",
+        "开车去",
+        "骑车去"
+      ],
+      "explanation": "“咱们走着去吧。”",
+      "id": "h3-7-2",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "2",
+      "question": "短裤多少钱？",
+      "options": [
+        "三百二",
+        "两百三",
+        "三百"
+      ],
+      "explanation": "“短裤三百。”",
+      "id": "h3-7-3",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "2",
+      "question": "高明今天为什么这么好？",
+      "options": [
+        "今天是何静的生日",
+        "衣服很便宜",
+        "他们结婚十五年了"
+      ],
+      "explanation": "他们十五年前的今天结婚。",
+      "id": "h3-7-4",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "3",
+      "question": "小西瓜为什么更贵？",
+      "options": [
+        "更大",
+        "更甜",
+        "是冰的"
+      ],
+      "explanation": "“小的不但新鲜，而且甜极了。”",
+      "id": "h3-7-5",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "3",
+      "question": "何静一共要给多少钱？",
+      "options": [
+        "三十三块",
+        "二十四块",
+        "九块"
+      ],
+      "explanation": "“一共三十三块。”",
+      "id": "h3-7-6",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "4",
+      "question": "旧电视有什么问题？",
+      "options": [
+        "开机很慢",
+        "不能开机",
+        "颜色不好看"
+      ],
+      "explanation": "“开机要等两分钟。”",
+      "id": "h3-7-7",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "4",
+      "question": "高明为什么没买新电视？",
+      "options": [
+        "太贵了",
+        "不喜欢",
+        "要跟何静一起决定"
+      ],
+      "explanation": "“买不买，要跟何静一起决定。”",
+      "id": "h3-7-8",
+      "answerIndex": 2
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "这双鞋大小正＿＿，我买了。",
+      "options": [
+        "新鲜",
+        "合适",
+        "更"
+      ],
+      "explanation": "合适 = suitable, the right fit.",
+      "id": "h3-7-9",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "两个苹果五块，三个香蕉四块，＿＿九块。",
+      "options": [
+        "而且",
+        "一共",
+        "决定"
+      ],
+      "explanation": "一共 = altogether.",
+      "id": "h3-7-10",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "这些菜是今天早上买的，很＿＿。",
+      "options": [
+        "新鲜",
+        "旧",
+        "矮"
+      ],
+      "explanation": "新鲜 = fresh.",
+      "id": "h3-7-11",
+      "answerIndex": 0
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "这件衣服你先＿＿一下，看看大小。",
+      "options": [
+        "决定",
+        "开机",
+        "试"
+      ],
+      "explanation": "试 = try.",
+      "id": "h3-7-12",
+      "answerIndex": 2
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "他们明年＿＿，请我们都去。",
+      "options": [
+        "决定",
+        "开机",
+        "结婚"
+      ],
+      "explanation": "结婚 = get married.",
+      "id": "h3-7-13",
+      "answerIndex": 2
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "这个手机我用了六年，太＿＿了。",
+      "options": [
+        "甜",
+        "旧",
+        "新鲜"
+      ],
+      "explanation": "旧 = old, used.",
+      "id": "h3-7-14",
+      "answerIndex": 1
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "他＿＿电视吃饭。",
+      "options": [
+        "看着",
+        "看了",
+        "看过"
+      ],
+      "explanation": "verb + 着: the state in which he eats.",
+      "id": "h3-7-15",
+      "answerIndex": 0
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "A：坐车快吧？B：路上车多，坐车＿＿走路快。",
+      "options": [
+        "不比",
+        "比较",
+        "一样"
+      ],
+      "explanation": "A 不比 B: about the same, correcting A’s idea.",
+      "id": "h3-7-16",
+      "answerIndex": 0
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "哪个是对的？",
+      "options": [
+        "这儿很漂亮极了。",
+        "这儿极了漂亮。",
+        "这儿漂亮极了。"
+      ],
+      "explanation": "Adjective + 极了, without 很.",
+      "id": "h3-7-17",
+      "answerIndex": 2
+    }
+  ],
   "shadowingPractice": {
     "enabled": true,
     "mode": "line-by-line"
   },
-  "authoringNote": "Original dialogue aligned to the lesson topic; translations and tone-marked pinyin are supplied for every turn.",
-  "curriculum": "hsk3"
+  "authoringNote": "Original texts and exercises. Lesson order, word list and grammar points follow New HSK Course 3 (FLTRP), Lesson 7.",
+  "curriculum": "hsk3",
+  "textbook": {
+    "name": "新HSK教程3",
+    "lesson": 7,
+    "page": 57
+  },
+  "scenes": [
+    {
+      "id": "1",
+      "title": {
+        "zh": "该换自行车了",
+        "en": "Time for a new bike"
+      }
+    },
+    {
+      "id": "2",
+      "title": {
+        "zh": "买衣服",
+        "en": "Buying clothes"
+      }
+    },
+    {
+      "id": "3",
+      "title": {
+        "zh": "在水果店",
+        "en": "At the fruit shop"
+      }
+    },
+    {
+      "id": "4",
+      "title": {
+        "zh": "高明想换电视",
+        "en": "Gao Ming wants a new TV"
+      }
+    }
+  ]
 }

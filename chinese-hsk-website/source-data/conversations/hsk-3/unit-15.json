@@ -5,64 +5,729 @@
   "contentType": "dialogue",
   "title": {
     "zh": "第15课：我是半个南京人",
-    "en": "Lesson 15: I’m practically from Nanjing",
+    "en": "Lesson 15: I am basically half a Nanjing local",
     "ar": "الدرس 15: أنا من نانجينغ تقريباً"
   },
   "dialogue": [
     {
       "id": "15-1-1",
-      "role": "林然 (Lín Rán)",
-      "hanzi": "你在南京住了这么多年，算不算半个南京人？",
-      "pinyin": "Nǐ zài Nánjīng zhù le zhème duō nián, suàn bu suàn bàn ge Nánjīng rén?",
+      "sceneId": "1",
+      "role": "方华 (Fāng Huá)",
+      "hanzi": "你们搬到新小区有一段时间了，住得怎么样？",
+      "pinyin": "Nǐmen bān dào xīn xiǎoqū yǒu yí duàn shíjiān le, zhù de zěnmeyàng?",
       "translation": {
-        "en": "You’ve lived in Nanjing for so many years. Are you practically a local?",
-        "ar": "عشت في نانجينغ سنوات طويلة، ألا تُعد من أهلها تقريباً؟"
+        "en": "You’ve been in the new neighborhood for a while. How is it?"
       },
       "audio": null
     },
     {
       "id": "15-1-2",
-      "role": "许安 (Xǔ Ān)",
-      "hanzi": "算吧，我已经习惯这里的生活和天气了。",
-      "pinyin": "Suàn ba, wǒ yǐjīng xíguàn zhèlǐ de shēnghuó hé tiānqì le.",
+      "sceneId": "1",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "挺好的，过了马路就是超市，附近还有地铁站。",
+      "pinyin": "Tǐng hǎo de, guòle mǎlù jiù shì chāoshì, fùjìn hái yǒu dìtiě zhàn.",
       "translation": {
-        "en": "I suppose so. I’m used to the life and weather here now.",
-        "ar": "أظن ذلك، فقد اعتدت الحياة والطقس هنا."
+        "en": "Pretty good. The supermarket is just across the street, and there’s a subway station nearby."
       },
       "audio": null
     },
     {
       "id": "15-1-3",
-      "role": "林然 (Lín Rán)",
-      "hanzi": "根据你平时的口音，别人还以为你是本地人呢。",
-      "pinyin": "Gēnjù nǐ píngshí de kǒuyīn, biérén hái yǐwéi nǐ shì běndì rén ne.",
+      "sceneId": "1",
+      "role": "方华 (Fāng Huá)",
+      "hanzi": "孩子们平时在哪儿玩儿？",
+      "pinyin": "Háizimen píngshí zài nǎr wánr?",
       "translation": {
-        "en": "From your accent, people might think you’re a local.",
-        "ar": "قد يظن الناس أنك من أهل المدينة بسبب لهجتك."
+        "en": "Where do the children usually play?"
       },
       "audio": null
     },
     {
       "id": "15-1-4",
-      "role": "许安 (Xǔ Ān)",
-      "hanzi": "我还差得远，不过我知道哪家的鸭血粉丝汤最好吃。",
-      "pinyin": "Wǒ hái chà de yuǎn, búguò wǒ zhīdào nǎ jiā de yāxuè fěnsītāng zuì hǎochī.",
+      "sceneId": "1",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "小区里有一块草地，放学以后，他们在那儿做游戏。",
+      "pinyin": "Xiǎoqū li yǒu yí kuài cǎodì, fàngxué yǐhòu, tāmen zài nàr zuò yóuxì.",
       "translation": {
-        "en": "Not quite, but I do know where to get the best duck-blood vermicelli soup.",
-        "ar": "ليس تماماً، لكنني أعرف أفضل مكان لتناول حساء نودلز دم البط."
+        "en": "There’s a lawn in the neighborhood. After school, they play games there."
+      },
+      "audio": null
+    },
+    {
+      "id": "15-1-5",
+      "sceneId": "1",
+      "role": "方华 (Fāng Huá)",
+      "hanzi": "我爸爸妈妈在外地，我想请他们过来一起住。这儿老人多吗？",
+      "pinyin": "Wǒ bàba māma zài wàidì, wǒ xiǎng qǐng tāmen guòlai yìqǐ zhù. Zhèr lǎorén duō ma?",
+      "translation": {
+        "en": "My parents live in another city, and I’d like them to come and live with us. Are there many elderly people here?"
+      },
+      "audio": null
+    },
+    {
+      "id": "15-1-6",
+      "sceneId": "1",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "挺多的。小区根据老人的要求，换了新电梯。",
+      "pinyin": "Tǐng duō de. Xiǎoqū gēnjù lǎorén de yāoqiú, huànle xīn diàntī.",
+      "translation": {
+        "en": "Quite a few. At their request, the neighborhood put in new elevators."
+      },
+      "audio": null
+    },
+    {
+      "id": "15-1-7",
+      "sceneId": "1",
+      "role": "方华 (Fāng Huá)",
+      "hanzi": "太好了，那我也来这儿买房子吧！",
+      "pinyin": "Tài hǎo le, nà wǒ yě lái zhèr mǎi fángzi ba!",
+      "translation": {
+        "en": "Great, then I’ll buy an apartment here too!"
+      },
+      "audio": null
+    },
+    {
+      "id": "15-1-8",
+      "sceneId": "1",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "好啊！别急，一家一家地看。",
+      "pinyin": "Hǎo a! Bié jí, yì jiā yì jiā de kàn.",
+      "translation": {
+        "en": "Wonderful! Take your time and look at them one by one."
+      },
+      "audio": null
+    },
+    {
+      "id": "15-2-1",
+      "sceneId": "2",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "假期我想去南京玩儿，可是对南京不太了解。",
+      "pinyin": "Jiàqī wǒ xiǎng qù Nánjīng wánr, kěshì duì Nánjīng bú tài liǎojiě.",
+      "translation": {
+        "en": "I want to visit Nanjing over the vacation, but I don’t know much about it."
+      },
+      "audio": null
+    },
+    {
+      "id": "15-2-2",
+      "sceneId": "2",
+      "role": "方华 (Fāng Huá)",
+      "hanzi": "你问我就对了！我在南京上了四年大学，是半个南京人。",
+      "pinyin": "Nǐ wèn wǒ jiù duì le! Wǒ zài Nánjīng shàngle sì nián dàxué, shì bàn ge Nánjīng rén.",
+      "translation": {
+        "en": "You’ve asked the right person! I went to university there for four years, so I’m half a Nanjing local."
+      },
+      "audio": null
+    },
+    {
+      "id": "15-2-3",
+      "sceneId": "2",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "那你给我介绍介绍吧。",
+      "pinyin": "Nà nǐ gěi wǒ jièshao jièshao ba.",
+      "translation": {
+        "en": "Then tell me about it."
+      },
+      "audio": null
+    },
+    {
+      "id": "15-2-4",
+      "sceneId": "2",
+      "role": "方华 (Fāng Huá)",
+      "hanzi": "南京有两千年以上的历史，有名的景点特别多。",
+      "pinyin": "Nánjīng yǒu liǎng qiān nián yǐshàng de lìshǐ, yǒumíng de jǐngdiǎn tèbié duō.",
+      "translation": {
+        "en": "Nanjing has over two thousand years of history and lots of famous sights."
+      },
+      "audio": null
+    },
+    {
+      "id": "15-2-5",
+      "sceneId": "2",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "游客多不多？",
+      "pinyin": "Yóukè duō bu duō?",
+      "translation": {
+        "en": "Are there many tourists?"
+      },
+      "audio": null
+    },
+    {
+      "id": "15-2-6",
+      "sceneId": "2",
+      "role": "方华 (Fāng Huá)",
+      "hanzi": "放假的时候多，平时还可以。",
+      "pinyin": "Fàngjià de shíhou duō, píngshí hái kěyǐ.",
+      "translation": {
+        "en": "During holidays, yes. At other times it’s all right."
+      },
+      "audio": null
+    },
+    {
+      "id": "15-2-7",
+      "sceneId": "2",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "除了景点，还有什么好玩儿的？",
+      "pinyin": "Chúle jǐngdiǎn, hái yǒu shénme hǎowánr de?",
+      "translation": {
+        "en": "What else is fun, besides the sights?"
+      },
+      "audio": null
+    },
+    {
+      "id": "15-2-8",
+      "sceneId": "2",
+      "role": "方华 (Fāng Huá)",
+      "hanzi": "太多了，我得一个一个地跟你说。",
+      "pinyin": "Tài duō le, wǒ děi yí ge yí ge de gēn nǐ shuō.",
+      "translation": {
+        "en": "So much! I’ll have to tell you one by one."
+      },
+      "audio": null
+    },
+    {
+      "id": "15-2-9",
+      "sceneId": "2",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "等一下，我去拿笔，你说我记！",
+      "pinyin": "Děng yíxià, wǒ qù ná bǐ, nǐ shuō wǒ jì!",
+      "translation": {
+        "en": "Wait, let me get a pen. You talk and I’ll write it down!"
+      },
+      "audio": null
+    },
+    {
+      "id": "15-3-1",
+      "sceneId": "3",
+      "role": "小天 (Xiǎo Tiān)",
+      "hanzi": "妈妈，黄河为什么叫“黄河”？",
+      "pinyin": "Māma, Huáng Hé wèishénme jiào “Huáng Hé”?",
+      "translation": {
+        "en": "Mum, why is the Yellow River called “yellow”?"
+      },
+      "audio": null
+    },
+    {
+      "id": "15-3-2",
+      "sceneId": "3",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "因为它有一段是黄色的。",
+      "pinyin": "Yīnwèi tā yǒu yí duàn shì huángsè de.",
+      "translation": {
+        "en": "Because part of it is yellow."
+      },
+      "audio": null
+    },
+    {
+      "id": "15-3-3",
+      "sceneId": "3",
+      "role": "小天 (Xiǎo Tiān)",
+      "hanzi": "为什么不是蓝色的？",
+      "pinyin": "Wèishénme bú shì lánsè de?",
+      "translation": {
+        "en": "Why isn’t it blue?"
+      },
+      "audio": null
+    },
+    {
+      "id": "15-3-4",
+      "sceneId": "3",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "黄河经过西北的时候，水里有了很多黄土。",
+      "pinyin": "Huáng Hé jīngguò xīběi de shíhou, shuǐ li yǒule hěn duō huángtǔ.",
+      "translation": {
+        "en": "When it passes through the northwest, a lot of yellow soil gets into the water."
+      },
+      "audio": null
+    },
+    {
+      "id": "15-3-5",
+      "sceneId": "3",
+      "role": "小天 (Xiǎo Tiān)",
+      "hanzi": "它是中国最长的河吗？",
+      "pinyin": "Tā shì Zhōngguó zuì cháng de hé ma?",
+      "translation": {
+        "en": "Is it the longest river in China?"
+      },
+      "audio": null
+    },
+    {
+      "id": "15-3-6",
+      "sceneId": "3",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "不是，可是它跟中国历史有很大的关系。",
+      "pinyin": "Bú shì, kěshì tā gēn Zhōngguó lìshǐ yǒu hěn dà de guānxì.",
+      "translation": {
+        "en": "No, but it’s closely connected with Chinese history."
+      },
+      "audio": null
+    },
+    {
+      "id": "15-3-7",
+      "sceneId": "3",
+      "role": "小天 (Xiǎo Tiān)",
+      "hanzi": "什么关系？",
+      "pinyin": "Shénme guānxì?",
+      "translation": {
+        "en": "How?"
+      },
+      "audio": null
+    },
+    {
+      "id": "15-3-8",
+      "sceneId": "3",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "很久以前，黄河养了很多人。在中国人看来，黄河就是妈妈。",
+      "pinyin": "Hěn jiǔ yǐqián, Huáng Hé yǎngle hěn duō rén. Zài Zhōngguó rén kànlái, Huáng Hé jiù shì māma.",
+      "translation": {
+        "en": "Long ago, the Yellow River fed many people. To the Chinese, the Yellow River is a mother."
+      },
+      "audio": null
+    },
+    {
+      "id": "15-3-9",
+      "sceneId": "3",
+      "role": "小天 (Xiǎo Tiān)",
+      "hanzi": "妈妈，我也饿了，今天吃什么？",
+      "pinyin": "Māma, wǒ yě è le, jīntiān chī shénme?",
+      "translation": {
+        "en": "Mum, I’m hungry too. What are we eating today?"
+      },
+      "audio": null
+    },
+    {
+      "id": "15-4-1",
+      "sceneId": "4",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "我小时候住在一条小河附近。",
+      "pinyin": "Wǒ xiǎoshíhou zhù zài yì tiáo xiǎo hé fùjìn.",
+      "translation": {
+        "en": "When I was little, I lived near a small river."
+      },
+      "audio": null
+    },
+    {
+      "id": "15-4-2",
+      "sceneId": "4",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "放学以后，我常常去河边的草地上玩儿。",
+      "pinyin": "Fàngxué yǐhòu, wǒ chángcháng qù hé biān de cǎodì shang wánr.",
+      "translation": {
+        "en": "After school, I often went to play on the grass by the river."
+      },
+      "audio": null
+    },
+    {
+      "id": "15-4-3",
+      "sceneId": "4",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "在我看来，那儿比有名的景点还漂亮。",
+      "pinyin": "Zài wǒ kànlái, nàr bǐ yǒumíng de jǐngdiǎn hái piàoliang.",
+      "translation": {
+        "en": "To me, it was more beautiful than any famous sight."
+      },
+      "audio": null
+    },
+    {
+      "id": "15-4-4",
+      "sceneId": "4",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "有一次，我在河边遇见了一个女孩儿，不一会儿，我们就聊了起来。",
+      "pinyin": "Yǒu yí cì, wǒ zài hé biān yùjiànle yí ge nǚháir, bù yíhuìr, wǒmen jiù liáole qǐlai.",
+      "translation": {
+        "en": "Once, I met a girl by the river, and before long we started chatting."
+      },
+      "audio": null
+    },
+    {
+      "id": "15-4-5",
+      "sceneId": "4",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "后来我家搬走了，我们就没再遇见过。",
+      "pinyin": "Hòulái wǒ jiā bān zǒu le, wǒmen jiù méi zài yùjiànguo.",
+      "translation": {
+        "en": "Later my family moved away, and we never met again."
+      },
+      "audio": null
+    },
+    {
+      "id": "15-4-6",
+      "sceneId": "4",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "现在经过河边的时候，我还会想起她。",
+      "pinyin": "Xiànzài jīngguò hé biān de shíhou, wǒ hái huì xiǎng qǐ tā.",
+      "translation": {
+        "en": "Now, when I pass by a river, I still think of her."
       },
       "audio": null
     }
   ],
-  "grammarNotes": [],
+  "grammarNotes": [
+    {
+      "point": "介词“根据” · According to",
+      "bookPage": 135,
+      "pattern": "根据 + noun，…",
+      "explanation": "根据 introduces the reason or basis for what someone decides or does.",
+      "examples": [
+        {
+          "hanzi": "根据天气，我们决定明天再去。",
+          "pinyin": "Gēnjù tiānqì, wǒmen juédìng míngtiān zài qù.",
+          "en": "Going by the weather, we decided to go tomorrow instead."
+        },
+        {
+          "hanzi": "老师根据大家的水平选书。",
+          "pinyin": "Lǎoshī gēnjù dàjiā de shuǐpíng xuǎn shū.",
+          "en": "The teacher chooses books according to everyone’s level."
+        }
+      ]
+    },
+    {
+      "point": "数量重叠“一个一个（地）” · One by one",
+      "bookPage": 137,
+      "pattern": "number + measure word × 2 + (地) + verb",
+      "explanation": "Repeat the number and measure word to say that something is done step by step or in groups. 地 is optional.",
+      "examples": [
+        {
+          "hanzi": "别急，一口一口地吃。",
+          "pinyin": "Bié jí, yì kǒu yì kǒu de chī.",
+          "en": "Take your time. Eat it bite by bite."
+        },
+        {
+          "hanzi": "孩子们两个两个地走进教室。",
+          "pinyin": "Háizimen liǎng ge liǎng ge de zǒu jìn jiàoshì.",
+          "en": "The children walked into the classroom two by two."
+        }
+      ]
+    },
+    {
+      "point": "固定短语“在……看来” · In someone’s view",
+      "bookPage": 138,
+      "pattern": "在 + person + 看来，+ opinion",
+      "explanation": "This phrase introduces a person’s or a group’s opinion.",
+      "examples": [
+        {
+          "hanzi": "在我看来，这个办法很好。",
+          "pinyin": "Zài wǒ kànlái, zhège bànfǎ hěn hǎo.",
+          "en": "In my view, this is a good way."
+        },
+        {
+          "hanzi": "在老师看来，他是个好学生。",
+          "pinyin": "Zài lǎoshī kànlái, tā shì ge hǎo xuésheng.",
+          "en": "In the teacher’s eyes, he’s a good student."
+        }
+      ]
+    },
+    {
+      "point": "固定短语“不一会儿” · Before long",
+      "bookPage": 140,
+      "pattern": "不一会儿，… (就) …",
+      "explanation": "不一会儿 means “after a very short time”. It goes before the verb, often with 就.",
+      "examples": [
+        {
+          "hanzi": "不一会儿，他就到了。",
+          "pinyin": "Bù yíhuìr, tā jiù dào le.",
+          "en": "Before long, he arrived."
+        },
+        {
+          "hanzi": "他太累了，不一会儿就睡着了。",
+          "pinyin": "Tā tài lèi le, bù yíhuìr jiù shuì zháo le.",
+          "en": "He was so tired that he soon fell asleep."
+        }
+      ]
+    }
+  ],
   "culturalNotes": [],
-  "comprehensionQuestions": [],
+  "comprehensionQuestions": [
+    {
+      "section": "text",
+      "sceneId": "1",
+      "question": "孩子们放学以后在哪儿玩儿？",
+      "options": [
+        "草地上",
+        "马路上",
+        "超市里"
+      ],
+      "explanation": "“小区里有一块草地。”",
+      "id": "h3-15-1",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "1",
+      "question": "小区为什么换了新电梯？",
+      "options": [
+        "旧电梯坏了",
+        "方华要搬来",
+        "根据老人的要求"
+      ],
+      "explanation": "“小区根据老人的要求，换了新电梯。”",
+      "id": "h3-15-2",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "2",
+      "question": "方华为什么很了解南京？",
+      "options": [
+        "她是南京人",
+        "在那儿上过大学",
+        "她去旅游过"
+      ],
+      "explanation": "“我在南京上了四年大学。”",
+      "id": "h3-15-3",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "2",
+      "question": "南京什么时候游客多？",
+      "options": [
+        "工作日",
+        "放假的时候",
+        "冬天"
+      ],
+      "explanation": "“放假的时候多。”",
+      "id": "h3-15-4",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "3",
+      "question": "黄河的水为什么是黄色的？",
+      "options": [
+        "水里有很多黄土",
+        "河边有黄色的树",
+        "太阳照的"
+      ],
+      "explanation": "“水里有了很多黄土。”",
+      "id": "h3-15-5",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "3",
+      "question": "在中国人看来，黄河像什么？",
+      "options": [
+        "朋友",
+        "孩子",
+        "妈妈"
+      ],
+      "explanation": "“在中国人看来，黄河就是妈妈。”",
+      "id": "h3-15-6",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "4",
+      "question": "何静小时候常去哪儿玩儿？",
+      "options": [
+        "有名的景点",
+        "公园",
+        "河边的草地"
+      ],
+      "explanation": "“我常常去河边的草地上玩儿。”",
+      "id": "h3-15-7",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "4",
+      "question": "后来何静和那个女孩儿怎么样了？",
+      "options": [
+        "一直是同学",
+        "没再遇见过",
+        "一直住得很近"
+      ],
+      "explanation": "“我们就没再遇见过。”",
+      "id": "h3-15-8",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "这个城市很＿＿，每年都有很多人来。",
+      "options": [
+        "有名",
+        "附近",
+        "平时"
+      ],
+      "explanation": "有名 = famous.",
+      "id": "h3-15-9",
+      "answerIndex": 0
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "我＿＿很忙，星期天才有时间。",
+      "options": [
+        "平时",
+        "附近",
+        "以上"
+      ],
+      "explanation": "平时 = normally, on ordinary days.",
+      "id": "h3-15-10",
+      "answerIndex": 0
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "学校＿＿有一家书店，走路五分钟。",
+      "options": [
+        "平时",
+        "外地",
+        "附近"
+      ],
+      "explanation": "附近 = nearby.",
+      "id": "h3-15-11",
+      "answerIndex": 2
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "我每天上班都＿＿这个公园。",
+      "options": [
+        "遇见",
+        "经过",
+        "了解"
+      ],
+      "explanation": "经过 = pass by.",
+      "id": "h3-15-12",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "昨天我在超市＿＿了中学同学。",
+      "options": [
+        "经过",
+        "遇见",
+        "了解"
+      ],
+      "explanation": "遇见 = run into.",
+      "id": "h3-15-13",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "这件事跟我没有＿＿。",
+      "options": [
+        "关系",
+        "根据",
+        "游戏"
+      ],
+      "explanation": "关系 = connection.",
+      "id": "h3-15-14",
+      "answerIndex": 0
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "＿＿大家的要求，会议换了时间。",
+      "options": [
+        "对",
+        "向",
+        "根据"
+      ],
+      "explanation": "根据 introduces the basis.",
+      "id": "h3-15-15",
+      "answerIndex": 2
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "汉字要＿＿地学。",
+      "options": [
+        "一个",
+        "个个",
+        "一个一个"
+      ],
+      "explanation": "number + measure word repeated: one by one.",
+      "id": "h3-15-16",
+      "answerIndex": 2
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "哪个是对的？",
+      "options": [
+        "他回来了就不一会儿。",
+        "不一会儿，他就回来了。",
+        "他就不一会儿回来了。"
+      ],
+      "explanation": "不一会儿 goes before 就 + verb.",
+      "id": "h3-15-17",
+      "answerIndex": 1
+    }
+  ],
   "shadowingPractice": {
     "enabled": true,
     "mode": "line-by-line"
   },
   "status": "ready",
   "curriculum": "hsk3",
-  "targetVocabularyIds": ["genju", "pingshi", "nanjing"],
-  "authoringNote": "Original dialogue aligned to the lesson topic; translations and tone-marked pinyin are supplied for every turn."
+  "targetVocabularyIds": [
+    "duan-2",
+    "malu",
+    "fujin",
+    "pingshi",
+    "caodi",
+    "fangxue",
+    "youxi",
+    "waidi",
+    "laoren",
+    "genju",
+    "nanjing",
+    "keshi",
+    "liaojie",
+    "yishang",
+    "youming",
+    "jingdian",
+    "youke",
+    "huang-he",
+    "he",
+    "lan",
+    "jingguo",
+    "xibei",
+    "guanxi",
+    "yang-2",
+    "yujian",
+    "liao"
+  ],
+  "authoringNote": "Original texts and exercises. Lesson order, word list and grammar points follow New HSK Course 3 (FLTRP), Lesson 15.",
+  "textbook": {
+    "name": "新HSK教程3",
+    "lesson": 15,
+    "page": 133
+  },
+  "scenes": [
+    {
+      "id": "1",
+      "title": {
+        "zh": "小区怎么样",
+        "en": "How is the neighborhood"
+      }
+    },
+    {
+      "id": "2",
+      "title": {
+        "zh": "说说南京",
+        "en": "Talking about Nanjing"
+      }
+    },
+    {
+      "id": "3",
+      "title": {
+        "zh": "小天问黄河",
+        "en": "Xiao Tian asks about the Yellow River"
+      }
+    },
+    {
+      "id": "4",
+      "title": {
+        "zh": "小时候的河",
+        "en": "The river of my childhood"
+      }
+    }
+  ]
 }

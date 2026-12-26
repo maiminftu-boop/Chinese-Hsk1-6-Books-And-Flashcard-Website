@@ -5,63 +5,679 @@
   "status": "ready",
   "title": {
     "zh": "第10课：你明天再把书还给我",
-    "en": "Lesson 10: You can return the book tomorrow",
+    "en": "Lesson 10: You can return the book to me tomorrow",
     "ar": "الدرس 10: أعد إليّ الكتاب غداً"
   },
-  "targetVocabularyIds": ["bangongshi", "fuxi"],
+  "targetVocabularyIds": [
+    "shuxue",
+    "tigao",
+    "renzhen",
+    "bǎ",
+    "jiang",
+    "biji",
+    "dangran",
+    "qingchu",
+    "heiban",
+    "mingbai",
+    "bian-2",
+    "nan",
+    "yaoqiu",
+    "cha-2",
+    "yudao",
+    "lishi",
+    "yiban",
+    "waiyu",
+    "fuxi",
+    "zuoye",
+    "ye",
+    "duihua",
+    "ju",
+    "juzi",
+    "nuli",
+    "bangongshi",
+    "nianji",
+    "hounian"
+  ],
   "dialogue": [
     {
       "id": "10-1-1",
-      "role": "林然 (Lín Rán)",
-      "hanzi": "这本书你看完了吗？我明天要在办公室复习。",
-      "pinyin": "Zhè běn shū nǐ kàn wán le ma? Wǒ míngtiān yào zài bàngōngshì fùxí.",
+      "sceneId": "1",
+      "role": "同学 (Tóngxué)",
+      "hanzi": "乐乐，你的数学成绩提高得真快！有什么好方法吗？",
+      "pinyin": "Lèle, nǐ de shùxué chéngjì tígāo de zhēn kuài! Yǒu shénme hǎo fāngfǎ ma?",
       "translation": {
-        "en": "Have you finished this book? I need it to review in the office tomorrow.",
-        "ar": "هل انتهيت من قراءة هذا الكتاب؟ أحتاجه للمراجعة في المكتب غداً."
+        "en": "Lele, your math results have improved so fast! Do you have a good method?"
       },
       "audio": null
     },
     {
       "id": "10-1-2",
-      "role": "许安 (Xǔ Ān)",
-      "hanzi": "还差最后几页，我今晚看完就还给你。",
-      "pinyin": "Hái chà zuìhòu jǐ yè, wǒ jīnwǎn kàn wán jiù huán gěi nǐ.",
+      "sceneId": "1",
+      "role": "乐乐 (Lèle)",
+      "hanzi": "我就是上课认真听，把老师讲的都记在本子上。",
+      "pinyin": "Wǒ jiù shì shàngkè rènzhēn tīng, bǎ lǎoshī jiǎng de dōu jì zài běnzi shang.",
       "translation": {
-        "en": "Just a few pages left. I’ll return it as soon as I finish tonight.",
-        "ar": "بقيت صفحات قليلة. سأعيده إليك فور أن أنتهي الليلة."
+        "en": "I just listen carefully in class and write down everything the teacher explains in my notebook."
       },
       "audio": null
     },
     {
       "id": "10-1-3",
-      "role": "林然 (Lín Rán)",
-      "hanzi": "不着急，你明天再把书还给我也可以。",
-      "pinyin": "Bù zháojí, nǐ míngtiān zài bǎ shū huán gěi wǒ yě kěyǐ.",
+      "sceneId": "1",
+      "role": "同学 (Tóngxué)",
+      "hanzi": "我能看看你的笔记吗？",
+      "pinyin": "Wǒ néng kànkan nǐ de bǐjì ma?",
       "translation": {
-        "en": "No rush. You can return it to me tomorrow instead.",
-        "ar": "لا داعي للعجلة، يمكنك إعادته إليّ غداً."
+        "en": "Can I look at your notes?"
       },
       "audio": null
     },
     {
       "id": "10-1-4",
-      "role": "许安 (Xǔ Ān)",
-      "hanzi": "太好了，我看完以后把书放在你桌上。",
-      "pinyin": "Tài hǎo le, wǒ kàn wán yǐhòu bǎ shū fàng zài nǐ zhuōshàng.",
+      "sceneId": "1",
+      "role": "乐乐 (Lèle)",
+      "hanzi": "当然可以。",
+      "pinyin": "Dāngrán kěyǐ.",
       "translation": {
-        "en": "Great. I’ll leave it on your desk when I’m done.",
-        "ar": "رائع، سأضع الكتاب على مكتبك بعد أن أنتهي."
+        "en": "Of course."
+      },
+      "audio": null
+    },
+    {
+      "id": "10-1-5",
+      "sceneId": "1",
+      "role": "同学 (Tóngxué)",
+      "hanzi": "写得真清楚！黑板上的字你都记了？",
+      "pinyin": "Xiě de zhēn qīngchu! Hēibǎn shang de zì nǐ dōu jì le?",
+      "translation": {
+        "en": "They’re so clear! Did you write down everything on the blackboard?"
+      },
+      "audio": null
+    },
+    {
+      "id": "10-1-6",
+      "sceneId": "1",
+      "role": "乐乐 (Lèle)",
+      "hanzi": "对，回家以后，不明白的我就多看几遍。",
+      "pinyin": "Duì, huí jiā yǐhòu, bù míngbai de wǒ jiù duō kàn jǐ biàn.",
+      "translation": {
+        "en": "Yes. At home, I read the parts I don’t understand a few more times."
+      },
+      "audio": null
+    },
+    {
+      "id": "10-1-7",
+      "sceneId": "1",
+      "role": "同学 (Tóngxué)",
+      "hanzi": "我也想记，但是总是把本子忘在家里。",
+      "pinyin": "Wǒ yě xiǎng jì, dànshì zǒngshì bǎ běnzi wàng zài jiā li.",
+      "translation": {
+        "en": "I want to take notes too, but I always leave my notebook at home."
+      },
+      "audio": null
+    },
+    {
+      "id": "10-1-8",
+      "sceneId": "1",
+      "role": "乐乐 (Lèle)",
+      "hanzi": "那你现在就把它放到书包里！",
+      "pinyin": "Nà nǐ xiànzài jiù bǎ tā fàng dào shūbāo li!",
+      "translation": {
+        "en": "Then put it in your school bag right now!"
+      },
+      "audio": null
+    },
+    {
+      "id": "10-2-1",
+      "sceneId": "2",
+      "role": "乐乐 (Lèle)",
+      "hanzi": "昨天的数学考试，你觉得难不难？",
+      "pinyin": "Zuótiān de shùxué kǎoshì, nǐ juéde nán bu nán?",
+      "translation": {
+        "en": "Did you find yesterday’s math exam hard?"
+      },
+      "audio": null
+    },
+    {
+      "id": "10-2-2",
+      "sceneId": "2",
+      "role": "同学 (Tóngxué)",
+      "hanzi": "不难，但是我没看清楚要求，考得很差。",
+      "pinyin": "Bù nán, dànshì wǒ méi kàn qīngchu yāoqiú, kǎo de hěn chà.",
+      "translation": {
+        "en": "No, but I didn’t read the instructions clearly, so I did badly."
+      },
+      "audio": null
+    },
+    {
+      "id": "10-2-3",
+      "sceneId": "2",
+      "role": "乐乐 (Lèle)",
+      "hanzi": "别难过，在学习上，谁都会遇到问题。",
+      "pinyin": "Bié nánguò, zài xuéxí shang, shéi dōu huì yùdào wèntí.",
+      "translation": {
+        "en": "Don’t be sad. Everyone runs into problems in their studies."
+      },
+      "audio": null
+    },
+    {
+      "id": "10-2-4",
+      "sceneId": "2",
+      "role": "同学 (Tóngxué)",
+      "hanzi": "你的历史呢？",
+      "pinyin": "Nǐ de lìshǐ ne?",
+      "translation": {
+        "en": "How about your history?"
+      },
+      "audio": null
+    },
+    {
+      "id": "10-2-5",
+      "sceneId": "2",
+      "role": "乐乐 (Lèle)",
+      "hanzi": "一般。明天还要考外语呢，咱们一起复习吧。",
+      "pinyin": "Yìbān. Míngtiān hái yào kǎo wàiyǔ ne, zánmen yìqǐ fùxí ba.",
+      "translation": {
+        "en": "So-so. We have a foreign language exam tomorrow. Let’s review together."
+      },
+      "audio": null
+    },
+    {
+      "id": "10-2-6",
+      "sceneId": "2",
+      "role": "同学 (Tóngxué)",
+      "hanzi": "太好了！在你的帮助下，我一定能提高。",
+      "pinyin": "Tài hǎo le! Zài nǐ de bāngzhù xià, wǒ yídìng néng tígāo.",
+      "translation": {
+        "en": "Great! With your help, I can surely improve."
+      },
+      "audio": null
+    },
+    {
+      "id": "10-2-7",
+      "sceneId": "2",
+      "role": "乐乐 (Lèle)",
+      "hanzi": "那把昨天的作业拿出来，咱们先看这个。",
+      "pinyin": "Nà bǎ zuótiān de zuòyè ná chūlai, zánmen xiān kàn zhège.",
+      "translation": {
+        "en": "Then take out yesterday’s homework. Let’s look at that first."
+      },
+      "audio": null
+    },
+    {
+      "id": "10-3-1",
+      "sceneId": "3",
+      "role": "同学 (Tóngxué)",
+      "hanzi": "陈老师，我们能问您几个问题吗？",
+      "pinyin": "Chén lǎoshī, wǒmen néng wèn nín jǐ ge wèntí ma?",
+      "translation": {
+        "en": "Ms. Chen, can we ask you a few questions?"
+      },
+      "audio": null
+    },
+    {
+      "id": "10-3-2",
+      "sceneId": "3",
+      "role": "陈老师 (Chén lǎoshī)",
+      "hanzi": "当然，进来坐。哪儿不明白？",
+      "pinyin": "Dāngrán, jìnlai zuò. Nǎr bù míngbai?",
+      "translation": {
+        "en": "Of course, come in and sit down. What don’t you understand?"
+      },
+      "audio": null
+    },
+    {
+      "id": "10-3-3",
+      "sceneId": "3",
+      "role": "乐乐 (Lèle)",
+      "hanzi": "第八页的对话，我们看了三遍，还是不懂这两句。",
+      "pinyin": "Dì-bā yè de duìhuà, wǒmen kànle sān biàn, háishi bù dǒng zhè liǎng jù.",
+      "translation": {
+        "en": "We’ve read the dialogue on page eight three times and still don’t get these two sentences."
+      },
+      "audio": null
+    },
+    {
+      "id": "10-3-4",
+      "sceneId": "3",
+      "role": "陈老师 (Chén lǎoshī)",
+      "hanzi": "来，我把这个句子再讲一遍。",
+      "pinyin": "Lái, wǒ bǎ zhège jùzi zài jiǎng yí biàn.",
+      "translation": {
+        "en": "Come, I’ll explain this sentence once more."
+      },
+      "audio": null
+    },
+    {
+      "id": "10-3-5",
+      "sceneId": "3",
+      "role": "同学 (Tóngxué)",
+      "hanzi": "啊，明白了，一点儿也不难！",
+      "pinyin": "A, míngbai le, yìdiǎnr yě bù nán!",
+      "translation": {
+        "en": "Oh, I see. It’s not hard at all!"
+      },
+      "audio": null
+    },
+    {
+      "id": "10-3-6",
+      "sceneId": "3",
+      "role": "陈老师 (Chén lǎoshī)",
+      "hanzi": "你们真努力。这本书里有很多练习，你们拿回去做做。",
+      "pinyin": "Nǐmen zhēn nǔlì. Zhè běn shū li yǒu hěn duō liànxí, nǐmen ná huíqu zuòzuo.",
+      "translation": {
+        "en": "You’re really hard-working. There are lots of exercises in this book. Take it home and try some."
+      },
+      "audio": null
+    },
+    {
+      "id": "10-3-7",
+      "sceneId": "3",
+      "role": "乐乐 (Lèle)",
+      "hanzi": "谢谢老师！我们明天就把书放到您办公室。",
+      "pinyin": "Xièxie lǎoshī! Wǒmen míngtiān jiù bǎ shū fàng dào nín bàngōngshì.",
+      "translation": {
+        "en": "Thank you! We’ll put the book in your office tomorrow."
+      },
+      "audio": null
+    },
+    {
+      "id": "10-3-8",
+      "sceneId": "3",
+      "role": "陈老师 (Chén lǎoshī)",
+      "hanzi": "不急，做完了再把书还给我。",
+      "pinyin": "Bù jí, zuò wánle zài bǎ shū hái gěi wǒ.",
+      "translation": {
+        "en": "No hurry. Give the book back to me when you’ve finished."
+      },
+      "audio": null
+    },
+    {
+      "id": "10-4-1",
+      "sceneId": "4",
+      "role": "乐乐 (Lèle)",
+      "hanzi": "安娜姐姐，你最近忙不忙？",
+      "pinyin": "Ānnà jiějie, nǐ zuìjìn máng bu máng?",
+      "translation": {
+        "en": "Anna, have you been busy lately?"
+      },
+      "audio": null
+    },
+    {
+      "id": "10-4-2",
+      "sceneId": "4",
+      "role": "乐乐 (Lèle)",
+      "hanzi": "我现在上初中二年级，作业越来越多了。",
+      "pinyin": "Wǒ xiànzài shàng chūzhōng èr niánjí, zuòyè yuè lái yuè duō le.",
+      "translation": {
+        "en": "I’m in the second year of middle school now, and there’s more and more homework."
+      },
+      "audio": null
+    },
+    {
+      "id": "10-4-3",
+      "sceneId": "4",
+      "role": "乐乐 (Lèle)",
+      "hanzi": "后年我就要上高中了，所以现在得更努力。",
+      "pinyin": "Hòunián wǒ jiù yào shàng gāozhōng le, suǒyǐ xiànzài děi gèng nǔlì.",
+      "translation": {
+        "en": "The year after next I’ll be going to high school, so I have to work harder now."
+      },
+      "audio": null
+    },
+    {
+      "id": "10-4-4",
+      "sceneId": "4",
+      "role": "乐乐 (Lèle)",
+      "hanzi": "在爸爸的影响下，我喜欢上了历史。",
+      "pinyin": "Zài bàba de yǐngxiǎng xià, wǒ xǐhuan shàngle lìshǐ.",
+      "translation": {
+        "en": "Under my dad’s influence, I’ve come to like history."
+      },
+      "audio": null
+    },
+    {
+      "id": "10-4-5",
+      "sceneId": "4",
+      "role": "乐乐 (Lèle)",
+      "hanzi": "我一般把作业写完，就看半个小时历史书。",
+      "pinyin": "Wǒ yìbān bǎ zuòyè xiě wán, jiù kàn bàn ge xiǎoshí lìshǐ shū.",
+      "translation": {
+        "en": "I usually finish my homework and then read a history book for half an hour."
+      },
+      "audio": null
+    },
+    {
+      "id": "10-4-6",
+      "sceneId": "4",
+      "role": "乐乐 (Lèle)",
+      "hanzi": "下次你来我们家，我把最喜欢的那本送给你！",
+      "pinyin": "Xià cì nǐ lái wǒmen jiā, wǒ bǎ zuì xǐhuan de nà běn sòng gěi nǐ!",
+      "translation": {
+        "en": "Next time you come to our home, I’ll give you my favourite one!"
       },
       "audio": null
     }
   ],
-  "grammarNotes": [],
+  "grammarNotes": [
+    {
+      "point": "“把”字句（1） · 把: moving something to a place",
+      "bookPage": 88,
+      "pattern": "subject + (不 / 没 / 能) + 把 + object + verb + 在 / 到 + place",
+      "explanation": "Use 把 when an action moves a definite thing to a new place. 不, 没 and words like 能 go before 把.",
+      "examples": [
+        {
+          "hanzi": "请把车开到门口。",
+          "pinyin": "Qǐng bǎ chē kāi dào ménkǒu.",
+          "en": "Please drive the car to the entrance."
+        },
+        {
+          "hanzi": "我没把手机放到包里。",
+          "pinyin": "Wǒ méi bǎ shǒujī fàng dào bāo li.",
+          "en": "I didn’t put my phone in my bag."
+        }
+      ]
+    },
+    {
+      "point": "固定格式“在……上 / 中 / 下” · In terms of; during; under",
+      "bookPage": 90,
+      "pattern": "在 + noun + 上；在 + noun + 中；在 + … + 帮助 / 影响 + 下",
+      "explanation": "在……上 gives the area you’re talking about. 在……中 gives the situation or time. 在……下 gives the condition that makes something possible.",
+      "examples": [
+        {
+          "hanzi": "在工作上，他帮了我很多。",
+          "pinyin": "Zài gōngzuò shang, tā bāngle wǒ hěn duō.",
+          "en": "He has helped me a lot at work."
+        },
+        {
+          "hanzi": "在朋友的帮助下，她找到了房子。",
+          "pinyin": "Zài péngyou de bāngzhù xià, tā zhǎo dàole fángzi.",
+          "en": "With her friends’ help, she found an apartment."
+        }
+      ]
+    },
+    {
+      "point": "“把”字句（2） · 把: giving something to someone",
+      "bookPage": 91,
+      "pattern": "subject + 把 + object + verb + 给 + person",
+      "explanation": "With 给, a 把 sentence says that a definite thing goes from one person to another.",
+      "examples": [
+        {
+          "hanzi": "他把钱还给我了。",
+          "pinyin": "Tā bǎ qián hái gěi wǒ le.",
+          "en": "He gave the money back to me."
+        },
+        {
+          "hanzi": "请把票拿给我看看。",
+          "pinyin": "Qǐng bǎ piào ná gěi wǒ kànkan.",
+          "en": "Please show me your ticket."
+        }
+      ]
+    }
+  ],
   "culturalNotes": [],
-  "comprehensionQuestions": [],
+  "comprehensionQuestions": [
+    {
+      "section": "text",
+      "sceneId": "1",
+      "question": "乐乐有什么好方法？",
+      "options": [
+        "每天看书到十二点",
+        "认真听，记笔记",
+        "让爸爸帮忙"
+      ],
+      "explanation": "她上课认真听，把老师讲的都记下来。",
+      "id": "h3-10-1",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "1",
+      "question": "同学有什么问题？",
+      "options": [
+        "总是忘带本子",
+        "看不清楚黑板",
+        "不喜欢数学"
+      ],
+      "explanation": "“总是把本子忘在家里。”",
+      "id": "h3-10-2",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "2",
+      "question": "同学数学为什么考得差？",
+      "options": [
+        "题太难了",
+        "没复习",
+        "没看清楚要求"
+      ],
+      "explanation": "“我没看清楚要求。”",
+      "id": "h3-10-3",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "2",
+      "question": "明天考什么？",
+      "options": [
+        "历史",
+        "数学",
+        "外语"
+      ],
+      "explanation": "“明天还要考外语呢。”",
+      "id": "h3-10-4",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "3",
+      "question": "他们不懂什么？",
+      "options": [
+        "第三页的题",
+        "第八页的两句话",
+        "黑板上的字"
+      ],
+      "explanation": "“还是不懂这两句。”",
+      "id": "h3-10-5",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "3",
+      "question": "什么时候把书还给老师？",
+      "options": [
+        "做完练习以后",
+        "今天下午",
+        "后年"
+      ],
+      "explanation": "“做完了再把书还给我。”",
+      "id": "h3-10-6",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "4",
+      "question": "乐乐什么时候上高中？",
+      "options": [
+        "后年",
+        "明年",
+        "今年"
+      ],
+      "explanation": "“后年我就要上高中了。”",
+      "id": "h3-10-7",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "4",
+      "question": "乐乐为什么喜欢历史？",
+      "options": [
+        "历史考试很简单",
+        "安娜送了她一本书",
+        "受到了爸爸的影响"
+      ],
+      "explanation": "“在爸爸的影响下，我喜欢上了历史。”",
+      "id": "h3-10-8",
+      "answerIndex": 2
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "这个字很＿＿，我写了十遍才会。",
+      "options": [
+        "差",
+        "难",
+        "清楚"
+      ],
+      "explanation": "难 = difficult.",
+      "id": "h3-10-9",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "请把书打开，看第二十＿＿。",
+      "options": [
+        "遍",
+        "页",
+        "句"
+      ],
+      "explanation": "页 = page.",
+      "id": "h3-10-10",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "我没听清楚，请您再说一＿＿。",
+      "options": [
+        "遍",
+        "页",
+        "句子"
+      ],
+      "explanation": "遍 = time (from start to end).",
+      "id": "h3-10-11",
+      "answerIndex": 0
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "明天考试，今天晚上要＿＿。",
+      "options": [
+        "提高",
+        "要求",
+        "复习"
+      ],
+      "explanation": "复习 = review.",
+      "id": "h3-10-12",
+      "answerIndex": 2
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "他上课很＿＿，从来不看手机。",
+      "options": [
+        "一般",
+        "明白",
+        "认真"
+      ],
+      "explanation": "认真 = careful, serious.",
+      "id": "h3-10-13",
+      "answerIndex": 2
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "A：我可以用一下你的笔吗？B：＿＿可以。",
+      "options": [
+        "一般",
+        "当然",
+        "清楚"
+      ],
+      "explanation": "当然 = of course.",
+      "id": "h3-10-14",
+      "answerIndex": 1
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "哪个是对的？",
+      "options": [
+        "我把书放在桌子上了。",
+        "我把书在桌子上放了。",
+        "我放把书在桌子上了。"
+      ],
+      "explanation": "把 + object + verb + 在 + place.",
+      "id": "h3-10-15",
+      "answerIndex": 0
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "＿＿老师的帮助＿＿，我的汉语提高了。",
+      "options": [
+        "在……下",
+        "在……上",
+        "在……中"
+      ],
+      "explanation": "帮助 / 影响 go with 下.",
+      "id": "h3-10-16",
+      "answerIndex": 0
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "请你把这本书＿＿王老师。",
+      "options": [
+        "还在",
+        "还到",
+        "还给"
+      ],
+      "explanation": "verb + 给 + person.",
+      "id": "h3-10-17",
+      "answerIndex": 2
+    }
+  ],
   "shadowingPractice": {
     "enabled": true,
     "mode": "line-by-line"
   },
-  "authoringNote": "Original dialogue aligned to the lesson topic; translations and tone-marked pinyin are supplied for every turn.",
-  "curriculum": "hsk3"
+  "authoringNote": "Original texts and exercises. Lesson order, word list and grammar points follow New HSK Course 3 (FLTRP), Lesson 10.",
+  "curriculum": "hsk3",
+  "textbook": {
+    "name": "新HSK教程3",
+    "lesson": 10,
+    "page": 86
+  },
+  "scenes": [
+    {
+      "id": "1",
+      "title": {
+        "zh": "学习方法",
+        "en": "Study methods"
+      }
+    },
+    {
+      "id": "2",
+      "title": {
+        "zh": "考得怎么样",
+        "en": "How did the exam go"
+      }
+    },
+    {
+      "id": "3",
+      "title": {
+        "zh": "在老师办公室",
+        "en": "In the teacher’s office"
+      }
+    },
+    {
+      "id": "4",
+      "title": {
+        "zh": "乐乐的邮件",
+        "en": "Lele’s email"
+      }
+    }
+  ]
 }

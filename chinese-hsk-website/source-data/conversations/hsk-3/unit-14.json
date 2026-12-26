@@ -5,64 +5,690 @@
   "contentType": "dialogue",
   "title": {
     "zh": "第14课：这本书被别人借走了",
-    "en": "Lesson 14: Someone borrowed the book",
+    "en": "Lesson 14: This book is checked out",
     "ar": "الدرس 14: استعار شخص آخر هذا الكتاب"
   },
   "dialogue": [
     {
       "id": "14-1-1",
+      "sceneId": "1",
       "role": "林然 (Lín Rán)",
-      "hanzi": "我昨天还看见这本故事书在桌上，怎么不见了？",
-      "pinyin": "Wǒ zuótiān hái kànjiàn zhè běn gùshi shū zài zhuōshàng, zěnme bú jiàn le?",
+      "hanzi": "安娜，你下午去图书馆吗？",
+      "pinyin": "Ānnà, nǐ xiàwǔ qù túshūguǎn ma?",
       "translation": {
-        "en": "I saw this storybook on the desk yesterday. Where did it go?",
-        "ar": "رأيت هذا الكتاب القصصي على المكتب أمس، فأين ذهب؟"
+        "en": "Anna, are you going to the library this afternoon?"
       },
       "audio": null
     },
     {
       "id": "14-1-2",
-      "role": "许安 (Xǔ Ān)",
-      "hanzi": "我问过图书馆了，好像被别人借走了。",
-      "pinyin": "Wǒ wènguò túshūguǎn le, hǎoxiàng bèi biérén jiè zǒu le.",
+      "sceneId": "1",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "去，我还有一节课，下了课就去。",
+      "pinyin": "Qù, wǒ hái yǒu yì jié kè, xiàle kè jiù qù.",
       "translation": {
-        "en": "I asked the library; it seems someone else borrowed it.",
-        "ar": "سألت المكتبة، ويبدو أن شخصاً آخر قد استعار الكتاب."
+        "en": "Yes. I have one more class. I’ll go right after it."
       },
       "audio": null
     },
     {
       "id": "14-1-3",
+      "sceneId": "1",
       "role": "林然 (Lín Rán)",
-      "hanzi": "那我先借另一本，等它还回来再看。",
-      "pinyin": "Nà wǒ xiān jiè lìng yì běn, děng tā huán huílái zài kàn.",
+      "hanzi": "能帮我还一本词典吗？今天是最后一天，我怕忘记了。",
+      "pinyin": "Néng bāng wǒ hái yì běn cídiǎn ma? Jīntiān shì zuìhòu yì tiān, wǒ pà wàngjì le.",
       "translation": {
-        "en": "I’ll borrow another copy and read this one when it’s returned.",
-        "ar": "سأستعير نسخة أخرى، وأقرأ هذا الكتاب حين يُعاد."
+        "en": "Could you return a dictionary for me? Today is the last day, and I’m afraid I’ll forget."
       },
       "audio": null
     },
     {
       "id": "14-1-4",
-      "role": "许安 (Xǔ Ān)",
-      "hanzi": "我帮你留意一下，有消息就给你发短信。",
-      "pinyin": "Wǒ bāng nǐ liúyì yíxià, yǒu xiāoxi jiù gěi nǐ fā duǎnxìn.",
+      "sceneId": "1",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "没问题。你还想借别的书吗？",
+      "pinyin": "Méi wèntí. Nǐ hái xiǎng jiè biéde shū ma?",
       "translation": {
-        "en": "I’ll keep an eye out and text you if I hear anything.",
-        "ar": "سأتابع الأمر وأرسل إليك رسالة إذا وصلني خبر."
+        "en": "No problem. Do you want to borrow any other books?"
+      },
+      "audio": null
+    },
+    {
+      "id": "14-1-5",
+      "sceneId": "1",
+      "role": "林然 (Lín Rán)",
+      "hanzi": "我想借《名人小时候的故事》，但是每次都被别人借走了。",
+      "pinyin": "Wǒ xiǎng jiè 《Míngrén xiǎoshíhou de gùshi》, dànshì měi cì dōu bèi biérén jiè zǒu le.",
+      "translation": {
+        "en": "I want to borrow “Famous People’s Childhood Stories”, but every time it’s been borrowed by someone else."
+      },
+      "audio": null
+    },
+    {
+      "id": "14-1-6",
+      "sceneId": "1",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "这本书有电子书，我就是在网站上看的。",
+      "pinyin": "Zhè běn shū yǒu diànzǐshū, wǒ jiù shì zài wǎngzhàn shang kàn de.",
+      "translation": {
+        "en": "There’s an e-book of it. I read it on a website."
+      },
+      "audio": null
+    },
+    {
+      "id": "14-1-7",
+      "sceneId": "1",
+      "role": "林然 (Lín Rán)",
+      "hanzi": "太好了！哪个网站？",
+      "pinyin": "Tài hǎo le! Nǎge wǎngzhàn?",
+      "translation": {
+        "en": "Great! Which website?"
+      },
+      "audio": null
+    },
+    {
+      "id": "14-1-8",
+      "sceneId": "1",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "我发给你。最好别看得太晚啊！",
+      "pinyin": "Wǒ fā gěi nǐ. Zuìhǎo bié kàn de tài wǎn a!",
+      "translation": {
+        "en": "I’ll send it to you. You’d better not read too late!"
+      },
+      "audio": null
+    },
+    {
+      "id": "14-2-1",
+      "sceneId": "2",
+      "role": "马克 (Mǎkè)",
+      "hanzi": "安娜，下课了，你打算做什么？",
+      "pinyin": "Ānnà, xiàkè le, nǐ dǎsuàn zuò shénme?",
+      "translation": {
+        "en": "Anna, class is over. What are you going to do?"
+      },
+      "audio": null
+    },
+    {
+      "id": "14-2-2",
+      "sceneId": "2",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "我先去图书馆还书，然后去练唱歌。",
+      "pinyin": "Wǒ xiān qù túshūguǎn hái shū, ránhòu qù liàn chàng gē.",
+      "translation": {
+        "en": "First I’ll return a book at the library, and then I’ll go and practise singing."
+      },
+      "audio": null
+    },
+    {
+      "id": "14-2-3",
+      "sceneId": "2",
+      "role": "马克 (Mǎkè)",
+      "hanzi": "一块儿去吧，我想看看中文报纸。",
+      "pinyin": "Yíkuàir qù ba, wǒ xiǎng kànkan Zhōngwén bàozhǐ.",
+      "translation": {
+        "en": "Let’s go together. I want to read some Chinese newspapers."
+      },
+      "audio": null
+    },
+    {
+      "id": "14-2-4",
+      "sceneId": "2",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "等一下，我的校园卡不见了！没有卡进不去，怎么办？",
+      "pinyin": "Děng yíxià, wǒ de xiàoyuán kǎ bújiàn le! Méiyǒu kǎ jìn bu qù, zěnmebàn?",
+      "translation": {
+        "en": "Wait, my campus card is gone! I can’t get in without it. What should I do?"
+      },
+      "audio": null
+    },
+    {
+      "id": "14-2-5",
+      "sceneId": "2",
+      "role": "马克 (Mǎkè)",
+      "hanzi": "别急，你最后一次用是什么时候？",
+      "pinyin": "Bié jí, nǐ zuìhòu yí cì yòng shì shénme shíhou?",
+      "translation": {
+        "en": "Don’t panic. When did you last use it?"
+      },
+      "audio": null
+    },
+    {
+      "id": "14-2-6",
+      "sceneId": "2",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "中午吃饭的时候……我想起来了，卡被许安拿走了！他用我的卡买了饭。",
+      "pinyin": "Zhōngwǔ chī fàn de shíhou… Wǒ xiǎng qǐlai le, kǎ bèi Xǔ Ān ná zǒu le! Tā yòng wǒ de kǎ mǎile fàn.",
+      "translation": {
+        "en": "At lunch… I remember now, Xu An took it! He used my card to buy his meal."
+      },
+      "audio": null
+    },
+    {
+      "id": "14-2-7",
+      "sceneId": "2",
+      "role": "马克 (Mǎkè)",
+      "hanzi": "那你先给他打电话，再去找他吧。",
+      "pinyin": "Nà nǐ xiān gěi tā dǎ diànhuà, zài qù zhǎo tā ba.",
+      "translation": {
+        "en": "Then call him first, and then go and find him."
+      },
+      "audio": null
+    },
+    {
+      "id": "14-2-8",
+      "sceneId": "2",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "好，你在这儿等我！",
+      "pinyin": "Hǎo, nǐ zài zhèr děng wǒ!",
+      "translation": {
+        "en": "OK. Wait for me here!"
+      },
+      "audio": null
+    },
+    {
+      "id": "14-3-1",
+      "sceneId": "3",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "下个星期学校有新年晚会，你知道吗？",
+      "pinyin": "Xià ge xīngqī xuéxiào yǒu xīnnián wǎnhuì, nǐ zhīdào ma?",
+      "translation": {
+        "en": "There’s a New Year party at school next week. Did you know?"
+      },
+      "audio": null
+    },
+    {
+      "id": "14-3-2",
+      "sceneId": "3",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "知道，我和几个女生要表演跳舞。你呢？",
+      "pinyin": "Zhīdào, wǒ hé jǐ ge nǚshēng yào biǎoyǎn tiàowǔ. Nǐ ne?",
+      "translation": {
+        "en": "Yes. Some other girls and I are going to perform a dance. How about you?"
+      },
+      "audio": null
+    },
+    {
+      "id": "14-3-3",
+      "sceneId": "3",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "我想唱一个中文歌，但是有点儿紧张。",
+      "pinyin": "Wǒ xiǎng chàng yí ge Zhōngwén gē, dànshì yǒudiǎnr jǐnzhāng.",
+      "translation": {
+        "en": "I’d like to sing a Chinese song, but I’m a little nervous."
+      },
+      "audio": null
+    },
+    {
+      "id": "14-3-4",
+      "sceneId": "3",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "紧张什么啊！你唱得那么好。",
+      "pinyin": "Jǐnzhāng shénme a! Nǐ chàng de nàme hǎo.",
+      "translation": {
+        "en": "What’s there to be nervous about! You sing so well."
+      },
+      "audio": null
+    },
+    {
+      "id": "14-3-5",
+      "sceneId": "3",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "在校长面前唱，我怕忘记怎么唱。",
+      "pinyin": "Zài xiàozhǎng miànqián chàng, wǒ pà wàngjì zěnme chàng.",
+      "translation": {
+        "en": "Singing in front of the principal, I’m afraid I’ll forget how it goes."
+      },
+      "audio": null
+    },
+    {
+      "id": "14-3-6",
+      "sceneId": "3",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "怕什么！你要相信自己。",
+      "pinyin": "Pà shénme! Nǐ yào xiāngxìn zìjǐ.",
+      "translation": {
+        "en": "Nothing to be afraid of! You have to believe in yourself."
+      },
+      "audio": null
+    },
+    {
+      "id": "14-3-7",
+      "sceneId": "3",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "那我先唱一遍，然后你告诉我怎么样。",
+      "pinyin": "Nà wǒ xiān chàng yí biàn, ránhòu nǐ gàosu wǒ zěnmeyàng.",
+      "translation": {
+        "en": "Then I’ll sing it once, and you tell me how it was."
+      },
+      "audio": null
+    },
+    {
+      "id": "14-3-8",
+      "sceneId": "3",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "好，唱吧，我听着呢！",
+      "pinyin": "Hǎo, chàng ba, wǒ tīngzhe ne!",
+      "translation": {
+        "en": "OK, sing. I’m listening!"
+      },
+      "audio": null
+    },
+    {
+      "id": "14-4-1",
+      "sceneId": "4",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "昨天是学校的新年晚会，每个班级都有节目。",
+      "pinyin": "Zuótiān shì xuéxiào de xīnnián wǎnhuì, měi ge bānjí dōu yǒu jiémù.",
+      "translation": {
+        "en": "Yesterday was the school’s New Year party. Every class had an act."
+      },
+      "audio": null
+    },
+    {
+      "id": "14-4-2",
+      "sceneId": "4",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "有些同学唱歌，有些同学跳舞，还有人讲了小故事。",
+      "pinyin": "Yǒuxiē tóngxué chàng gē, yǒuxiē tóngxué tiàowǔ, hái yǒu rén jiǎngle xiǎo gùshi.",
+      "translation": {
+        "en": "Some students sang, some danced, and others told little stories."
+      },
+      "audio": null
+    },
+    {
+      "id": "14-4-3",
+      "sceneId": "4",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "我最喜欢许安的歌，他唱得特别好，一点儿也不紧张。",
+      "pinyin": "Wǒ zuì xǐhuan Xǔ Ān de gē, tā chàng de tèbié hǎo, yìdiǎnr yě bù jǐnzhāng.",
+      "translation": {
+        "en": "I liked Xu An’s song best. He sang really well and wasn’t nervous at all."
+      },
+      "audio": null
+    },
+    {
+      "id": "14-4-4",
+      "sceneId": "4",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "最后，校长也被留学生请上去，跟大家一起跳了起来。",
+      "pinyin": "Zuìhòu, xiàozhǎng yě bèi liúxuéshēng qǐng shàngqu, gēn dàjiā yìqǐ tiàole qǐlai.",
+      "translation": {
+        "en": "At the end, the international students invited the principal up too, and he started dancing with everyone."
+      },
+      "audio": null
+    },
+    {
+      "id": "14-4-5",
+      "sceneId": "4",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "林然把节目都拍下来了。",
+      "pinyin": "Lín Rán bǎ jiémù dōu pāi xiàlai le.",
+      "translation": {
+        "en": "Lin Ran filmed all the acts."
+      },
+      "audio": null
+    },
+    {
+      "id": "14-4-6",
+      "sceneId": "4",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "过几天，视频会放到学校的网站上，我一定要再看一遍！",
+      "pinyin": "Guò jǐ tiān, shìpín huì fàng dào xuéxiào de wǎngzhàn shang, wǒ yídìng yào zài kàn yí biàn!",
+      "translation": {
+        "en": "In a few days, the video will be on the school website. I must watch it again!"
       },
       "audio": null
     }
   ],
-  "grammarNotes": [],
+  "grammarNotes": [
+    {
+      "point": "被动句（1）“被” · Passive with 被",
+      "bookPage": 126,
+      "pattern": "subject + (不 / 没 / 能) + 被 + (doer) + verb + result",
+      "explanation": "The subject is affected by the action. Something must follow the verb, such as 了 or 走. You can leave out who did it. It’s often used for things you didn’t want to happen.",
+      "examples": [
+        {
+          "hanzi": "我的伞被他拿走了。",
+          "pinyin": "Wǒ de sǎn bèi tā ná zǒu le.",
+          "en": "My umbrella was taken by him."
+        },
+        {
+          "hanzi": "蛋糕都被吃完了。",
+          "pinyin": "Dàngāo dōu bèi chī wán le.",
+          "en": "The cake has all been eaten."
+        }
+      ]
+    },
+    {
+      "point": "承接复句“先……，再 / 然后……” · First …, then",
+      "bookPage": 127,
+      "pattern": "先 + verb 1，再 / 然后 + verb 2",
+      "explanation": "This pattern gives the order of two actions. You can also use 然后 and 再 together: 然后再…….",
+      "examples": [
+        {
+          "hanzi": "你先洗手，再吃饭。",
+          "pinyin": "Nǐ xiān xǐ shǒu, zài chī fàn.",
+          "en": "Wash your hands first, then eat."
+        },
+        {
+          "hanzi": "我们先坐地铁，然后走路。",
+          "pinyin": "Wǒmen xiān zuò dìtiě, ránhòu zǒulù.",
+          "en": "First we’ll take the subway, then we’ll walk."
+        }
+      ]
+    },
+    {
+      "point": "固定格式“X 什么（啊）” · No need to …",
+      "bookPage": 129,
+      "pattern": "verb / adjective + 什么 + (啊)",
+      "explanation": "Repeat the other person’s word and add 什么 to say that there’s no reason for it. It can comfort a friend, but it can also sound impatient.",
+      "examples": [
+        {
+          "hanzi": "A：我太胖了。B：胖什么啊，你一点儿也不胖！",
+          "pinyin": "A: Wǒ tài pàng le. B: Pàng shénme a, nǐ yìdiǎnr yě bú pàng!",
+          "en": "A: I’m too fat. B: Fat? You’re not fat at all!"
+        },
+        {
+          "hanzi": "急什么，还有半个小时呢。",
+          "pinyin": "Jí shénme, hái yǒu bàn ge xiǎoshí ne.",
+          "en": "What’s the rush? We still have half an hour."
+        }
+      ]
+    }
+  ],
   "culturalNotes": [],
-  "comprehensionQuestions": [],
+  "comprehensionQuestions": [
+    {
+      "section": "text",
+      "sceneId": "1",
+      "question": "林然请安娜帮什么忙？",
+      "options": [
+        "买电子书",
+        "借词典",
+        "还词典"
+      ],
+      "explanation": "“能帮我还一本词典吗？”",
+      "id": "h3-14-1",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "1",
+      "question": "林然为什么没借到那本书？",
+      "options": [
+        "图书馆没有这本书",
+        "被别人借走了",
+        "她忘记了"
+      ],
+      "explanation": "“每次都被别人借走了。”",
+      "id": "h3-14-2",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "2",
+      "question": "马克去图书馆做什么？",
+      "options": [
+        "看报纸",
+        "还书",
+        "练唱歌"
+      ],
+      "explanation": "“我想看看中文报纸。”",
+      "id": "h3-14-3",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "2",
+      "question": "安娜的校园卡在哪儿？",
+      "options": [
+        "在许安那儿",
+        "在图书馆",
+        "在家里"
+      ],
+      "explanation": "“卡被许安拿走了！”",
+      "id": "h3-14-4",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "3",
+      "question": "安娜要表演什么？",
+      "options": [
+        "唱歌",
+        "讲故事",
+        "跳舞"
+      ],
+      "explanation": "“我和几个女生要表演跳舞。”",
+      "id": "h3-14-5",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "3",
+      "question": "许安怕什么？",
+      "options": [
+        "没有人听",
+        "忘记怎么唱",
+        "校长不来"
+      ],
+      "explanation": "“我怕忘记怎么唱。”",
+      "id": "h3-14-6",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "4",
+      "question": "许安唱得怎么样？",
+      "options": [
+        "忘记了两句",
+        "特别好",
+        "太紧张了"
+      ],
+      "explanation": "“他唱得特别好，一点儿也不紧张。”",
+      "id": "h3-14-7",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "4",
+      "question": "视频会放到哪儿？",
+      "options": [
+        "学校的网站上",
+        "安娜的手机里",
+        "图书馆里"
+      ],
+      "explanation": "“视频会放到学校的网站上。”",
+      "id": "h3-14-8",
+      "answerIndex": 0
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "这个字我不认识，查查＿＿吧。",
+      "options": [
+        "报纸",
+        "节目",
+        "词典"
+      ],
+      "explanation": "词典 = dictionary.",
+      "id": "h3-14-9",
+      "answerIndex": 2
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "我＿＿你，你一定能做好。",
+      "options": [
+        "忘记",
+        "表演",
+        "相信"
+      ],
+      "explanation": "相信 = believe.",
+      "id": "h3-14-10",
+      "answerIndex": 2
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "钱包丢了，＿＿啊？",
+      "options": [
+        "一块儿",
+        "怎么办",
+        "最好"
+      ],
+      "explanation": "怎么办 = what to do.",
+      "id": "h3-14-11",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "晚上有雨，你＿＿带把伞。",
+      "options": [
+        "最好",
+        "最后",
+        "有些"
+      ],
+      "explanation": "最好 = had better.",
+      "id": "h3-14-12",
+      "answerIndex": 0
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "对不起，我＿＿给你打电话了。",
+      "options": [
+        "忘记",
+        "相信",
+        "表演"
+      ],
+      "explanation": "忘记 = forget.",
+      "id": "h3-14-13",
+      "answerIndex": 0
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "这个电影讲的是一个真的＿＿。",
+      "options": [
+        "网站",
+        "班级",
+        "故事"
+      ],
+      "explanation": "故事 = story.",
+      "id": "h3-14-14",
+      "answerIndex": 2
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "我的自行车＿＿弟弟骑走了。",
+      "options": [
+        "把",
+        "被",
+        "给他"
+      ],
+      "explanation": "The subject is affected by the action, so use 被.",
+      "id": "h3-14-15",
+      "answerIndex": 1
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "咱们＿＿买票，＿＿进去。",
+      "options": [
+        "又……又……",
+        "先……然后……",
+        "越……越……"
+      ],
+      "explanation": "先 … 然后 … gives the order.",
+      "id": "h3-14-16",
+      "answerIndex": 1
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "“累什么啊，才走了十分钟！”是什么意思？",
+      "options": [
+        "不应该累",
+        "问为什么累",
+        "已经很累了"
+      ],
+      "explanation": "X 什么啊 = there’s no reason for it.",
+      "id": "h3-14-17",
+      "answerIndex": 0
+    }
+  ],
   "shadowingPractice": {
     "enabled": true,
     "mode": "line-by-line"
   },
   "status": "ready",
   "curriculum": "hsk3",
-  "targetVocabularyIds": ["gushi", "tushuguan"],
-  "authoringNote": "Original dialogue aligned to the lesson topic; translations and tone-marked pinyin are supplied for every turn."
+  "targetVocabularyIds": [
+    "tushuguan",
+    "jie-3",
+    "cidian",
+    "zuihou",
+    "wangji",
+    "mingren",
+    "gushi",
+    "bei",
+    "dianzishu",
+    "wangzhan",
+    "zuihao",
+    "ranhou",
+    "yikuair",
+    "baozhi",
+    "zenme-ban",
+    "xinnian",
+    "nusheng",
+    "biaoyan",
+    "tiao",
+    "xiaozhang",
+    "mianqian",
+    "xiangxin",
+    "bānjí",
+    "jiemu",
+    "youxie",
+    "liuxuesheng",
+    "shipin"
+  ],
+  "authoringNote": "Original texts and exercises. Lesson order, word list and grammar points follow New HSK Course 3 (FLTRP), Lesson 14.",
+  "textbook": {
+    "name": "新HSK教程3",
+    "lesson": 14,
+    "page": 124
+  },
+  "scenes": [
+    {
+      "id": "1",
+      "title": {
+        "zh": "帮忙还词典",
+        "en": "Returning a dictionary"
+      }
+    },
+    {
+      "id": "2",
+      "title": {
+        "zh": "校园卡不见了",
+        "en": "The missing campus card"
+      }
+    },
+    {
+      "id": "3",
+      "title": {
+        "zh": "新年晚会的节目",
+        "en": "Acts for the New Year party"
+      }
+    },
+    {
+      "id": "4",
+      "title": {
+        "zh": "安娜的日记",
+        "en": "Anna’s diary"
+      }
+    }
+  ]
 }
