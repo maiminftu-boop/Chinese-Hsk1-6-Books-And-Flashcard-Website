@@ -2,59 +2,731 @@
   "id": "hsk-4-unit-15-conversation-1",
   "hskLevel": 4,
   "unitId": 15,
-  "status": "needs-authoring",
+  "status": "ready",
   "title": {
     "zh": "第15课：我去应聘了",
     "en": "Lesson 15: I went for a job interview",
     "ar": ""
   },
   "targetVocabularyIds": [
-    "baoming",
-    "bishi",
-    "biyesheng",
-    "bulun",
-    "buru",
-    "bumen",
-    "da",
-    "da-an",
-    "danwei",
-    "duanxin",
-    "fuzeren",
-    "gongchang",
-    "guiding",
-    "jidong",
-    "jingli",
-    "jingzi",
+    "qizhong",
+    "yiyao",
+    "zhaopin",
+    "shixi",
+    "yingpin",
     "kaolu",
-    "ketang",
+    "danwei",
+    "jingli",
+    "biyesheng",
+    "xiaoxi",
+    "mianshi",
+    "baoming",
+    "tianxie",
+    "bishi",
+    "da",
+    "you-2",
+    "bumen",
+    "fuzeren",
+    "bulun",
     "kending",
     "lifa",
-    "liru",
-    "mianshi",
-    "nenggou",
-    "qizhong",
+    "duanxin",
+    "jidong",
     "reng",
-    "shixi",
-    "tianxie",
-    "wanquan",
-    "xijie",
-    "xiaoxi",
-    "yiyao",
-    "yingpin",
-    "you-2",
+    "jingzi",
+    "ziwo",
+    "nenggou",
     "yunyong",
-    "zhaopin",
-    "zhiye",
-    "ziwo"
+    "gongchang",
+    "buru",
+    "wanquan",
+    "ketang",
+    "da-an",
+    "liru",
+    "xijie",
+    "guiding",
+    "zhiye"
   ],
-  "dialogue": [],
-  "grammarNotes": [],
+  "dialogue": [
+    {
+      "id": "15-1-1",
+      "sceneId": "1",
+      "role": "赵阳 (Zhào Yáng)",
+      "hanzi": "许安，好久不见！上次打球以后，你就再也没来过，是在准备期中考试吗？",
+      "pinyin": "Xǔ Ān, hǎojiǔ bújiàn! Shàng cì dǎ qiú yǐhòu, nǐ jiù zài yě méi láiguo, shì zài zhǔnbèi qīzhōng kǎoshì ma?",
+      "translation": {
+        "en": "Xu An, long time no see! You’ve never come back since our last game. Have you been preparing for the midterms?"
+      },
+      "audio": null
+    },
+    {
+      "id": "15-1-2",
+      "sceneId": "1",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "考试早就结束了。有一家医药公司招聘实习生，我去应聘了。",
+      "pinyin": "Kǎoshì zǎo jiù jiéshù le. Yǒu yì jiā yīyào gōngsī zhāopìn shíxíshēng, wǒ qù yìngpìn le.",
+      "translation": {
+        "en": "The exams were over long ago. A pharmaceutical company is looking for interns, and I went to apply."
+      },
+      "audio": null
+    },
+    {
+      "id": "15-1-3",
+      "sceneId": "1",
+      "role": "赵阳 (Zhào Yáng)",
+      "hanzi": "你还没毕业，怎么就考虑工作了？",
+      "pinyin": "Nǐ hái méi bìyè, zěnme jiù kǎolǜ gōngzuò le?",
+      "translation": {
+        "en": "You haven’t graduated yet. Why are you already thinking about work?"
+      },
+      "audio": null
+    },
+    {
+      "id": "15-1-4",
+      "sceneId": "1",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "很多单位都喜欢有实习经历的毕业生，我想早点儿准备。",
+      "pinyin": "Hěn duō dānwèi dōu xǐhuan yǒu shíxí jīnglì de bìyèshēng, wǒ xiǎng zǎo diǎnr zhǔnbèi.",
+      "translation": {
+        "en": "Many employers like graduates who have done an internship. I want to prepare early."
+      },
+      "audio": null
+    },
+    {
+      "id": "15-1-5",
+      "sceneId": "1",
+      "role": "赵阳 (Zhào Yáng)",
+      "hanzi": "说得对。那你应聘成功了吗？",
+      "pinyin": "Shuō de duì. Nà nǐ yìngpìn chénggōng le ma?",
+      "translation": {
+        "en": "Good point. So did you get it?"
+      },
+      "audio": null
+    },
+    {
+      "id": "15-1-6",
+      "sceneId": "1",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "还不知道，他们说下个星期给我消息。",
+      "pinyin": "Hái bù zhīdào, tāmen shuō xià ge xīngqī gěi wǒ xiāoxi.",
+      "translation": {
+        "en": "I don’t know yet. They said I’d hear from them next week."
+      },
+      "audio": null
+    },
+    {
+      "id": "15-1-7",
+      "sceneId": "1",
+      "role": "赵阳 (Zhào Yáng)",
+      "hanzi": "放心，你这么优秀，一定行！",
+      "pinyin": "Fàngxīn, nǐ zhème yōuxiù, yídìng xíng!",
+      "translation": {
+        "en": "Don’t worry. You’re so good, you’ll definitely make it!"
+      },
+      "audio": null
+    },
+    {
+      "id": "15-1-8",
+      "sceneId": "1",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "谢谢！要是成功了，我请你吃饭！",
+      "pinyin": "Xièxie! Yàoshi chénggōng le, wǒ qǐng nǐ chī fàn!",
+      "translation": {
+        "en": "Thanks! If I get it, I’ll buy you dinner!"
+      },
+      "audio": null
+    },
+    {
+      "id": "15-2-1",
+      "sceneId": "2",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "听说你去面试了？快说说，你是怎么报名的？",
+      "pinyin": "Tīngshuō nǐ qù miànshì le? Kuài shuōshuo, nǐ shì zěnme bàomíng de?",
+      "translation": {
+        "en": "I hear you went for an interview? Tell me, how did you apply?"
+      },
+      "audio": null
+    },
+    {
+      "id": "15-2-2",
+      "sceneId": "2",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "先在网上填写个人信息，过了几天，他们让我去参加笔试。",
+      "pinyin": "Xiān zài wǎngshang tiánxiě gèrén xìnxī, guole jǐ tiān, tāmen ràng wǒ qù cānjiā bǐshì.",
+      "translation": {
+        "en": "First I filled in my details online. A few days later they asked me to take a written test."
+      },
+      "audio": null
+    },
+    {
+      "id": "15-2-3",
+      "sceneId": "2",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "笔试难吗？",
+      "pinyin": "Bǐshì nán ma?",
+      "translation": {
+        "en": "Was the written test hard?"
+      },
+      "audio": null
+    },
+    {
+      "id": "15-2-4",
+      "sceneId": "2",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "有两个问题我不知道怎么答，别的都还可以。",
+      "pinyin": "Yǒu liǎng ge wèntí wǒ bù zhīdào zěnme dá, biéde dōu hái kěyǐ.",
+      "translation": {
+        "en": "There were two questions I didn’t know how to answer. The rest was all right."
+      },
+      "audio": null
+    },
+    {
+      "id": "15-2-5",
+      "sceneId": "2",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "面试呢？",
+      "pinyin": "Miànshì ne?",
+      "translation": {
+        "en": "And the interview?"
+      },
+      "audio": null
+    },
+    {
+      "id": "15-2-6",
+      "sceneId": "2",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "面试是由部门负责人问的，她让我说说自己的缺点。",
+      "pinyin": "Miànshì shì yóu bùmén fùzérén wèn de, tā ràng wǒ shuōshuo zìjǐ de quēdiǎn.",
+      "translation": {
+        "en": "The head of the department did the interview. She asked me to talk about my weaknesses."
+      },
+      "audio": null
+    },
+    {
+      "id": "15-2-7",
+      "sceneId": "2",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "你是怎么说的？",
+      "pinyin": "Nǐ shì zěnme shuō de?",
+      "translation": {
+        "en": "What did you say?"
+      },
+      "audio": null
+    },
+    {
+      "id": "15-2-8",
+      "sceneId": "2",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "我说，我的缺点是一紧张就想笑。说完，我们两个人都笑了！",
+      "pinyin": "Wǒ shuō, wǒ de quēdiǎn shì yì jǐnzhāng jiù xiǎng xiào. Shuō wán, wǒmen liǎng ge rén dōu xiào le!",
+      "translation": {
+        "en": "I said my weakness is that I laugh when I’m nervous. And then we both laughed!"
+      },
+      "audio": null
+    },
+    {
+      "id": "15-2-9",
+      "sceneId": "2",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "哈哈，不论结果怎么样，她肯定记住你了！",
+      "pinyin": "Hāhā, búlùn jiéguǒ zěnmeyàng, tā kěndìng jì zhù nǐ le!",
+      "translation": {
+        "en": "Haha, whatever the result, she’ll definitely remember you!"
+      },
+      "audio": null
+    },
+    {
+      "id": "15-3-1",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "星期五早上，许安正在理发，手机响了，是一条短信。",
+      "pinyin": "Xīngqīwǔ zǎoshang, Xǔ Ān zhèngzài lǐfà, shǒujī xiǎng le, shì yì tiáo duǎnxìn.",
+      "translation": {
+        "en": "On Friday morning Xu An was having his hair cut when his phone rang. It was a text message."
+      },
+      "audio": null
+    },
+    {
+      "id": "15-3-2",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "短信上说，他已经通过了面试，下个星期一就可以去公司实习。",
+      "pinyin": "Duǎnxìn shang shuō, tā yǐjīng tōngguòle miànshì, xià ge xīngqīyī jiù kěyǐ qù gōngsī shíxí.",
+      "translation": {
+        "en": "It said he had passed the interview and could start his internship next Monday."
+      },
+      "audio": null
+    },
+    {
+      "id": "15-3-3",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "他激动得一下站了起来，手机都扔到了地上。",
+      "pinyin": "Tā jīdòng de yíxià zhànle qǐlai, shǒujī dōu rēng dàole dìshang.",
+      "translation": {
+        "en": "He was so excited that he jumped up and sent his phone flying to the floor."
+      },
+      "audio": null
+    },
+    {
+      "id": "15-3-4",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "理发的人说：“别动！还没理完呢！”",
+      "pinyin": "Lǐfà de rén shuō: “Bié dòng! Hái méi lǐ wán ne!”",
+      "translation": {
+        "en": "The barber said, “Don’t move! I’m not finished yet!”"
+      },
+      "audio": null
+    },
+    {
+      "id": "15-3-5",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "回到家，他先把房间收拾了收拾，又对着镜子练习自我介绍。",
+      "pinyin": "Huí dào jiā, tā xiān bǎ fángjiān shōushile shōushi, yòu duìzhe jìngzi liànxí zìwǒ jièshào.",
+      "translation": {
+        "en": "Back home, he tidied up his room a little and then practiced introducing himself in the mirror."
+      },
+      "audio": null
+    },
+    {
+      "id": "15-3-6",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "奶奶问：“你在跟谁说话呢？”他说：“跟星期一的我！”",
+      "pinyin": "Nǎinai wèn: “Nǐ zài gēn shéi shuōhuà ne?” tā shuō: “Gēn xīngqīyī de wǒ!”",
+      "translation": {
+        "en": "“Who are you talking to?” asked Grandma. “To the me of next Monday!” he said."
+      },
+      "audio": null
+    },
+    {
+      "id": "15-3-7",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "他希望自己能够运用学过的知识，把工作做好。",
+      "pinyin": "Tā xīwàng zìjǐ nénggòu yùnyòng xuéguo de zhīshi, bǎ gōngzuò zuò hǎo.",
+      "translation": {
+        "en": "He hopes he can put what he’s learned to use and do the job well."
+      },
+      "audio": null
+    },
+    {
+      "id": "15-4-1",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "毕业以前，很多大学生都会去公司、工厂或者学校实习。",
+      "pinyin": "Bìyè yǐqián, hěn duō dàxuéshēng dōu huì qù gōngsī, gōngchǎng huòzhě xuéxiào shíxí.",
+      "translation": {
+        "en": "Before graduating, many university students do internships at companies, factories or schools."
+      },
+      "audio": null
+    },
+    {
+      "id": "15-4-2",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "有人觉得，去实习不如多看几本书。这个想法不完全对。",
+      "pinyin": "Yǒu rén juéde, qù shíxí bùrú duō kàn jǐ běn shū. Zhège xiǎngfǎ bù wánquán duì.",
+      "translation": {
+        "en": "Some think an internship isn’t as useful as reading a few more books. That isn’t entirely right."
+      },
+      "audio": null
+    },
+    {
+      "id": "15-4-3",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "在课堂上，老师会告诉你答案；工作以后，答案要自己去找。",
+      "pinyin": "Zài kètáng shang, lǎoshī huì gàosu nǐ dá'àn; gōngzuò yǐhòu, dá'àn yào zìjǐ qù zhǎo.",
+      "translation": {
+        "en": "In class the teacher tells you the answers. At work you have to find them yourself."
+      },
+      "audio": null
+    },
+    {
+      "id": "15-4-4",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "例如，给客户写一封邮件，看起来很简单，其实有很多细节要注意。",
+      "pinyin": "Lìrú, gěi kèhù xiě yì fēng yóujiàn, kàn qǐlai hěn jiǎndān, qíshí yǒu hěn duō xìjié yào zhùyì.",
+      "translation": {
+        "en": "For example, writing an email to a customer looks simple, but there are many details to watch."
+      },
+      "audio": null
+    },
+    {
+      "id": "15-4-5",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "另外，每个单位都有自己的规定，也需要时间去熟悉。",
+      "pinyin": "Lìngwài, měi ge dānwèi dōu yǒu zìjǐ de guīdìng, yě xūyào shíjiān qù shúxi.",
+      "translation": {
+        "en": "Also, every workplace has its own rules, and it takes time to get to know them."
+      },
+      "audio": null
+    },
+    {
+      "id": "15-4-6",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "还有的学生实习以后，发现自己并不喜欢这个职业。",
+      "pinyin": "Hái yǒu de xuésheng shíxí yǐhòu, fāxiàn zìjǐ bìng bù xǐhuan zhège zhíyè.",
+      "translation": {
+        "en": "And some students find out during an internship that they don’t like the profession after all."
+      },
+      "audio": null
+    },
+    {
+      "id": "15-4-7",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "这也是好事：早一点儿知道，就能早一点儿重新选择。",
+      "pinyin": "Zhè yě shì hǎo shì: zǎo yìdiǎnr zhīdào, jiù néng zǎo yìdiǎnr chóngxīn xuǎnzé.",
+      "translation": {
+        "en": "That’s a good thing too: the sooner you know, the sooner you can choose again."
+      },
+      "audio": null
+    }
+  ],
+  "grammarNotes": [
+    {
+      "point": "固定格式“再也不 / 没……” · Never again",
+      "bookPage": 52,
+      "pattern": "再也不 + verb + (了)；再也没 + verb + 过",
+      "explanation": "再也不 is about the future: “won’t … ever again”. 再也没 is about the past: “hasn’t … since then”.",
+      "examples": [
+        {
+          "hanzi": "我再也不熬夜了！",
+          "pinyin": "Wǒ zài yě bù áoyè le!",
+          "en": "I’ll never stay up late again!"
+        },
+        {
+          "hanzi": "毕业以后，我们再也没见过面。",
+          "pinyin": "Bìyè yǐhòu, wǒmen zài yě méi jiànguo miàn.",
+          "en": "We’ve never met again since graduation."
+        }
+      ]
+    },
+    {
+      "point": "介词“由” · By",
+      "bookPage": 54,
+      "pattern": "由 + person + verb",
+      "explanation": "由 points out who does something or is responsible for it. It’s rather formal.",
+      "examples": [
+        {
+          "hanzi": "晚会由我们班准备。",
+          "pinyin": "Wǎnhuì yóu wǒmen bān zhǔnbèi.",
+          "en": "Our class is preparing the evening party."
+        },
+        {
+          "hanzi": "这件事由经理决定。",
+          "pinyin": "Zhè jiàn shì yóu jīnglǐ juédìng.",
+          "en": "This is for the manager to decide."
+        }
+      ]
+    },
+    {
+      "point": "“把”字句：动词重叠 · 把 with a repeated verb",
+      "bookPage": 56,
+      "pattern": "subject + 把 + object + V (一 / 了) V",
+      "explanation": "Repeating the verb makes the action sound short or light: “do it a little”.",
+      "examples": [
+        {
+          "hanzi": "你把房间收拾收拾。",
+          "pinyin": "Nǐ bǎ fángjiān shōushi shōushi.",
+          "en": "Tidy up your room a bit."
+        },
+        {
+          "hanzi": "他把今天学的词看了看。",
+          "pinyin": "Tā bǎ jīntiān xué de cí kàn le kàn.",
+          "en": "He took a quick look at the words from today."
+        }
+      ]
+    },
+    {
+      "point": "比较句“A 不如 B (+ 形容词)” · Not as … as",
+      "bookPage": 58,
+      "pattern": "A + 不如 + B + (adjective)",
+      "explanation": "A 不如 B means that A isn’t as good as B. An adjective after B says in what way.",
+      "examples": [
+        {
+          "hanzi": "我的中文不如他好。",
+          "pinyin": "Wǒ de Zhōngwén bùrú tā hǎo.",
+          "en": "My Chinese isn’t as good as his."
+        },
+        {
+          "hanzi": "坐车不如走路快。",
+          "pinyin": "Zuò chē bùrú zǒulù kuài.",
+          "en": "Going by car isn’t as fast as walking."
+        }
+      ]
+    }
+  ],
   "culturalNotes": [],
-  "comprehensionQuestions": [],
+  "comprehensionQuestions": [
+    {
+      "section": "text",
+      "sceneId": "1",
+      "question": "许安去哪儿应聘了？",
+      "options": [
+        "医药公司",
+        "学校",
+        "工厂"
+      ],
+      "explanation": "“有一家医药公司招聘实习生，我去应聘了。”",
+      "id": "h4-15-1",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "1",
+      "question": "许安为什么现在就找实习？",
+      "options": [
+        "需要钱",
+        "已经毕业了",
+        "想早点儿准备"
+      ],
+      "explanation": "“我想早点儿准备。”",
+      "id": "h4-15-2",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "2",
+      "question": "许安先做了什么？",
+      "options": [
+        "参加面试",
+        "在网上填写信息",
+        "参加笔试"
+      ],
+      "explanation": "“先在网上填写个人信息。”",
+      "id": "h4-15-3",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "2",
+      "question": "许安说自己的缺点是什么？",
+      "options": [
+        "太认真",
+        "一紧张就想笑",
+        "常常迟到"
+      ],
+      "explanation": "“我的缺点是一紧张就想笑。”",
+      "id": "h4-15-4",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "3",
+      "question": "许安收到短信的时候在做什么？",
+      "options": [
+        "理发",
+        "照镜子",
+        "收拾房间"
+      ],
+      "explanation": "“许安正在理发，手机响了。”",
+      "id": "h4-15-5",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "3",
+      "question": "许安什么时候开始实习？",
+      "options": [
+        "星期五",
+        "明天",
+        "下个星期一"
+      ],
+      "explanation": "“下个星期一就可以去公司实习。”",
+      "id": "h4-15-6",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "4",
+      "question": "短文说，工作以后，答案在哪儿？",
+      "options": [
+        "老师会告诉你",
+        "书上都有",
+        "要自己去找"
+      ],
+      "explanation": "“工作以后，答案要自己去找。”",
+      "id": "h4-15-7",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "4",
+      "question": "发现不喜欢这个职业，为什么也是好事？",
+      "options": [
+        "可以不工作",
+        "能早点儿重新选择",
+        "能多看书"
+      ],
+      "explanation": "“早一点儿知道，就能早一点儿重新选择。”",
+      "id": "h4-15-8",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "想参加比赛的同学，请在这儿＿＿。",
+      "options": [
+        "报名",
+        "理发",
+        "扔"
+      ],
+      "explanation": "报名 = sign up.",
+      "id": "h4-15-9",
+      "answerIndex": 0
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "这件事很重要，让我再＿＿一下。",
+      "options": [
+        "考虑",
+        "招聘",
+        "激动"
+      ],
+      "explanation": "考虑 = think over.",
+      "id": "h4-15-10",
+      "answerIndex": 0
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "请别把垃圾＿＿在地上。",
+      "options": [
+        "答",
+        "由",
+        "扔"
+      ],
+      "explanation": "扔 = throw.",
+      "id": "h4-15-11",
+      "answerIndex": 2
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "你的头发太长了，该去＿＿了。",
+      "options": [
+        "面试",
+        "理发",
+        "实习"
+      ],
+      "explanation": "理发 = have a haircut.",
+      "id": "h4-15-12",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "有什么好＿＿？快告诉我！",
+      "options": [
+        "部门",
+        "消息",
+        "镜子"
+      ],
+      "explanation": "消息 = news.",
+      "id": "h4-15-13",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "这个问题的＿＿是什么？",
+      "options": [
+        "答案",
+        "工厂",
+        "规定"
+      ],
+      "explanation": "答案 = answer.",
+      "id": "h4-15-14",
+      "answerIndex": 0
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "那家饭馆太贵了，我＿＿不去了。",
+      "options": [
+        "再说",
+        "从来",
+        "再也"
+      ],
+      "explanation": "再也不……了 = never again.",
+      "id": "h4-15-15",
+      "answerIndex": 2
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "这个工作＿＿王经理负责。",
+      "options": [
+        "把",
+        "使",
+        "由"
+      ],
+      "explanation": "由 introduces who does the action.",
+      "id": "h4-15-16",
+      "answerIndex": 2
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "这个房间＿＿那个房间大。",
+      "options": [
+        "不论",
+        "不如",
+        "不光"
+      ],
+      "explanation": "A 不如 B + adjective = A isn’t as … as B.",
+      "id": "h4-15-17",
+      "answerIndex": 1
+    }
+  ],
   "shadowingPractice": {
     "enabled": true,
     "mode": "line-by-line"
   },
-  "authoringNote": "Lesson title, word list and order follow New HSK Course 4 (FLTRP). Texts are being written.",
-  "curriculum": "hsk3"
+  "authoringNote": "Original texts and exercises. Lesson order, word list and grammar points follow New HSK Course 4 (FLTRP), Lesson 15.",
+  "curriculum": "hsk3",
+  "textbook": {
+    "name": "新HSK教程4下",
+    "lesson": 15,
+    "page": 50
+  },
+  "scenes": [
+    {
+      "id": "1",
+      "title": {
+        "zh": "好久没见",
+        "en": "Long time no see"
+      }
+    },
+    {
+      "id": "2",
+      "title": {
+        "zh": "说说面试",
+        "en": "Talking about the interview"
+      }
+    },
+    {
+      "id": "3",
+      "title": {
+        "zh": "一条短信",
+        "en": "A text message"
+      }
+    },
+    {
+      "id": "4",
+      "title": {
+        "zh": "实习能学到什么",
+        "en": "What you learn from an internship"
+      }
+    }
+  ]
 }

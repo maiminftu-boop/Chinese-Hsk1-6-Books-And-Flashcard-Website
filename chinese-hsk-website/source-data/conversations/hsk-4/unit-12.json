@@ -2,65 +2,726 @@
   "id": "hsk-4-unit-12-conversation-1",
   "hskLevel": 4,
   "unitId": 12,
-  "status": "needs-authoring",
+  "status": "ready",
   "title": {
     "zh": "第12课：幸福的家庭",
     "en": "Lesson 12: Happy families",
     "ar": ""
   },
   "targetVocabularyIds": [
-    "bizi",
-    "cheng",
-    "dazhe",
-    "dai-2",
-    "daoqian",
-    "fan",
-    "fumu",
-    "fuqin",
-    "fuzi",
-    "guji",
-    "gua",
-    "jiang-2",
-    "laojia",
-    "lengjing",
-    "lingwai",
     "maoyi-2",
-    "muqin",
-    "muzi",
-    "niandi",
-    "nuan",
-    "piping",
-    "piqi",
-    "qi",
-    "qiang",
-    "quan",
-    "shangxin",
-    "shangliang",
-    "shihe",
-    "shouhuoyuan",
-    "tiaojian",
-    "tingli",
-    "tuo",
-    "weisheng",
-    "weidao",
-    "wen",
-    "wulun",
-    "xian-2",
     "yangzi",
-    "yonggan",
-    "yunxu",
-    "zhi-2",
     "zhiliang",
-    "zi"
+    "shihe",
+    "niandi",
+    "quan",
+    "dazhe",
+    "zhi-2",
+    "shouhuoyuan",
+    "nuan",
+    "qiang",
+    "qi",
+    "tingli",
+    "guji",
+    "tuo",
+    "gua",
+    "fan",
+    "piqi",
+    "shangxin",
+    "piping",
+    "daoqian",
+    "laojia",
+    "zi",
+    "fuzi",
+    "muzi",
+    "wulun",
+    "fumu",
+    "tiaojian",
+    "yunxu",
+    "dai-2",
+    "muqin",
+    "weisheng",
+    "lingwai",
+    "fuqin",
+    "jiang-2",
+    "shangliang",
+    "cheng",
+    "wen",
+    "weidao",
+    "lengjing",
+    "bizi",
+    "xian-2",
+    "yonggan"
   ],
-  "dialogue": [],
-  "grammarNotes": [],
+  "dialogue": [
+    {
+      "id": "12-1-1",
+      "sceneId": "1",
+      "role": "售货员 (Shòuhuòyuán)",
+      "hanzi": "你们好！想买点儿什么？",
+      "pinyin": "Nǐmen hǎo! Xiǎng mǎi diǎnr shénme?",
+      "translation": {
+        "en": "Hello! What are you looking for?"
+      },
+      "audio": null
+    },
+    {
+      "id": "12-1-2",
+      "sceneId": "1",
+      "role": "方华 (Fāng Huá)",
+      "hanzi": "我们想给妈妈买一件毛衣。她不怎么喜欢太亮的颜色。",
+      "pinyin": "Wǒmen xiǎng gěi māma mǎi yí jiàn máoyī. Tā bù zěnme xǐhuan tài liàng de yánsè.",
+      "translation": {
+        "en": "We’d like to buy a sweater for our mum. She doesn’t much like very bright colors."
+      },
+      "audio": null
+    },
+    {
+      "id": "12-1-3",
+      "sceneId": "1",
+      "role": "售货员 (Shòuhuòyuán)",
+      "hanzi": "您看这件，样子简单，质量也好，很适合老年人穿。",
+      "pinyin": "Nín kàn zhè jiàn, yàngzi jiǎndān, zhìliàng yě hǎo, hěn shìhé lǎoniánrén chuān.",
+      "translation": {
+        "en": "Look at this one. The design is simple, the quality is good, and it suits older people."
+      },
+      "audio": null
+    },
+    {
+      "id": "12-1-4",
+      "sceneId": "1",
+      "role": "许宁 (Xǔ Níng)",
+      "hanzi": "看起来挺舒服的。不过，是不是有点儿贵？",
+      "pinyin": "Kàn qǐlai tǐng shūfu de. Búguò, shì bu shì yǒudiǎnr guì?",
+      "translation": {
+        "en": "It looks comfortable. But isn’t it a bit expensive?"
+      },
+      "audio": null
+    },
+    {
+      "id": "12-1-5",
+      "sceneId": "1",
+      "role": "售货员 (Shòuhuòyuán)",
+      "hanzi": "现在是年底，全场打折，这件只要三百五，很值！",
+      "pinyin": "Xiànzài shì niándǐ, quán chǎng dǎzhé, zhè jiàn zhǐyào sān bǎi wǔ, hěn zhí!",
+      "translation": {
+        "en": "It’s our year-end sale and everything is discounted. This one is only 350, which is great value!"
+      },
+      "audio": null
+    },
+    {
+      "id": "12-1-6",
+      "sceneId": "1",
+      "role": "方华 (Fāng Huá)",
+      "hanzi": "妈妈怕冷，有没有厚一点儿的？",
+      "pinyin": "Māma pà lěng, yǒu méiyǒu hòu yìdiǎnr de?",
+      "translation": {
+        "en": "Mum feels the cold. Do you have a thicker one?"
+      },
+      "audio": null
+    },
+    {
+      "id": "12-1-7",
+      "sceneId": "1",
+      "role": "售货员 (Shòuhuòyuán)",
+      "hanzi": "有，这件最厚，价格也一样。",
+      "pinyin": "Yǒu, zhè jiàn zuì hòu, jiàgé yě yíyàng.",
+      "translation": {
+        "en": "Yes, this is the thickest, and it’s the same price."
+      },
+      "audio": null
+    },
+    {
+      "id": "12-1-8",
+      "sceneId": "1",
+      "role": "许宁 (Xǔ Níng)",
+      "hanzi": "那就听售货员的，买这件！妈妈穿得暖，比什么都强！",
+      "pinyin": "Nà jiù tīng shòuhuòyuán de, mǎi zhè jiàn! Māma chuān de nuǎn, bǐ shénme dōu qiáng!",
+      "translation": {
+        "en": "Then let’s listen to the shop assistant and take this one! Nothing matters more than Mum being warm!"
+      },
+      "audio": null
+    },
+    {
+      "id": "12-2-1",
+      "sceneId": "2",
+      "role": "高明 (Gāo Míng)",
+      "hanzi": "我回来了！爸妈呢？",
+      "pinyin": "Wǒ huílai le! Bàmā ne?",
+      "translation": {
+        "en": "I’m home! Where are Mum and Dad?"
+      },
+      "audio": null
+    },
+    {
+      "id": "12-2-2",
+      "sceneId": "2",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "去听健康课了，这一期讲怎么保护听力。估计六点能回来。",
+      "pinyin": "Qù tīng jiànkāng kè le, zhè yì qī jiǎng zěnme bǎohù tīnglì. Gūjì liù diǎn néng huílai.",
+      "translation": {
+        "en": "They’ve gone to a health class. This session is about protecting your hearing. I guess they’ll be back at six."
+      },
+      "audio": null
+    },
+    {
+      "id": "12-2-3",
+      "sceneId": "2",
+      "role": "高明 (Gāo Míng)",
+      "hanzi": "小天怎么不说话？",
+      "pinyin": "Xiǎo Tiān zěnme bù shuōhuà?",
+      "translation": {
+        "en": "Why is Xiao Tian so quiet?"
+      },
+      "audio": null
+    },
+    {
+      "id": "12-2-4",
+      "sceneId": "2",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "奶奶让他把衣服脱下来挂好，他觉得烦，就跟奶奶发脾气了。",
+      "pinyin": "Nǎinai ràng tā bǎ yīfu tuō xiàlai guà hǎo, tā juéde fán, jiù gēn nǎinai fā píqi le.",
+      "translation": {
+        "en": "Grandma told him to take off his coat and hang it up. He got annoyed and lost his temper with her."
+      },
+      "audio": null
+    },
+    {
+      "id": "12-2-5",
+      "sceneId": "2",
+      "role": "高明 (Gāo Míng)",
+      "hanzi": "那奶奶多伤心啊！你批评他了吗？",
+      "pinyin": "Nà nǎinai duō shāngxīn a! Nǐ pīpíng tā le ma?",
+      "translation": {
+        "en": "Grandma must be so sad! Did you talk to him about it?"
+      },
+      "audio": null
+    },
+    {
+      "id": "12-2-6",
+      "sceneId": "2",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "批评了。他不是不懂礼貌，是考试没考好，心里难受。",
+      "pinyin": "Pīpíng le. Tā bú shì bù dǒng lǐmào, shì kǎoshì méi kǎo hǎo, xīnlǐ nánshòu.",
+      "translation": {
+        "en": "Yes, I told him off. It’s not that he has no manners. He did badly on a test and feels awful."
+      },
+      "audio": null
+    },
+    {
+      "id": "12-2-7",
+      "sceneId": "2",
+      "role": "高明 (Gāo Míng)",
+      "hanzi": "难受也不能不道歉啊。",
+      "pinyin": "Nánshòu yě bù néng bú dàoqiàn a.",
+      "translation": {
+        "en": "Feeling bad is no excuse for not apologizing."
+      },
+      "audio": null
+    },
+    {
+      "id": "12-2-8",
+      "sceneId": "2",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "他说了，等奶奶回来，马上就道歉。",
+      "pinyin": "Tā shuō le, děng nǎinai huílai, mǎshàng jiù dàoqiàn.",
+      "translation": {
+        "en": "He says he’ll apologize as soon as Grandma gets back."
+      },
+      "audio": null
+    },
+    {
+      "id": "12-3-1",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "小王的老家在南京。自大学毕业以后，他就一直在北京工作。",
+      "pinyin": "Xiǎo Wáng de lǎojiā zài Nánjīng. Zì dàxué bìyè yǐhòu, tā jiù yìzhí zài Běijīng gōngzuò.",
+      "translation": {
+        "en": "Xiao Wang’s hometown is Nanjing. He’s been working in Beijing ever since he graduated."
+      },
+      "audio": null
+    },
+    {
+      "id": "12-3-2",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "虽然离得远，但是他们父子、母子之间的感情很深。",
+      "pinyin": "Suīrán lí de yuǎn, dànshì tāmen fùzǐ, mǔzǐ zhījiān de gǎnqíng hěn shēn.",
+      "translation": {
+        "en": "Although they live far apart, he’s very close to both his father and his mother."
+      },
+      "audio": null
+    },
+    {
+      "id": "12-3-3",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "无论多忙，他每个星期天都要跟父母视频聊天儿。",
+      "pinyin": "Wúlùn duō máng, tā měi ge xīngqītiān dōu yào gēn fùmǔ shìpín liáotiānr.",
+      "translation": {
+        "en": "However busy he is, he has a video chat with his parents every Sunday."
+      },
+      "audio": null
+    },
+    {
+      "id": "12-3-4",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "条件允许的时候，他就坐高铁回去，待两三天。",
+      "pinyin": "Tiáojiàn yǔnxǔ de shíhou, tā jiù zuò gāotiě huíqu, dāi liǎng-sān tiān.",
+      "translation": {
+        "en": "When circumstances allow, he takes the high-speed train back and stays for two or three days."
+      },
+      "audio": null
+    },
+    {
+      "id": "12-3-5",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "在家里，他帮母亲打扫卫生、做饭，另外，还陪父亲去散步。",
+      "pinyin": "Zài jiā li, tā bāng mǔqīn dǎsǎo wèishēng, zuò fàn, lìngwài, hái péi fùqīn qù sànbù.",
+      "translation": {
+        "en": "At home he helps his mother clean and cook, and he also goes for walks with his father."
+      },
+      "audio": null
+    },
+    {
+      "id": "12-3-6",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "今年，父亲的身体不太好，小王就把他们接到了北京。",
+      "pinyin": "Jīnnián, fùqīn de shēntǐ bú tài hǎo, Xiǎo Wáng jiù bǎ tāmen jiē dàole Běijīng.",
+      "translation": {
+        "en": "This year his father’s health hasn’t been good, so Xiao Wang brought them to Beijing."
+      },
+      "audio": null
+    },
+    {
+      "id": "12-3-7",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "母亲说：“孩子在哪儿，家就在哪儿。”",
+      "pinyin": "Mǔqīn shuō: “Háizi zài nǎr, jiā jiù zài nǎr.”",
+      "translation": {
+        "en": "His mother says, “Home is where our child is.”"
+      },
+      "audio": null
+    },
+    {
+      "id": "12-4-1",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "下班以后，林然收到了一个大箱子，是父母从老家寄来的。",
+      "pinyin": "Xiàbān yǐhòu, Lín Rán shōudàole yí ge dà xiāngzi, shì fùmǔ cóng lǎojiā jì lái de.",
+      "translation": {
+        "en": "After work, Lin Ran received a big box that her parents had sent from home."
+      },
+      "audio": null
+    },
+    {
+      "id": "12-4-2",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "她将箱子打开，里面都是羊肉，还有母亲写的一封信。",
+      "pinyin": "Tā jiāng xiāngzi dǎkāi, lǐmian dōu shì yáng ròu, hái yǒu mǔqīn xiě de yì fēng xìn.",
+      "translation": {
+        "en": "She opened it and found it full of lamb, along with a letter from her mother."
+      },
+      "audio": null
+    },
+    {
+      "id": "12-4-3",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "原来，父亲听说她为了省时间而不好好吃饭，就跟母亲商量，要给她寄点儿好吃的。",
+      "pinyin": "Yuánlái, fùqīn tīngshuō tā wèile shěng shíjiān ér bù hǎohāo chī fàn, jiù gēn mǔqīn shāngliang, yào gěi tā jì diǎnr hǎochī de.",
+      "translation": {
+        "en": "It turned out that her father had heard she wasn’t eating properly to save time, so he and her mother decided to send her something good."
+      },
+      "audio": null
+    },
+    {
+      "id": "12-4-4",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "第二天，他很早就去城里，买了最好的羊肉。",
+      "pinyin": "Dì-èr tiān, tā hěn zǎo jiù qù chéng li, mǎile zuìhǎo de yáng ròu.",
+      "translation": {
+        "en": "The next day he went into town early and bought the best lamb."
+      },
+      "audio": null
+    },
+    {
+      "id": "12-4-5",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "晚上，林然做了一碗羊肉汤，闻到那熟悉的味道，平时很冷静的她，鼻子一下就酸了。",
+      "pinyin": "Wǎnshang, Lín Rán zuòle yì wǎn yáng ròu tāng, wén dào nà shúxi de wèidào, píngshí hěn lěngjìng de tā, bízi yíxià jiù suān le.",
+      "translation": {
+        "en": "That evening Lin Ran made a bowl of lamb soup. At the familiar smell, she felt the tears coming, though she’s usually so calm."
+      },
+      "audio": null
+    },
+    {
+      "id": "12-4-6",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "汤很鲜，喝下去，身上暖，心里更暖。",
+      "pinyin": "Tāng hěn xiān, hē xiàqu, shēn shang nuǎn, xīnlǐ gèng nuǎn.",
+      "translation": {
+        "en": "The soup was delicious. It warmed her body, and her heart even more."
+      },
+      "audio": null
+    },
+    {
+      "id": "12-4-7",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "母亲在信里说：“遇到困难，要勇敢一点儿。别忘了，你还有我们呢！”",
+      "pinyin": "Mǔqīn zài xìn li shuō: “Yùdào kùnnan, yào yǒnggǎn yìdiǎnr. Bié wàng le, nǐ hái yǒu wǒmen ne!”",
+      "translation": {
+        "en": "In the letter her mother said, “When things get hard, be brave. Don’t forget, you have us!”"
+      },
+      "audio": null
+    }
+  ],
+  "grammarNotes": [
+    {
+      "point": "固定短语“不怎么” · Not very; not often",
+      "bookPage": 15,
+      "pattern": "不怎么 + adjective / verb",
+      "explanation": "不怎么 softens a negative: “not very” with adjectives and “not much, not often” with verbs.",
+      "examples": [
+        {
+          "hanzi": "今天不怎么冷。",
+          "pinyin": "Jīntiān bù zěnme lěng.",
+          "en": "It’s not very cold today."
+        },
+        {
+          "hanzi": "他不怎么喝咖啡。",
+          "pinyin": "Tā bù zěnme hē kāfēi.",
+          "en": "He doesn’t drink much coffee."
+        }
+      ]
+    },
+    {
+      "point": "双重否定 · Double negatives",
+      "bookPage": 17,
+      "pattern": "不能不 / 不得不 + verb；不是不 + verb",
+      "explanation": "Two negatives make a positive with a special tone. 不能不 and 不得不 mean “have to”. 不是不 means “it’s not that … not”.",
+      "examples": [
+        {
+          "hanzi": "车坏了，我们不得不走路回家。",
+          "pinyin": "Chē huài le, wǒmen bùdébù zǒulù huí jiā.",
+          "en": "The car broke down, so we had to walk home."
+        },
+        {
+          "hanzi": "我不是不想帮你，是真的没时间。",
+          "pinyin": "Wǒ bú shì bù xiǎng bāng nǐ, shì zhēn de méi shíjiān.",
+          "en": "It’s not that I don’t want to help you. I really have no time."
+        }
+      ]
+    },
+    {
+      "point": "条件复句“无论……，都 / 也……” · No matter",
+      "bookPage": 19,
+      "pattern": "无论 + question word / A 还是 B，(subject) + 都 / 也 + result",
+      "explanation": "无论 means the same as 不管, but it’s more formal and common in writing.",
+      "examples": [
+        {
+          "hanzi": "无论你问什么，他都会回答。",
+          "pinyin": "Wúlùn nǐ wèn shénme, tā dōu huì huídá.",
+          "en": "Whatever you ask, he’ll answer."
+        },
+        {
+          "hanzi": "无论天气多冷，爷爷也要出去锻炼。",
+          "pinyin": "Wúlùn tiānqì duō lěng, yéye yě yào chūqu duànliàn.",
+          "en": "No matter how cold it is, Grandpa goes out to exercise."
+        }
+      ]
+    },
+    {
+      "point": "固定格式“为了……而……” · In order to",
+      "bookPage": 21,
+      "pattern": "为了 + purpose + 而 + verb",
+      "explanation": "为了 gives the purpose, and 而 links it to the action. It’s mostly used in writing.",
+      "examples": [
+        {
+          "hanzi": "他为了获得奖学金而努力学习。",
+          "pinyin": "Tā wèile huòdé jiǎngxuéjīn ér nǔlì xuéxí.",
+          "en": "He studies hard to win a scholarship."
+        },
+        {
+          "hanzi": "别为了工作而不管身体。",
+          "pinyin": "Bié wèile gōngzuò ér bùguǎn shēntǐ.",
+          "en": "Don’t neglect your health for the sake of work."
+        }
+      ]
+    }
+  ],
   "culturalNotes": [],
-  "comprehensionQuestions": [],
+  "comprehensionQuestions": [
+    {
+      "section": "text",
+      "sceneId": "1",
+      "question": "妈妈不太喜欢什么样的毛衣？",
+      "options": [
+        "颜色太亮的",
+        "太厚的",
+        "样子简单的"
+      ],
+      "explanation": "“她不怎么喜欢太亮的颜色。”",
+      "id": "h4-12-1",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "1",
+      "question": "他们最后买了哪件毛衣？",
+      "options": [
+        "最便宜的",
+        "颜色最亮的",
+        "最厚的"
+      ],
+      "explanation": "“这件最厚……”“那就买这件。”",
+      "id": "h4-12-2",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "2",
+      "question": "小天为什么心里难受？",
+      "options": [
+        "奶奶批评他了",
+        "考试没考好",
+        "衣服丢了"
+      ],
+      "explanation": "“是考试没考好，心里难受。”",
+      "id": "h4-12-3",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "2",
+      "question": "小天打算等奶奶回来以后做什么？",
+      "options": [
+        "去听课",
+        "道歉",
+        "做饭"
+      ],
+      "explanation": "“等奶奶回来，马上就道歉。”",
+      "id": "h4-12-4",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "3",
+      "question": "小王每个星期天做什么？",
+      "options": [
+        "跟父母视频聊天儿",
+        "坐高铁回南京",
+        "陪父亲散步"
+      ],
+      "explanation": "“他每个星期天都要跟父母视频聊天儿。”",
+      "id": "h4-12-5",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "3",
+      "question": "小王为什么把父母接到北京？",
+      "options": [
+        "母亲想工作",
+        "老家的房子太小",
+        "父亲身体不太好"
+      ],
+      "explanation": "“父亲的身体不太好，小王就把他们接到了北京。”",
+      "id": "h4-12-6",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "4",
+      "question": "箱子里有什么？",
+      "options": [
+        "毛衣和一封信",
+        "羊肉汤",
+        "羊肉和一封信"
+      ],
+      "explanation": "“里面都是羊肉，还有母亲写的一封信。”",
+      "id": "h4-12-7",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "4",
+      "question": "父亲为什么要给林然寄东西？",
+      "options": [
+        "她过生日",
+        "她不好好吃饭",
+        "她生病了"
+      ],
+      "explanation": "“听说她为了省时间而不好好吃饭。”",
+      "id": "h4-12-8",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "我错了，我应该向你＿＿。",
+      "options": [
+        "道歉",
+        "批评",
+        "商量"
+      ],
+      "explanation": "道歉 = apologize.",
+      "id": "h4-12-9",
+      "answerIndex": 0
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "这件衣服太小了，不＿＿你。",
+      "options": [
+        "适合",
+        "允许",
+        "估计"
+      ],
+      "explanation": "适合 = suit.",
+      "id": "h4-12-10",
+      "answerIndex": 0
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "屋子里热，把大衣＿＿下来吧。",
+      "options": [
+        "挂",
+        "闻",
+        "脱"
+      ],
+      "explanation": "脱 = take off.",
+      "id": "h4-12-11",
+      "answerIndex": 2
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "这件事我得先跟妻子＿＿一下。",
+      "options": [
+        "道歉",
+        "商量",
+        "批评"
+      ],
+      "explanation": "商量 = discuss.",
+      "id": "h4-12-12",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "商场＿＿呢，很多东西只卖一半的钱。",
+      "options": [
+        "卫生",
+        "打折",
+        "脾气"
+      ],
+      "explanation": "打折 = give a discount.",
+      "id": "h4-12-13",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "别着急，＿＿下来，慢慢想办法。",
+      "options": [
+        "冷静",
+        "勇敢",
+        "伤心"
+      ],
+      "explanation": "冷静 = calm.",
+      "id": "h4-12-14",
+      "answerIndex": 0
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "我＿＿看电视，常常看书。",
+      "options": [
+        "不得不",
+        "不能不",
+        "不怎么"
+      ],
+      "explanation": "不怎么 = not much, not often.",
+      "id": "h4-12-15",
+      "answerIndex": 2
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "＿＿发生什么事，我都会帮你。",
+      "options": [
+        "即使",
+        "为了",
+        "无论"
+      ],
+      "explanation": "无论 + question word，…都….",
+      "id": "h4-12-16",
+      "answerIndex": 2
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "没有车了，我＿＿走路回家。",
+      "options": [
+        "不怎么",
+        "不得不",
+        "不是不"
+      ],
+      "explanation": "不得不 = have no choice but to.",
+      "id": "h4-12-17",
+      "answerIndex": 1
+    }
+  ],
   "shadowingPractice": {
     "enabled": true,
     "mode": "line-by-line"
   },
-  "authoringNote": "Lesson title, word list and order follow New HSK Course 4 (FLTRP). Texts are being written.",
-  "curriculum": "hsk3"
+  "authoringNote": "Original texts and exercises. Lesson order, word list and grammar points follow New HSK Course 4 (FLTRP), Lesson 12.",
+  "curriculum": "hsk3",
+  "textbook": {
+    "name": "新HSK教程4下",
+    "lesson": 12,
+    "page": 13
+  },
+  "scenes": [
+    {
+      "id": "1",
+      "title": {
+        "zh": "给妈妈买毛衣",
+        "en": "Buying a sweater for Mum"
+      }
+    },
+    {
+      "id": "2",
+      "title": {
+        "zh": "小天发脾气了",
+        "en": "Xiao Tian lost his temper"
+      }
+    },
+    {
+      "id": "3",
+      "title": {
+        "zh": "小王的父母",
+        "en": "Xiao Wang’s parents"
+      }
+    },
+    {
+      "id": "4",
+      "title": {
+        "zh": "家里寄来的箱子",
+        "en": "A box from home"
+      }
+    }
+  ]
 }

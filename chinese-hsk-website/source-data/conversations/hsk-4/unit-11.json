@@ -2,65 +2,737 @@
   "id": "hsk-4-unit-11-conversation-1",
   "hskLevel": 4,
   "unitId": 11,
-  "status": "needs-authoring",
+  "status": "ready",
   "title": {
     "zh": "第11课：活到老学到老",
     "en": "Lesson 11: One is never too old to learn",
     "ar": ""
   },
   "targetVocabularyIds": [
-    "bang",
-    "chenggong",
-    "chongxin",
-    "da-zhaohu",
-    "dianming",
-    "fenshu",
-    "fengfu",
-    "gangqin",
-    "huo-2",
-    "huoqu",
-    "jishi-2",
-    "jilu",
-    "jixu",
-    "jiazhang",
-    "jiaoshou",
-    "keji",
-    "kouyu",
-    "kuaisu",
-    "laonian",
-    "limao",
-    "liu",
-    "lushi",
-    "mudi",
-    "reng-2",
+    "taijiquan",
     "sanbu",
-    "shipin",
-    "shuzi",
-    "tan-2",
-    "wangye",
-    "wangyou",
+    "laonian",
+    "huo-2",
     "wuliao",
-    "xianshang",
-    "xianxia",
+    "fengfu",
     "xianmu",
-    "yangcheng",
-    "yisheng",
-    "youxiu",
-    "zhunshi",
-    "ziliao",
+    "jishi-2",
+    "jixu",
+    "wangyou",
+    "shuzi",
+    "jiaoshou",
+    "xianshang",
+    "dianming",
+    "xianxia",
+    "kouyu",
+    "shipin",
+    "jilu",
     "zixue",
+    "ziliao",
+    "keji",
+    "huoqu",
+    "limao",
+    "da-zhaohu",
+    "jiazhang",
+    "fenshu",
+    "mudi",
+    "liu",
+    "yangcheng",
+    "chenggong",
     "zuofa",
+    "bang",
     "kongzi",
-    "taijiquan"
+    "kuaisu",
+    "yisheng",
+    "chongxin",
+    "youxiu",
+    "lushi",
+    "reng-2",
+    "zhunshi",
+    "wangye",
+    "tan-2",
+    "gangqin"
   ],
-  "dialogue": [],
-  "grammarNotes": [],
+  "dialogue": [
+    {
+      "id": "11-1-1",
+      "sceneId": "1",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "早上的公园真热闹！你看，那些老人在打太极拳呢。",
+      "pinyin": "Zǎoshang de gōngyuán zhēn rènao! Nǐ kàn, nàxiē lǎorén zài dǎ Tàijíquán ne.",
+      "translation": {
+        "en": "The park is so lively in the morning! Look, those old people are doing Tai Chi."
+      },
+      "audio": null
+    },
+    {
+      "id": "11-1-2",
+      "sceneId": "1",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "是啊，他们每天都来，打完太极拳，再去湖边散步。",
+      "pinyin": "Shì a, tāmen měi tiān dōu lái, dǎ wán Tàijíquán, zài qù hú biān sànbù.",
+      "translation": {
+        "en": "Yes, they come every day. After Tai Chi they take a walk by the lake."
+      },
+      "audio": null
+    },
+    {
+      "id": "11-1-3",
+      "sceneId": "1",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "我还以为老年人的生活很无聊，没想到这么丰富。",
+      "pinyin": "Wǒ hái yǐwéi lǎoniánrén de shēnghuó hěn wúliáo, méi xiǎng dào zhème fēngfù.",
+      "translation": {
+        "en": "I thought old people’s lives were boring. I didn’t expect them to be so rich."
+      },
+      "audio": null
+    },
+    {
+      "id": "11-1-4",
+      "sceneId": "1",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "我奶奶也常来这儿。她七十五岁了，上个月刚开始学画画。",
+      "pinyin": "Wǒ nǎinai yě cháng lái zhèr. Tā qīshíwǔ suì le, shàng ge yuè gāng kāishǐ xué huà huà.",
+      "translation": {
+        "en": "My grandma often comes here too. She’s seventy-five, and last month she started learning to paint."
+      },
+      "audio": null
+    },
+    {
+      "id": "11-1-5",
+      "sceneId": "1",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "真让人羡慕！她不觉得难吗？",
+      "pinyin": "Zhēn ràng rén xiànmù! Tā bù juéde nán ma?",
+      "translation": {
+        "en": "I really envy her! Doesn’t she find it hard?"
+      },
+      "audio": null
+    },
+    {
+      "id": "11-1-6",
+      "sceneId": "1",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "难啊。可是她说，即使画得不好，也要继续画。",
+      "pinyin": "Nán a. Kěshì tā shuō, jíshǐ huà de bù hǎo, yě yào jìxù huà.",
+      "translation": {
+        "en": "It is hard. But she says that even if she paints badly, she’ll keep painting."
+      },
+      "audio": null
+    },
+    {
+      "id": "11-1-7",
+      "sceneId": "1",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "这就是“活到老，学到老”！",
+      "pinyin": "Zhè jiùshì “huó dào lǎo, xué dào lǎo”!",
+      "translation": {
+        "en": "That’s what “live and learn” means!"
+      },
+      "audio": null
+    },
+    {
+      "id": "11-1-8",
+      "sceneId": "1",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "她还把画放到网上，有不少网友喜欢呢！",
+      "pinyin": "Tā hái bǎ huà fàng dào wǎngshang, yǒu bù shǎo wǎngyǒu xǐhuan ne!",
+      "translation": {
+        "en": "She also puts her paintings online, and quite a few people there like them!"
+      },
+      "audio": null
+    },
+    {
+      "id": "11-2-1",
+      "sceneId": "2",
+      "role": "赵阳 (Zhào Yáng)",
+      "hanzi": "今天第一次在数字教室上课，感觉怎么样？",
+      "pinyin": "Jīntiān dì-yī cì zài shùzì jiàoshì shàngkè, gǎnjué zěnmeyàng?",
+      "translation": {
+        "en": "How did you like our first class in the digital classroom today?"
+      },
+      "audio": null
+    },
+    {
+      "id": "11-2-2",
+      "sceneId": "2",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "很有意思！教授不用叫名字，在线上点名，一分钟就好了。",
+      "pinyin": "Hěn yǒu yìsi! Jiàoshòu búyòng jiào míngzi, zài xiànshàng diǎnmíng, yì fēnzhōng jiù hǎo le.",
+      "translation": {
+        "en": "It was fun! The professor didn’t have to read out names. He took the roll online, and it took one minute."
+      },
+      "audio": null
+    },
+    {
+      "id": "11-2-3",
+      "sceneId": "2",
+      "role": "马克 (Mǎkè)",
+      "hanzi": "我还是喜欢线下上课，能跟大家聊天儿，练习口语。",
+      "pinyin": "Wǒ háishi xǐhuan xiànxià shàngkè, néng gēn dàjiā liáotiānr, liànxí kǒuyǔ.",
+      "translation": {
+        "en": "I still prefer classes in person. I can chat with everyone and practice speaking."
+      },
+      "audio": null
+    },
+    {
+      "id": "11-2-4",
+      "sceneId": "2",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "不过，没听懂的地方，下课以后还能看视频记录。",
+      "pinyin": "Búguò, méi tīng dǒng de dìfang, xiàkè yǐhòu hái néng kàn shìpín jìlù.",
+      "translation": {
+        "en": "But if there’s something you didn’t understand, you can watch the video recording after class."
+      },
+      "audio": null
+    },
+    {
+      "id": "11-2-5",
+      "sceneId": "2",
+      "role": "赵阳 (Zhào Yáng)",
+      "hanzi": "对，我上个星期生病了，就是看视频自学的。",
+      "pinyin": "Duì, wǒ shàng ge xīngqī shēngbìng le, jiùshì kàn shìpín zìxué de.",
+      "translation": {
+        "en": "Right. I was ill last week and studied on my own with the videos."
+      },
+      "audio": null
+    },
+    {
+      "id": "11-2-6",
+      "sceneId": "2",
+      "role": "马克 (Mǎkè)",
+      "hanzi": "那挺方便的。学习资料也能在网上找到吗？",
+      "pinyin": "Nà tǐng fāngbiàn de. Xuéxí zīliào yě néng zài wǎngshang zhǎo dào ma?",
+      "translation": {
+        "en": "That’s handy. Can we find the study materials online too?"
+      },
+      "audio": null
+    },
+    {
+      "id": "11-2-7",
+      "sceneId": "2",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "能！你就是晚上十二点想学，也能马上查到。",
+      "pinyin": "Néng! Nǐ jiùshì wǎnshang shí'èr diǎn xiǎng xué, yě néng mǎshàng chá dào.",
+      "translation": {
+        "en": "Yes! Even if you want to study at midnight, you can find them right away."
+      },
+      "audio": null
+    },
+    {
+      "id": "11-2-8",
+      "sceneId": "2",
+      "role": "赵阳 (Zhào Yáng)",
+      "hanzi": "有了科技，获取知识变得更简单了！",
+      "pinyin": "Yǒule kējì, huòqǔ zhīshi biàn de gèng jiǎndān le!",
+      "translation": {
+        "en": "With technology, getting knowledge has become easier!"
+      },
+      "audio": null
+    },
+    {
+      "id": "11-2-9",
+      "sceneId": "2",
+      "role": "马克 (Mǎkè)",
+      "hanzi": "可是作业一点儿也没变少啊！",
+      "pinyin": "Kěshì zuòyè yìdiǎnr yě méi biàn shǎo a!",
+      "translation": {
+        "en": "But there isn’t any less homework!"
+      },
+      "audio": null
+    },
+    {
+      "id": "11-3-1",
+      "sceneId": "3",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "今天我去何静家做客。乐乐和小天很有礼貌，一看见我就打招呼。",
+      "pinyin": "Jīntiān wǒ qù Hé Jìng jiā zuòkè. Lèle hé Xiǎo Tiān hěn yǒu lǐmào, yí kànjiàn wǒ jiù dǎzhāohu.",
+      "translation": {
+        "en": "Today I visited He Jing’s home. Lele and Xiao Tian were very polite and said hello as soon as they saw me."
+      },
+      "audio": null
+    },
+    {
+      "id": "11-3-2",
+      "sceneId": "3",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "吃饭的时候，何静说，以前她跟很多家长一样，只关心孩子的分数。",
+      "pinyin": "Chī fàn de shíhou, Hé Jìng shuō, yǐqián tā gēn hěn duō jiāzhǎng yíyàng, zhǐ guānxīn háizi de fēnshù.",
+      "translation": {
+        "en": "Over dinner, He Jing said she used to be like many parents and only cared about the children’s marks."
+      },
+      "audio": null
+    },
+    {
+      "id": "11-3-3",
+      "sceneId": "3",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "有一次，乐乐考了九十五分，回到家就哭了，因为怕妈妈不高兴。",
+      "pinyin": "Yǒu yí cì, Lèle kǎole jiǔshíwǔ fēn, huí dào jiā jiù kū le, yīnwèi pà māma bù gāoxìng.",
+      "translation": {
+        "en": "Once Lele got ninety-five on a test and came home crying, afraid that Mum would be unhappy."
+      },
+      "audio": null
+    },
+    {
+      "id": "11-3-4",
+      "sceneId": "3",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "何静这才明白，教育的目的不是得高分，而是让孩子健康、快乐。",
+      "pinyin": "Hé Jìng zhè cái míngbai, jiàoyù de mùdì bú shì dé gāo fēn, ér shì ràng háizi jiànkāng, kuàilè.",
+      "translation": {
+        "en": "Only then did He Jing understand that the purpose of education isn’t high marks but healthy, happy children."
+      },
+      "audio": null
+    },
+    {
+      "id": "11-3-5",
+      "sceneId": "3",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "现在，他们每天留出一个小时，一家人一起看书，孩子们养成了好习惯。",
+      "pinyin": "Xiànzài, tāmen měi tiān liú chū yí ge xiǎoshí, yì jiārén yìqǐ kàn shū, háizimen yǎngchéngle hǎo xíguàn.",
+      "translation": {
+        "en": "Now they set aside an hour every day to read together as a family, and the children have formed a good habit."
+      },
+      "audio": null
+    },
+    {
+      "id": "11-3-6",
+      "sceneId": "3",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "上个星期，小天第一次成功地做了一个菜，高兴得跳了起来！",
+      "pinyin": "Shàng ge xīngqī, Xiǎo Tiān dì-yī cì chénggōng de zuòle yí ge cài, gāoxìng de tiàole qǐlai!",
+      "translation": {
+        "en": "Last week Xiao Tian successfully cooked a dish for the first time and jumped for joy!"
+      },
+      "audio": null
+    },
+    {
+      "id": "11-3-7",
+      "sceneId": "3",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "我觉得何静的做法真棒！",
+      "pinyin": "Wǒ juéde Hé Jìng de zuòfǎ zhēn bàng!",
+      "translation": {
+        "en": "I think what He Jing is doing is great!"
+      },
+      "audio": null
+    },
+    {
+      "id": "11-4-1",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "两千多年以前，孔子就说过，学习是一件让人快乐的事。",
+      "pinyin": "Liǎng qiān duō nián yǐqián, Kǒngzǐ jiù shuōguo, xuéxí shì yí jiàn ràng rén kuàilè de shì.",
+      "translation": {
+        "en": "More than two thousand years ago, Confucius said that learning is something that brings joy."
+      },
+      "audio": null
+    },
+    {
+      "id": "11-4-2",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "现在，世界在快速变化，学习也成了人一生的事。",
+      "pinyin": "Xiànzài, shìjiè zài kuàisù biànhuà, xuéxí yě chéngle rén yìshēng de shì.",
+      "translation": {
+        "en": "Today the world is changing fast, and learning has become a lifelong matter."
+      },
+      "audio": null
+    },
+    {
+      "id": "11-4-3",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "就是说，不管你多大，都可以重新开始。",
+      "pinyin": "Jiùshì shuō, bùguǎn nǐ duō dà, dōu kěyǐ chóngxīn kāishǐ.",
+      "translation": {
+        "en": "In other words, you can start again however old you are."
+      },
+      "audio": null
+    },
+    {
+      "id": "11-4-4",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "许安的邻居老王，以前是一位优秀的律师，六十岁以后不工作了。",
+      "pinyin": "Xǔ Ān de línjū Lǎo Wáng, yǐqián shì yí wèi yōuxiù de lǜshī, liùshí suì yǐhòu bù gōngzuò le.",
+      "translation": {
+        "en": "Xu An’s neighbor Lao Wang used to be an excellent lawyer. He stopped working after sixty."
+      },
+      "audio": null
+    },
+    {
+      "id": "11-4-5",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "可是，他仍每天早起，准时去老年大学上课，先学会了做网页，又开始学弹钢琴。",
+      "pinyin": "Kěshì, tā réng měi tiān zǎo qǐ, zhǔnshí qù lǎonián dàxué shàngkè, xiān xué huìle zuò wǎngyè, yòu kāishǐ xué tán gāngqín.",
+      "translation": {
+        "en": "But he still gets up early every day and goes to his classes at the seniors’ university on time. First he learned to make web pages, and then he took up the piano."
+      },
+      "audio": null
+    },
+    {
+      "id": "11-4-6",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "刚开始，他弹得很慢，现在，邻居们都喜欢听他弹。",
+      "pinyin": "Gāng kāishǐ, tā tán de hěn màn, xiànzài, línjūmen dōu xǐhuan tīng tā tán.",
+      "translation": {
+        "en": "At first he played very slowly. Now all the neighbors enjoy listening to him."
+      },
+      "audio": null
+    },
+    {
+      "id": "11-4-7",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "老王说：“学习让我觉得，每一天都是新的。”",
+      "pinyin": "Lǎo Wáng shuō: “Xuéxí ràng wǒ juéde, měi yì tiān dōu shì xīn de.”",
+      "translation": {
+        "en": "Lao Wang says, “Learning makes every day feel new to me.”"
+      },
+      "audio": null
+    }
+  ],
+  "grammarNotes": [
+    {
+      "point": "让步复句“即使……，也……” · Even if",
+      "bookPage": 3,
+      "pattern": "即使 + situation，(subject) + 也 + result",
+      "explanation": "即使 gives a situation that may be difficult or extreme, and 也 says that the result won’t change.",
+      "examples": [
+        {
+          "hanzi": "即使再忙，他也每天看半个小时书。",
+          "pinyin": "Jíshǐ zài máng, tā yě měi tiān kàn bàn ge xiǎoshí shū.",
+          "en": "However busy he is, he reads for half an hour every day."
+        },
+        {
+          "hanzi": "即使你不说，我也能看出来。",
+          "pinyin": "Jíshǐ nǐ bù shuō, wǒ yě néng kàn chūlai.",
+          "en": "Even if you don’t tell me, I can see it."
+        }
+      ]
+    },
+    {
+      "point": "让步复句“就是……，也……” · Even if (spoken)",
+      "bookPage": 5,
+      "pattern": "就是 + extreme situation，(subject) + 也 + result",
+      "explanation": "This 就是 means the same as 即使, but it’s more common in speech.",
+      "examples": [
+        {
+          "hanzi": "你就是跑着去，也来不及了。",
+          "pinyin": "Nǐ jiùshì pǎozhe qù, yě láibují le.",
+          "en": "Even if you run, you won’t make it."
+        },
+        {
+          "hanzi": "他就是生病了，也不休息。",
+          "pinyin": "Tā jiùshì shēngbìng le, yě bù xiūxi.",
+          "en": "He doesn’t rest even when he’s ill."
+        }
+      ]
+    },
+    {
+      "point": "并列复句“不是……，而是……” · Not … but",
+      "bookPage": 7,
+      "pattern": "不是 + A，而是 + B",
+      "explanation": "The first part says what is not true, and the second part says what is.",
+      "examples": [
+        {
+          "hanzi": "我不是不想去，而是没有时间。",
+          "pinyin": "Wǒ bú shì bù xiǎng qù, ér shì méiyǒu shíjiān.",
+          "en": "It’s not that I don’t want to go. I just don’t have time."
+        },
+        {
+          "hanzi": "他不是老师，而是医生。",
+          "pinyin": "Tā bú shì lǎoshī, ér shì yīshēng.",
+          "en": "He isn’t a teacher but a doctor."
+        }
+      ]
+    },
+    {
+      "point": "固定短语“就是说” · That is to say",
+      "bookPage": 9,
+      "pattern": "statement，就是说，clearer explanation",
+      "explanation": "Use 就是说 to explain what you’ve just said in other words.",
+      "examples": [
+        {
+          "hanzi": "他明天有会，就是说，明天他来不了。",
+          "pinyin": "Tā míngtiān yǒu huì, jiùshì shuō, míngtiān tā lái bu liǎo.",
+          "en": "He has a meeting tomorrow. In other words, he can’t come."
+        },
+        {
+          "hanzi": "商店九点关门，就是说，咱们还有半个小时。",
+          "pinyin": "Shāngdiàn jiǔ diǎn guān mén, jiùshì shuō, zánmen hái yǒu bàn ge xiǎoshí.",
+          "en": "The shop closes at nine, so that means we still have half an hour."
+        }
+      ]
+    }
+  ],
   "culturalNotes": [],
-  "comprehensionQuestions": [],
+  "comprehensionQuestions": [
+    {
+      "section": "text",
+      "sceneId": "1",
+      "question": "许安的奶奶上个月开始学什么？",
+      "options": [
+        "太极拳",
+        "电脑",
+        "画画"
+      ],
+      "explanation": "“上个月刚开始学画画。”",
+      "id": "h4-11-1",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "1",
+      "question": "安娜以前觉得老年人的生活怎么样？",
+      "options": [
+        "很丰富",
+        "很无聊",
+        "很辛苦"
+      ],
+      "explanation": "“我还以为老年人的生活很无聊。”",
+      "id": "h4-11-2",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "2",
+      "question": "马克为什么喜欢线下上课？",
+      "options": [
+        "能练习口语",
+        "能看视频",
+        "作业更少"
+      ],
+      "explanation": "“能跟大家聊天儿，练习口语。”",
+      "id": "h4-11-3",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "2",
+      "question": "赵阳上个星期是怎么学习的？",
+      "options": [
+        "看视频自学",
+        "去教室上课",
+        "请教授帮忙"
+      ],
+      "explanation": "“我上个星期生病了，就是看视频自学的。”",
+      "id": "h4-11-4",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "3",
+      "question": "乐乐考了九十五分，为什么哭了？",
+      "options": [
+        "没有考第一名",
+        "老师生气了",
+        "怕妈妈不高兴"
+      ],
+      "explanation": "“因为怕妈妈不高兴。”",
+      "id": "h4-11-5",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "3",
+      "question": "何静一家现在每天一起做什么？",
+      "options": [
+        "做菜",
+        "看书",
+        "跑步"
+      ],
+      "explanation": "“一家人一起看书。”",
+      "id": "h4-11-6",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "4",
+      "question": "老王以前做什么工作？",
+      "options": [
+        "教授",
+        "律师",
+        "老师"
+      ],
+      "explanation": "“以前是一位优秀的律师。”",
+      "id": "h4-11-7",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "4",
+      "question": "老王后来又学了什么？",
+      "options": [
+        "弹钢琴",
+        "打太极拳",
+        "画画"
+      ],
+      "explanation": "“先学会了做网页，又开始学弹钢琴。”",
+      "id": "h4-11-8",
+      "answerIndex": 0
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "吃完晚饭，我们去公园＿＿吧。",
+      "options": [
+        "点名",
+        "获取",
+        "散步"
+      ],
+      "explanation": "散步 = take a walk.",
+      "id": "h4-11-9",
+      "answerIndex": 2
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "她每天早睡早起，＿＿了好习惯。",
+      "options": [
+        "羡慕",
+        "继续",
+        "养成"
+      ],
+      "explanation": "养成习惯 = form a habit.",
+      "id": "h4-11-10",
+      "answerIndex": 2
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "这个孩子很有＿＿，常常说“谢谢”。",
+      "options": [
+        "分数",
+        "礼貌",
+        "资料"
+      ],
+      "explanation": "礼貌 = manners.",
+      "id": "h4-11-11",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "火车十点＿＿出发，别迟到。",
+      "options": [
+        "准时",
+        "重新",
+        "快速"
+      ],
+      "explanation": "准时 = on time.",
+      "id": "h4-11-12",
+      "answerIndex": 0
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "星期天一个人在家，真＿＿。",
+      "options": [
+        "无聊",
+        "优秀",
+        "成功"
+      ],
+      "explanation": "无聊 = bored.",
+      "id": "h4-11-13",
+      "answerIndex": 0
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "休息一会儿，我们再＿＿工作。",
+      "options": [
+        "养成",
+        "留",
+        "继续"
+      ],
+      "explanation": "继续 = continue.",
+      "id": "h4-11-14",
+      "answerIndex": 2
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "＿＿明天下雪，我们也要去。",
+      "options": [
+        "既然",
+        "即使",
+        "由于"
+      ],
+      "explanation": "即使……也…… = even if.",
+      "id": "h4-11-15",
+      "answerIndex": 1
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "这本书不是我的，＿＿图书馆的。",
+      "options": [
+        "就是说",
+        "而是",
+        "还是"
+      ],
+      "explanation": "不是……而是…… = not … but ….",
+      "id": "h4-11-16",
+      "answerIndex": 1
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "他下个月去上海工作，＿＿，他要搬家了。",
+      "options": [
+        "就是说",
+        "即使",
+        "而是"
+      ],
+      "explanation": "就是说 explains what the first part means.",
+      "id": "h4-11-17",
+      "answerIndex": 0
+    }
+  ],
   "shadowingPractice": {
     "enabled": true,
     "mode": "line-by-line"
   },
-  "authoringNote": "Lesson title, word list and order follow New HSK Course 4 (FLTRP). Texts are being written.",
-  "curriculum": "hsk3"
+  "authoringNote": "Original texts and exercises. Lesson order, word list and grammar points follow New HSK Course 4 (FLTRP), Lesson 11.",
+  "curriculum": "hsk3",
+  "textbook": {
+    "name": "新HSK教程4下",
+    "lesson": 11,
+    "page": 1
+  },
+  "scenes": [
+    {
+      "id": "1",
+      "title": {
+        "zh": "早上的公园",
+        "en": "The park in the morning"
+      }
+    },
+    {
+      "id": "2",
+      "title": {
+        "zh": "数字教室",
+        "en": "The digital classroom"
+      }
+    },
+    {
+      "id": "3",
+      "title": {
+        "zh": "安娜的日记：去何静家做客",
+        "en": "Anna’s diary: visiting He Jing"
+      }
+    },
+    {
+      "id": "4",
+      "title": {
+        "zh": "重新开始",
+        "en": "Starting again"
+      }
+    }
+  ]
 }

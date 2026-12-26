@@ -571,7 +571,7 @@
     {
       "section": "words",
       "sceneId": null,
-      "question": "他很＿＿孩子的学习，每天都陪{péi}他看书。",
+      "question": "他很＿＿孩子的学习，每天都陪 (péi) 他看书。",
       "options": [
         "随意",
         "相同",
@@ -597,7 +597,7 @@
     {
       "section": "words",
       "sceneId": null,
-      "question": "这个汤太＿＿了，你放了多少盐{yán}？",
+      "question": "这个汤太＿＿了，你放了多少盐 (yán)？",
       "options": [
         "咸",
         "酸",

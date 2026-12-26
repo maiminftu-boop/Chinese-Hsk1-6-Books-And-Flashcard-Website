@@ -2,73 +2,734 @@
   "id": "hsk-4-unit-13-conversation-1",
   "hskLevel": 4,
   "unitId": 13,
-  "status": "needs-authoring",
+  "status": "ready",
   "title": {
     "zh": "第13课：美好的日子",
     "en": "Lesson 13: Wonderful days",
     "ar": ""
   },
   "targetVocabularyIds": [
-    "chuxian",
-    "chuantong",
-    "dayue",
-    "daolai",
-    "fanxiang",
-    "gan-3",
-    "han-2",
-    "huiyi",
-    "ji-3",
-    "jiyi",
-    "jiedao",
-    "jiejiari",
-    "jingqu",
-    "juyuan",
-    "kai-wanxiao",
-    "kao",
-    "laohu",
-    "mei",
-    "meishi",
-    "nianyefan",
-    "putao",
-    "qianwan",
-    "qiao",
-    "qu",
-    "renyuan",
-    "rengran",
     "shulin",
-    "tielu",
-    "tongnian",
-    "tuanyuan",
-    "xihongshi",
-    "xiang",
-    "xiongdi",
     "xiong",
-    "yanchu",
-    "yi",
-    "yiyi",
-    "youzhe",
-    "yuebing",
-    "zhizhong",
-    "zhongnian",
-    "zuoyou",
-    "zuowei-2",
-    "beijing-yesheng-dongwuyuan",
-    "chuxi",
-    "chunwan",
+    "han-2",
+    "laohu",
     "dongbeihu",
-    "duanwujie",
+    "ji-3",
+    "jingqu",
+    "qu",
+    "mei",
+    "jiejiari",
+    "beijing-yesheng-dongwuyuan",
+    "qianwan",
+    "kai-wanxiao",
+    "yuebing",
+    "putao",
+    "xiang",
     "jianada",
+    "zhongqiujie",
+    "jiedao",
+    "juyuan",
+    "yanchu",
+    "qiao",
+    "gan-3",
+    "tuanyuan",
+    "zhizhong",
+    "tielu",
+    "renyuan",
+    "yi",
+    "fanxiang",
+    "zuoyou",
+    "dayue",
+    "chuxian",
+    "kao",
+    "xihongshi",
+    "chuantong",
+    "zuowei-2",
+    "youzhe",
+    "yiyi",
+    "zhongnian",
+    "rengran",
+    "huiyi",
+    "tongnian",
+    "daolai",
+    "meishi",
+    "chuxi",
+    "xiongdi",
+    "nianyefan",
+    "chunwan",
     "yuanxiaojie",
-    "zhongqiujie"
+    "duanwujie",
+    "jiyi"
   ],
-  "dialogue": [],
-  "grammarNotes": [],
+  "dialogue": [
+    {
+      "id": "13-1-1",
+      "sceneId": "1",
+      "role": "小天 (Xiǎo Tiān)",
+      "hanzi": "爸爸，快看！树林里有一只熊！",
+      "pinyin": "Bàba, kuài kàn! Shùlín li yǒu yì zhǐ xióng!",
+      "translation": {
+        "en": "Dad, look! There’s a bear in the woods!"
+      },
+      "audio": null
+    },
+    {
+      "id": "13-1-2",
+      "sceneId": "1",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "小声点儿，别喊，动物会害怕的。",
+      "pinyin": "Xiǎoshēng diǎnr, bié hǎn, dòngwù huì hàipà de.",
+      "translation": {
+        "en": "Keep your voice down and don’t shout. You’ll scare the animals."
+      },
+      "audio": null
+    },
+    {
+      "id": "13-1-3",
+      "sceneId": "1",
+      "role": "小天 (Xiǎo Tiān)",
+      "hanzi": "那边的老虎好大啊！",
+      "pinyin": "Nàbian de lǎohǔ hǎo dà a!",
+      "translation": {
+        "en": "That tiger over there is so big!"
+      },
+      "audio": null
+    },
+    {
+      "id": "13-1-4",
+      "sceneId": "1",
+      "role": "高明 (Gāo Míng)",
+      "hanzi": "那是东北虎，是国家一级保护动物。",
+      "pinyin": "Nà shì Dōngběihǔ, shì guójiā yì jí bǎohù dòngwù.",
+      "translation": {
+        "en": "That’s a Siberian tiger, a protected animal of the highest level."
+      },
+      "audio": null
+    },
+    {
+      "id": "13-1-5",
+      "sceneId": "1",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "这个景区真美。可是我怎么也没想到，今天有这么多人！",
+      "pinyin": "Zhège jǐngqū zhēn měi. Kěshì wǒ zěnme yě méi xiǎng dào, jīntiān yǒu zhème duō rén!",
+      "translation": {
+        "en": "This place is beautiful. But I never imagined there’d be so many people today!"
+      },
+      "audio": null
+    },
+    {
+      "id": "13-1-6",
+      "sceneId": "1",
+      "role": "高明 (Gāo Míng)",
+      "hanzi": "今天是节假日，来北京野生动物园的人当然多。",
+      "pinyin": "Jīntiān shì jiéjiàrì, lái Běijīng Yěshēng Dòngwùyuán de rén dāngrán duō.",
+      "translation": {
+        "en": "It’s a holiday. Of course lots of people come to Beijing Wildlife Park."
+      },
+      "audio": null
+    },
+    {
+      "id": "13-1-7",
+      "sceneId": "1",
+      "role": "小天 (Xiǎo Tiān)",
+      "hanzi": "咱们能下车跟老虎照相吗？",
+      "pinyin": "Zánmen néng xià chē gēn lǎohǔ zhàoxiàng ma?",
+      "translation": {
+        "en": "Can we get out and take a photo with the tiger?"
+      },
+      "audio": null
+    },
+    {
+      "id": "13-1-8",
+      "sceneId": "1",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "这儿是老虎区，千万别下车！我可不是开玩笑！",
+      "pinyin": "Zhèr shì lǎohǔ qū, qiānwàn bié xià chē! Wǒ kě bú shì kāiwánxiào!",
+      "translation": {
+        "en": "This is the tiger area. Whatever you do, don’t get out! I’m not joking!"
+      },
+      "audio": null
+    },
+    {
+      "id": "13-2-1",
+      "sceneId": "2",
+      "role": "方华 (Fāng Huá)",
+      "hanzi": "欢迎！快来吃月饼，还有葡萄。",
+      "pinyin": "Huānyíng! Kuài lái chī yuèbing, hái yǒu pútao.",
+      "translation": {
+        "en": "Welcome! Come and have some mooncakes. There are grapes too."
+      },
+      "audio": null
+    },
+    {
+      "id": "13-2-2",
+      "sceneId": "2",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "这月饼真香！你们做的月饼一年比一年好吃！",
+      "pinyin": "Zhè yuèbing zhēn xiāng! Nǐmen zuò de yuèbing yì nián bǐ yì nián hǎochī!",
+      "translation": {
+        "en": "These mooncakes smell so good! Yours get tastier every year!"
+      },
+      "audio": null
+    },
+    {
+      "id": "13-2-3",
+      "sceneId": "2",
+      "role": "许宁 (Xǔ Níng)",
+      "hanzi": "哈哈，这是在店里买的。",
+      "pinyin": "Hāhā, zhè shì zài diàn li mǎi de.",
+      "translation": {
+        "en": "Haha, we bought these at a shop."
+      },
+      "audio": null
+    },
+    {
+      "id": "13-2-4",
+      "sceneId": "2",
+      "role": "马克 (Mǎkè)",
+      "hanzi": "我在加拿大旅游的时候，也过过一次中秋节。",
+      "pinyin": "Wǒ zài Jiānádà lǚyóu de shíhou, yě guòguo yí cì Zhōngqiūjié.",
+      "translation": {
+        "en": "I celebrated the Mid-Autumn Festival once too, when I was travelling in Canada."
+      },
+      "audio": null
+    },
+    {
+      "id": "13-2-5",
+      "sceneId": "2",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "那儿也有中秋节的活动吗？",
+      "pinyin": "Nàr yě yǒu Zhōngqiūjié de huódòng ma?",
+      "translation": {
+        "en": "Do they have Mid-Autumn activities there as well?"
+      },
+      "audio": null
+    },
+    {
+      "id": "13-2-6",
+      "sceneId": "2",
+      "role": "马克 (Mǎkè)",
+      "hanzi": "有啊，街道上有很多人，剧院里还有演出。",
+      "pinyin": "Yǒu a, jiēdào shang yǒu hěn duō rén, jùyuàn li hái yǒu yǎnchū.",
+      "translation": {
+        "en": "Yes, the streets were full of people, and there were shows at the theater."
+      },
+      "audio": null
+    },
+    {
+      "id": "13-2-7",
+      "sceneId": "2",
+      "role": "方华 (Fāng Huá)",
+      "hanzi": "对了，许安怎么还没来？",
+      "pinyin": "Duì le, Xǔ Ān zěnme hái méi lái?",
+      "translation": {
+        "en": "By the way, why isn’t Xu An here yet?"
+      },
+      "audio": null
+    },
+    {
+      "id": "13-2-8",
+      "sceneId": "2",
+      "role": "许宁 (Xǔ Níng)",
+      "hanzi": "真巧，中秋节和林然的生日赶在一天了，他去买蛋糕了。",
+      "pinyin": "Zhēn qiǎo, Zhōngqiūjié hé Lín Rán de shēngrì gǎn zài yì tiān le, tā qù mǎi dàngāo le.",
+      "translation": {
+        "en": "What a coincidence: the festival and Lin Ran’s birthday fall on the same day. He’s gone to buy a cake."
+      },
+      "audio": null
+    },
+    {
+      "id": "13-2-9",
+      "sceneId": "2",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "太好了！等他们来了，咱们一起看月亮！",
+      "pinyin": "Tài hǎo le! Děng tāmen lái le, zánmen yìqǐ kàn yuèliang!",
+      "translation": {
+        "en": "Great! When they get here, let’s look at the moon together!"
+      },
+      "audio": null
+    },
+    {
+      "id": "13-3-1",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "中秋节是一家人团圆的日子，可是有些人要留下来工作。",
+      "pinyin": "Zhōngqiūjié shì yì jiārén tuányuán de rìzi, kěshì yǒuxiē rén yào liúxia lái gōngzuò.",
+      "translation": {
+        "en": "The Mid-Autumn Festival is a day for families to be together, but some people have to stay and work."
+      },
+      "audio": null
+    },
+    {
+      "id": "13-3-2",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "李梅就是他们之中的一个。她是铁路工作人员，节日的时候最忙，已经三年没回家过节了。",
+      "pinyin": "Lǐ Méi jiùshì tāmen zhīzhōng de yí ge. Tā shì tiělù gōngzuò rényuán, jiérì de shíhou zuì máng, yǐjīng sān nián méi huí jiā guòjié le.",
+      "translation": {
+        "en": "Li Mei is one of them. She works for the railway and is busiest at festivals. She hasn’t been home for a festival in three years."
+      },
+      "audio": null
+    },
+    {
+      "id": "13-3-3",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "今年，她的父母想出了一个办法：女儿回不来，我们就去看她！",
+      "pinyin": "Jīnnián, tā de fùmǔ xiǎng chūle yí ge bànfǎ: nǚ'ér huí bu lái, wǒmen jiù qù kàn tā!",
+      "translation": {
+        "en": "This year her parents had an idea: if our daughter can’t come back, we’ll go and see her!"
+      },
+      "audio": null
+    },
+    {
+      "id": "13-3-4",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "这样的团圆，叫“反向团圆”。",
+      "pinyin": "Zhèyàng de tuányuán, jiào “fǎnxiàng tuányuán”.",
+      "translation": {
+        "en": "This kind of get-together is called a “reverse reunion”."
+      },
+      "audio": null
+    },
+    {
+      "id": "13-3-5",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "中秋节早上六点左右，他们坐上火车，大约十点就到了。",
+      "pinyin": "Zhōngqiūjié zǎoshang liù diǎn zuǒyòu, tāmen zuò shàng huǒchē, dàyuē shí diǎn jiù dào le.",
+      "translation": {
+        "en": "At about six in the morning on the day of the festival they got on the train, and they arrived at around ten."
+      },
+      "audio": null
+    },
+    {
+      "id": "13-3-6",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "晚上，李梅打开家门，父母突然出现在她眼前。",
+      "pinyin": "Wǎnshang, Lǐ Méi dǎkāi jiā mén, fùmǔ tūrán chūxiàn zài tā yǎnqián.",
+      "translation": {
+        "en": "That evening Li Mei opened her front door, and there were her parents."
+      },
+      "audio": null
+    },
+    {
+      "id": "13-3-7",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "桌子上有烤鱼、饺子，还有她最爱吃的西红柿鸡蛋面。她笑着笑着，就哭了。",
+      "pinyin": "Zhuōzi shang yǒu kǎo yú, jiǎozi, hái yǒu tā zuì ài chī de xīhóngshì jīdàn miàn. Tā xiàozhe xiàozhe, jiù kū le.",
+      "translation": {
+        "en": "On the table were grilled fish, jiaozi and her favorite, noodles with tomato and egg. She laughed and laughed, and then she cried."
+      },
+      "audio": null
+    },
+    {
+      "id": "13-4-1",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "春节是中国人最重视的传统节日。作为父亲，高明每年都带孩子们一起包饺子，他觉得这有着特别的意义。",
+      "pinyin": "Chūnjié shì Zhōngguó rén zuì zhòngshì de chuántǒng jiérì. Zuòwéi fùqīn, Gāo Míng měi nián dōu dài háizimen yìqǐ bāo jiǎozi, tā juéde zhè yǒuzhe tèbié de yìyì.",
+      "translation": {
+        "en": "The Spring Festival is the traditional festival Chinese people value most. As a father, Gao Ming makes jiaozi with his children every year. He feels it has a special meaning."
+      },
+      "audio": null
+    },
+    {
+      "id": "13-4-2",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "他已到中年，可是每次包饺子，仍然会回忆起自己的童年。",
+      "pinyin": "Tā yǐ dào zhōngnián, kěshì měi cì bāo jiǎozi, réngrán huì huíyì qǐ zìjǐ de tóngnián.",
+      "translation": {
+        "en": "He’s now middle-aged, but whenever he makes jiaozi, he still thinks back to his childhood."
+      },
+      "audio": null
+    },
+    {
+      "id": "13-4-3",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "那时候，春节到来以前，妈妈每天都在厨房里准备各种美食。",
+      "pinyin": "Nà shíhou, Chūnjié dàolái yǐqián, māma měi tiān dōu zài chúfáng li zhǔnbèi gèzhǒng měishí.",
+      "translation": {
+        "en": "In those days, before the festival arrived, his mother was in the kitchen every day preparing all kinds of good food."
+      },
+      "audio": null
+    },
+    {
+      "id": "13-4-4",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "除夕晚上，他们兄弟几个一边吃年夜饭，一边看春晚，谁也不愿意去睡觉。",
+      "pinyin": "Chúxī wǎnshang, tāmen xiōngdì jǐ ge yìbiān chī niányèfàn, yìbiān kàn Chūnwǎn, shéi yě bú yuànyì qù shuìjiào.",
+      "translation": {
+        "en": "On New Year’s Eve, he and his brothers ate the New Year’s Eve dinner while watching the Spring Festival Gala, and nobody wanted to go to bed."
+      },
+      "audio": null
+    },
+    {
+      "id": "13-4-5",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "春节以后，还有元宵节、端午节，每个节日都有好吃的！",
+      "pinyin": "Chūnjié yǐhòu, hái yǒu Yuánxiāojié, Duānwǔjié, měi ge jiérì dōu yǒu hǎochī de!",
+      "translation": {
+        "en": "After the Spring Festival came the Lantern Festival and the Dragon Boat Festival, and every one had something good to eat!"
+      },
+      "audio": null
+    },
+    {
+      "id": "13-4-6",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "在高明的记忆里，节日的味道，就是家的味道。",
+      "pinyin": "Zài Gāo Míng de jìyì li, jiérì de wèidào, jiùshì jiā de wèidào.",
+      "translation": {
+        "en": "In Gao Ming’s memory, the taste of festivals is the taste of home."
+      },
+      "audio": null
+    }
+  ],
+  "grammarNotes": [
+    {
+      "point": "固定格式“怎么都 / 也 + 不 / 没……” · No matter how",
+      "bookPage": 28,
+      "pattern": "怎么 + 都 / 也 + 不 / 没 + verb",
+      "explanation": "This says that something doesn’t happen however hard you try. 怎么也没想到 shows surprise.",
+      "examples": [
+        {
+          "hanzi": "这个字我怎么也记不住。",
+          "pinyin": "Zhège zì wǒ zěnme yě jì bu zhù.",
+          "en": "I just can’t remember this character."
+        },
+        {
+          "hanzi": "门怎么都打不开。",
+          "pinyin": "Mén zěnme dōu dǎ bu kāi.",
+          "en": "The door won’t open whatever I do."
+        }
+      ]
+    },
+    {
+      "point": "固定格式“一 M 比一 M” · More and more",
+      "bookPage": 30,
+      "pattern": "一 + measure word + 比 + 一 + measure word + adjective",
+      "explanation": "This says that each one is more … than the one before.",
+      "examples": [
+        {
+          "hanzi": "天气一天比一天冷。",
+          "pinyin": "Tiānqì yì tiān bǐ yì tiān lěng.",
+          "en": "It’s getting colder day by day."
+        },
+        {
+          "hanzi": "他写的字一次比一次好。",
+          "pinyin": "Tā xiě de zì yí cì bǐ yí cì hǎo.",
+          "en": "His characters get better every time."
+        }
+      ]
+    },
+    {
+      "point": "概数“大约”和“左右” · About",
+      "bookPage": 32,
+      "pattern": "大约 + number / time；number / time + 左右",
+      "explanation": "Both mean “about”. 大约 goes before the number or time, and 左右 goes after it.",
+      "examples": [
+        {
+          "hanzi": "从我家到学校大约二十分钟。",
+          "pinyin": "Cóng wǒ jiā dào xuéxiào dàyuē èrshí fēnzhōng.",
+          "en": "It takes about twenty minutes from my home to school."
+        },
+        {
+          "hanzi": "他每天十一点左右睡觉。",
+          "pinyin": "Tā měi tiān shíyī diǎn zuǒyòu shuìjiào.",
+          "en": "He goes to bed at around eleven every day."
+        }
+      ]
+    },
+    {
+      "point": "介词“作为” · As",
+      "bookPage": 34,
+      "pattern": "作为 + identity，subject + …",
+      "explanation": "作为 gives a person’s role or what something is. A noun has to follow it.",
+      "examples": [
+        {
+          "hanzi": "作为老师，她很关心学生。",
+          "pinyin": "Zuòwéi lǎoshī, tā hěn guānxīn xuésheng.",
+          "en": "As a teacher, she cares a lot about her students."
+        },
+        {
+          "hanzi": "作为首都，北京有很多有名的景点。",
+          "pinyin": "Zuòwéi shǒudū, Běijīng yǒu hěn duō yǒumíng de jǐngdiǎn.",
+          "en": "As the capital, Beijing has many famous sights."
+        }
+      ]
+    }
+  ],
   "culturalNotes": [],
-  "comprehensionQuestions": [],
+  "comprehensionQuestions": [
+    {
+      "section": "text",
+      "sceneId": "1",
+      "question": "何静为什么让小天别喊？",
+      "options": [
+        "爸爸在睡觉",
+        "动物会害怕",
+        "游客会生气"
+      ],
+      "explanation": "“小声点儿，别喊，动物会害怕的。”",
+      "id": "h4-13-1",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "1",
+      "question": "他们为什么不能下车？",
+      "options": [
+        "在老虎区",
+        "天气不好",
+        "车坏了"
+      ],
+      "explanation": "“这儿是老虎区，千万别下车！”",
+      "id": "h4-13-2",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "2",
+      "question": "马克在哪儿过过一次中秋节？",
+      "options": [
+        "北京",
+        "南京",
+        "加拿大"
+      ],
+      "explanation": "“我在加拿大旅游的时候，也过过一次中秋节。”",
+      "id": "h4-13-3",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "2",
+      "question": "许安为什么还没来？",
+      "options": [
+        "去看演出了",
+        "忘了时间",
+        "去买蛋糕了"
+      ],
+      "explanation": "“他去买蛋糕了。”",
+      "id": "h4-13-4",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "3",
+      "question": "“反向团圆”是什么意思？",
+      "options": [
+        "孩子回家看父母",
+        "父母去看孩子",
+        "一个人过节"
+      ],
+      "explanation": "“女儿回不来，我们就去看她！”",
+      "id": "h4-13-5",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "3",
+      "question": "李梅的父母大约几点到的？",
+      "options": [
+        "十点",
+        "六点",
+        "晚上"
+      ],
+      "explanation": "“大约十点就到了。”",
+      "id": "h4-13-6",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "4",
+      "question": "除夕晚上，高明小时候做什么？",
+      "options": [
+        "吃年夜饭、看春晚",
+        "早早睡觉",
+        "在厨房做饭"
+      ],
+      "explanation": "“一边吃年夜饭，一边看春晚。”",
+      "id": "h4-13-7",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "4",
+      "question": "高明包饺子的时候，会回忆起什么？",
+      "options": [
+        "工作",
+        "旅游",
+        "童年"
+      ],
+      "explanation": "“每次包饺子，仍然会回忆起自己的童年。”",
+      "id": "h4-13-8",
+      "answerIndex": 2
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "过马路的时候，＿＿要小心！",
+      "options": [
+        "大约",
+        "千万",
+        "仍然"
+      ],
+      "explanation": "千万 = be sure to.",
+      "id": "h4-13-9",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "刚做好的面包，真＿＿啊！",
+      "options": [
+        "巧",
+        "香",
+        "美"
+      ],
+      "explanation": "香 = smell good.",
+      "id": "h4-13-10",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "我不是认真的，我在跟你＿＿呢。",
+      "options": [
+        "开玩笑",
+        "团圆",
+        "回忆"
+      ],
+      "explanation": "开玩笑 = joke.",
+      "id": "h4-13-11",
+      "answerIndex": 0
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "别大声＿＿，孩子在睡觉。",
+      "options": [
+        "烤",
+        "赶",
+        "喊"
+      ],
+      "explanation": "喊 = shout.",
+      "id": "h4-13-12",
+      "answerIndex": 2
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "真＿＿！我也是今天的生日。",
+      "options": [
+        "香",
+        "已",
+        "巧"
+      ],
+      "explanation": "真巧 = what a coincidence.",
+      "id": "h4-13-13",
+      "answerIndex": 2
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "今天晚上的＿＿非常精彩。",
+      "options": [
+        "铁路",
+        "演出",
+        "街道"
+      ],
+      "explanation": "演出 = performance.",
+      "id": "h4-13-14",
+      "answerIndex": 1
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "他的中文一年＿＿一年好。",
+      "options": [
+        "比",
+        "跟",
+        "和"
+      ],
+      "explanation": "一年比一年 = better every year.",
+      "id": "h4-13-15",
+      "answerIndex": 0
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "会议三点＿＿结束。",
+      "options": [
+        "左右",
+        "大约",
+        "之中"
+      ],
+      "explanation": "左右 comes after the time.",
+      "id": "h4-13-16",
+      "answerIndex": 0
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "＿＿班长，他常常帮助同学。",
+      "options": [
+        "对着",
+        "随着",
+        "作为"
+      ],
+      "explanation": "作为 + identity = as.",
+      "id": "h4-13-17",
+      "answerIndex": 2
+    }
+  ],
   "shadowingPractice": {
     "enabled": true,
     "mode": "line-by-line"
   },
-  "authoringNote": "Lesson title, word list and order follow New HSK Course 4 (FLTRP). Texts are being written.",
-  "curriculum": "hsk3"
+  "authoringNote": "Original texts and exercises. Lesson order, word list and grammar points follow New HSK Course 4 (FLTRP), Lesson 13.",
+  "curriculum": "hsk3",
+  "textbook": {
+    "name": "新HSK教程4下",
+    "lesson": 13,
+    "page": 25
+  },
+  "scenes": [
+    {
+      "id": "1",
+      "title": {
+        "zh": "在动物园",
+        "en": "At the wildlife park"
+      }
+    },
+    {
+      "id": "2",
+      "title": {
+        "zh": "一起过中秋节",
+        "en": "Celebrating the Mid-Autumn Festival"
+      }
+    },
+    {
+      "id": "3",
+      "title": {
+        "zh": "“反向团圆”",
+        "en": "A “reverse reunion”"
+      }
+    },
+    {
+      "id": "4",
+      "title": {
+        "zh": "高明的童年记忆",
+        "en": "Gao Ming’s childhood memories"
+      }
+    }
+  ]
 }

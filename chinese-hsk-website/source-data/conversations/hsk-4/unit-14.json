@@ -2,63 +2,702 @@
   "id": "hsk-4-unit-14-conversation-1",
   "hskLevel": 4,
   "unitId": 14,
-  "status": "needs-authoring",
+  "status": "ready",
   "title": {
     "zh": "第14课：合适才买",
     "en": "Lesson 14: Buy only what fits",
     "ar": ""
   },
   "targetVocabularyIds": [
-    "baoqian",
-    "ben",
-    "biaoshi",
-    "buguang",
     "chaye",
-    "chaoguo",
-    "cuxiao",
-    "dijia",
-    "duiyu",
+    "jiujing",
     "fenwei",
+    "hezi",
+    "baoqian",
+    "zanshi",
+    "man",
+    "liang-3",
+    "chaoguo",
+    "zhuang",
     "gewei",
     "guke",
+    "ben",
+    "jiari",
+    "cuxiao",
+    "dijia",
     "guangbo",
     "guanggao",
-    "hezi",
-    "jiashang",
-    "jiaqian",
-    "jiari",
-    "jian-2",
-    "jiangjia",
-    "jiujing",
-    "liang-3",
-    "man",
-    "manghe",
-    "paizi",
-    "que",
-    "shangpin",
-    "shangye",
-    "shide",
     "shouxian",
-    "taidu",
-    "wazi",
-    "waitao",
-    "xuduo",
+    "paizi",
+    "jiangjia",
+    "jian-2",
     "yangshi",
-    "youhao",
-    "zanshi",
-    "zhe",
+    "jiaqian",
+    "shangye",
+    "shangpin",
     "zhonglei",
-    "zhuang",
-    "zixi"
+    "manghe",
+    "xuduo",
+    "taidu",
+    "youhao",
+    "biaoshi",
+    "jiashang",
+    "shide",
+    "que",
+    "zhe",
+    "wazi",
+    "duiyu",
+    "buguang",
+    "zixi",
+    "waitao"
   ],
-  "dialogue": [],
-  "grammarNotes": [],
+  "dialogue": [
+    {
+      "id": "14-1-1",
+      "sceneId": "1",
+      "role": "售货员 (Shòuhuòyuán)",
+      "hanzi": "您好，要买茶叶吗？",
+      "pinyin": "Nín hǎo, yào mǎi cháyè ma?",
+      "translation": {
+        "en": "Hello, are you looking for tea?"
+      },
+      "audio": null
+    },
+    {
+      "id": "14-1-2",
+      "sceneId": "1",
+      "role": "马克 (Mǎkè)",
+      "hanzi": "是的，我想送给老师。茶叶这么多，究竟哪种好呢？",
+      "pinyin": "Shì de, wǒ xiǎng sòng gěi lǎoshī. Cháyè zhème duō, jiūjìng nǎ zhǒng hǎo ne?",
+      "translation": {
+        "en": "Yes, it’s a present for my teacher. There’s so much tea here. Which one is really best?"
+      },
+      "audio": null
+    },
+    {
+      "id": "14-1-3",
+      "sceneId": "1",
+      "role": "售货员 (Shòuhuòyuán)",
+      "hanzi": "茶叶分为绿茶、红茶等，要看您的老师喜欢喝什么。",
+      "pinyin": "Cháyè fēnwéi lǜchá, hóngchá děng, yào kàn nín de lǎoshī xǐhuan hē shénme.",
+      "translation": {
+        "en": "Tea is divided into green tea, black tea and so on. It depends on what your teacher likes."
+      },
+      "audio": null
+    },
+    {
+      "id": "14-1-4",
+      "sceneId": "1",
+      "role": "马克 (Mǎkè)",
+      "hanzi": "她喜欢绿茶。那种小盒子的还有吗？",
+      "pinyin": "Tā xǐhuan lǜchá. Nà zhǒng xiǎo hézi de hái yǒu ma?",
+      "translation": {
+        "en": "She likes green tea. Do you still have the kind in the small box?"
+      },
+      "audio": null
+    },
+    {
+      "id": "14-1-5",
+      "sceneId": "1",
+      "role": "售货员 (Shòuhuòyuán)",
+      "hanzi": "抱歉，那种暂时没有了。这种也很好，今天满三两送一个杯子。",
+      "pinyin": "Bàoqiàn, nà zhǒng zànshí méiyǒu le. Zhè zhǒng yě hěn hǎo, jīntiān mǎn sān liǎng sòng yí ge bēizi.",
+      "translation": {
+        "en": "Sorry, we’re out of that one for now. This one is good too, and today you get a free cup if you buy three liang."
+      },
+      "audio": null
+    },
+    {
+      "id": "14-1-6",
+      "sceneId": "1",
+      "role": "马克 (Mǎkè)",
+      "hanzi": "一两多少钱？",
+      "pinyin": "Yì liǎng duōshao qián?",
+      "translation": {
+        "en": "How much is one liang?"
+      },
+      "audio": null
+    },
+    {
+      "id": "14-1-7",
+      "sceneId": "1",
+      "role": "售货员 (Shòuhuòyuán)",
+      "hanzi": "六十。要是超过半斤，还能便宜一点儿。",
+      "pinyin": "Liùshí. Yàoshi chāoguò bàn jīn, hái néng piányi yìdiǎnr.",
+      "translation": {
+        "en": "Sixty. It’s a bit cheaper if you buy more than half a jin."
+      },
+      "audio": null
+    },
+    {
+      "id": "14-1-8",
+      "sceneId": "1",
+      "role": "马克 (Mǎkè)",
+      "hanzi": "那我买四两吧，请装在漂亮一点儿的盒子里。",
+      "pinyin": "Nà wǒ mǎi sì liǎng ba, qǐng zhuāng zài piàoliang yìdiǎnr de hézi li.",
+      "translation": {
+        "en": "Then I’ll take four liang. Please put it in a nice box."
+      },
+      "audio": null
+    },
+    {
+      "id": "14-2-1",
+      "sceneId": "2",
+      "role": "广播员 (Guǎngbōyuán)",
+      "hanzi": "各位顾客，欢迎来到本商场！假日促销今天开始，大衣全场低价！",
+      "pinyin": "Gèwèi gùkè, huānyíng lái dào běn shāngchǎng! Jiàrì cùxiāo jīntiān kāishǐ, dàyī quán chǎng dījià!",
+      "translation": {
+        "en": "Dear customers, welcome to our mall! Our holiday sale starts today, with low prices on all coats!"
+      },
+      "audio": null
+    },
+    {
+      "id": "14-2-2",
+      "sceneId": "2",
+      "role": "林然 (Lín Rán)",
+      "hanzi": "你听，广播里说大衣打折呢！咱们去看看吧！",
+      "pinyin": "Nǐ tīng, guǎngbō li shuō dàyī dǎzhé ne! Zánmen qù kànkan ba!",
+      "translation": {
+        "en": "Listen, the announcement says coats are on sale! Let’s go and look!"
+      },
+      "audio": null
+    },
+    {
+      "id": "14-2-3",
+      "sceneId": "2",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "别急，不能光听广告。首先想想需要不需要，然后再看质量。",
+      "pinyin": "Bié jí, bù néng guāng tīng guǎnggào. Shǒuxiān xiǎngxiang xūyào bu xūyào, ránhòu zài kàn zhìliàng.",
+      "translation": {
+        "en": "Take your time. Don’t just listen to ads. First think about whether you need one, and then look at the quality."
+      },
+      "audio": null
+    },
+    {
+      "id": "14-2-4",
+      "sceneId": "2",
+      "role": "林然 (Lín Rán)",
+      "hanzi": "我真的需要，那件旧的已经穿了五年了。",
+      "pinyin": "Wǒ zhēn de xūyào, nà jiàn jiù de yǐjīng chuānle wǔ nián le.",
+      "translation": {
+        "en": "I really do need one. I’ve been wearing my old one for five years."
+      },
+      "audio": null
+    },
+    {
+      "id": "14-2-5",
+      "sceneId": "2",
+      "role": "售货员 (Shòuhuòyuán)",
+      "hanzi": "您看这件，这个牌子很有名，今天降价，减两百。",
+      "pinyin": "Nín kàn zhè jiàn, zhège páizi hěn yǒumíng, jīntiān jiàngjià, jiǎn liǎng bǎi.",
+      "translation": {
+        "en": "Have a look at this one. It’s a famous brand, and it’s reduced by 200 today."
+      },
+      "audio": null
+    },
+    {
+      "id": "14-2-6",
+      "sceneId": "2",
+      "role": "林然 (Lín Rán)",
+      "hanzi": "样式不错，价钱也不高。何静，你觉得呢？",
+      "pinyin": "Yàngshì búcuò, jiàqian yě bù gāo. Hé Jìng, nǐ juéde ne?",
+      "translation": {
+        "en": "The style is nice and the price isn’t high. What do you think, He Jing?"
+      },
+      "audio": null
+    },
+    {
+      "id": "14-2-7",
+      "sceneId": "2",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "你穿着很合适，质量也好，就买这件吧！",
+      "pinyin": "Nǐ chuānzhe hěn héshì, zhìliàng yě hǎo, jiù mǎi zhè jiàn ba!",
+      "translation": {
+        "en": "It fits you well and the quality is good. Get this one!"
+      },
+      "audio": null
+    },
+    {
+      "id": "14-3-1",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "学校旁边有一条商业街，街上有一家小店，商品种类很多，最受欢迎的是盲盒。",
+      "pinyin": "Xuéxiào pángbiān yǒu yì tiáo shāngyè jiē, jiē shang yǒu yì jiā xiǎo diàn, shāngpǐn zhǒnglèi hěn duō, zuì shòu huānyíng de shì mánghé.",
+      "translation": {
+        "en": "There’s a shopping street next to the university, with a small shop that sells many kinds of goods. The most popular are blind boxes."
+      },
+      "audio": null
+    },
+    {
+      "id": "14-3-2",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "许多学生一下课就来买，想看看里面究竟是什么。",
+      "pinyin": "Xǔduō xuésheng yíxià kè jiù lái mǎi, xiǎng kànkan lǐmian jiūjìng shì shénme.",
+      "translation": {
+        "en": "Many students come to buy them right after class, eager to see what’s inside."
+      },
+      "audio": null
+    },
+    {
+      "id": "14-3-3",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "有一次，赵阳买了三个盲盒，打开一看，都一样！",
+      "pinyin": "Yǒu yí cì, Zhào Yáng mǎile sān ge mánghé, dǎkāi yí kàn, dōu yíyàng!",
+      "translation": {
+        "en": "Once Zhao Yang bought three blind boxes, opened them, and found they were all the same!"
+      },
+      "audio": null
+    },
+    {
+      "id": "14-3-4",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "店员的态度很友好，她笑着表示：“没关系，我帮你跟别的同学换。”",
+      "pinyin": "Diànyuán de tàidu hěn yǒuhǎo, tā xiàozhe biǎoshì: “Méi guānxi, wǒ bāng nǐ gēn biéde tóngxué huàn.”",
+      "translation": {
+        "en": "The shop assistant was very friendly. She smiled and said, “No problem, I’ll help you swap them with other students.”"
+      },
+      "audio": null
+    },
+    {
+      "id": "14-3-5",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "从那以后，每个星期五，学生们都来店里换盲盒，有的人还成了朋友。",
+      "pinyin": "Cóng nà yǐhòu, měi ge xīngqīwǔ, xuéshengmen dōu lái diàn li huàn mánghé, yǒude rén hái chéngle péngyou.",
+      "translation": {
+        "en": "Since then, students have come to the shop every Friday to swap blind boxes, and some have become friends."
+      },
+      "audio": null
+    },
+    {
+      "id": "14-3-6",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "大家喜欢这儿，加上东西也不贵，使得有些盲盒常常缺货。",
+      "pinyin": "Dàjiā xǐhuan zhèr, jiāshang dōngxi yě bú guì, shǐde yǒuxiē mánghé chángcháng quē huò.",
+      "translation": {
+        "en": "Everyone likes the place, and the prices are low as well, so some boxes are often out of stock."
+      },
+      "audio": null
+    },
+    {
+      "id": "14-4-1",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "购物者可以分为两种：一种是需要才买，一种是喜欢就买。",
+      "pinyin": "Gòuwù zhě kěyǐ fēnwéi liǎng zhǒng: yì zhǒng shì xūyào cái mǎi, yì zhǒng shì xǐhuan jiù mǎi.",
+      "translation": {
+        "en": "There are two kinds of shoppers: those who buy only when they need something, and those who buy whatever they like."
+      },
+      "audio": null
+    },
+    {
+      "id": "14-4-2",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "赵阳以前就是喜欢就买的人。有一次商场打折，他一下买了二十双袜子，到现在还没穿完。",
+      "pinyin": "Zhào Yáng yǐqián jiùshì xǐhuan jiù mǎi de rén. Yǒu yí cì shāngchǎng dǎzhé, tā yíxià mǎile èrshí shuāng wàzi, dào xiànzài hái méi chuān wán.",
+      "translation": {
+        "en": "Zhao Yang used to be the second kind. Once, when a mall had a sale, he bought twenty pairs of socks at once, and he still hasn’t worn them all."
+      },
+      "audio": null
+    },
+    {
+      "id": "14-4-3",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "安娜不一样。对于想买的东西，她不光看价钱，还会仔细看质量。",
+      "pinyin": "Ānnà bù yíyàng. Duìyú xiǎng mǎi de dōngxi, tā bùguāng kàn jiàqian, hái huì zǐxì kàn zhìliàng.",
+      "translation": {
+        "en": "Anna is different. When she wants to buy something, she looks not only at the price but also carefully at the quality."
+      },
+      "audio": null
+    },
+    {
+      "id": "14-4-4",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "上个月，她想买一件外套，去了三家店，都觉得不合适，就没买。",
+      "pinyin": "Shàng ge yuè, tā xiǎng mǎi yí jiàn wàitào, qùle sān jiā diàn, dōu juéde bù héshì, jiù méi mǎi.",
+      "translation": {
+        "en": "Last month she wanted a jacket. She went to three shops, but nothing was right, so she didn’t buy one."
+      },
+      "audio": null
+    },
+    {
+      "id": "14-4-5",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "赵阳问她：“走了这么久，什么都没买，你不觉得累吗？”",
+      "pinyin": "Zhào Yáng wèn tā: “Zǒule zhème jiǔ, shénme dōu méi mǎi, nǐ bù juéde lèi ma?”",
+      "translation": {
+        "en": "Zhao Yang asked her, “You walked around so long and bought nothing. Don’t you feel tired?”"
+      },
+      "audio": null
+    },
+    {
+      "id": "14-4-6",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "安娜说：“累是累，不过，买回家不用，才是真正的浪费。”",
+      "pinyin": "Ānnà shuō: “Lèi shì lèi, búguò, mǎi huí jiā búyòng, cái shì zhēnzhèng de làngfèi.”",
+      "translation": {
+        "en": "Anna said, “I do, but buying something and never using it is the real waste.”"
+      },
+      "audio": null
+    },
+    {
+      "id": "14-4-7",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "贵的不一定好，便宜的也不一定值得买，合适才最重要。",
+      "pinyin": "Guì de bù yídìng hǎo, piányi de yě bù yídìng zhídé mǎi, héshì cái zuì zhòngyào.",
+      "translation": {
+        "en": "Expensive things aren’t always good, and cheap things aren’t always worth buying. What matters most is that it’s right for you."
+      },
+      "audio": null
+    }
+  ],
+  "grammarNotes": [
+    {
+      "point": "语气副词“究竟” · Exactly; on earth",
+      "bookPage": 40,
+      "pattern": "究竟 + question",
+      "explanation": "究竟 makes a question stronger: the speaker really wants to know the answer. It can’t be used in questions with 吗.",
+      "examples": [
+        {
+          "hanzi": "你究竟想吃什么？",
+          "pinyin": "Nǐ jiūjìng xiǎng chī shénme?",
+          "en": "What exactly do you want to eat?"
+        },
+        {
+          "hanzi": "他究竟来不来？",
+          "pinyin": "Tā jiūjìng lái bu lái?",
+          "en": "Is he coming or not?"
+        }
+      ]
+    },
+    {
+      "point": "承接复句“首先……，然后 / 其次……” · First … then",
+      "bookPage": 42,
+      "pattern": "首先 + step 1，然后 + step 2；首先 + point 1，其次 + point 2",
+      "explanation": "Use 然后 for the order of actions and 其次 (qícì) for a list of points or reasons.",
+      "examples": [
+        {
+          "hanzi": "首先写上姓名，然后回答问题。",
+          "pinyin": "Shǒuxiān xiě shàng xìngmíng, ránhòu huídá wèntí.",
+          "en": "First write your name, and then answer the questions."
+        },
+        {
+          "hanzi": "我喜欢这儿，首先是安静，其次是交通方便。",
+          "pinyin": "Wǒ xǐhuan zhèr, shǒuxiān shì ānjìng, qícì shì jiāotōng fāngbiàn.",
+          "en": "I like it here, first because it’s quiet, and second because transport is convenient."
+        }
+      ]
+    },
+    {
+      "point": "连词“加上” · On top of that",
+      "bookPage": 44,
+      "pattern": "reason 1，加上 + reason 2，(所以 / 使得) + result",
+      "explanation": "加上 adds a second reason, and the two together lead to the result.",
+      "examples": [
+        {
+          "hanzi": "天气冷，加上下雨，公园里没有人。",
+          "pinyin": "Tiānqì lěng, jiāshang xià yǔ, gōngyuán li méiyǒu rén.",
+          "en": "It was cold, and raining on top of that, so there was nobody in the park."
+        },
+        {
+          "hanzi": "他很聪明，加上努力，所以成绩很好。",
+          "pinyin": "Tā hěn cōngmíng, jiāshang nǔlì, suǒyǐ chéngjì hěn hǎo.",
+          "en": "He’s smart, and he works hard as well, so his grades are good."
+        }
+      ]
+    },
+    {
+      "point": "介词“对于” · As for; regarding",
+      "bookPage": 46,
+      "pattern": "对于 + thing / person，subject + …",
+      "explanation": "对于 introduces what the sentence is about. It’s more formal than 对.",
+      "examples": [
+        {
+          "hanzi": "对于这个问题，大家的看法不同。",
+          "pinyin": "Duìyú zhège wèntí, dàjiā de kànfǎ bùtóng.",
+          "en": "People have different views on this question."
+        },
+        {
+          "hanzi": "对于学生来说，时间非常重要。",
+          "pinyin": "Duìyú xuésheng lái shuō, shíjiān fēicháng zhòngyào.",
+          "en": "For students, time is very important."
+        }
+      ]
+    }
+  ],
   "culturalNotes": [],
-  "comprehensionQuestions": [],
+  "comprehensionQuestions": [
+    {
+      "section": "text",
+      "sceneId": "1",
+      "question": "马克买茶叶送给谁？",
+      "options": [
+        "同学",
+        "妈妈",
+        "老师"
+      ],
+      "explanation": "“我想送给老师。”",
+      "id": "h4-14-1",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "1",
+      "question": "马克最后买了多少茶叶？",
+      "options": [
+        "三两",
+        "四两",
+        "半斤"
+      ],
+      "explanation": "“那我买四两吧。”",
+      "id": "h4-14-2",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "2",
+      "question": "何静觉得买东西首先要想什么？",
+      "options": [
+        "需要不需要",
+        "便宜不便宜",
+        "是不是有名的牌子"
+      ],
+      "explanation": "“首先想想需要不需要，然后再看质量。”",
+      "id": "h4-14-3",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "2",
+      "question": "林然的旧大衣穿了多久？",
+      "options": [
+        "五年",
+        "两年",
+        "一个冬天"
+      ],
+      "explanation": "“那件旧的已经穿了五年了。”",
+      "id": "h4-14-4",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "3",
+      "question": "赵阳买的三个盲盒怎么样？",
+      "options": [
+        "里面没有东西",
+        "都是坏的",
+        "里面都一样"
+      ],
+      "explanation": "“打开一看，都一样！”",
+      "id": "h4-14-5",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "3",
+      "question": "学生们星期五去小店做什么？",
+      "options": [
+        "学做蛋糕",
+        "换盲盒",
+        "找工作"
+      ],
+      "explanation": "“每个星期五，学生们都来店里换盲盒。”",
+      "id": "h4-14-6",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "4",
+      "question": "赵阳一下买了很多什么？",
+      "options": [
+        "外套",
+        "袜子",
+        "盲盒"
+      ],
+      "explanation": "“他一下买了二十双袜子。”",
+      "id": "h4-14-7",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "4",
+      "question": "安娜为什么没买外套？",
+      "options": [
+        "觉得不合适",
+        "没带钱",
+        "店关门了"
+      ],
+      "explanation": "“去了三家店，都觉得不合适，就没买。”",
+      "id": "h4-14-8",
+      "answerIndex": 0
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "考试的时候，要＿＿看清楚问题。",
+      "options": [
+        "暂时",
+        "友好",
+        "仔细"
+      ],
+      "explanation": "仔细 = carefully.",
+      "id": "h4-14-9",
+      "answerIndex": 2
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "＿＿，我来晚了。",
+      "options": [
+        "究竟",
+        "许多",
+        "抱歉"
+      ],
+      "explanation": "抱歉 = sorry.",
+      "id": "h4-14-10",
+      "answerIndex": 2
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "这个箱子太小，＿＿不下这么多东西。",
+      "options": [
+        "减",
+        "装",
+        "缺"
+      ],
+      "explanation": "装 = put in, hold.",
+      "id": "h4-14-11",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "这家店服务＿＿特别好。",
+      "options": [
+        "态度",
+        "牌子",
+        "样式"
+      ],
+      "explanation": "态度 = attitude, manner.",
+      "id": "h4-14-12",
+      "answerIndex": 0
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "来参加活动的人＿＿了一百个。",
+      "options": [
+        "超过",
+        "分为",
+        "表示"
+      ],
+      "explanation": "超过 = exceed.",
+      "id": "h4-14-13",
+      "answerIndex": 0
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "这个手机＿＿了，比上个月便宜五百块。",
+      "options": [
+        "广告",
+        "加上",
+        "降价"
+      ],
+      "explanation": "降价 = cut the price.",
+      "id": "h4-14-14",
+      "answerIndex": 2
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "你＿＿去不去？快告诉我！",
+      "options": [
+        "首先",
+        "究竟",
+        "不光"
+      ],
+      "explanation": "究竟 makes the question stronger.",
+      "id": "h4-14-15",
+      "answerIndex": 1
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "我们＿＿去吃饭，然后去看电影。",
+      "options": [
+        "究竟",
+        "首先",
+        "其次"
+      ],
+      "explanation": "首先……然后…… = first … then ….",
+      "id": "h4-14-16",
+      "answerIndex": 1
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "＿＿这个计划，经理非常满意。",
+      "options": [
+        "对于",
+        "由于",
+        "为了"
+      ],
+      "explanation": "对于 introduces the topic.",
+      "id": "h4-14-17",
+      "answerIndex": 0
+    }
+  ],
   "shadowingPractice": {
     "enabled": true,
     "mode": "line-by-line"
   },
-  "authoringNote": "Lesson title, word list and order follow New HSK Course 4 (FLTRP). Texts are being written.",
-  "curriculum": "hsk3"
+  "authoringNote": "Original texts and exercises. Lesson order, word list and grammar points follow New HSK Course 4 (FLTRP), Lesson 14.",
+  "curriculum": "hsk3",
+  "textbook": {
+    "name": "新HSK教程4下",
+    "lesson": 14,
+    "page": 38
+  },
+  "scenes": [
+    {
+      "id": "1",
+      "title": {
+        "zh": "给老师买茶叶",
+        "en": "Buying tea for a teacher"
+      }
+    },
+    {
+      "id": "2",
+      "title": {
+        "zh": "商场的广播",
+        "en": "An announcement at the mall"
+      }
+    },
+    {
+      "id": "3",
+      "title": {
+        "zh": "换盲盒的小店",
+        "en": "The shop where you can swap blind boxes"
+      }
+    },
+    {
+      "id": "4",
+      "title": {
+        "zh": "两种购物者",
+        "en": "Two kinds of shoppers"
+      }
+    }
+  ]
 }
