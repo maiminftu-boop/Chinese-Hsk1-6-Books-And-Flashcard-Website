@@ -2,63 +2,713 @@
   "id": "hsk-4-unit-17-conversation-1",
   "hskLevel": 4,
   "unitId": 17,
-  "status": "needs-authoring",
+  "status": "ready",
   "title": {
     "zh": "第17课：运动让我更健康",
     "en": "Lesson 17: Exercise makes me healthier",
     "ar": ""
   },
   "targetVocabularyIds": [
-    "biaoyang",
-    "binggan",
-    "buduan",
-    "caochang",
-    "dasai",
-    "dongzuo",
-    "dui",
-    "duiyuan",
-    "guli",
-    "guozhi",
-    "haochu",
-    "huiyuan",
-    "huo-3",
+    "luguo",
+    "tang-2",
     "jianshen",
     "jianshenfang",
-    "jiaozuo",
-    "jiaolian",
-    "jinjin",
-    "jinbu",
-    "kexue",
-    "lian",
-    "luguo",
-    "meng",
-    "mengxiang",
-    "pingpangqiu",
-    "qizhong-2",
-    "qiudui",
-    "qiumi",
-    "quanshen",
-    "shebei",
-    "shoushang",
-    "shuai",
-    "suannai",
-    "tang-2",
     "tizhong",
+    "huiyuan",
+    "binggan",
+    "suannai",
+    "guozhi",
+    "jiaolian",
+    "shoushang",
+    "dongzuo",
+    "kexue",
+    "huo-3",
+    "qizhong-2",
+    "zhi",
+    "caochang",
+    "haochu",
+    "shebei",
+    "quanshen",
+    "zhunque",
+    "jinjin",
+    "biaoyang",
+    "jinbu",
+    "guli",
+    "shuai",
+    "pingpangqiu",
+    "jiaozuo",
+    "lian",
+    "dui",
     "xiang-2",
-    "xunlian",
+    "dasai",
     "ying",
     "yingde",
-    "zhi",
-    "zhunque"
+    "qiumi",
+    "duiyuan",
+    "xunlian",
+    "buduan",
+    "qiudui",
+    "meng",
+    "mengxiang"
   ],
-  "dialogue": [],
-  "grammarNotes": [],
+  "dialogue": [
+    {
+      "id": "17-1-1",
+      "sceneId": "1",
+      "role": "高明 (Gāo Míng)",
+      "hanzi": "小王，下班了！我开车路过地铁站，送你去吧？",
+      "pinyin": "Xiǎo Wáng, xiàbān le! Wǒ kāichē lùguò dìtiě zhàn, sòng nǐ qù ba?",
+      "translation": {
+        "en": "Xiao Wang, time to go! I’ll be driving past the subway station. Shall I drop you off?"
+      },
+      "audio": null
+    },
+    {
+      "id": "17-1-2",
+      "sceneId": "1",
+      "role": "小王 (Xiǎo Wáng)",
+      "hanzi": "谢谢，您走您的吧，我先去一趟健身房。",
+      "pinyin": "Xièxie, nín zǒu nín de ba, wǒ xiān qù yí tàng jiànshēnfáng.",
+      "translation": {
+        "en": "Thanks, but you go ahead. I’m stopping by the gym first."
+      },
+      "audio": null
+    },
+    {
+      "id": "17-1-3",
+      "sceneId": "1",
+      "role": "高明 (Gāo Míng)",
+      "hanzi": "健身房？你什么时候开始健身的？",
+      "pinyin": "Jiànshēnfáng? Nǐ shénme shíhou kāishǐ jiànshēn de?",
+      "translation": {
+        "en": "The gym? When did you start working out?"
+      },
+      "audio": null
+    },
+    {
+      "id": "17-1-4",
+      "sceneId": "1",
+      "role": "小王 (Xiǎo Wáng)",
+      "hanzi": "上个月。医生说，我的体重太高了。",
+      "pinyin": "Shàng ge yuè. Yīshēng shuō, wǒ de tǐzhòng tài gāo le.",
+      "translation": {
+        "en": "Last month. The doctor said I weighed too much."
+      },
+      "audio": null
+    },
+    {
+      "id": "17-1-5",
+      "sceneId": "1",
+      "role": "高明 (Gāo Míng)",
+      "hanzi": "哈哈，我的体重也增加了不少。那儿贵不贵？",
+      "pinyin": "Hāhā, wǒ de tǐzhòng yě zēngjiāle bù shǎo. Nàr guì bu guì?",
+      "translation": {
+        "en": "Haha, I’ve put on quite a bit too. Is it expensive?"
+      },
+      "audio": null
+    },
+    {
+      "id": "17-1-6",
+      "sceneId": "1",
+      "role": "小王 (Xiǎo Wáng)",
+      "hanzi": "办一张会员卡，一年两千，两个人一起办还能打八折。",
+      "pinyin": "Bàn yì zhāng huìyuánkǎ, yì nián liǎng qiān, liǎng ge rén yìqǐ bàn hái néng dǎ bā zhé.",
+      "translation": {
+        "en": "A membership card is 2,000 a year, and there’s twenty percent off if two people sign up together."
+      },
+      "audio": null
+    },
+    {
+      "id": "17-1-7",
+      "sceneId": "1",
+      "role": "高明 (Gāo Míng)",
+      "hanzi": "是吗？等我一下，我也去看看！",
+      "pinyin": "Shì ma? Děng wǒ yíxià, wǒ yě qù kànkan!",
+      "translation": {
+        "en": "Really? Wait for me. I’ll come and have a look too!"
+      },
+      "audio": null
+    },
+    {
+      "id": "17-2-1",
+      "sceneId": "2",
+      "role": "小王 (Xiǎo Wáng)",
+      "hanzi": "运动以前先吃点儿东西吧，我这儿有饼干。",
+      "pinyin": "Yùndòng yǐqián xiān chī diǎnr dōngxi ba, wǒ zhèr yǒu bǐnggān.",
+      "translation": {
+        "en": "Have something to eat before you exercise. I’ve got some biscuits."
+      },
+      "audio": null
+    },
+    {
+      "id": "17-2-2",
+      "sceneId": "2",
+      "role": "高明 (Gāo Míng)",
+      "hanzi": "我也带了酸奶和果汁。咱们先练什么？",
+      "pinyin": "Wǒ yě dàile suānnǎi hé guǒzhī. Zánmen xiān liàn shénme?",
+      "translation": {
+        "en": "I brought yogurt and fruit juice too. What do we start with?"
+      },
+      "audio": null
+    },
+    {
+      "id": "17-2-3",
+      "sceneId": "2",
+      "role": "小王 (Xiǎo Wáng)",
+      "hanzi": "别急，先听教练的。我第一天没听，结果腿受伤了。",
+      "pinyin": "Bié jí, xiān tīng jiàoliàn de. Wǒ dì-yī tiān méi tīng, jiéguǒ tuǐ shòushāng le.",
+      "translation": {
+        "en": "Not so fast. Listen to the coach first. I didn’t on my first day, and I hurt my leg."
+      },
+      "audio": null
+    },
+    {
+      "id": "17-2-4",
+      "sceneId": "2",
+      "role": "高明 (Gāo Míng)",
+      "hanzi": "啊？那得小心点儿。教练教得怎么样？",
+      "pinyin": "Á? Nà děi xiǎoxīn diǎnr. Jiàoliàn jiāo de zěnmeyàng?",
+      "translation": {
+        "en": "What? I’d better be careful then. Is the coach any good?"
+      },
+      "audio": null
+    },
+    {
+      "id": "17-2-5",
+      "sceneId": "2",
+      "role": "小王 (Xiǎo Wáng)",
+      "hanzi": "特别好，每个动作都教得很清楚。",
+      "pinyin": "Tèbié hǎo, měi ge dòngzuò dōu jiāo de hěn qīngchu.",
+      "translation": {
+        "en": "Very good. He teaches every movement clearly."
+      },
+      "audio": null
+    },
+    {
+      "id": "17-2-6",
+      "sceneId": "2",
+      "role": "高明 (Gāo Míng)",
+      "hanzi": "你天天都来吗？一来一回要不少时间吧？",
+      "pinyin": "Nǐ tiāntiān dōu lái ma? Yì lái yì huí yào bù shǎo shíjiān ba?",
+      "translation": {
+        "en": "Do you come every day? Getting here and back must take a while, doesn’t it?"
+      },
+      "audio": null
+    },
+    {
+      "id": "17-2-7",
+      "sceneId": "2",
+      "role": "小王 (Xiǎo Wáng)",
+      "hanzi": "我一个星期来三次。天天练，身体会太累，也不科学。",
+      "pinyin": "Wǒ yí ge xīngqī lái sān cì. Tiāntiān liàn, shēntǐ huì tài lèi, yě bù kēxué.",
+      "translation": {
+        "en": "Three times a week. Training every day is too tiring for the body, and it’s not a sensible way to train."
+      },
+      "audio": null
+    },
+    {
+      "id": "17-2-8",
+      "sceneId": "2",
+      "role": "高明 (Gāo Míng)",
+      "hanzi": "说得对！走，咱们一起去找教练！",
+      "pinyin": "Shuō de duì! Zǒu, zánmen yìqǐ qù zhǎo jiàoliàn!",
+      "translation": {
+        "en": "You’re right! Come on, let’s go and find the coach!"
+      },
+      "audio": null
+    },
+    {
+      "id": "17-3-1",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "最近，健身火了起来。很多年轻人都喜欢去健身房，小王就是其中之一。",
+      "pinyin": "Zuìjìn, jiànshēn huǒle qǐlai. Hěn duō niánqīngrén dōu xǐhuan qù jiànshēnfáng, Xiǎo Wáng jiùshì qízhōng zhī yī.",
+      "translation": {
+        "en": "Working out has become popular lately. Many young people like going to the gym, and Xiao Wang is one of them."
+      },
+      "audio": null
+    },
+    {
+      "id": "17-3-2",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "有人问他：“在操场上跑步不要钱，为什么要去健身房？”",
+      "pinyin": "Yǒu rén wèn tā: “Zài cāochǎng shang pǎobù búyào qián, wèishénme yào qù jiànshēnfáng?”",
+      "translation": {
+        "en": "Someone asked him, “Running on the sports field is free. Why go to a gym?”"
+      },
+      "audio": null
+    },
+    {
+      "id": "17-3-3",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "小王说，健身房有不少好处：下雨天也能练，设备多，能锻炼全身。",
+      "pinyin": "Xiǎo Wáng shuō, jiànshēnfáng yǒu bù shǎo hǎochu: xià yǔ tiān yě néng liàn, shèbèi duō, néng duànliàn quánshēn.",
+      "translation": {
+        "en": "Xiao Wang says the gym has many benefits: you can train even on rainy days, and there’s plenty of equipment to exercise your whole body."
+      },
+      "audio": null
+    },
+    {
+      "id": "17-3-4",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "还有，教练在旁边看着，动作会做得更准确。",
+      "pinyin": "Hái yǒu, jiàoliàn zài pángbiān kànzhe, dòngzuò huì zuò de gèng zhǔnquè.",
+      "translation": {
+        "en": "Also, with a coach watching, your movements are more accurate."
+      },
+      "audio": null
+    },
+    {
+      "id": "17-3-5",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "高明以前不爱运动，可是仅仅练了两个月，体重就下降了五公斤。",
+      "pinyin": "Gāo Míng yǐqián bú ài yùndòng, kěshì jǐnjǐn liànle liǎng ge yuè, tǐzhòng jiù xiàjiàngle wǔ gōngjīn.",
+      "translation": {
+        "en": "Gao Ming used to dislike exercise, but after training for only two months he’d lost five kilos."
+      },
+      "audio": null
+    },
+    {
+      "id": "17-3-6",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "教练表扬他进步很快，还鼓励他参加跑步比赛。",
+      "pinyin": "Jiàoliàn biǎoyáng tā jìnbù hěn kuài, hái gǔlì tā cānjiā pǎobù bǐsài.",
+      "translation": {
+        "en": "The coach praised him for his fast progress and encouraged him to enter a running race."
+      },
+      "audio": null
+    },
+    {
+      "id": "17-3-7",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "何静也说：“你最近帅多了！”高明听了，马上又去了一趟健身房。",
+      "pinyin": "Hé Jìng yě shuō: “Nǐ zuìjìn shuài duō le!” Gāo Míng tīng le, mǎshàng yòu qùle yí tàng jiànshēnfáng.",
+      "translation": {
+        "en": "He Jing said, “You’re looking much more handsome lately!” On hearing that, Gao Ming went straight back to the gym."
+      },
+      "audio": null
+    },
+    {
+      "id": "17-4-1",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "在中国，乒乓球被叫作“国球”，公园里、学校里，到处都有人打。",
+      "pinyin": "Zài Zhōngguó, pīngpāngqiú bèi jiàozuò “guóqiú”, gōngyuán li, xuéxiào li, dàochù dōu yǒu rén dǎ.",
+      "translation": {
+        "en": "In China, table tennis is called the “national ball game”. People play it everywhere, in parks and in schools."
+      },
+      "audio": null
+    },
+    {
+      "id": "17-4-2",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "连七八岁的孩子都会打，大人就更不用说了。",
+      "pinyin": "Lián qī-bā suì de háizi dōu huì dǎ, dàren jiù gèng búyòng shuō le.",
+      "translation": {
+        "en": "Even children of seven or eight can play, not to mention adults."
+      },
+      "audio": null
+    },
+    {
+      "id": "17-4-3",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "中国国家队在各项大赛中常常赢得第一名，球迷非常多。",
+      "pinyin": "Zhōngguó guójiāduì zài gè xiàng dàsài zhōng chángcháng yíngdé dì-yī míng, qiúmí fēicháng duō.",
+      "translation": {
+        "en": "China’s national team often takes first place in the big competitions, and it has a great many fans."
+      },
+      "audio": null
+    },
+    {
+      "id": "17-4-4",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "可是，队员们一点儿也不轻松，他们天天训练，不断提高自己的水平。",
+      "pinyin": "Kěshì, duìyuánmen yìdiǎnr yě bù qīngsōng, tāmen tiāntiān xùnliàn, búduàn tígāo zìjǐ de shuǐpíng.",
+      "translation": {
+        "en": "But the players have no easy time of it. They train every day and keep improving."
+      },
+      "audio": null
+    },
+    {
+      "id": "17-4-5",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "许安家旁边的小学也有一个乒乓球队，球队里有个八岁的女孩儿。",
+      "pinyin": "Xǔ Ān jiā pángbiān de xiǎoxué yě yǒu yí ge pīngpāngqiú duì, qiúduì li yǒu ge bā suì de nǚháir.",
+      "translation": {
+        "en": "The primary school next to Xu An’s home has a table tennis team too, and on it is an eight-year-old girl."
+      },
+      "audio": null
+    },
+    {
+      "id": "17-4-6",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "她说，她做梦都在打球，她的梦想就是进国家队。",
+      "pinyin": "Tā shuō, tā zuòmèng dōu zài dǎ qiú, tā de mèngxiǎng jiùshì jìn guójiāduì.",
+      "translation": {
+        "en": "She says she plays even in her dreams, and her dream is to join the national team."
+      },
+      "audio": null
+    },
+    {
+      "id": "17-4-7",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "许安不相信她打得那么好，就跟她打了三次，结果，一次也没赢！",
+      "pinyin": "Xǔ Ān bù xiāngxìn tā dǎ de nàme hǎo, jiù gēn tā dǎle sān cì, jiéguǒ, yí cì yě méi yíng!",
+      "translation": {
+        "en": "Xu An didn’t believe she was that good, so he played her three times. He didn’t win once!"
+      },
+      "audio": null
+    }
+  ],
+  "grammarNotes": [
+    {
+      "point": "固定格式“你 X 你的吧” · You go ahead",
+      "bookPage": 76,
+      "pattern": "你 + verb + 你的 + (noun) + 吧",
+      "explanation": "This tells someone to carry on without you. It’s often a polite way to turn down an offer.",
+      "examples": [
+        {
+          "hanzi": "你吃你的吧，我不饿。",
+          "pinyin": "Nǐ chī nǐ de ba, wǒ bú è.",
+          "en": "You go ahead and eat. I’m not hungry."
+        },
+        {
+          "hanzi": "你们聊你们的吧，我去做饭。",
+          "pinyin": "Nǐmen liáo nǐmen de ba, wǒ qù zuò fàn.",
+          "en": "You carry on chatting. I’ll go and cook."
+        }
+      ]
+    },
+    {
+      "point": "固定短语“一 A 一 B” · One … one …",
+      "bookPage": 78,
+      "pattern": "一 + A + 一 + B",
+      "explanation": "A and B are single-character words that form a pair, such as 来 and 回, or 大 and 小.",
+      "examples": [
+        {
+          "hanzi": "桌子上有两个杯子，一大一小。",
+          "pinyin": "Zhuōzi shang yǒu liǎng ge bēizi, yí dà yì xiǎo.",
+          "en": "There are two cups on the table, one big and one small."
+        },
+        {
+          "hanzi": "他们两个人一问一答，非常有意思。",
+          "pinyin": "Tāmen liǎng ge rén yí wèn yì dá, fēicháng yǒu yìsi.",
+          "en": "The two of them took turns asking and answering. It was great fun."
+        }
+      ]
+    },
+    {
+      "point": "兼语句“表扬 / 批评” · Praise or criticize for",
+      "bookPage": 80,
+      "pattern": "A + 表扬 / 批评 + B + verb phrase",
+      "explanation": "The second part gives the reason for the praise or the criticism, with no need for 因为.",
+      "examples": [
+        {
+          "hanzi": "老师表扬他作业写得认真。",
+          "pinyin": "Lǎoshī biǎoyáng tā zuòyè xiě de rènzhēn.",
+          "en": "The teacher praised him for doing his homework carefully."
+        },
+        {
+          "hanzi": "妈妈批评我睡得太晚。",
+          "pinyin": "Māma pīpíng wǒ shuì de tài wǎn.",
+          "en": "Mum told me off for going to bed too late."
+        }
+      ]
+    },
+    {
+      "point": "递进复句“连……也 / 都……，……更……” · Even … let alone",
+      "bookPage": 82,
+      "pattern": "连 + extreme case + 也 / 都 + …，other case + 更 + …",
+      "explanation": "连 introduces an extreme example, and 更 says that the other case is even more so.",
+      "examples": [
+        {
+          "hanzi": "他连自行车都不会骑，更不会开车了。",
+          "pinyin": "Tā lián zìxíngchē dōu bú huì qí, gèng bú huì kāichē le.",
+          "en": "He can’t even ride a bike, let alone drive."
+        },
+        {
+          "hanzi": "这个字连老师也不认识，学生更不认识了。",
+          "pinyin": "Zhège zì lián lǎoshī yě bú rènshi, xuésheng gèng bú rènshi le.",
+          "en": "Even the teacher doesn’t know this character, let alone the students."
+        }
+      ]
+    }
+  ],
   "culturalNotes": [],
-  "comprehensionQuestions": [],
+  "comprehensionQuestions": [
+    {
+      "section": "text",
+      "sceneId": "1",
+      "question": "小王下班以后去哪儿？",
+      "options": [
+        "地铁站",
+        "医院",
+        "健身房"
+      ],
+      "explanation": "“我先去一趟健身房。”",
+      "id": "h4-17-1",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "1",
+      "question": "怎么办会员卡更便宜？",
+      "options": [
+        "办两年",
+        "两个人一起办",
+        "在网上办"
+      ],
+      "explanation": "“两个人一起办还能打八折。”",
+      "id": "h4-17-2",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "2",
+      "question": "小王第一天怎么了？",
+      "options": [
+        "腿受伤了",
+        "没找到教练",
+        "忘了吃东西"
+      ],
+      "explanation": "“我第一天没听，结果腿受伤了。”",
+      "id": "h4-17-3",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "2",
+      "question": "小王一个星期去几次健身房？",
+      "options": [
+        "三次",
+        "一次",
+        "七次"
+      ],
+      "explanation": "“我一个星期来三次。”",
+      "id": "h4-17-4",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "3",
+      "question": "小王觉得健身房有什么好处？",
+      "options": [
+        "不要钱",
+        "离家近",
+        "下雨天也能练"
+      ],
+      "explanation": "“下雨天也能练，设备多。”",
+      "id": "h4-17-5",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "3",
+      "question": "教练鼓励高明做什么？",
+      "options": [
+        "当教练",
+        "参加跑步比赛",
+        "每天来健身"
+      ],
+      "explanation": "“还鼓励他参加跑步比赛。”",
+      "id": "h4-17-6",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "4",
+      "question": "那个女孩儿的梦想是什么？",
+      "options": [
+        "当老师",
+        "进国家队",
+        "赢许安"
+      ],
+      "explanation": "“她的梦想就是进国家队。”",
+      "id": "h4-17-7",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "4",
+      "question": "许安跟她打球，结果怎么样？",
+      "options": [
+        "一次也没赢",
+        "赢了三次",
+        "赢了一次"
+      ],
+      "explanation": "“结果，一次也没赢！”",
+      "id": "h4-17-8",
+      "answerIndex": 0
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "运动对身体有很多＿＿。",
+      "options": [
+        "设备",
+        "饼干",
+        "好处"
+      ],
+      "explanation": "好处 = benefit.",
+      "id": "h4-17-9",
+      "answerIndex": 2
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "他踢足球的时候＿＿了，现在走不了路。",
+      "options": [
+        "进步",
+        "路过",
+        "受伤"
+      ],
+      "explanation": "受伤 = be injured.",
+      "id": "h4-17-10",
+      "answerIndex": 2
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "他们每天＿＿，准备参加比赛。",
+      "options": [
+        "表扬",
+        "训练",
+        "叫作"
+      ],
+      "explanation": "训练 = train.",
+      "id": "h4-17-11",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "你的中文＿＿真大，说得越来越好了！",
+      "options": [
+        "进步",
+        "动作",
+        "体重"
+      ],
+      "explanation": "进步 = progress.",
+      "id": "h4-17-12",
+      "answerIndex": 0
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "昨天的比赛，我们队＿＿了！",
+      "options": [
+        "赢",
+        "连",
+        "火"
+      ],
+      "explanation": "赢 = win.",
+      "id": "h4-17-13",
+      "answerIndex": 0
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "我明天要去一＿＿上海。",
+      "options": [
+        "项",
+        "队",
+        "趟"
+      ],
+      "explanation": "趟 counts trips.",
+      "id": "h4-17-14",
+      "answerIndex": 2
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "你忙＿＿吧，我自己去就行。",
+      "options": [
+        "我的",
+        "你的",
+        "他的"
+      ],
+      "explanation": "你 X 你的吧 = you go ahead.",
+      "id": "h4-17-15",
+      "answerIndex": 1
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "他＿＿自己的名字都不会写，更不会写信了。",
+      "options": [
+        "把",
+        "连",
+        "被"
+      ],
+      "explanation": "连……都……，更…… = even …, let alone ….",
+      "id": "h4-17-16",
+      "answerIndex": 1
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "老师＿＿他常常帮助同学。",
+      "options": [
+        "表扬",
+        "道歉",
+        "进步"
+      ],
+      "explanation": "表扬 + person + reason.",
+      "id": "h4-17-17",
+      "answerIndex": 0
+    }
+  ],
   "shadowingPractice": {
     "enabled": true,
     "mode": "line-by-line"
   },
-  "authoringNote": "Lesson title, word list and order follow New HSK Course 4 (FLTRP). Texts are being written.",
-  "curriculum": "hsk3"
+  "authoringNote": "Original texts and exercises. Lesson order, word list and grammar points follow New HSK Course 4 (FLTRP), Lesson 17.",
+  "curriculum": "hsk3",
+  "textbook": {
+    "name": "新HSK教程4下",
+    "lesson": 17,
+    "page": 74
+  },
+  "scenes": [
+    {
+      "id": "1",
+      "title": {
+        "zh": "下班以后",
+        "en": "After work"
+      }
+    },
+    {
+      "id": "2",
+      "title": {
+        "zh": "第一次去健身房",
+        "en": "First time at the gym"
+      }
+    },
+    {
+      "id": "3",
+      "title": {
+        "zh": "健身的好处",
+        "en": "The benefits of working out"
+      }
+    },
+    {
+      "id": "4",
+      "title": {
+        "zh": "小球大梦想",
+        "en": "Small ball, big dream"
+      }
+    }
+  ]
 }

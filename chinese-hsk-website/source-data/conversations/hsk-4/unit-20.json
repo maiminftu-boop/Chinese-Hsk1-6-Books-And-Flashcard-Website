@@ -2,72 +2,755 @@
   "id": "hsk-4-unit-20-conversation-1",
   "hskLevel": 4,
   "unitId": 20,
-  "status": "needs-authoring",
+  "status": "ready",
   "title": {
     "zh": "第20课：看不完也读不完",
     "en": "Lesson 20: So much to see, so much to read",
     "ar": ""
   },
   "targetVocabularyIds": [
-    "anjian",
-    "bai-fen-zhi",
-    "chesu",
-    "cheng-2",
-    "chuanghu",
-    "congzhong",
-    "daba",
-    "dang-2",
-    "daoyou",
-    "daolu",
-    "dengji",
-    "dongche",
     "duche",
-    "fannao",
-    "hangban",
-    "hongbao",
-    "jiesheng",
-    "jieshi",
-    "juan",
-    "kao-2",
-    "li",
-    "lie",
-    "liuli",
-    "luke",
-    "minzu",
-    "nandao",
-    "pai-3",
-    "po",
-    "shaoshu",
-    "suoyou",
-    "tedian",
-    "wancan",
     "wu",
-    "xi",
-    "xiaoshuo",
-    "yaoshi-2",
-    "ye",
-    "yijian",
-    "zhiji",
-    "zhuanji",
-    "zongjie",
+    "nandao",
+    "lie",
+    "dongche",
+    "chesu",
     "hangzhou",
-    "laoshe",
-    "poshuijie",
+    "wancan",
+    "xi-hu",
+    "ye",
+    "li",
+    "cheng-2",
+    "daba",
     "suzhou",
     "suzhou-yuanlin",
+    "zhiji",
+    "dengji",
+    "pai-3",
+    "kao-2",
+    "chuanghu",
+    "anjian",
+    "luke",
+    "xiaoshuo",
+    "laoshe",
     "tangshi",
+    "hangban",
+    "xishuangbanna",
+    "zhuanji",
+    "po",
+    "poshuijie",
+    "congzhong",
+    "zongjie",
+    "xi",
+    "daolu",
+    "tedian",
+    "suoyou",
+    "yijian",
+    "fannao",
+    "jiesheng",
+    "bai-fen-zhi",
+    "dang-2",
+    "hongbao",
+    "juan",
+    "daoyou",
+    "jieshi",
+    "shaoshu",
+    "minzu",
+    "yaoshi-2",
     "tangzhuang",
-    "xi-hu",
-    "xishuangbanna"
+    "liuli"
   ],
-  "dialogue": [],
-  "grammarNotes": [],
+  "dialogue": [
+    {
+      "id": "20-1-1",
+      "sceneId": "1",
+      "role": "赵阳 (Zhào Yáng)",
+      "hanzi": "终于赶上了！路上堵车，我是跑着进站的。",
+      "pinyin": "Zhōngyú gǎnshang le! Lùshang dǔchē, wǒ shì pǎozhe jìn zhàn de.",
+      "translation": {
+        "en": "Made it at last! There was a traffic jam, and I ran into the station."
+      },
+      "audio": null
+    },
+    {
+      "id": "20-1-2",
+      "sceneId": "1",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "我们还以为你来不了了呢！快坐下吧。",
+      "pinyin": "Wǒmen hái yǐwéi nǐ lái bu liǎo le ne! Kuài zuò xià ba.",
+      "translation": {
+        "en": "We thought you weren’t going to make it! Sit down."
+      },
+      "audio": null
+    },
+    {
+      "id": "20-1-3",
+      "sceneId": "1",
+      "role": "赵阳 (Zhào Yáng)",
+      "hanzi": "我站着就行，我买的是无座票。",
+      "pinyin": "Wǒ zhànzhe jiù xíng, wǒ mǎi de shì wúzuò piào.",
+      "translation": {
+        "en": "I’m fine standing. My ticket has no seat."
+      },
+      "audio": null
+    },
+    {
+      "id": "20-1-4",
+      "sceneId": "1",
+      "role": "马克 (Mǎkè)",
+      "hanzi": "难道你要站四个小时吗？咱们换着坐吧！",
+      "pinyin": "Nándào nǐ yào zhàn sì ge xiǎoshí ma? Zánmen huànzhe zuò ba!",
+      "translation": {
+        "en": "You’re not going to stand for four hours, are you? Let’s take turns sitting!"
+      },
+      "audio": null
+    },
+    {
+      "id": "20-1-5",
+      "sceneId": "1",
+      "role": "赵阳 (Zhào Yáng)",
+      "hanzi": "太感谢了！这列动车车速真快，几点到杭州？",
+      "pinyin": "Tài gǎnxiè le! Zhè liè dòngchē chēsù zhēn kuài, jǐ diǎn dào Hángzhōu?",
+      "translation": {
+        "en": "Thank you so much! This bullet train is really fast. When do we get to Hangzhou?"
+      },
+      "audio": null
+    },
+    {
+      "id": "20-1-6",
+      "sceneId": "1",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "六点半。晚餐就在西湖边上吃吧，夜里的西湖特别美。",
+      "pinyin": "Liù diǎn bàn. Wǎncān jiù zài Xī Hú biānshang chī ba, yè li de Xī Hú tèbié měi.",
+      "translation": {
+        "en": "Half past six. Let’s have dinner by West Lake. It’s especially beautiful at night."
+      },
+      "audio": null
+    },
+    {
+      "id": "20-1-7",
+      "sceneId": "1",
+      "role": "马克 (Mǎkè)",
+      "hanzi": "好啊！那后天呢？",
+      "pinyin": "Hǎo a! Nà hòutiān ne?",
+      "translation": {
+        "en": "Great! And the day after tomorrow?"
+      },
+      "audio": null
+    },
+    {
+      "id": "20-1-8",
+      "sceneId": "1",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "后天咱们乘大巴去苏州，参观苏州园林。",
+      "pinyin": "Hòutiān zánmen chéng dàbā qù Sūzhōu, cānguān Sūzhōu Yuánlín.",
+      "translation": {
+        "en": "The day after tomorrow we’re taking a bus to Suzhou to visit the Gardens of Suzhou."
+      },
+      "audio": null
+    },
+    {
+      "id": "20-1-9",
+      "sceneId": "1",
+      "role": "赵阳 (Zhào Yáng)",
+      "hanzi": "想去的地方这么多，真是看不完！",
+      "pinyin": "Xiǎng qù de dìfang zhème duō, zhēn shì kàn bu wán!",
+      "translation": {
+        "en": "There are so many places to go. We’ll never see them all!"
+      },
+      "audio": null
+    },
+    {
+      "id": "20-2-1",
+      "sceneId": "2",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "值机办好了，这是你们的登机牌。",
+      "pinyin": "Zhíjī bàn hǎo le, zhè shì nǐmen de dēngjīpái.",
+      "translation": {
+        "en": "We’re checked in. Here are your boarding passes."
+      },
+      "audio": null
+    },
+    {
+      "id": "20-2-2",
+      "sceneId": "2",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "太好了，我的座位靠窗户！",
+      "pinyin": "Tài hǎo le, wǒ de zuòwèi kào chuānghu!",
+      "translation": {
+        "en": "Great, my seat’s by the window!"
+      },
+      "audio": null
+    },
+    {
+      "id": "20-2-3",
+      "sceneId": "2",
+      "role": "马克 (Mǎkè)",
+      "hanzi": "安检的地方旅客真多，咱们快去排队吧。",
+      "pinyin": "Ānjiǎn de dìfang lǚkè zhēn duō, zánmen kuài qù páiduì ba.",
+      "translation": {
+        "en": "There are so many passengers at security. Let’s go and line up."
+      },
+      "audio": null
+    },
+    {
+      "id": "20-2-4",
+      "sceneId": "2",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "好了，离登机还有一个小时，我先看会儿小说，是老舍写的。",
+      "pinyin": "Hǎo le, lí dēngjī hái yǒu yí ge xiǎoshí, wǒ xiān kàn huìr xiǎoshuō, shì Lǎoshě xiě de.",
+      "translation": {
+        "en": "Done. We have an hour until boarding. I’ll read my novel for a bit. It’s by Lao She."
+      },
+      "audio": null
+    },
+    {
+      "id": "20-2-5",
+      "sceneId": "2",
+      "role": "赵阳 (Zhào Yáng)",
+      "hanzi": "我带了一本唐诗。一天学一首，十年也学不完！",
+      "pinyin": "Wǒ dàile yì běn Tángshī. Yì tiān xué yì shǒu, shí nián yě xué bu wán!",
+      "translation": {
+        "en": "I brought a book of Tang poetry. Even at one poem a day, I couldn’t finish them all in ten years!"
+      },
+      "audio": null
+    },
+    {
+      "id": "20-2-6",
+      "sceneId": "2",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "谁说不是呢？中国的好书太多了。",
+      "pinyin": "Shéi shuō bú shì ne? Zhōngguó de hǎo shū tài duō le.",
+      "translation": {
+        "en": "Tell me about it! China has so many good books."
+      },
+      "audio": null
+    },
+    {
+      "id": "20-2-7",
+      "sceneId": "2",
+      "role": "马克 (Mǎkè)",
+      "hanzi": "对了，咱们的航班直接飞西双版纳吗？",
+      "pinyin": "Duì le, zánmen de hángbān zhíjiē fēi Xīshuāngbǎnnà ma?",
+      "translation": {
+        "en": "By the way, does our flight go straight to Xishuangbanna?"
+      },
+      "audio": null
+    },
+    {
+      "id": "20-2-8",
+      "sceneId": "2",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "不是，要在西安转机。",
+      "pinyin": "Bú shì, yào zài Xī'ān zhuǎnjī.",
+      "translation": {
+        "en": "No, we change planes in Xi’an."
+      },
+      "audio": null
+    },
+    {
+      "id": "20-2-9",
+      "sceneId": "2",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "没关系，只要能赶上泼水节就行！",
+      "pinyin": "Méi guānxi, zhǐyào néng gǎnshang Pōshuǐjié jiù xíng!",
+      "translation": {
+        "en": "That’s fine, as long as we’re in time for the Water-Splashing Festival!"
+      },
+      "audio": null
+    },
+    {
+      "id": "20-3-1",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "安娜喜欢旅行，每次都能从中学到新东西。她把自己的经验总结了一下，放到了网上。",
+      "pinyin": "Ānnà xǐhuan lǚxíng, měi cì dōu néng cóngzhōng xué dào xīn dōngxi. Tā bǎ zìjǐ de jīngyàn zǒngjiéle yíxià, fàng dàole wǎngshang.",
+      "translation": {
+        "en": "Anna loves travelling and learns something new every time. She summed up her experience and put it online."
+      },
+      "audio": null
+    },
+    {
+      "id": "20-3-2",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "第一，计划要做得细一点儿，天气、道路情况和景点的特点，都要提前了解。",
+      "pinyin": "Dì-yī, jìhuà yào zuò de xì yìdiǎnr, tiānqì, dàolù qíngkuàng hé jǐngdiǎn de tèdiǎn, dōu yào tíqián liǎojiě.",
+      "translation": {
+        "en": "First, plan in detail. Find out in advance about the weather, the roads and what’s special about each sight."
+      },
+      "audio": null
+    },
+    {
+      "id": "20-3-3",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "第二，出发以前，先听听所有人的意见，路上的烦恼就会少很多。",
+      "pinyin": "Dì-èr, chūfā yǐqián, xiān tīngting suǒyǒu rén de yìjiàn, lùshang de fánnǎo jiù huì shǎo hěn duō.",
+      "translation": {
+        "en": "Second, listen to everyone’s opinions before you set off, and you’ll have far fewer troubles on the way."
+      },
+      "audio": null
+    },
+    {
+      "id": "20-3-4",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "第三，早点儿订票。这次他们提前一个月买机票，节省了百分之三十的钱。",
+      "pinyin": "Dì-sān, zǎo diǎnr dìng piào. Zhè cì tāmen tíqián yí ge yuè mǎi jīpiào, jiéshěngle bǎi fēn zhī sānshí de qián.",
+      "translation": {
+        "en": "Third, book early. This time they bought their plane tickets a month ahead and saved thirty percent."
+      },
+      "audio": null
+    },
+    {
+      "id": "20-3-5",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "安娜说，省下来的钱，就当是给自己的红包！",
+      "pinyin": "Ānnà shuō, shěng xiàlai de qián, jiù dàng shì gěi zìjǐ de hóngbāo!",
+      "translation": {
+        "en": "Anna says the money you save is like a red envelope to yourself!"
+      },
+      "audio": null
+    },
+    {
+      "id": "20-3-6",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "第四，别怕走错路。有一次，他们在苏州走错了路，却找到了一家特别好吃的小店。",
+      "pinyin": "Dì-sì, bié pà zǒu cuò lù. Yǒu yí cì, tāmen zài Sūzhōu zǒu cuòle lù, què zhǎo dàole yì jiā tèbié hǎochī de xiǎo diàn.",
+      "translation": {
+        "en": "Fourth, don’t be afraid of taking a wrong turn. Once they got lost in Suzhou and found a little place with really delicious food."
+      },
+      "audio": null
+    },
+    {
+      "id": "20-3-7",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "赵阳看了以后，写了一句：“累就累点儿吧，开心最重要！”",
+      "pinyin": "Zhào Yáng kànle yǐhòu, xiěle yí jù: “Lèi jiù lèi diǎnr ba, kāixīn zuì zhòngyào!”",
+      "translation": {
+        "en": "After reading it, Zhao Yang added, “So what if it’s tiring? Having fun is what matters!”"
+      },
+      "audio": null
+    },
+    {
+      "id": "20-4-1",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "中国人常说：“读万卷书，行万里路。”",
+      "pinyin": "Zhōngguó rén cháng shuō: “Dú wàn juàn shū, xíng wàn lǐ lù.”",
+      "translation": {
+        "en": "The Chinese often say, “Read ten thousand books, travel ten thousand li.”"
+      },
+      "audio": null
+    },
+    {
+      "id": "20-4-2",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "在西双版纳，导游给大家解释了泼水节：这是少数民族的新年，身上的水越多，新的一年就越幸福。",
+      "pinyin": "Zài Xīshuāngbǎnnà, dǎoyóu gěi dàjiā jiěshìle Pōshuǐjié: zhè shì shǎoshù mínzú de xīnnián, shēn shang de shuǐ yuè duō, xīn de yì nián jiù yuè xìngfú.",
+      "translation": {
+        "en": "In Xishuangbanna, the guide explained the Water-Splashing Festival to them: it’s the New Year of an ethnic minority, and the wetter you get, the happier your new year will be."
+      },
+      "audio": null
+    },
+    {
+      "id": "20-4-3",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "许安怕水，不想下车。导游笑着说：“要是想玩儿得开心，就下来吧，否则你会后悔的！”",
+      "pinyin": "Xǔ Ān pà shuǐ, bù xiǎng xià chē. Dǎoyóu xiàozhe shuō: “Yàoshi xiǎng wánr de kāixīn, jiù xiàlai ba, fǒuzé nǐ huì hòuhuǐ de!”",
+      "translation": {
+        "en": "Xu An was afraid of the water and didn’t want to get off. The guide laughed and said, “If you want to have fun, come down, or you’ll regret it!”"
+      },
+      "audio": null
+    },
+    {
+      "id": "20-4-4",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "许安刚下车，就被泼了一身水，大家都笑了。",
+      "pinyin": "Xǔ Ān gāng xià chē, jiù bèi pōle yì shēn shuǐ, dàjiā dōu xiào le.",
+      "translation": {
+        "en": "The moment Xu An got off, he was splashed all over, and everyone laughed."
+      },
+      "audio": null
+    },
+    {
+      "id": "20-4-5",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "在西安，马克穿上唐装，流利地读了一首唐诗，游客们都为他鼓掌。",
+      "pinyin": "Zài Xī'ān, Mǎkè chuān shàng tángzhuāng, liúlì de dúle yì shǒu Tángshī, yóukèmen dōu wèi tā gǔzhǎng.",
+      "translation": {
+        "en": "In Xi’an, Mark put on a Tang suit and fluently read a Tang poem, and the tourists clapped for him."
+      },
+      "audio": null
+    },
+    {
+      "id": "20-4-6",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "安娜想起刚来中国的时候，她连问路都不敢。",
+      "pinyin": "Ānnà xiǎng qǐ gāng lái Zhōngguó de shíhou, tā lián wèn lù dōu bù gǎn.",
+      "translation": {
+        "en": "Anna thought back to when she had just come to China and didn’t even dare to ask the way."
+      },
+      "audio": null
+    },
+    {
+      "id": "20-4-7",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "现在，她想去的地方越来越多，想读的书也越来越多。这条路，才刚刚开始。",
+      "pinyin": "Xiànzài, tā xiǎng qù de dìfang yuè lái yuè duō, xiǎng dú de shū yě yuè lái yuè duō. Zhè tiáo lù, cái gānggāng kāishǐ.",
+      "translation": {
+        "en": "Now there are more and more places she wants to go and more and more books she wants to read. This road has only just begun."
+      },
+      "audio": null
+    }
+  ],
+  "grammarNotes": [
+    {
+      "point": "语气副词“难道” · Don’t tell me …",
+      "bookPage": 114,
+      "pattern": "(subject) + 难道 + … + (吗)？",
+      "explanation": "难道 makes a rhetorical question. A positive question means “surely not”, and a negative one means “surely yes”.",
+      "examples": [
+        {
+          "hanzi": "这么简单的问题，难道你不会吗？",
+          "pinyin": "Zhème jiǎndān de wèntí, nándào nǐ bú huì ma?",
+          "en": "Such an easy question! Surely you can answer it?"
+        },
+        {
+          "hanzi": "难道我说错了吗？",
+          "pinyin": "Nándào wǒ shuō cuò le ma?",
+          "en": "Did I say something wrong?"
+        }
+      ]
+    },
+    {
+      "point": "疑问代词反问句 · Rhetorical questions",
+      "bookPage": 116,
+      "pattern": "谁 / 什么 / 怎么 / 哪儿 / 为什么 + …？",
+      "explanation": "These look like questions but make a strong statement with the opposite meaning.",
+      "examples": [
+        {
+          "hanzi": "谁不想有个好身体？",
+          "pinyin": "Shéi bù xiǎng yǒu ge hǎo shēntǐ?",
+          "en": "Who doesn’t want good health?"
+        },
+        {
+          "hanzi": "这么晚了，哪儿有出租车？",
+          "pinyin": "Zhème wǎn le, nǎr yǒu chūzūchē?",
+          "en": "Where would you find a taxi this late?"
+        }
+      ]
+    },
+    {
+      "point": "固定格式“X 就 X (点儿) 吧” · So be it",
+      "bookPage": 118,
+      "pattern": "adjective + 就 + adjective + (点儿) + 吧，reason",
+      "explanation": "The speaker accepts something that isn’t perfect, because something else makes up for it.",
+      "examples": [
+        {
+          "hanzi": "贵就贵点儿吧，质量好就行。",
+          "pinyin": "Guì jiù guì diǎnr ba, zhìliàng hǎo jiù xíng.",
+          "en": "So what if it’s a bit expensive? What matters is the quality."
+        },
+        {
+          "hanzi": "晚就晚点儿吧，安全第一。",
+          "pinyin": "Wǎn jiù wǎn diǎnr ba, ānquán dì-yī.",
+          "en": "If we’re a bit late, so be it. Safety first."
+        }
+      ]
+    },
+    {
+      "point": "假设复句“要是……，(就)……，否则……” · If …, otherwise",
+      "bookPage": 120,
+      "pattern": "要是 + condition，就 + action，否则 + bad result",
+      "explanation": "This says what to do in a certain case, and what will happen if you don’t.",
+      "examples": [
+        {
+          "hanzi": "要是不舒服，就去看医生，否则会更严重。",
+          "pinyin": "Yàoshi bù shūfu, jiù qù kàn yīshēng, fǒuzé huì gèng yánzhòng.",
+          "en": "If you don’t feel well, see a doctor, or it’ll get worse."
+        },
+        {
+          "hanzi": "要是想参加，就早点儿报名，否则没有座位了。",
+          "pinyin": "Yàoshi xiǎng cānjiā, jiù zǎo diǎnr bàomíng, fǒuzé méiyǒu zuòwèi le.",
+          "en": "If you want to join, sign up early, or there won’t be any seats left."
+        }
+      ]
+    }
+  ],
   "culturalNotes": [],
-  "comprehensionQuestions": [],
+  "comprehensionQuestions": [
+    {
+      "section": "text",
+      "sceneId": "1",
+      "question": "赵阳为什么差点儿没赶上车？",
+      "options": [
+        "起晚了",
+        "走错了站",
+        "路上堵车"
+      ],
+      "explanation": "“路上堵车，我是跑着进站的。”",
+      "id": "h4-20-1",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "1",
+      "question": "他们打算后天去哪儿？",
+      "options": [
+        "杭州",
+        "苏州",
+        "西安"
+      ],
+      "explanation": "“后天咱们乘大巴去苏州。”",
+      "id": "h4-20-2",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "2",
+      "question": "他们要在哪儿转机？",
+      "options": [
+        "西安",
+        "北京",
+        "杭州"
+      ],
+      "explanation": "“要在西安转机。”",
+      "id": "h4-20-3",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "2",
+      "question": "他们去西双版纳是为了什么？",
+      "options": [
+        "泼水节",
+        "看朋友",
+        "买小说"
+      ],
+      "explanation": "“只要能赶上泼水节就行！”",
+      "id": "h4-20-4",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "3",
+      "question": "他们是怎么节省机票钱的？",
+      "options": [
+        "坐无座的",
+        "在机场买",
+        "提前一个月买"
+      ],
+      "explanation": "“这次他们提前一个月买机票，节省了百分之三十的钱。”",
+      "id": "h4-20-5",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "3",
+      "question": "他们在苏州走错路，结果怎么样？",
+      "options": [
+        "没赶上车",
+        "找到了好吃的小店",
+        "很生气"
+      ],
+      "explanation": "“却找到了一家特别好吃的小店。”",
+      "id": "h4-20-6",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "4",
+      "question": "许安刚下车就怎么了？",
+      "options": [
+        "走错了路",
+        "被泼了一身水",
+        "见到了朋友"
+      ],
+      "explanation": "“许安刚下车，就被泼了一身水。”",
+      "id": "h4-20-7",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "4",
+      "question": "安娜刚来中国的时候怎么样？",
+      "options": [
+        "连问路都不敢",
+        "中文很流利",
+        "去过很多地方"
+      ],
+      "explanation": "“她连问路都不敢。”",
+      "id": "h4-20-8",
+      "answerIndex": 0
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "对不起，路上＿＿，我来晚了。",
+      "options": [
+        "登机",
+        "总结",
+        "堵车"
+      ],
+      "explanation": "堵车 = traffic jam.",
+      "id": "h4-20-9",
+      "answerIndex": 2
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "他的中文说得很＿＿。",
+      "options": [
+        "烦恼",
+        "细",
+        "流利"
+      ],
+      "explanation": "流利 = fluent.",
+      "id": "h4-20-10",
+      "answerIndex": 2
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "老师给我们＿＿了这个词的意思。",
+      "options": [
+        "节省",
+        "解释",
+        "泼"
+      ],
+      "explanation": "解释 = explain.",
+      "id": "h4-20-11",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "这个计划，你有什么＿＿？",
+      "options": [
+        "意见",
+        "特点",
+        "航班"
+      ],
+      "explanation": "意见 = opinion.",
+      "id": "h4-20-12",
+      "answerIndex": 0
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "我喜欢＿＿窗户的座位。",
+      "options": [
+        "靠",
+        "乘",
+        "当"
+      ],
+      "explanation": "靠 = be next to.",
+      "id": "h4-20-13",
+      "answerIndex": 0
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "过年的时候，孩子们都能收到＿＿。",
+      "options": [
+        "晚餐",
+        "小说",
+        "红包"
+      ],
+      "explanation": "红包 = red envelope.",
+      "id": "h4-20-14",
+      "answerIndex": 2
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "＿＿你忘了今天是我的生日吗？",
+      "options": [
+        "到底",
+        "难道",
+        "说不定"
+      ],
+      "explanation": "难道……吗 makes a rhetorical question.",
+      "id": "h4-20-15",
+      "answerIndex": 1
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "“谁不喜欢美食？”是什么意思？",
+      "options": [
+        "没有人喜欢美食",
+        "大家都喜欢美食",
+        "不知道谁喜欢"
+      ],
+      "explanation": "A negative rhetorical question has a positive meaning.",
+      "id": "h4-20-16",
+      "answerIndex": 1
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "远＿＿远点儿吧，那儿的房租便宜。",
+      "options": [
+        "就",
+        "也",
+        "都"
+      ],
+      "explanation": "X 就 X 点儿吧 = so be it.",
+      "id": "h4-20-17",
+      "answerIndex": 0
+    }
+  ],
   "shadowingPractice": {
     "enabled": true,
     "mode": "line-by-line"
   },
-  "authoringNote": "Lesson title, word list and order follow New HSK Course 4 (FLTRP). Texts are being written.",
-  "curriculum": "hsk3"
+  "authoringNote": "Original texts and exercises. Lesson order, word list and grammar points follow New HSK Course 4 (FLTRP), Lesson 20.",
+  "curriculum": "hsk3",
+  "textbook": {
+    "name": "新HSK教程4下",
+    "lesson": 20,
+    "page": 111
+  },
+  "scenes": [
+    {
+      "id": "1",
+      "title": {
+        "zh": "在动车上",
+        "en": "On the bullet train"
+      }
+    },
+    {
+      "id": "2",
+      "title": {
+        "zh": "在机场",
+        "en": "At the airport"
+      }
+    },
+    {
+      "id": "3",
+      "title": {
+        "zh": "安娜的旅行经验",
+        "en": "Anna’s travel tips"
+      }
+    },
+    {
+      "id": "4",
+      "title": {
+        "zh": "读万卷书，行万里路",
+        "en": "Read ten thousand books, travel ten thousand miles"
+      }
+    }
+  ]
 }

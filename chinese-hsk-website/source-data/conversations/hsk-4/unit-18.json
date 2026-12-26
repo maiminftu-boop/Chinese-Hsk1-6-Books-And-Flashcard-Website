@@ -2,61 +2,711 @@
   "id": "hsk-4-unit-18-conversation-1",
   "hskLevel": 4,
   "unitId": 18,
-  "status": "needs-authoring",
+  "status": "ready",
   "title": {
     "zh": "第18课：科技改变生活",
     "en": "Lesson 18: Technology changes life",
     "ar": ""
   },
   "targetVocabularyIds": [
-    "3d-dayinji",
-    "ai-yanjing",
-    "an",
-    "banshi",
-    "bubi",
     "cai",
-    "chadianr",
-    "chukou",
-    "chushi",
-    "dada",
-    "daodi",
-    "dianzan",
-    "dui-2",
-    "duoyang",
-    "er-weima",
-    "feiyong",
-    "gedi",
-    "gege",
     "gongxiang-danche",
-    "hulianwang",
-    "jin",
-    "pai",
-    "qinqi",
-    "qu-2",
-    "ran-er",
-    "shangmen",
-    "shuoming",
-    "taolun",
-    "tichu",
-    "tui",
-    "tuichu",
-    "xianyou",
-    "xiaochi",
-    "xiaozu",
-    "yan",
-    "yuyue",
-    "yuanyin",
+    "chukou",
+    "dui-2",
+    "er-weima",
     "zhuce",
-    "zhuming"
+    "feiyong",
+    "shuoming",
+    "tui",
+    "banshi",
+    "chadianr",
+    "xiaozu",
+    "pai",
+    "chushi",
+    "yan",
+    "taolun",
+    "gedi",
+    "zhuming",
+    "xiaochi",
+    "gege",
+    "hulianwang",
+    "dianzan",
+    "duoyang",
+    "ai-yanjing",
+    "3d-dayinji",
+    "jin",
+    "tuichu",
+    "shangmen",
+    "daodi",
+    "ran-er",
+    "qinqi",
+    "bubi",
+    "yuyue",
+    "qu-2",
+    "an",
+    "tichu",
+    "dada",
+    "yuanyin",
+    "xianyou"
   ],
-  "dialogue": [],
-  "grammarNotes": [],
+  "dialogue": [
+    {
+      "id": "18-1-1",
+      "sceneId": "1",
+      "role": "马克 (Mǎkè)",
+      "hanzi": "安娜，猜猜我今天是怎么来的？",
+      "pinyin": "Ānnà, cāicai wǒ jīntiān shì zěnme lái de?",
+      "translation": {
+        "en": "Anna, guess how I got here today!"
+      },
+      "audio": null
+    },
+    {
+      "id": "18-1-2",
+      "sceneId": "1",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "坐地铁？",
+      "pinyin": "Zuò dìtiě?",
+      "translation": {
+        "en": "By subway?"
+      },
+      "audio": null
+    },
+    {
+      "id": "18-1-3",
+      "sceneId": "1",
+      "role": "马克 (Mǎkè)",
+      "hanzi": "骑共享单车！从地铁站出口到这儿，只要五分钟。",
+      "pinyin": "Qí gòngxiǎng dānchē! Cóng dìtiě zhàn chūkǒu dào zhèr, zhǐyào wǔ fēnzhōng.",
+      "translation": {
+        "en": "On a shared bike! It’s only five minutes from the subway exit to here."
+      },
+      "audio": null
+    },
+    {
+      "id": "18-1-4",
+      "sceneId": "1",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "我一直想骑，可是不知道怎么用。",
+      "pinyin": "Wǒ yìzhí xiǎng qí, kěshì bù zhīdào zěnme yòng.",
+      "translation": {
+        "en": "I’ve always wanted to ride one, but I don’t know how they work."
+      },
+      "audio": null
+    },
+    {
+      "id": "18-1-5",
+      "sceneId": "1",
+      "role": "马克 (Mǎkè)",
+      "hanzi": "很简单，用手机对着车上的二维码扫一下，注册以后就能骑了。",
+      "pinyin": "Hěn jiǎndān, yòng shǒujī duìzhe chē shang de èrwéimǎ sǎo yíxià, zhùcè yǐhòu jiù néng qí le.",
+      "translation": {
+        "en": "It’s easy. Point your phone at the QR code on the bike, scan it, register, and off you go."
+      },
+      "audio": null
+    },
+    {
+      "id": "18-1-6",
+      "sceneId": "1",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "费用高吗？",
+      "pinyin": "Fèiyong gāo ma?",
+      "translation": {
+        "en": "Does it cost a lot?"
+      },
+      "audio": null
+    },
+    {
+      "id": "18-1-7",
+      "sceneId": "1",
+      "role": "马克 (Mǎkè)",
+      "hanzi": "不高，软件上有说明。不过，车不能骑进校园，我还推了一小段路呢。",
+      "pinyin": "Bù gāo, ruǎnjiàn shang yǒu shuōmíng. Búguò, chē bù néng qí jìn xiàoyuán, wǒ hái tuīle yì xiǎo duàn lù ne.",
+      "translation": {
+        "en": "No, it’s explained in the app. But you can’t ride into the campus, so I pushed it for a little way."
+      },
+      "audio": null
+    },
+    {
+      "id": "18-1-8",
+      "sceneId": "1",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "太好了！下午我要去银行办事，就骑它去！",
+      "pinyin": "Tài hǎo le! Xiàwǔ wǒ yào qù yínháng bànshì, jiù qí tā qù!",
+      "translation": {
+        "en": "Great! I have some things to do at the bank this afternoon. I’ll ride one there!"
+      },
+      "audio": null
+    },
+    {
+      "id": "18-2-1",
+      "sceneId": "2",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "差点儿忘了！我们小组的短视频拍好了，你看看！",
+      "pinyin": "Chàdiǎnr wàng le! Wǒmen xiǎozǔ de duǎnshìpín pāi hǎo le, nǐ kànkan!",
+      "translation": {
+        "en": "I almost forgot! Our group’s short video is finished. Have a look!"
+      },
+      "audio": null
+    },
+    {
+      "id": "18-2-2",
+      "sceneId": "2",
+      "role": "赵阳 (Zhào Yáng)",
+      "hanzi": "哈哈，这个厨师是谁演的？真有意思！",
+      "pinyin": "Hāhā, zhège chúshī shì shéi yǎn de? Zhēn yǒu yìsi!",
+      "translation": {
+        "en": "Haha, who’s playing the chef? That’s so funny!"
+      },
+      "audio": null
+    },
+    {
+      "id": "18-2-3",
+      "sceneId": "2",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "是马克！我们讨论了很久，最后决定介绍各地的著名小吃。",
+      "pinyin": "Shì Mǎkè! Wǒmen tǎolùnle hěn jiǔ, zuìhòu juédìng jièshào gèdì de zhùmíng xiǎochī.",
+      "translation": {
+        "en": "It’s Mark! We talked about it for ages and decided to introduce famous snacks from different places."
+      },
+      "audio": null
+    },
+    {
+      "id": "18-2-4",
+      "sceneId": "2",
+      "role": "赵阳 (Zhào Yáng)",
+      "hanzi": "怎么只看见他吃，没看见他做？",
+      "pinyin": "Zěnme zhǐ kànjiàn tā chī, méi kànjiàn tā zuò?",
+      "translation": {
+        "en": "Why do I only see him eating and not cooking?"
+      },
+      "audio": null
+    },
+    {
+      "id": "18-2-5",
+      "sceneId": "2",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "他做的面条太咸了，都让我给倒了。",
+      "pinyin": "Tā zuò de miàntiáo tài xián le, dōu ràng wǒ gěi dào le.",
+      "translation": {
+        "en": "The noodles he made were too salty. I threw them all out."
+      },
+      "audio": null
+    },
+    {
+      "id": "18-2-6",
+      "sceneId": "2",
+      "role": "赵阳 (Zhào Yáng)",
+      "hanzi": "哈哈！别的小组拍了什么？",
+      "pinyin": "Hāhā! Biéde xiǎozǔ pāile shénme?",
+      "translation": {
+        "en": "Haha! What did the other groups film?"
+      },
+      "audio": null
+    },
+    {
+      "id": "18-2-7",
+      "sceneId": "2",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "各个小组拍的都不一样。放到互联网上以后，给我们点赞的人最多！",
+      "pinyin": "Gègè xiǎozǔ pāi de dōu bù yíyàng. Fàng dào hùliánwǎng shang yǐhòu, gěi wǒmen diǎnzàn de rén zuì duō!",
+      "translation": {
+        "en": "Every group did something different. After we put them on the internet, ours got the most likes!"
+      },
+      "audio": null
+    },
+    {
+      "id": "18-2-8",
+      "sceneId": "2",
+      "role": "赵阳 (Zhào Yáng)",
+      "hanzi": "那当然！我也来点一个！",
+      "pinyin": "Nà dāngrán! Wǒ yě lái diǎn yí ge!",
+      "translation": {
+        "en": "Of course! I’ll give it one too!"
+      },
+      "audio": null
+    },
+    {
+      "id": "18-3-1",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "星期天，赵阳和许安去了科技馆。那里的新产品丰富多样，他们看了一个下午。",
+      "pinyin": "Xīngqītiān, Zhào Yáng hé Xǔ Ān qùle kējìguǎn. Nàlǐ de xīn chǎnpǐn fēngfù duōyàng, tāmen kànle yí ge xiàwǔ.",
+      "translation": {
+        "en": "On Sunday, Zhao Yang and Xu An went to the science museum. There was a great variety of new products, and they spent the whole afternoon there."
+      },
+      "audio": null
+    },
+    {
+      "id": "18-3-2",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "赵阳最喜欢AI眼镜：戴上它看外国的菜单，马上就能看到中文。",
+      "pinyin": "Zhào Yáng zuì xǐhuan AI yǎnjìng: dài shàng tā kàn wàiguó de càidān, mǎshàng jiù néng kàn dào Zhōngwén.",
+      "translation": {
+        "en": "Zhao Yang liked the AI glasses best. Put them on, look at a foreign menu, and you see it in Chinese at once."
+      },
+      "audio": null
+    },
+    {
+      "id": "18-3-3",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "许安更喜欢3D打印机，它仅用了二十分钟，就做出了一个小杯子。",
+      "pinyin": "Xǔ Ān gèng xǐhuan 3D dǎyìnjī, tā jǐn yòngle èrshí fēnzhōng, jiù zuò chūle yí ge xiǎo bēizi.",
+      "translation": {
+        "en": "Xu An preferred the 3D printer. It made a small cup in only twenty minutes."
+      },
+      "audio": null
+    },
+    {
+      "id": "18-3-4",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "工作人员说，明年他们还要推出一种能上门送快递的小车。",
+      "pinyin": "Gōngzuò rényuán shuō, míngnián tāmen hái yào tuīchū yì zhǒng néng shàngmén sòng kuàidì de xiǎo chē.",
+      "translation": {
+        "en": "The staff said that next year they’ll bring out a little car that can deliver parcels to your door."
+      },
+      "audio": null
+    },
+    {
+      "id": "18-3-5",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "许安问：“科技发展得这么快，以后人到底还要做什么呢？”",
+      "pinyin": "Xǔ Ān wèn: “Kējì fāzhǎn de zhème kuài, yǐhòu rén dàodǐ hái yào zuò shénme ne?”",
+      "translation": {
+        "en": "“Technology is developing so fast,” said Xu An. “What on earth will be left for people to do?”"
+      },
+      "audio": null
+    },
+    {
+      "id": "18-3-6",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "赵阳想了想，说：“吃饭啊！走吧，我饿了。”",
+      "pinyin": "Zhào Yáng xiǎngle xiǎng, shuō: “Chī fàn a! Zǒu ba, wǒ è le.”",
+      "translation": {
+        "en": "Zhao Yang thought about it and said, “Eating! Come on, I’m hungry.”"
+      },
+      "audio": null
+    },
+    {
+      "id": "18-4-1",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "李阿姨的腿不好，出门很不方便，然而，家里每天都有很多事要做。",
+      "pinyin": "Lǐ āyí de tuǐ bù hǎo, chūmén hěn bù fāngbiàn, rán'ér, jiā li měi tiān dōu yǒu hěn duō shì yào zuò.",
+      "translation": {
+        "en": "Auntie Li has bad legs, and it’s hard for her to go out. However, there’s a lot to do at home every day."
+      },
+      "audio": null
+    },
+    {
+      "id": "18-4-2",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "以前，她常常请亲戚来帮忙，现在不必了。",
+      "pinyin": "Yǐqián, tā chángcháng qǐng qīnqi lái bāngmáng, xiànzài búbì le.",
+      "translation": {
+        "en": "She used to ask relatives for help, but now she doesn’t have to."
+      },
+      "audio": null
+    },
+    {
+      "id": "18-4-3",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "在手机上预约以后，就有服务人员上门打扫房间、做饭、取快递。",
+      "pinyin": "Zài shǒujī shang yùyuē yǐhòu, jiù yǒu fúwù rényuán shàngmén dǎsǎo fángjiān, zuò fàn, qǔ kuàidì.",
+      "translation": {
+        "en": "Once she books on her phone, someone comes to clean, cook and pick up parcels."
+      },
+      "audio": null
+    },
+    {
+      "id": "18-4-4",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "他们会按李阿姨提出的要求做事，这大大方便了她的生活。",
+      "pinyin": "Tāmen huì àn Lǐ āyí tíchū de yāoqiú zuò shì, zhè dàdà fāngbiànle tā de shēnghuó.",
+      "translation": {
+        "en": "They do things the way she asks, which makes her life much easier."
+      },
+      "audio": null
+    },
+    {
+      "id": "18-4-5",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "不过，由于年龄等原因，有些老人还不太会用手机。",
+      "pinyin": "Búguò, yóuyú niánlíng děng yuányīn, yǒuxiē lǎorén hái bú tài huì yòng shǒujī.",
+      "translation": {
+        "en": "But because of their age and other reasons, some old people still can’t use phones very well."
+      },
+      "audio": null
+    },
+    {
+      "id": "18-4-6",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "李阿姨觉得，现有的软件字太小，就给公司写了一封信。",
+      "pinyin": "Lǐ āyí juéde, xiànyǒu de ruǎnjiàn zì tài xiǎo, jiù gěi gōngsī xiěle yì fēng xìn.",
+      "translation": {
+        "en": "Auntie Li thought the text in the current app was too small, so she wrote a letter to the company."
+      },
+      "audio": null
+    },
+    {
+      "id": "18-4-7",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "一个月以后，软件真的改了，字变得又大又清楚！",
+      "pinyin": "Yí ge yuè yǐhòu, ruǎnjiàn zhēn de gǎi le, zì biàn de yòu dà yòu qīngchu!",
+      "translation": {
+        "en": "A month later the app really did change, and the text was big and clear!"
+      },
+      "audio": null
+    }
+  ],
+  "grammarNotes": [
+    {
+      "point": "“数词 + 形容词 + 量词” · A big / small …",
+      "bookPage": 88,
+      "pattern": "一 + 大 / 小 / 长 + measure word + noun",
+      "explanation": "Putting an adjective before the measure word stresses how big or small the amount is. It’s common in speech.",
+      "examples": [
+        {
+          "hanzi": "他买了一大包饼干。",
+          "pinyin": "Tā mǎile yí dà bāo bǐnggān.",
+          "en": "He bought a big packet of biscuits."
+        },
+        {
+          "hanzi": "我只吃了一小碗饭。",
+          "pinyin": "Wǒ zhǐ chīle yì xiǎo wǎn fàn.",
+          "en": "I only ate a small bowl of rice."
+        }
+      ]
+    },
+    {
+      "point": "被动句“让 / 叫” · Passive with 让 and 叫",
+      "bookPage": 90,
+      "pattern": "object + 让 / 叫 + person + (给) + verb + result",
+      "explanation": "In speech, 让 and 叫 can replace 被. The person must be named, and 给 is often added before the verb.",
+      "examples": [
+        {
+          "hanzi": "我的自行车叫弟弟骑走了。",
+          "pinyin": "Wǒ de zìxíngchē jiào dìdi qí zǒu le.",
+          "en": "My younger brother took my bike."
+        },
+        {
+          "hanzi": "蛋糕让孩子们给吃完了。",
+          "pinyin": "Dàngāo ràng háizimen gěi chī wán le.",
+          "en": "The children finished off the cake."
+        }
+      ]
+    },
+    {
+      "point": "语气副词“到底” · On earth",
+      "bookPage": 92,
+      "pattern": "到底 + question",
+      "explanation": "到底 presses for a clear answer. It’s similar to 究竟 but more common in speech, and it isn’t used in questions with 吗.",
+      "examples": [
+        {
+          "hanzi": "你到底喜欢哪一个？",
+          "pinyin": "Nǐ dàodǐ xǐhuan nǎ yí ge?",
+          "en": "Which one do you actually like?"
+        },
+        {
+          "hanzi": "他到底去哪儿了？",
+          "pinyin": "Tā dàodǐ qù nǎr le?",
+          "en": "Where on earth has he gone?"
+        }
+      ]
+    },
+    {
+      "point": "转折复句“……，然而……” · However",
+      "bookPage": 94,
+      "pattern": "part 1，然而 + part 2",
+      "explanation": "然而 is a formal “but, however”. It comes at the start of the second part.",
+      "examples": [
+        {
+          "hanzi": "他很努力，然而成绩不太理想。",
+          "pinyin": "Tā hěn nǔlì, rán'ér chéngjì bú tài lǐxiǎng.",
+          "en": "He works hard. However, his grades aren’t very good."
+        },
+        {
+          "hanzi": "已经是春天了，然而天气还是很冷。",
+          "pinyin": "Yǐjīng shì chūntiān le, rán'ér tiānqì háishi hěn lěng.",
+          "en": "It’s already spring, but the weather is still cold."
+        }
+      ]
+    }
+  ],
   "culturalNotes": [],
-  "comprehensionQuestions": [],
+  "comprehensionQuestions": [
+    {
+      "section": "text",
+      "sceneId": "1",
+      "question": "马克今天是怎么来的？",
+      "options": [
+        "坐地铁，再骑车",
+        "走路",
+        "坐出租车"
+      ],
+      "explanation": "“骑共享单车！从地铁站出口到这儿，只要五分钟。”",
+      "id": "h4-18-1",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "1",
+      "question": "安娜下午要去哪儿？",
+      "options": [
+        "地铁站",
+        "图书馆",
+        "银行"
+      ],
+      "explanation": "“下午我要去银行办事。”",
+      "id": "h4-18-2",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "2",
+      "question": "视频里的厨师是谁演的？",
+      "options": [
+        "安娜",
+        "马克",
+        "赵阳"
+      ],
+      "explanation": "“是马克！”",
+      "id": "h4-18-3",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "2",
+      "question": "马克做的面条怎么了？",
+      "options": [
+        "让赵阳吃了",
+        "让安娜倒了",
+        "卖完了"
+      ],
+      "explanation": "“他做的面条太咸了，都让我给倒了。”",
+      "id": "h4-18-4",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "3",
+      "question": "AI眼镜能帮人做什么？",
+      "options": [
+        "看懂外国的菜单",
+        "做杯子",
+        "送快递"
+      ],
+      "explanation": "“戴上它看外国的菜单，马上就能看到中文。”",
+      "id": "h4-18-5",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "3",
+      "question": "3D打印机做杯子用了多长时间？",
+      "options": [
+        "一个下午",
+        "两个小时",
+        "二十分钟"
+      ],
+      "explanation": "“它仅用了二十分钟，就做出了一个小杯子。”",
+      "id": "h4-18-6",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "4",
+      "question": "李阿姨为什么预约上门服务？",
+      "options": [
+        "工作太忙",
+        "不会做饭",
+        "腿不好，出门不方便"
+      ],
+      "explanation": "“李阿姨的腿不好，出门很不方便。”",
+      "id": "h4-18-7",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "4",
+      "question": "李阿姨给公司写信以后，软件怎么样了？",
+      "options": [
+        "变便宜了",
+        "字变大了",
+        "没有变化"
+      ],
+      "explanation": "“字变得又大又清楚！”",
+      "id": "h4-18-8",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "第一次使用这个软件，要先＿＿。",
+      "options": [
+        "注册",
+        "点赞",
+        "讨论"
+      ],
+      "explanation": "注册 = register.",
+      "id": "h4-18-9",
+      "answerIndex": 0
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "去医院看病，最好提前＿＿。",
+      "options": [
+        "预约",
+        "推出",
+        "办事"
+      ],
+      "explanation": "预约 = make an appointment.",
+      "id": "h4-18-10",
+      "answerIndex": 0
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "今天起晚了，我＿＿迟到。",
+      "options": [
+        "到底",
+        "不必",
+        "差点儿"
+      ],
+      "explanation": "差点儿 = almost.",
+      "id": "h4-18-11",
+      "answerIndex": 2
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "他迟到的＿＿是起晚了。",
+      "options": [
+        "费用",
+        "原因",
+        "说明"
+      ],
+      "explanation": "原因 = reason.",
+      "id": "h4-18-12",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "过年的时候，＿＿们都会聚在一起。",
+      "options": [
+        "厨师",
+        "亲戚",
+        "小组"
+      ],
+      "explanation": "亲戚 = relatives.",
+      "id": "h4-18-13",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "明天不上班，你＿＿早起。",
+      "options": [
+        "不必",
+        "然而",
+        "各个"
+      ],
+      "explanation": "不必 = need not.",
+      "id": "h4-18-14",
+      "answerIndex": 0
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "你＿＿想不想去？快说吧！",
+      "options": [
+        "然而",
+        "到来",
+        "到底"
+      ],
+      "explanation": "到底 presses for an answer.",
+      "id": "h4-18-15",
+      "answerIndex": 2
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "词典＿＿同学借走了。",
+      "options": [
+        "把",
+        "使",
+        "让"
+      ],
+      "explanation": "让 + person + verb = passive in speech.",
+      "id": "h4-18-16",
+      "answerIndex": 2
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "他病了好几天，＿＿还是坚持工作。",
+      "options": [
+        "到底",
+        "然而",
+        "并且"
+      ],
+      "explanation": "然而 = however.",
+      "id": "h4-18-17",
+      "answerIndex": 1
+    }
+  ],
   "shadowingPractice": {
     "enabled": true,
     "mode": "line-by-line"
   },
-  "authoringNote": "Lesson title, word list and order follow New HSK Course 4 (FLTRP). Texts are being written.",
-  "curriculum": "hsk3"
+  "authoringNote": "Original texts and exercises. Lesson order, word list and grammar points follow New HSK Course 4 (FLTRP), Lesson 18.",
+  "curriculum": "hsk3",
+  "textbook": {
+    "name": "新HSK教程4下",
+    "lesson": 18,
+    "page": 86
+  },
+  "scenes": [
+    {
+      "id": "1",
+      "title": {
+        "zh": "骑共享单车",
+        "en": "Riding a shared bike"
+      }
+    },
+    {
+      "id": "2",
+      "title": {
+        "zh": "我们拍的短视频",
+        "en": "The short video we made"
+      }
+    },
+    {
+      "id": "3",
+      "title": {
+        "zh": "在科技馆",
+        "en": "At the science museum"
+      }
+    },
+    {
+      "id": "4",
+      "title": {
+        "zh": "李阿姨的手机",
+        "en": "Auntie Li’s phone"
+      }
+    }
+  ]
 }

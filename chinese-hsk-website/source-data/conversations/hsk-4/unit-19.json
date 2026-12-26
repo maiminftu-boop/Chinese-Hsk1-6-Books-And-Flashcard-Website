@@ -2,69 +2,741 @@
   "id": "hsk-4-unit-19-conversation-1",
   "hskLevel": 4,
   "unitId": 19,
-  "status": "needs-authoring",
+  "status": "ready",
   "title": {
     "zh": "第19课：他们都很棒",
     "en": "Lesson 19: They were all fantastic",
     "ar": ""
   },
   "targetVocabularyIds": [
-    "ban",
-    "baokao",
-    "diantou",
-    "duzhe",
-    "dujia",
-    "gesheng",
-    "geshou",
-    "gongfu",
-    "gongke",
-    "guzhang",
-    "guanzhong",
-    "huaju",
-    "huojiang",
-    "jiang-3",
-    "liuxia",
-    "neixin",
-    "pai-2",
-    "qidai",
-    "qingnian",
-    "qingzhu",
-    "quanbu",
-    "ru",
-    "rukou",
-    "shaonian",
-    "shiji-2",
-    "tupian",
-    "wenxue",
-    "wenzhang",
-    "wenzi",
-    "yanchang",
-    "yanyuan",
-    "yaoqing",
     "yishu",
-    "zhengli",
-    "zhi-3",
-    "zhuanfa",
+    "huaju",
+    "pai-2",
+    "shaonian",
+    "geshou",
+    "gesheng",
+    "neixin",
     "zixin",
-    "zuojia",
-    "zuopin",
-    "zuozhe",
-    "dongfang-luxing-riji",
     "guojia-dajuyuan",
     "jingju",
+    "dujia",
+    "mei-lanfang",
+    "yanchang",
+    "liuxia",
+    "yanyuan",
+    "qingnian",
+    "guanzhong",
+    "gongke",
+    "zhuanfa",
+    "ru",
+    "rukou",
+    "zhi-3",
+    "jiang-3",
+    "qidai",
+    "gongfu",
+    "guzhang",
+    "diantou",
+    "huojiang",
+    "yaoqing",
+    "qingzhu",
     "makeboluo",
     "makeboluo-youji",
-    "mei-lanfang",
-    "yidali"
+    "zuopin",
+    "zuozhe",
+    "yidali",
+    "shiji-2",
+    "duzhe",
+    "ban",
+    "zuojia",
+    "wenzhang",
+    "quanbu",
+    "zhengli",
+    "tupian",
+    "wenzi",
+    "dongfang-luxing-riji",
+    "baokao",
+    "wenxue"
   ],
-  "dialogue": [],
-  "grammarNotes": [],
+  "dialogue": [
+    {
+      "id": "19-1-1",
+      "sceneId": "1",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "乐乐，学校的艺术节快到了吧？你们的话剧排得怎么样了？",
+      "pinyin": "Lèle, xuéxiào de yìshùjié kuài dào le ba? Nǐmen de huàjù pái de zěnmeyàng le?",
+      "translation": {
+        "en": "Lele, the school arts festival is coming up, isn’t it? How are the rehearsals for your play going?"
+      },
+      "audio": null
+    },
+    {
+      "id": "19-1-2",
+      "sceneId": "1",
+      "role": "乐乐 (Lèle)",
+      "hanzi": "这几天，不是有人忘了说话，就是有人笑，怎么也排不完！",
+      "pinyin": "Zhè jǐ tiān, bú shì yǒu rén wàngle shuōhuà, jiùshì yǒu rén xiào, zěnme yě pái bu wán!",
+      "translation": {
+        "en": "These days, if someone isn’t forgetting their lines, someone’s laughing. We just can’t get through it!"
+      },
+      "audio": null
+    },
+    {
+      "id": "19-1-3",
+      "sceneId": "1",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "哈哈，那你演谁？",
+      "pinyin": "Hāhā, nà nǐ yǎn shéi?",
+      "translation": {
+        "en": "Haha, and who do you play?"
+      },
+      "audio": null
+    },
+    {
+      "id": "19-1-4",
+      "sceneId": "1",
+      "role": "乐乐 (Lèle)",
+      "hanzi": "我演一位少年歌手，要一个人在台上唱歌。",
+      "pinyin": "Wǒ yǎn yí wèi shàonián gēshǒu, yào yí ge rén zài tái shang chàng gē.",
+      "translation": {
+        "en": "I play a teenage singer. I have to sing alone on stage."
+      },
+      "audio": null
+    },
+    {
+      "id": "19-1-5",
+      "sceneId": "1",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "太好了，你的歌声那么好听！",
+      "pinyin": "Tài hǎo le, nǐ de gēshēng nàme hǎotīng!",
+      "translation": {
+        "en": "Wonderful! You have such a lovely voice!"
+      },
+      "audio": null
+    },
+    {
+      "id": "19-1-6",
+      "sceneId": "1",
+      "role": "乐乐 (Lèle)",
+      "hanzi": "可是，我内心很紧张，怕唱错了。",
+      "pinyin": "Kěshì, wǒ nèixīn hěn jǐnzhāng, pà chàng cuò le.",
+      "translation": {
+        "en": "But I’m so nervous inside. I’m afraid I’ll sing it wrong."
+      },
+      "audio": null
+    },
+    {
+      "id": "19-1-7",
+      "sceneId": "1",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "自信一点儿！你先唱给爸爸妈妈听。",
+      "pinyin": "Zìxìn yìdiǎnr! Nǐ xiān chàng gěi bàba māma tīng.",
+      "translation": {
+        "en": "Have confidence! Sing it for Dad and me first."
+      },
+      "audio": null
+    },
+    {
+      "id": "19-1-8",
+      "sceneId": "1",
+      "role": "乐乐 (Lèle)",
+      "hanzi": "好，那你们要认真听，不能笑啊！",
+      "pinyin": "Hǎo, nà nǐmen yào rènzhēn tīng, bù néng xiào a!",
+      "translation": {
+        "en": "OK, but listen carefully, and no laughing!"
+      },
+      "audio": null
+    },
+    {
+      "id": "19-2-1",
+      "sceneId": "2",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "星期六晚上，国家大剧院有京剧，咱们一起去看吧！",
+      "pinyin": "Xīngqīliù wǎnshang, Guójiā Dàjùyuàn yǒu Jīngjù, zánmen yìqǐ qù kàn ba!",
+      "translation": {
+        "en": "There’s Peking opera at the National Center for the Performing Arts on Saturday night. Let’s go!"
+      },
+      "audio": null
+    },
+    {
+      "id": "19-2-2",
+      "sceneId": "2",
+      "role": "马克 (Mǎkè)",
+      "hanzi": "我从来没看过京剧，恐怕听不懂。",
+      "pinyin": "Wǒ cónglái méi kànguo Jīngjù, kǒngpà tīng bu dǒng.",
+      "translation": {
+        "en": "I’ve never seen Peking opera. I’m afraid I won’t understand it."
+      },
+      "audio": null
+    },
+    {
+      "id": "19-2-3",
+      "sceneId": "2",
+      "role": "赵阳 (Zhào Yáng)",
+      "hanzi": "我度假的时候在电视上看过，只记得衣服很漂亮。",
+      "pinyin": "Wǒ dùjià de shíhou zài diànshì shang kànguo, zhǐ jìde yīfu hěn piàoliang.",
+      "translation": {
+        "en": "I saw some on TV on holiday. I only remember that the costumes were beautiful."
+      },
+      "audio": null
+    },
+    {
+      "id": "19-2-4",
+      "sceneId": "2",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "我听过梅兰芳的演唱，给我留下了很深的印象，他是位了不起的演员。",
+      "pinyin": "Wǒ tīngguo Méi Lánfāng de yǎnchàng, gěi wǒ liúxiale hěn shēn de yìnxiàng, tā shì wèi liǎobuqǐ de yǎnyuán.",
+      "translation": {
+        "en": "I’ve heard Mei Lanfang sing, and it left a deep impression on me. He was an amazing performer."
+      },
+      "audio": null
+    },
+    {
+      "id": "19-2-5",
+      "sceneId": "2",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "这次是青年演员演的，听说观众都很喜欢。",
+      "pinyin": "Zhè cì shì qīngnián yǎnyuán yǎn de, tīngshuō guānzhòng dōu hěn xǐhuan.",
+      "translation": {
+        "en": "This time it’s performed by young actors. I hear audiences love it."
+      },
+      "audio": null
+    },
+    {
+      "id": "19-2-6",
+      "sceneId": "2",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "那咱们先做做功课，学一点儿是一点儿。",
+      "pinyin": "Nà zánmen xiān zuòzuo gōngkè, xué yìdiǎnr shì yìdiǎnr.",
+      "translation": {
+        "en": "Then let’s do our homework first. Every little bit helps."
+      },
+      "audio": null
+    },
+    {
+      "id": "19-2-7",
+      "sceneId": "2",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "好，我找到了故事的介绍，现在就转发给你们。",
+      "pinyin": "Hǎo, wǒ zhǎo dàole gùshi de jièshào, xiànzài jiù zhuǎnfā gěi nǐmen.",
+      "translation": {
+        "en": "Good. I’ve found an introduction to the story. I’ll forward it to you now."
+      },
+      "audio": null
+    },
+    {
+      "id": "19-2-8",
+      "sceneId": "2",
+      "role": "马克 (Mǎkè)",
+      "hanzi": "谢谢！那星期六七点，剧院入口见！",
+      "pinyin": "Xièxie! Nà xīngqīliù qī diǎn, jùyuàn rùkǒu jiàn!",
+      "translation": {
+        "en": "Thanks! Then see you at the theater entrance at seven on Saturday!"
+      },
+      "audio": null
+    },
+    {
+      "id": "19-3-1",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "星期六晚上七点，观众们都入座了。",
+      "pinyin": "Xīngqīliù wǎnshang qī diǎn, guānzhòngmen dōu rù zuò le.",
+      "translation": {
+        "en": "At seven on Saturday evening, the audience had all taken their seats."
+      },
+      "audio": null
+    },
+    {
+      "id": "19-3-2",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "许安指着台上说：“今天的演员都很有名，获过很多奖，我期待很久了！”",
+      "pinyin": "Xǔ Ān zhǐzhe tái shang shuō: “Jīntiān de yǎnyuán dōu hěn yǒumíng, huòguo hěn duō jiǎng, wǒ qīdài hěn jiǔ le!”",
+      "translation": {
+        "en": "Pointing at the stage, Xu An said, “Today’s actors are well known and have won lots of prizes. I’ve been looking forward to this for ages!”"
+      },
+      "audio": null
+    },
+    {
+      "id": "19-3-3",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "演员的功夫真好，跳得那么高，却一点儿声音也没有。",
+      "pinyin": "Yǎnyuán de gōngfu zhēn hǎo, tiào de nàme gāo, què yìdiǎnr shēngyīn yě méiyǒu.",
+      "translation": {
+        "en": "The actors’ skill was amazing. They jumped so high, yet without a sound."
+      },
+      "audio": null
+    },
+    {
+      "id": "19-3-4",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "大家看得忘了说话，只知道鼓掌。",
+      "pinyin": "Dàjiā kàn de wàngle shuōhuà, zhǐ zhīdào gǔzhǎng.",
+      "translation": {
+        "en": "Everyone forgot to talk. All they could do was clap."
+      },
+      "audio": null
+    },
+    {
+      "id": "19-3-5",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "马克把故事的介绍看了三遍，所以都看懂了，还给旁边的外国人解释。那个人高兴地点头。",
+      "pinyin": "Mǎkè bǎ gùshi de jièshào kànle sān biàn, suǒyǐ dōu kàn dǒng le, hái gěi pángbiān de wàiguó rén jiěshì. Nàge rén gāoxìng de diǎntóu.",
+      "translation": {
+        "en": "Mark had read the introduction three times, so he understood everything and even explained it to the foreigner next to him, who nodded happily."
+      },
+      "audio": null
+    },
+    {
+      "id": "19-3-6",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "演出结束以后，获奖演员邀请观众们上台照相，一起庆祝演出成功。",
+      "pinyin": "Yǎnchū jiéshù yǐhòu, huòjiǎng yǎnyuán yāoqǐng guānzhòngmen shàng tái zhàoxiàng, yìqǐ qìngzhù yǎnchū chénggōng.",
+      "translation": {
+        "en": "After the show, the prize-winning actors invited the audience up on stage for photos to celebrate its success."
+      },
+      "audio": null
+    },
+    {
+      "id": "19-3-7",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "回家的路上，马克问：“下次什么时候来？”",
+      "pinyin": "Huí jiā de lùshang, Mǎkè wèn: “Xià cì shénme shíhou lái?”",
+      "translation": {
+        "en": "On the way home Mark asked, “When are we coming again?”"
+      },
+      "audio": null
+    },
+    {
+      "id": "19-4-1",
+      "sceneId": "4",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "今天，我又把《马可·波罗游记》看了一个晚上，这是我最喜欢的作品。",
+      "pinyin": "Jīntiān, wǒ yòu bǎ 《Mǎkě·Bōluó Yóujì》 kànle yí ge wǎnshang, zhè shì wǒ zuì xǐhuan de zuòpǐn.",
+      "translation": {
+        "en": "Today I spent another whole evening reading The Travels of Marco Polo, my favorite work."
+      },
+      "audio": null
+    },
+    {
+      "id": "19-4-2",
+      "sceneId": "4",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "作者马可·波罗是意大利人，十三世纪来到中国，他的故事让很多读者对中国产生了兴趣。",
+      "pinyin": "Zuòzhě Mǎkě·Bōluó shì Yìdàlì rén, shísān shìjì lái dào Zhōngguó, tā de gùshi ràng hěn duō dúzhě duì Zhōngguó chǎnshēngle xìngqù.",
+      "translation": {
+        "en": "Its author, Marco Polo, was an Italian who came to China in the thirteenth century. His stories made many readers interested in China."
+      },
+      "audio": null
+    },
+    {
+      "id": "19-4-3",
+      "sceneId": "4",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "来中国以前，我看的是英文版，现在，终于能看中文版了！",
+      "pinyin": "Lái Zhōngguó yǐqián, wǒ kàn de shì Yīngwén bǎn, xiànzài, zhōngyú néng kàn Zhōngwén bǎn le!",
+      "translation": {
+        "en": "Before I came to China I read the English edition. Now at last I can read the Chinese one!"
+      },
+      "audio": null
+    },
+    {
+      "id": "19-4-4",
+      "sceneId": "4",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "我不是作家，可是我也想写一写自己眼里的中国。",
+      "pinyin": "Wǒ bú shì zuòjiā, kěshì wǒ yě xiǎng xiě yi xiě zìjǐ yǎn li de Zhōngguó.",
+      "translation": {
+        "en": "I’m no writer, but I’d like to write about China as I see it."
+      },
+      "audio": null
+    },
+    {
+      "id": "19-4-5",
+      "sceneId": "4",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "这几天，我把来中国以后写的文章全部整理了一遍，还选了一些图片。",
+      "pinyin": "Zhè jǐ tiān, wǒ bǎ lái Zhōngguó yǐhòu xiě de wénzhāng quánbù zhěnglǐle yí biàn, hái xuǎnle yìxiē túpiàn.",
+      "translation": {
+        "en": "These past few days I’ve sorted through everything I’ve written since coming to China and chosen some pictures too."
+      },
+      "audio": null
+    },
+    {
+      "id": "19-4-6",
+      "sceneId": "4",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "文字很简单，不过都是我真正的感受。",
+      "pinyin": "Wénzì hěn jiǎndān, búguò dōu shì wǒ zhēnzhèng de gǎnshòu.",
+      "translation": {
+        "en": "The writing is simple, but these are my real feelings."
+      },
+      "audio": null
+    },
+    {
+      "id": "19-4-7",
+      "sceneId": "4",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "许安问我，这本书叫什么名字。我说：“《东方旅行日记》！”",
+      "pinyin": "Xǔ Ān wèn wǒ, zhè běn shū jiào shénme míngzi. Wǒ shuō: “《Dōngfāng Lǚxíng Rìjì》!”",
+      "translation": {
+        "en": "Xu An asked me what the book is called. “Travel Diary of the East!” I said."
+      },
+      "audio": null
+    },
+    {
+      "id": "19-4-8",
+      "sceneId": "4",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "明年，我想报考文学专业的研究生，一直写下去。",
+      "pinyin": "Míngnián, wǒ xiǎng bàokǎo wénxué zhuānyè de yánjiūshēng, yìzhí xiě xiàqu.",
+      "translation": {
+        "en": "Next year I want to apply for graduate study in literature and keep on writing."
+      },
+      "audio": null
+    }
+  ],
+  "grammarNotes": [
+    {
+      "point": "选择复句“不是……，就是……” · Either … or",
+      "bookPage": 101,
+      "pattern": "不是 + A，就是 + B",
+      "explanation": "This gives two possibilities and says that it’s always one or the other. Compare 不是……而是……, which rejects A.",
+      "examples": [
+        {
+          "hanzi": "他周末不是打球，就是睡觉。",
+          "pinyin": "Tā zhōumò bú shì dǎ qiú, jiùshì shuìjiào.",
+          "en": "At weekends he’s either playing ball or sleeping."
+        },
+        {
+          "hanzi": "这几天不是下雨，就是刮风。",
+          "pinyin": "Zhè jǐ tiān bú shì xià yǔ, jiùshì guā fēng.",
+          "en": "These days it’s either raining or windy."
+        }
+      ]
+    },
+    {
+      "point": "固定格式“V 一 X 是一 X” · Every bit counts",
+      "bookPage": 103,
+      "pattern": "verb + 一 + measure word + 是 + 一 + measure word",
+      "explanation": "This says to do as much as you can: any amount is better than nothing.",
+      "examples": [
+        {
+          "hanzi": "时间不多了，写一个是一个吧。",
+          "pinyin": "Shíjiān bù duō le, xiě yí ge shì yí ge ba.",
+          "en": "There isn’t much time left. Write as many as you can."
+        },
+        {
+          "hanzi": "钱要慢慢省，省一点儿是一点儿。",
+          "pinyin": "Qián yào mànmàn shěng, shěng yìdiǎnr shì yìdiǎnr.",
+          "en": "You save money slowly. Every little helps."
+        }
+      ]
+    },
+    {
+      "point": "“把”字句：把 + O + V + 动量补语 · 把 with number of times",
+      "bookPage": 105,
+      "pattern": "subject + 把 + object + verb + number + 遍 / 次 / 下",
+      "explanation": "This says how many times something is done to a definite object.",
+      "examples": [
+        {
+          "hanzi": "请把这个句子读两遍。",
+          "pinyin": "Qǐng bǎ zhège jùzi dú liǎng biàn.",
+          "en": "Please read this sentence twice."
+        },
+        {
+          "hanzi": "他把门敲了三下。",
+          "pinyin": "Tā bǎ mén qiāole sān xià.",
+          "en": "He knocked on the door three times."
+        }
+      ]
+    },
+    {
+      "point": "“把”字句：把 + O + V + 时量补语 · 把 with a length of time",
+      "bookPage": 107,
+      "pattern": "subject + 把 + object + verb + length of time",
+      "explanation": "This says how long someone spends on a definite object.",
+      "examples": [
+        {
+          "hanzi": "他把这个动作练了一个下午。",
+          "pinyin": "Tā bǎ zhège dòngzuò liànle yí ge xiàwǔ.",
+          "en": "He practiced this movement for a whole afternoon."
+        },
+        {
+          "hanzi": "妈妈把汤煮了两个小时。",
+          "pinyin": "Māma bǎ tāng zhǔle liǎng ge xiǎoshí.",
+          "en": "Mum cooked the soup for two hours."
+        }
+      ]
+    }
+  ],
   "culturalNotes": [],
-  "comprehensionQuestions": [],
+  "comprehensionQuestions": [
+    {
+      "section": "text",
+      "sceneId": "1",
+      "question": "乐乐在话剧里演谁？",
+      "options": [
+        "妈妈",
+        "少年歌手",
+        "老师"
+      ],
+      "explanation": "“我演一位少年歌手。”",
+      "id": "h4-19-1",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "1",
+      "question": "乐乐为什么紧张？",
+      "options": [
+        "怕唱错",
+        "怕迟到",
+        "不喜欢唱歌"
+      ],
+      "explanation": "“我内心很紧张，怕唱错了。”",
+      "id": "h4-19-2",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "2",
+      "question": "他们星期六去看什么？",
+      "options": [
+        "话剧",
+        "电影",
+        "京剧"
+      ],
+      "explanation": "“星期六晚上，国家大剧院有京剧。”",
+      "id": "h4-19-3",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "2",
+      "question": "许安要给大家转发什么？",
+      "options": [
+        "剧院的地址",
+        "演员的照片",
+        "故事的介绍"
+      ],
+      "explanation": "“我找到了故事的介绍，现在就转发给你们。”",
+      "id": "h4-19-4",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "3",
+      "question": "马克为什么都看懂了？",
+      "options": [
+        "以前看过",
+        "看了三遍介绍",
+        "许安给他解释"
+      ],
+      "explanation": "“马克把故事的介绍看了三遍，所以都看懂了。”",
+      "id": "h4-19-5",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "3",
+      "question": "演出结束以后，观众们做了什么？",
+      "options": [
+        "上台照相",
+        "马上回家",
+        "学唱京剧"
+      ],
+      "explanation": "“邀请观众们上台照相。”",
+      "id": "h4-19-6",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "4",
+      "question": "马可·波罗是哪国人？",
+      "options": [
+        "意大利人",
+        "中国人",
+        "加拿大人"
+      ],
+      "explanation": "“作者马可·波罗是意大利人。”",
+      "id": "h4-19-7",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "4",
+      "question": "安娜明年想做什么？",
+      "options": [
+        "回国工作",
+        "去意大利旅行",
+        "报考研究生"
+      ],
+      "explanation": "“我想报考文学专业的研究生。”",
+      "id": "h4-19-8",
+      "answerIndex": 2
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "演出很精彩，观众们不停地＿＿。",
+      "options": [
+        "度假",
+        "鼓掌",
+        "整理"
+      ],
+      "explanation": "鼓掌 = clap.",
+      "id": "h4-19-9",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "她写了很多书，是一位有名的＿＿。",
+      "options": [
+        "歌手",
+        "作家",
+        "读者"
+      ],
+      "explanation": "作家 = writer.",
+      "id": "h4-19-10",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "朋友＿＿我去他家吃饭。",
+      "options": [
+        "邀请",
+        "报考",
+        "转发"
+      ],
+      "explanation": "邀请 = invite.",
+      "id": "h4-19-11",
+      "answerIndex": 0
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "房间太乱了，我得＿＿一下。",
+      "options": [
+        "庆祝",
+        "期待",
+        "整理"
+      ],
+      "explanation": "整理 = tidy, sort out.",
+      "id": "h4-19-12",
+      "answerIndex": 2
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "别怕，＿＿一点儿，你一定行！",
+      "options": [
+        "全部",
+        "内心",
+        "自信"
+      ],
+      "explanation": "自信 = confident.",
+      "id": "h4-19-13",
+      "answerIndex": 2
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "我很＿＿下个月的旅行。",
+      "options": [
+        "点头",
+        "期待",
+        "获奖"
+      ],
+      "explanation": "期待 = look forward to.",
+      "id": "h4-19-14",
+      "answerIndex": 1
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "他晚上＿＿看书，＿＿写作业，从来不看电视。",
+      "options": [
+        "不是……就是……",
+        "不是……而是……",
+        "虽然……但是……"
+      ],
+      "explanation": "不是 A，就是 B = either A or B.",
+      "id": "h4-19-15",
+      "answerIndex": 0
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "哪个是对的？",
+      "options": [
+        "我把课文读了三遍。",
+        "我读把课文三遍了。",
+        "我把读了课文三遍。"
+      ],
+      "explanation": "把 + object + verb + number of times.",
+      "id": "h4-19-16",
+      "answerIndex": 0
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "生词太多，能记一个＿＿一个吧。",
+      "options": [
+        "有",
+        "比",
+        "是"
+      ],
+      "explanation": "V 一个是一个 = every one counts.",
+      "id": "h4-19-17",
+      "answerIndex": 2
+    }
+  ],
   "shadowingPractice": {
     "enabled": true,
     "mode": "line-by-line"
   },
-  "authoringNote": "Lesson title, word list and order follow New HSK Course 4 (FLTRP). Texts are being written.",
-  "curriculum": "hsk3"
+  "authoringNote": "Original texts and exercises. Lesson order, word list and grammar points follow New HSK Course 4 (FLTRP), Lesson 19.",
+  "curriculum": "hsk3",
+  "textbook": {
+    "name": "新HSK教程4下",
+    "lesson": 19,
+    "page": 99
+  },
+  "scenes": [
+    {
+      "id": "1",
+      "title": {
+        "zh": "乐乐的话剧",
+        "en": "Lele’s play"
+      }
+    },
+    {
+      "id": "2",
+      "title": {
+        "zh": "去看京剧",
+        "en": "Going to the Peking opera"
+      }
+    },
+    {
+      "id": "3",
+      "title": {
+        "zh": "精彩的晚上",
+        "en": "A wonderful evening"
+      }
+    },
+    {
+      "id": "4",
+      "title": {
+        "zh": "安娜的日记：我的作品",
+        "en": "Anna’s diary: my own work"
+      }
+    }
+  ]
 }

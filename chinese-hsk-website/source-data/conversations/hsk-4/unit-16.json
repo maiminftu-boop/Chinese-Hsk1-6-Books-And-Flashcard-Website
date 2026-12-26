@@ -2,63 +2,735 @@
   "id": "hsk-4-unit-16-conversation-1",
   "hskLevel": 4,
   "unitId": 16,
-  "status": "needs-authoring",
+  "status": "ready",
   "title": {
     "zh": "第16课：计划赶不上变化",
     "en": "Lesson 16: Plans can’t keep up with changes",
     "ar": ""
   },
   "targetVocabularyIds": [
-    "bawo",
-    "benlai",
-    "biaozhun",
-    "bingqie",
-    "bubian",
-    "budebu",
-    "bu-3",
-    "bufen",
-    "cuowu",
-    "dengdao",
-    "ganshang",
-    "guanjian",
-    "guankan",
-    "guang-2",
-    "huran",
-    "jieshou",
-    "kexi",
-    "lizi",
-    "linghuo",
     "luxing",
-    "qingsong",
-    "qude",
+    "benlai",
     "quxiao",
-    "que-2",
+    "zhihao",
+    "kexi",
     "queshi",
-    "shiwang",
-    "shijianbiao",
-    "shuobuding",
-    "tiaozheng",
+    "dengdao",
     "tuichi",
-    "wufa",
-    "xiangfan",
-    "xiangxi",
-    "yange",
-    "yexu",
-    "yiqie",
-    "youqu",
-    "yue",
+    "ganshang",
+    "huran",
     "zaochen",
     "zengjia",
-    "zhihao"
+    "cuowu",
+    "tiaozheng",
+    "bingqie",
+    "lizi",
+    "guanjian",
+    "xiangxi",
+    "shijianbiao",
+    "yange",
+    "bawo",
+    "xiangfan",
+    "bu-2",
+    "bufen",
+    "qingsong",
+    "qude",
+    "biaozhun",
+    "linghuo",
+    "shuobuding",
+    "yue",
+    "yiqie",
+    "que-2",
+    "bubian",
+    "budebu",
+    "shiwang",
+    "guang-2",
+    "youqu",
+    "guankan",
+    "wufa",
+    "jieshou",
+    "yexu"
   ],
-  "dialogue": [],
-  "grammarNotes": [],
+  "dialogue": [
+    {
+      "id": "16-1-1",
+      "sceneId": "1",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "安娜，你不是说这个星期要去上海旅行吗？",
+      "pinyin": "Ānnà, nǐ bú shì shuō zhège xīngqī yào qù Shànghǎi lǚxíng ma?",
+      "translation": {
+        "en": "Anna, didn’t you say you were going to Shanghai this week?"
+      },
+      "audio": null
+    },
+    {
+      "id": "16-1-2",
+      "sceneId": "1",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "我本来是这么打算的，可是爸爸妈妈突然说要来北京看我！",
+      "pinyin": "Wǒ běnlái shì zhème dǎsuàn de, kěshì bàba māma tūrán shuō yào lái Běijīng kàn wǒ!",
+      "translation": {
+        "en": "That was the plan, but my parents suddenly said they’re coming to Beijing to see me!"
+      },
+      "audio": null
+    },
+    {
+      "id": "16-1-3",
+      "sceneId": "1",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "真是计划赶不上变化！那机票怎么办？",
+      "pinyin": "Zhēn shì jìhuà gǎn bu shàng biànhuà! Nà jīpiào zěnmebàn?",
+      "translation": {
+        "en": "Plans really can’t keep up with changes! What about your ticket?"
+      },
+      "audio": null
+    },
+    {
+      "id": "16-1-4",
+      "sceneId": "1",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "我已经把机票取消了，上海只好以后再去。",
+      "pinyin": "Wǒ yǐjīng bǎ jīpiào qǔxiāo le, Shànghǎi zhǐhǎo yǐhòu zài qù.",
+      "translation": {
+        "en": "I’ve already cancelled it. Shanghai will have to wait."
+      },
+      "audio": null
+    },
+    {
+      "id": "16-1-5",
+      "sceneId": "1",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "有点儿可惜，不过，跟家人在一起更重要。",
+      "pinyin": "Yǒudiǎnr kěxī, búguò, gēn jiārén zài yìqǐ gèng zhòngyào.",
+      "translation": {
+        "en": "That’s a bit of a pity, but being with your family is more important."
+      },
+      "audio": null
+    },
+    {
+      "id": "16-1-6",
+      "sceneId": "1",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "确实。等到他们来了，我要带他们去爬长城。",
+      "pinyin": "Quèshí. Děngdào tāmen lái le, wǒ yào dài tāmen qù pá Chángchéng.",
+      "translation": {
+        "en": "Indeed. When they get here, I’m going to take them to the Great Wall."
+      },
+      "audio": null
+    },
+    {
+      "id": "16-1-7",
+      "sceneId": "1",
+      "role": "许安 (Xǔ Ān)",
+      "hanzi": "那上海的旅行推迟到什么时候？",
+      "pinyin": "Nà Shànghǎi de lǚxíng tuīchí dào shénme shíhou?",
+      "translation": {
+        "en": "So when will you go to Shanghai instead?"
+      },
+      "audio": null
+    },
+    {
+      "id": "16-1-8",
+      "sceneId": "1",
+      "role": "安娜 (Ānnà)",
+      "hanzi": "推迟到寒假吧。早点儿订票，还能赶上打折呢！",
+      "pinyin": "Tuīchí dào hánjià ba. Zǎo diǎnr dìng piào, hái néng gǎnshang dǎzhé ne!",
+      "translation": {
+        "en": "I’ll put it off until the winter vacation. If I book early, I can still catch the discount!"
+      },
+      "audio": null
+    },
+    {
+      "id": "16-2-1",
+      "sceneId": "2",
+      "role": "方华 (Fāng Huá)",
+      "hanzi": "何静，客户忽然来电话，说明天早晨要多来三个人。",
+      "pinyin": "Hé Jìng, kèhù hūrán lái diànhuà, shuō míngtiān zǎochen yào duō lái sān ge rén.",
+      "translation": {
+        "en": "He Jing, the customers just called out of the blue. Three more people are coming tomorrow morning."
+      },
+      "audio": null
+    },
+    {
+      "id": "16-2-2",
+      "sceneId": "2",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "那会议室不够大了，得换一个大的。",
+      "pinyin": "Nà huìyìshì búgòu dà le, děi huàn yí ge dà de.",
+      "translation": {
+        "en": "Then the meeting room isn’t big enough. We need a larger one."
+      },
+      "audio": null
+    },
+    {
+      "id": "16-2-3",
+      "sceneId": "2",
+      "role": "方华 (Fāng Huá)",
+      "hanzi": "我已经换好了。材料也要增加三份吧？",
+      "pinyin": "Wǒ yǐjīng huàn hǎo le. Cáiliào yě yào zēngjiā sān fèn ba?",
+      "translation": {
+        "en": "I’ve already changed it. We need three more copies of the materials too, right?"
+      },
+      "audio": null
+    },
+    {
+      "id": "16-2-4",
+      "sceneId": "2",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "对。你再检查一次，数字千万不能有错误。",
+      "pinyin": "Duì. Nǐ zài jiǎnchá yí cì, shùzì qiānwàn bù néng yǒu cuòwù.",
+      "translation": {
+        "en": "Right. Check them once more. There mustn’t be any mistakes in the numbers."
+      },
+      "audio": null
+    },
+    {
+      "id": "16-2-5",
+      "sceneId": "2",
+      "role": "方华 (Fāng Huá)",
+      "hanzi": "好。他们还想多了解一下新产品，内容要调整吗？",
+      "pinyin": "Hǎo. Tāmen hái xiǎng duō liǎojiě yíxià xīn chǎnpǐn, nèiróng yào tiáozhěng ma?",
+      "translation": {
+        "en": "OK. They’d also like to know more about the new product. Should we adjust the content?"
+      },
+      "audio": null
+    },
+    {
+      "id": "16-2-6",
+      "sceneId": "2",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "要。介绍公司的内容少一点儿，并且多用几个例子。",
+      "pinyin": "Yào. Jièshào gōngsī de nèiróng shǎo yìdiǎnr, bìngqiě duō yòng jǐ ge lìzi.",
+      "translation": {
+        "en": "Yes. Say a bit less about the company, and use a few more examples."
+      },
+      "audio": null
+    },
+    {
+      "id": "16-2-7",
+      "sceneId": "2",
+      "role": "方华 (Fāng Huá)",
+      "hanzi": "没问题，我今天晚上就把它改好。",
+      "pinyin": "Méi wèntí, wǒ jīntiān wǎnshang jiù bǎ tā gǎi hǎo.",
+      "translation": {
+        "en": "No problem. I’ll have it done tonight."
+      },
+      "audio": null
+    },
+    {
+      "id": "16-2-8",
+      "sceneId": "2",
+      "role": "何静 (Hé Jìng)",
+      "hanzi": "别着急，关键是让客户听明白。",
+      "pinyin": "Bié zháojí, guānjiàn shì ràng kèhù tīng míngbai.",
+      "translation": {
+        "en": "Take your time. The key is that the customers understand."
+      },
+      "audio": null
+    },
+    {
+      "id": "16-3-1",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "赵阳和马克都要参加中文考试，可是他们的准备方法完全不同。",
+      "pinyin": "Zhào Yáng hé Mǎkè dōu yào cānjiā Zhōngwén kǎoshì, kěshì tāmen de zhǔnbèi fāngfǎ wánquán bùtóng.",
+      "translation": {
+        "en": "Zhao Yang and Mark are both taking a Chinese exam, but they prepare in completely different ways."
+      },
+      "audio": null
+    },
+    {
+      "id": "16-3-2",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "赵阳做了一个详细的时间表，几点起床，几点练听力，都写得很清楚。",
+      "pinyin": "Zhào Yáng zuòle yí ge xiángxì de shíjiānbiǎo, jǐ diǎn qǐchuáng, jǐ diǎn liàn tīnglì, dōu xiě de hěn qīngchu.",
+      "translation": {
+        "en": "Zhao Yang made a detailed schedule, clearly showing when to get up and when to practice listening."
+      },
+      "audio": null
+    },
+    {
+      "id": "16-3-3",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "他说，严格按照时间表学习，考试才有把握。",
+      "pinyin": "Tā shuō, yángé ànzhào shíjiānbiǎo xuéxí, kǎoshì cái yǒu bǎwò.",
+      "translation": {
+        "en": "He says he can only be sure of passing if he sticks strictly to the schedule."
+      },
+      "audio": null
+    },
+    {
+      "id": "16-3-4",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "马克正好相反，他从来不做计划，想学哪部分就学哪部分，觉得这样更轻松。",
+      "pinyin": "Mǎkè zhènghǎo xiāngfǎn, tā cónglái bú zuò jìhuà, xiǎng xué nǎ bùfen jiù xué nǎ bùfen, juéde zhèyàng gèng qīngsōng.",
+      "translation": {
+        "en": "Mark is just the opposite. He never plans, studies whichever part he feels like, and finds it more relaxing."
+      },
+      "audio": null
+    },
+    {
+      "id": "16-3-5",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "考试结果出来了，两个人都取得了不错的成绩！",
+      "pinyin": "Kǎoshì jiéguǒ chūlai le, liǎng ge rén dōu qǔdéle búcuò de chéngjì!",
+      "translation": {
+        "en": "The results came out, and both of them did well!"
+      },
+      "audio": null
+    },
+    {
+      "id": "16-3-6",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "老师说，学习没有标准的方法，适合自己的就是好方法。",
+      "pinyin": "Lǎoshī shuō, xuéxí méiyǒu biāozhǔn de fāngfǎ, shìhé zìjǐ de jiùshì hǎo fāngfǎ.",
+      "translation": {
+        "en": "Their teacher said there’s no standard way to study. A good way is one that suits you."
+      },
+      "audio": null
+    },
+    {
+      "id": "16-3-7",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "赵阳想：“下次灵活一点儿，说不定成绩会更好。”",
+      "pinyin": "Zhào Yáng xiǎng: “Xià cì línghuó yìdiǎnr, shuōbudìng chéngjì huì gèng hǎo.”",
+      "translation": {
+        "en": "“If I’m a bit more flexible next time,” thought Zhao Yang, “maybe I’ll do even better.”"
+      },
+      "audio": null
+    },
+    {
+      "id": "16-3-8",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "马克想：“下次做个计划，说不定也不错。”",
+      "pinyin": "Mǎkè xiǎng: “Xià cì zuò ge jìhuà, shuōbudìng yě búcuò.”",
+      "translation": {
+        "en": "“If I make a plan next time,” thought Mark, “maybe that won’t be bad either.”"
+      },
+      "audio": null
+    },
+    {
+      "id": "16-4-1",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "高明约何静星期六去郊区看花，车票买了，饭馆也订了，一切都准备好了。",
+      "pinyin": "Gāo Míng yuē Hé Jìng xīngqīliù qù jiāoqū kàn huā, chē piào mǎi le, fànguǎn yě dìng le, yíqiè dōu zhǔnbèi hǎo le.",
+      "translation": {
+        "en": "Gao Ming asked He Jing to go and see the flowers in the suburbs on Saturday. He bought the tickets and booked a restaurant. Everything was ready."
+      },
+      "audio": null
+    },
+    {
+      "id": "16-4-2",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "可是星期六早上，外面却下起了大雨，出行很不便，他们不得不改变计划。",
+      "pinyin": "Kěshì xīngqīliù zǎoshang, wàimian què xià qǐle dà yǔ, chūxíng hěn búbiàn, tāmen bùdébù gǎibiàn jìhuà.",
+      "translation": {
+        "en": "But on Saturday morning it started pouring with rain. Getting around was difficult, and they had to change their plans."
+      },
+      "audio": null
+    },
+    {
+      "id": "16-4-3",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "高明很失望，何静却笑着说：“没关系，咱们去附近逛逛吧。”",
+      "pinyin": "Gāo Míng hěn shīwàng, Hé Jìng què xiàozhe shuō: “Méi guānxi, zánmen qù fùjìn guàngguang ba.”",
+      "translation": {
+        "en": "Gao Ming was disappointed, but He Jing smiled and said, “Never mind. Let’s have a stroll nearby.”"
+      },
+      "audio": null
+    },
+    {
+      "id": "16-4-4",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "他们走进一条老街，发现了一家有趣的小书店，在里面待了一个上午。",
+      "pinyin": "Tāmen zǒu jìn yì tiáo lǎo jiē, fāxiànle yì jiā yǒuqù de xiǎo shūdiàn, zài lǐmian dāile yí ge shàngwǔ.",
+      "translation": {
+        "en": "They walked into an old street, found an interesting little bookshop, and spent the whole morning there."
+      },
+      "audio": null
+    },
+    {
+      "id": "16-4-5",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "下午，他们回家跟孩子们一起观看了一部老电影，笑得肚子都疼了。",
+      "pinyin": "Xiàwǔ, tāmen huí jiā gēn háizimen yìqǐ guānkànle yí bù lǎo diànyǐng, xiào de dùzi dōu téng le.",
+      "translation": {
+        "en": "In the afternoon they went home and watched an old film with the children, laughing until their stomachs hurt."
+      },
+      "audio": null
+    },
+    {
+      "id": "16-4-6",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "晚上，高明说：“天气我无法改变，不过，今天的安排，我完全接受！”",
+      "pinyin": "Wǎnshang, Gāo Míng shuō: “Tiānqì wǒ wúfǎ gǎibiàn, búguò, jīntiān de ānpái, wǒ wánquán jiēshòu!”",
+      "translation": {
+        "en": "In the evening Gao Ming said, “I can’t change the weather, but I’m completely happy with how today turned out!”"
+      },
+      "audio": null
+    },
+    {
+      "id": "16-4-7",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "要是没下雨，他们也许就不会有这么愉快的一天。",
+      "pinyin": "Yàoshi méi xià yǔ, tāmen yěxǔ jiù bú huì yǒu zhème yúkuài de yì tiān.",
+      "translation": {
+        "en": "If it hadn’t rained, they might not have had such a happy day."
+      },
+      "audio": null
+    }
+  ],
+  "grammarNotes": [
+    {
+      "point": "“把”字句：把 + O + V + 了 · 把 with a finished result",
+      "bookPage": 64,
+      "pattern": "subject + 把 + object + verb + 了",
+      "explanation": "This says that somebody has dealt with a definite thing, and that it’s now done or gone.",
+      "examples": [
+        {
+          "hanzi": "我把牛奶喝了。",
+          "pinyin": "Wǒ bǎ niúnǎi hē le.",
+          "en": "I drank up the milk."
+        },
+        {
+          "hanzi": "你把手机关了吧，要起飞了。",
+          "pinyin": "Nǐ bǎ shǒujī guān le ba, yào qǐfēi le.",
+          "en": "Turn off your phone. We’re about to take off."
+        }
+      ]
+    },
+    {
+      "point": "递进复句“……，并且……” · And also",
+      "bookPage": 66,
+      "pattern": "part 1，并且 + part 2",
+      "explanation": "并且 adds a further action or fact. It’s more formal than 而且.",
+      "examples": [
+        {
+          "hanzi": "他会说汉语，并且说得很好。",
+          "pinyin": "Tā huì shuō Hànyǔ, bìngqiě shuō de hěn hǎo.",
+          "en": "He can speak Chinese, and speaks it very well."
+        },
+        {
+          "hanzi": "请写上你的姓名，并且留下电话号码。",
+          "pinyin": "Qǐng xiě shàng nǐ de xìngmíng, bìngqiě liúxia diànhuà hàomǎ.",
+          "en": "Please write your name and leave your phone number."
+        }
+      ]
+    },
+    {
+      "point": "固定短语“说不定” · Maybe",
+      "bookPage": 68,
+      "pattern": "(subject) + 说不定 + (会) + verb",
+      "explanation": "说不定 gives a guess about something that may well happen.",
+      "examples": [
+        {
+          "hanzi": "别等了，说不定他已经回家了。",
+          "pinyin": "Bié děng le, shuōbudìng tā yǐjīng huí jiā le.",
+          "en": "Don’t wait. He may have gone home already."
+        },
+        {
+          "hanzi": "带上伞吧，说不定会下雨。",
+          "pinyin": "Dài shàng sǎn ba, shuōbudìng huì xià yǔ.",
+          "en": "Take an umbrella. It might rain."
+        }
+      ]
+    },
+    {
+      "point": "关联副词“却” · But; yet",
+      "bookPage": 70,
+      "pattern": "part 1，subject + 却 + verb / adjective",
+      "explanation": "却 marks a contrast or a surprise. It goes after the subject, not before it.",
+      "examples": [
+        {
+          "hanzi": "我等了他一个小时，他却没来。",
+          "pinyin": "Wǒ děngle tā yí ge xiǎoshí, tā què méi lái.",
+          "en": "I waited an hour for him, but he didn’t come."
+        },
+        {
+          "hanzi": "这个菜看起来一般，味道却很好。",
+          "pinyin": "Zhège cài kàn qǐlai yìbān, wèidào què hěn hǎo.",
+          "en": "This dish looks ordinary, but it tastes great."
+        }
+      ]
+    }
+  ],
   "culturalNotes": [],
-  "comprehensionQuestions": [],
+  "comprehensionQuestions": [
+    {
+      "section": "text",
+      "sceneId": "1",
+      "question": "安娜为什么不去上海了？",
+      "options": [
+        "没买到机票",
+        "爸爸妈妈要来",
+        "要考试"
+      ],
+      "explanation": "“爸爸妈妈突然说要来北京看我！”",
+      "id": "h4-16-1",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "1",
+      "question": "上海的旅行推迟到什么时候？",
+      "options": [
+        "寒假",
+        "下个星期",
+        "春天"
+      ],
+      "explanation": "“推迟到寒假吧。”",
+      "id": "h4-16-2",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "2",
+      "question": "客户来电话说什么？",
+      "options": [
+        "会议取消了",
+        "不喜欢新产品",
+        "要多来三个人"
+      ],
+      "explanation": "“说明天早晨要多来三个人。”",
+      "id": "h4-16-3",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "2",
+      "question": "何静让方华怎么调整内容？",
+      "options": [
+        "多介绍公司",
+        "减少材料",
+        "多用几个例子"
+      ],
+      "explanation": "“并且多用几个例子。”",
+      "id": "h4-16-4",
+      "answerIndex": 2
+    },
+    {
+      "section": "text",
+      "sceneId": "3",
+      "question": "马克觉得不做计划怎么样？",
+      "options": [
+        "更有把握",
+        "更轻松",
+        "更累"
+      ],
+      "explanation": "“觉得这样更轻松。”",
+      "id": "h4-16-5",
+      "answerIndex": 1
+    },
+    {
+      "section": "text",
+      "sceneId": "3",
+      "question": "考试结果怎么样？",
+      "options": [
+        "两个人都考得不错",
+        "只有赵阳考得好",
+        "两个人都没通过"
+      ],
+      "explanation": "“两个人都取得了不错的成绩！”",
+      "id": "h4-16-6",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "4",
+      "question": "他们为什么不得不改变计划？",
+      "options": [
+        "下大雨",
+        "没有车票",
+        "饭馆关门了"
+      ],
+      "explanation": "“外面却下起了大雨。”",
+      "id": "h4-16-7",
+      "answerIndex": 0
+    },
+    {
+      "section": "text",
+      "sceneId": "4",
+      "question": "他们上午在哪儿？",
+      "options": [
+        "电影院",
+        "郊区",
+        "书店"
+      ],
+      "explanation": "“发现了一家有趣的小书店，在里面待了一个上午。”",
+      "id": "h4-16-8",
+      "answerIndex": 2
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "他病了，会议＿＿到下个星期。",
+      "options": [
+        "取得",
+        "推迟",
+        "观看"
+      ],
+      "explanation": "推迟 = postpone.",
+      "id": "h4-16-9",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "这么好的机会你没去，太＿＿了！",
+      "options": [
+        "轻松",
+        "可惜",
+        "严格"
+      ],
+      "explanation": "可惜 = it’s a pity.",
+      "id": "h4-16-10",
+      "answerIndex": 1
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "请你说得＿＿一点儿，我没听懂。",
+      "options": [
+        "详细",
+        "失望",
+        "相反"
+      ],
+      "explanation": "详细 = in detail.",
+      "id": "h4-16-11",
+      "answerIndex": 0
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "王老师对学生很＿＿，不允许迟到。",
+      "options": [
+        "有趣",
+        "不便",
+        "严格"
+      ],
+      "explanation": "严格 = strict.",
+      "id": "h4-16-12",
+      "answerIndex": 2
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "没有公交车了，我＿＿走路回家。",
+      "options": [
+        "本来",
+        "并且",
+        "只好"
+      ],
+      "explanation": "只好 = have no choice but to.",
+      "id": "h4-16-13",
+      "answerIndex": 2
+    },
+    {
+      "section": "words",
+      "sceneId": null,
+      "question": "周末我们去商场＿＿了一个下午。",
+      "options": [
+        "约",
+        "逛",
+        "却"
+      ],
+      "explanation": "逛 = stroll, browse.",
+      "id": "h4-16-14",
+      "answerIndex": 1
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "快＿＿药吃了，好好睡一觉。",
+      "options": [
+        "把",
+        "被",
+        "由"
+      ],
+      "explanation": "把 + object + verb + 了.",
+      "id": "h4-16-15",
+      "answerIndex": 0
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "大家都来了，班长＿＿没来。",
+      "options": [
+        "却",
+        "并且",
+        "说不定"
+      ],
+      "explanation": "却 marks a contrast and follows the subject.",
+      "id": "h4-16-16",
+      "answerIndex": 0
+    },
+    {
+      "section": "grammar",
+      "sceneId": null,
+      "question": "你再找找，＿＿就在包里呢。",
+      "options": [
+        "却",
+        "不得不",
+        "说不定"
+      ],
+      "explanation": "说不定 = maybe.",
+      "id": "h4-16-17",
+      "answerIndex": 2
+    }
+  ],
   "shadowingPractice": {
     "enabled": true,
     "mode": "line-by-line"
   },
-  "authoringNote": "Lesson title, word list and order follow New HSK Course 4 (FLTRP). Texts are being written.",
-  "curriculum": "hsk3"
+  "authoringNote": "Original texts and exercises. Lesson order, word list and grammar points follow New HSK Course 4 (FLTRP), Lesson 16.",
+  "curriculum": "hsk3",
+  "textbook": {
+    "name": "新HSK教程4下",
+    "lesson": 16,
+    "page": 62
+  },
+  "scenes": [
+    {
+      "id": "1",
+      "title": {
+        "zh": "上海去不了了",
+        "en": "No trip to Shanghai"
+      }
+    },
+    {
+      "id": "2",
+      "title": {
+        "zh": "多来了三个客户",
+        "en": "Three more customers"
+      }
+    },
+    {
+      "id": "3",
+      "title": {
+        "zh": "两种学习方法",
+        "en": "Two ways of studying"
+      }
+    },
+    {
+      "id": "4",
+      "title": {
+        "zh": "下雨的星期六",
+        "en": "A rainy Saturday"
+      }
+    }
+  ]
 }
