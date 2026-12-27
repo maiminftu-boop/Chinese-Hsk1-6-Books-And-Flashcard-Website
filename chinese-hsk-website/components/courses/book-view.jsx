@@ -40,6 +40,15 @@ export default function BookView({ book }) {
         </div>
       </LevelHero>
 
+      {book.plannedLessons > book.lessons.length ? (
+        <p className="rounded-3xl bg-amber-100 px-5 py-4 font-semibold text-amber-950">
+          {label("moreComing", {
+            n: book.lessons.length,
+            m: book.plannedLessons,
+          })}
+        </p>
+      ) : null}
+
       {volumes.map((volume) => (
         <section key={volume || "all"}>
           {volumes.length > 1 ? (

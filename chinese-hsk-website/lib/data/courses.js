@@ -22,6 +22,12 @@ const standardHsk = [1, 2, 3, 4, 5, 6].map((level) => ({
   source: level <= 2 ? { level, curriculum: "standard" } : null,
 }));
 
+// Books whose lessons are in source-data/boya.
+const BOYA_READY = ["boya-starter-2"];
+
+// How many lessons the printed book has, shown while the rest are being written.
+const BOYA_LESSONS = { "boya-starter-2": 25 };
+
 const boya = [
   ["starter", "初级起步篇", 2],
   ["faster", "准中级加速篇", 2],
@@ -37,7 +43,10 @@ const boya = [
       zh: `${zh} ${volume}`,
       label: volume,
       mascot: "tea",
-      source: null,
+      plannedLessons: BOYA_LESSONS[`boya-${shelf}-${index + 1}`] || 0,
+      source: BOYA_READY.includes(`boya-${shelf}-${index + 1}`)
+        ? { curriculum: "boya" }
+        : null,
     };
   }),
 );

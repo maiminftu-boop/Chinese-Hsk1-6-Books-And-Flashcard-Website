@@ -1,5 +1,7 @@
 import { getCards } from "@/lib/admin/course-lessons";
 import { getManagedHskWords } from "@/lib/admin/course-words";
+import { BOYA_LEVEL, getAllBoyaWords, getBoyaLessons } from "@/lib/data/boya";
+import { findLessonExample } from "@/lib/data/lesson-examples";
 import { HSK_LEVELS } from "@/lib/data/schema";
 
 export const dynamic = "force-dynamic";
@@ -38,6 +40,18 @@ export async function POST(request) {
         : card.id;
       if (!cards.has(key)) cards.set(key, card);
     }
+  }
+  for (const word of getAllBoyaWords()) {
+    const key = `${BOYA_LEVEL}:${word.id}`;
+    if (word.level !== BOYA_LEVEL || !keys.includes(key)) continue;
+    const lesson = getBoyaLessons(word.bookId).find(
+      (item) => item.unitId === word.lesson,
+    );
+    cards.set(key, {
+      ...word,
+      example: findLessonExample(word, lesson?.dialogue) || {},
+      audio: { word: "", example: "" },
+    });
   }
   return Response.json({
     words: keys.map((key) => cards.get(key)).filter(Boolean),

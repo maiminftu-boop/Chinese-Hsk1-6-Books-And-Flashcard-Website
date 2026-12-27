@@ -4,6 +4,7 @@ import {
   getManagedHskSummary,
   getManagedHskWords,
 } from "@/lib/admin/course-words";
+import { BOYA_LEVEL, getAllBoyaWords } from "@/lib/data/boya";
 
 export const dynamic = "force-dynamic";
 
@@ -28,7 +29,10 @@ export default async function VocabularyWordsPage() {
     }),
   );
 
-  const allWords = levelWordsLists.flat();
+  const allWords = [
+    ...levelWordsLists.flat(),
+    ...getAllBoyaWords().filter((word) => word.level === BOYA_LEVEL),
+  ];
 
   return (
     <Suspense

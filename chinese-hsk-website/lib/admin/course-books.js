@@ -1,6 +1,8 @@
 import { getManagedConversationsForLevel } from "@/lib/admin/course-conversations";
 import { getManagedHskWords } from "@/lib/admin/course-words";
+import { getBoyaLessons, getBoyaLessonWords } from "@/lib/data/boya";
 import { BOOKS, getBook } from "@/lib/data/courses";
+import { findLessonExample } from "@/lib/data/lesson-examples";
 
 const withoutLessonNumber = (title = "") =>
   title.replace(/^(第\d+课|Lesson \d+)[：:]\s*/, "");
@@ -8,6 +10,7 @@ const withoutLessonNumber = (title = "") =>
 async function readLessons(book) {
   if (!book?.source) return [];
   const { level, curriculum } = book.source;
+  if (curriculum === "boya") return getBoyaLessons(book.id);
   const conversations = await getManagedConversationsForLevel(level);
   return conversations
     .filter(
@@ -46,6 +49,31 @@ export async function getCourseBook(id) {
   return lessons.length ? { ...book, lessons } : null;
 }
 
+async function readLessonWords(book, conversation) {
+  if (book.source.curriculum === "boya") {
+    return getBoyaLessonWords(book.id, conversation.unitId);
+  }
+  const words = await getManagedHskWords(book.source.level);
+  const wordById = new Map(words.map((word) => [word.id, word]));
+  return (conversation.targetVocabularyIds || [])
+    .map((id) => wordById.get(id))
+    .filter(Boolean);
+}
+
+// Flashcards for one Boya lesson. HSK lessons have their own deck pages.
+export async function getBoyaDeck(bookId, number) {
+  const lesson = await getCourseLesson(bookId, number);
+  if (lesson?.book.source.curriculum !== "boya") return null;
+  return {
+    ...lesson,
+    cards: lesson.words.map((word) => ({
+      ...word,
+      example: findLessonExample(word, lesson.conversation.dialogue) || {},
+      audio: { word: "", example: "" },
+    })),
+  };
+}
+
 export async function getCourseLesson(bookId, number) {
   const book = getBook(bookId);
   const conversations = await readLessons(book);
@@ -54,16 +82,12 @@ export async function getCourseLesson(bookId, number) {
   );
   if (index < 0) return null;
   const conversation = conversations[index];
-  const words = await getManagedHskWords(book.source.level);
-  const wordById = new Map(words.map((word) => [word.id, word]));
+  const words = await readLessonWords(book, conversation);
   return {
     book,
     conversation,
     summary: summarize(conversation),
-    words: (conversation.targetVocabularyIds || [])
-      .map((id) => wordById.get(id))
-      .filter(Boolean)
-      .map((word, index) => ({ ...word, order: index + 1 })),
+    words: words.map((word, index) => ({ ...word, order: index + 1 })),
     next: conversations[index + 1] ? summarize(conversations[index + 1]) : null,
   };
 }

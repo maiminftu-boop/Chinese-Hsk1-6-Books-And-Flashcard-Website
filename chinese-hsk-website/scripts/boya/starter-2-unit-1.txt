@@ -1,0 +1,218 @@
+# 1|飞机晚点了|The plane is late|1
+@ 在机场|At the airport
+马克|林然！没想到在机场能看见你！|Lin Ran! I didn’t expect to see you at the airport!
+林然|马克！我刚才一进门，就听见有人叫我的名字，是你啊！|Mark! As soon as I came in the door I heard someone call my name. So it was you!
+马克|我来送朋友，他坐今天的飞机回英国。你也送人吗？|I came to see a friend off. He’s flying back to the UK today. Are you seeing someone off too?
+林然|不，我是来接人的。我父母和哥哥从泰国旅游回来。|No, I’m here to pick people up. My parents and brother are coming back from a trip to Thailand.
+马克|他们坐的是哪次航班？几点到？|Which flight are they on? What time does it arrive?
+林然|三点十分到。你看，都三点半了，他们还没出来。|It arrives at 3:10. Look, it’s already half past three and they still haven’t come out.
+马克|真奇怪，是不是飞机晚点了？你问工作人员了吗？|How strange. Could the plane be late? Have you asked the staff?
+林然|还没有，我们现在就过去问吧。您好，请帮我查一下，从泰国来的飞机到了吗？|Not yet. Let’s go and ask now. Hello, could you check for me whether the plane from Thailand has arrived?
+工作人员|请等一下……还没到。那边下大雨，飞机要晚点一个小时。|One moment, please… Not yet. It’s raining hard there, so the plane will be an hour late.
+马克|别着急，我们先去喝杯咖啡，我跟你一起等。|Don’t worry. Let’s go for a coffee first. I’ll wait with you.
+@ 马克的日记|Mark’s diary
+短文|九月十二日，星期六，晴转阴。|Saturday, September 12. Sunny, then overcast.
+短文|今天我去机场送朋友，他的飞机是中午一点正点起飞的。|Today I went to the airport to see a friend off. His plane took off on time at one in the afternoon.
+短文|送完朋友，我在机场吃了午饭，买了几本书，正要回家的时候，遇到了林然。|After seeing him off, I had lunch at the airport and bought a few books. I was about to go home when I ran into Lin Ran.
+短文|她来接父母和哥哥，可是他们的航班晚点了。|She had come to pick up her parents and brother, but their flight was late.
+短文|四点多，飞机到了。林然一看见父亲和母亲，就高兴地跑了过去。|The plane arrived after four. As soon as Lin Ran saw her father and mother, she ran over happily.
+短文|我都两年没回国了，看着他们一家人，我也很想家。|I haven’t been back home for two years now. Watching the family together, I felt homesick too.
+短文|今年放假的时候，我一定要找机会回去看看我父母。|When the holidays come this year, I must find a chance to go back and see my parents.
+短文|晚上到家以后，我把今天的事儿都写在了日记里。|When I got home in the evening, I wrote about the whole day in my diary.
+! 一……就…… · As soon as|3|(S₁) 一 + verb，(S₂) 就 + verb|The second action follows right after the first. The two verbs can share one subject or have different ones.
+- 我一下课就去食堂吃饭。|I go to the canteen to eat as soon as class is over.
+- 老师一进来，大家就不说话了。|As soon as the teacher came in, everyone stopped talking.
+! 都……了 · Already|4|都 + time / number / age + 了|都 here means “already”. The speaker feels that it is late, a lot, or a long time.
+- 都十点了，你怎么还不起床？|It’s already ten. Why aren’t you up yet?
+- 我都给他打了三次电话了，他没接。|I’ve already called him three times, and he hasn’t answered.
+! 是……的 · Stressing time, place, manner or purpose|4|S + 是 + time / place / manner / purpose + V + (O) + 的|Use this when both people know that something happened, and you want to stress when, where, how or why. For “not”, say 不是……的.
+- 我是昨天晚上到上海的。|It was last night that I got to Shanghai.
+- 她不是坐火车来的，是开车来的。|She didn’t come by train. She drove.
+? t1|林然为什么去机场？|接父母和哥哥*|送朋友|自己去旅游|“我是来接人的。”
+? t1|三点半的时候，飞机到了吗？|还没到*|已经到了|不知道|工作人员说：“还没到。”
+? t1|飞机为什么晚点？|那边下大雨*|飞机坏了|人太多|“那边下大雨，飞机要晚点一个小时。”
+? t2|马克的朋友是几点走的？|一点*|三点十分|四点多|“他的飞机是中午一点正点起飞的。”
+? t2|马克为什么想家？|两年没回国了*|朋友走了|飞机晚点了|“我都两年没回国了。”
+? w|他每天晚上都写＿＿。|日记*|航班|机会|日记 = diary.
+? w|明天我朋友来北京，我要去机场＿＿他。|接*|送|查|接 = meet someone who is arriving.
+? w|飞机是＿＿到的，一分钟都没晚。|正点*|晚点|起飞|正点 = on time.
+? w|昨天我在书店＿＿了一个老同学。|遇到*|起飞|进门|遇到 = run into.
+? w|今天是＿＿天，看不见太阳。|阴*|晴|转|阴 = overcast.
+? g|他＿＿到家＿＿开始做饭。|一……就……*|都……了|是……的|一……就…… = as soon as.
+? g|＿＿十二点了，快睡觉吧！|都*|就|一|都……了 = already.
+? g|哪个句子问“什么时候来”？|你是什么时候来的？*|你是坐什么来的？|你是跟谁来的？|是……的 stresses the part right after 是.
+# 2|我想搬到外面去|I want to move off campus|8
+@ 找房子|Looking for a flat
+许安|安娜，好几天没看见你了，在忙什么呢？|Anna, I haven’t seen you for days. What have you been up to?
+安娜|我在看房子，想从宿舍搬到外面去住。|I’ve been looking at flats. I want to move out of the dorm and live off campus.
+许安|宿舍离教室那么近，走路五分钟就到，你为什么要搬？|The dorm is so close to the classrooms, only five minutes on foot. Why do you want to move?
+安娜|住学校方便是方便，可是没有厨房，不能自己做饭。|Living on campus is convenient, but there’s no kitchen, so I can’t cook for myself.
+许安|外面的房租比学校的贵多了，你不怕花钱吗？|Rent outside is much higher than at school. Don’t you mind spending the money?
+安娜|钱不是主要的问题。宿舍周围住的都是外国人，我们天天说英语。|Money isn’t the main problem. Everyone living around me in the dorm is foreign, and we speak English every day.
+许安|我明白了，你是想多练习汉语。这样对学习很有好处。|I see. You want to practise Chinese more. That will be very good for your studies.
+安娜|对啊！你要是看见合适的房子，一定帮我注意一下。|Exactly! If you see a suitable flat, please keep an eye out for me.
+许安|我姐姐就在一家中介公司上班，我现在就给她打电话。|My sister works at a letting agency. I’ll call her right now.
+@ 安娜的新想法|Anna’s new idea
+短文|上个周末，安娜去看了一位老同学。|Last weekend Anna visited an old classmate.
+短文|一见面，安娜就发现，他的汉语进步得非常快。|As soon as they met, Anna noticed how fast his Chinese had improved.
+短文|半年以前，两个人的水平一样，现在同学说得比她流利多了。|Half a year ago the two were at the same level. Now he speaks much more fluently than she does.
+短文|原来，他早就从学校搬出去了，跟一家中国人住在一起。|It turned out that he had moved off campus long ago and was living with a Chinese family.
+短文|他们每天一起吃饭、聊天儿，他的听说水平越来越高。|They eat and chat together every day, and his listening and speaking keep getting better.
+短文|安娜听了，也想搬家。她打算租一套小公寓，最好有厨房，离学校也不要太远。|When Anna heard this, she wanted to move too. She plans to rent a small apartment, ideally with a kitchen and not too far from school.
+! 离 · Distance from|10|A 离 B + (很 / 不 …) 远 / 近|离 comes between two places and tells how far apart they are. Don’t use 从 here.
+- 我家离地铁站很近。|My home is close to the underground station.
+- 这儿离机场有三十公里。|It’s thirty kilometres from here to the airport.
+! “比”字句 · Comparing with 比|10|A 比 B + adj. (+ 多了)|A is more … than B. Add 多了 for “much more”. Don’t put 很 before the adjective. With a verb, use V 得 + 比 B + adj.
+- 今天比昨天冷多了。|Today is much colder than yesterday.
+- 弟弟跑得比我快。|My younger brother runs faster than I do.
+! 以前 · Before, ago|11|time / verb phrase + 以前|After a point in time or an action, 以前 means “before”. After a length of time, it means “ago”. On its own it means “in the past”.
+- 睡觉以前，我喜欢看一会儿书。|I like to read for a while before I go to sleep.
+- 三年以前，这儿还没有地铁。|Three years ago there was no underground here.
+? t1|安娜现在住在哪儿？|学校宿舍*|外面的公寓|朋友家|“想从宿舍搬到外面去住。”
+? t1|安娜为什么想搬家？最主要的原因是什么？|想多练习汉语*|房租太贵|离教室太远|“你是想多练习汉语。”
+? t1|谁在中介公司工作？|许安的姐姐*|许安|安娜的同学|“我姐姐就在一家中介公司上班。”
+? t2|老同学的汉语为什么进步很快？|他跟中国人住在一起*|他每天看书|他有很多老师|“跟一家中国人住在一起。”
+? t2|安娜想租什么样的房子？|有厨房、离学校不太远的*|很大、很便宜的|在学校里的|“最好有厨房，离学校也不要太远。”
+? w|这件衣服太大了，不＿＿。|合适*|流利|方便|合适 = suitable.
+? w|这套公寓的＿＿是一个月三千块。|房租*|厨房|水平|房租 = rent.
+? w|多喝水对身体有＿＿。|好处*|进步|周围|好处 = benefit.
+? w|他的汉语说得很＿＿，像中国人一样。|流利*|合适|主要|流利 = fluent.
+? w|学校＿＿有很多饭馆。|周围*|以前|水平|周围 = around.
+? g|我的房间＿＿她的大。|比*|离|对|A 比 B + adjective.
+? g|图书馆＿＿宿舍不远。|离*|从|比|离 gives the distance between two places.
+? g|哪个句子是对的？|他比我高多了。*|他比我很高。|他比我高很。|很 cannot go in a 比 sentence. Use 多了.
+? g|来中国＿＿，我不会用筷子。|以前*|以后|离|以前 = before.
+# 3|她穿着一件黄衬衫|She is wearing a yellow shirt|14
+@ 找妹妹|Looking for a sister
+何静|警察先生，请您帮帮我！我和妹妹走散了。|Officer, please help me! My sister and I got separated.
+警察|您别着急，坐着慢慢说。你们是在哪儿走散的？|Don’t worry. Sit down and take your time. Where did you lose each other?
+何静|就在火车站南门。我去买水，回来她就不见了。|Right at the south gate of the station. I went to buy water, and when I came back she was gone.
+警察|是什么时候的事儿？|When was that?
+何静|上午十点左右，都过去一个小时了。|About ten this morning. It’s been an hour already.
+警察|她今年多大？长{zhǎng}什么样子？|How old is she? What does she look like?
+何静|十七八岁，个子挺高的，一米七左右。长头发，大眼睛。|Seventeen or eighteen. She’s quite tall, about 1.7 metres, with long hair and big eyes.
+警察|今天她穿着什么衣服？|What is she wearing today?
+何静|她穿着一件黄衬衫和一条牛仔裤，还背着一个黑色的包。|She’s wearing a yellow shirt and jeans, and carrying a black bag on her back.
+警察|她对北京熟悉吗？|Does she know Beijing well?
+何静|不熟悉，她刚来北京不久，手机也没电了。|No, she hasn’t been in Beijing long, and her phone is out of battery too.
+警察|明白了，我们现在就去找。您在这儿等着，别走远了。|I see. We’ll go and look for her now. Wait here and don’t go far.
+@ 寻物启事|Lost property notice
+短文|寻物启事|Lost property notice
+短文|昨天（十月八日）中午十二点左右，我在学校南操场跑步的时候，丢了一个红色的包。|Yesterday (October 8), at about twelve noon, I lost a red bag while I was running on the south sports ground.
+短文|包不大，上面画着一只小猫。|The bag isn’t big, and it has a kitten on it.
+短文|里面有两支笔、三四个本子，还有我的学生证。|Inside are two pens, three or four notebooks and my student card.
+短文|本子里有我一个学期的笔记，对我非常重要。|The notebooks hold my notes for a whole term and are very important to me.
+短文|请拾到者跟我联系。您可以打电话，或者把包送到三号楼一层。|If you find it, please contact me. You can call, or bring the bag to the first floor of Building 3.
+短文|非常感谢！|Thank you very much!
+短文|马克，十月九日|Mark, October 9
+! 概数表达法 · Approximate numbers|17|两三 / 十几 / 二十多 + mw. (+ n.)；num. + mw. + 左右|Put two neighbouring numbers together, add 多 or 几 to a round number, or put 左右 after the whole amount.
+- 我们班有二十多个学生。|There are more than twenty students in our class.
+- 从这儿到学校要走十分钟左右。|It takes about ten minutes to walk from here to school.
+! 着 · A state that continues|17|V + 着 + O；V₁ + 着 + V₂|V 着 describes how someone is dressed or a state that goes on. V₁ 着 V₂ says how the main action is done.
+- 她手里拿着一本书。|She is holding a book.
+- 别躺着看手机，对眼睛不好。|Don’t look at your phone lying down. It’s bad for your eyes.
+! 存在句（1） · There is … in a place|18|place + 有 + thing / person|Start with the place, then 有, then what is there. You don’t need 在 at the beginning.
+- 桌子上有一杯咖啡。|There’s a cup of coffee on the table.
+- 学校旁边有两家书店。|There are two bookshops next to the school.
+? t1|何静和妹妹是在哪儿走散的？|火车站南门*|学校操场|机场|“就在火车站南门。”
+? t1|妹妹有多高？|一米七左右*|一米六左右|一米八左右|“个子挺高的，一米七左右。”
+? t1|妹妹今天穿着什么？|黄衬衫和牛仔裤*|红衬衫和裙子|黑衬衫和牛仔裤|“她穿着一件黄衬衫和一条牛仔裤。”
+? t2|马克丢了什么？|一个红色的包*|一只小猫|一个手机|“丢了一个红色的包。”
+? t2|拾到包的人应该怎么做？|打电话或者送到三号楼*|送到南操场|交给警察|“您可以打电话，或者把包送到三号楼一层。”
+? w|你有铅笔＿＿钢笔吗？借我用用。|或者*|左右|不久|或者 = or.
+? w|他＿＿很高，喜欢打篮球。|个子*|头发|样子|个子 = height, build.
+? w|到了上海，请马上跟我＿＿。|联系*|感谢|走散|联系 = contact.
+? w|他毕业＿＿就结婚了。|不久*|左右|里面|不久 = not long (after).
+? w|我买了三＿＿笔。|支*|件|条|支 is the measure word for pens.
+? g|妈妈笑＿＿说：“快来吃饭吧！”|着*|了|过|V₁ 着 V₂: she says it while smiling.
+? g|“他二十多岁”是什么意思？|他可能二十三岁*|他二十岁|他三十岁|二十多 = more than twenty but under thirty.
+? g|哪个句子是对的？|教室里有很多学生。*|很多学生有教室里。|有教室里很多学生。|place + 有 + people.
+# 4|美国没有这么多自行车|There aren’t this many bikes in the US|20
+@ 两个国家|Two countries
+何静|马克，你去过美国，也在中国住了不短的时间，这两个国家一样吗？|Mark, you’ve been to the US and you’ve lived in China for quite a while. Are the two countries the same?
+马克|有的地方一样，有的地方不一样。|In some ways they are, and in some ways they aren’t.
+何静|哪些地方一样？|How are they the same?
+马克|比如说，两个国家的面积都很大，从东边到西边，坐飞机要好几个小时。|For example, both cover a huge area. It takes hours to fly from east to west.
+何静|不一样的地方呢？|And the differences?
+马克|美国的人口没有中国这么多，历史也没有中国这么长。|The US doesn’t have as many people as China, and its history isn’t as long.
+何静|中国还是发展中国家，经济也没有美国那么发达。|China is still a developing country, and its economy isn’t as developed as America’s.
+马克|对，美国是发达国家，不过中国发展得比很多国家都快。|Right, the US is a developed country. But China is developing faster than many countries.
+何静|人们的生活习惯一样吗？|Do people have the same habits?
+马克|不太一样。美国没有这么多自行车，很多人上班、上学都开车。|Not really. The US doesn’t have this many bikes. Many people drive to work or school.
+何静|我也想学开车，可是在北京，坐地铁比开车快！|I’d like to learn to drive too, but in Beijing the underground is faster than driving!
+@ 中国的“大”和“多”|China: big and many
+短文|到中国以后，我最早学会的两个字是“大”和“多”。|After I came to China, the first two characters I learned were 大 (big) and 多 (many).
+短文|中国有十四亿人，城市里到处都很热闹。|China has 1.4 billion people, and its cities are lively everywhere.
+短文|上班和下班的时候，路上的汽车一辆接着一辆，像长长的河流一样，非常壮观。|When people go to and from work, cars follow one another along the roads like a long river. It’s quite a sight.
+短文|中国菜的种类也多，有名的菜系就有八个，有的辣，有的甜。|There are many kinds of Chinese food too. There are eight famous cuisines alone. Some are spicy and some are sweet.
+短文|中国的历史有几千年，所以名胜古迹特别多，一年都看不完。|China’s history goes back thousands of years, so there are so many famous sights that a year isn’t enough to see them all.
+短文|中国有五十六个民族，汉族人最多，别的五十五个是少数民族。|China has 56 ethnic groups. The Han are the largest, and the other 55 are ethnic minorities.
+短文|只有少数地方我去过，以后我要慢慢看。|I’ve been to only a small number of places. I’ll see the rest little by little.
+! A和B一样 · A is the same as B|22|A 和 B 一样 (+ adj.)|Two things are the same. Add an adjective to say in what way: 一样高 “as tall as”. For “not”, say 不一样.
+- 我的手机和你的一样。|My phone is the same as yours.
+- 姐姐和妈妈一样高。|My elder sister is as tall as my mum.
+! 有的……有的…… · Some …, some …|23|有的 (+ n.) …，有的 (+ n.) …|Use this to describe parts of a group. It usually goes at the beginning, not after the verb.
+- 公园里有的人在跑步，有的人在唱歌。|In the park, some people are running and some are singing.
+- 这些书有的是中文的，有的是英文的。|Some of these books are in Chinese and some are in English.
+! A没有B（这么 / 那么）+ adj. · Not as … as|23|A 没有 B (+ 这么 / 那么) + adj.|This is the negative of A 比 B. 这么 points to something near, and 那么 to something farther away.
+- 今天没有昨天热。|Today isn’t as hot as yesterday.
+- 我的房间没有你的这么大。|My room isn’t as big as yours.
+! 像……一样 · Like|23|像 + n. + 一样 (+ adj.)|Use this to say that one thing looks or acts like another.
+- 她唱得很好听，像鸟儿一样。|She sings beautifully, like a bird.
+- 这儿像公园一样漂亮。|This place is as beautiful as a park.
+? t1|中国和美国一样的地方是什么？|面积都很大*|人口都很多|历史都很长|“两个国家的面积都很大。”
+? t1|在美国，很多人怎么上班？|开车*|骑自行车|坐地铁|“很多人上班、上学都开车。”
+? t1|何静觉得在北京怎么走最快？|坐地铁*|开车|骑车|“坐地铁比开车快！”
+? t2|“像长长的河流一样”说的是什么？|路上的汽车*|城市里的人|中国的历史|“路上的汽车一辆接着一辆，像长长的河流一样。”
+? t2|中国有多少个少数民族？|五十五个*|五十六个|八个|“别的五十五个是少数民族。”
+? w|这个城市的＿＿是一千万。|人口*|面积|种类|人口 = population.
+? w|春天来了，公园里＿＿都是花。|到处*|比如说|少数|到处 = everywhere.
+? w|这家商店水果的＿＿很多。|种类*|民族|河流|种类 = kind, type.
+? w|我爸爸每天六点＿＿，七点到家。|下班*|上班|上学|下班 = finish work.
+? w|北京有很多＿＿，你应该去看看。|名胜古迹*|发展中国家|少数民族|名胜古迹 = famous sights and historical places.
+? g|我＿＿哥哥那么高。|没有*|不比|和|A 没有 B 那么 + adjective.
+? g|下课以后，＿＿同学去图书馆，＿＿同学去吃饭。|有的……有的……*|又……又……|一……就……|有的……有的…… = some …, some ….
+? g|这个孩子说话＿＿大人＿＿。|像……一样*|比……一样|没有……一样|像……一样 = like.
+? g|哪个句子是对的？|这本书和那本书一样贵。*|这本书比那本书一样贵。|这本书一样贵和那本书。|A 和 B 一样 + adjective.
+# 5|这家餐厅的菜不错|The food at this restaurant is good|26
+@ 吃晚饭|Having dinner
+服务员|三位都吃好了吗？还要不要再点一些菜？|Has everyone finished? Would you like to order anything else?
+安娜|不用了，我们都吃饱了，谢谢！|No, thank you. We’re all full.
+林然|马克，这家餐厅真不错，你是怎么知道的？|Mark, this restaurant is really good. How did you find out about it?
+马克|是中国朋友告诉我的。以前我偶尔来，现在经常来。|A Chinese friend told me. I used to come occasionally, and now I come often.
+安娜|这么说，你每天都在饭馆吃饭？|So you eat at restaurants every day?
+马克|不是，一个星期两三次。别的时候，我自己做饭。|No, two or three times a week. The rest of the time I cook for myself.
+林然|你自己做饭？我还是第一次听说！你会做什么？|You cook? That’s the first I’ve heard of it! What can you make?
+马克|我做的饭没有饭馆的好吃，不过我煮方便面煮得比谁都快。|My food isn’t as good as a restaurant’s, but I can cook instant noodles faster than anyone.
+安娜|哈哈，煮方便面也算做饭吗？|Haha, does cooking instant noodles count as cooking?
+@ 新开的火锅店|The new hotpot place
+短文|都周五晚上了，我的肚子早就饿了，不想再吃食堂。|It was Friday night already. I had been hungry for a long time and didn’t want to eat at the canteen again.
+短文|许安告诉我，学校南边有一家火锅店，是最近刚开张的，女士的酒水免费。|Xu An told me there was a hotpot restaurant south of the school. It had just opened, and drinks were free for women.
+短文|我一听，就给林然打了电话，因为吃火锅跟朋友一起去最有意思。|As soon as I heard that, I called Lin Ran, because hotpot is most fun with friends.
+短文|那家店离学校不远，我们走了十多分钟就到了。|The place isn’t far from school. We got there after a walk of ten minutes or so.
+短文|里面有二十几张桌子，环境很好，墙上还画着中国画儿。|There are twenty-odd tables inside, the setting is pleasant, and there are Chinese paintings on the walls.
+短文|服务员笑着给我们送来菜单，态度很好，价钱也公道。|The waiter brought us the menu with a smile. The service was good, and the prices were fair.
+短文|就是菜太辣了，我一边吃一边喝水，最后肚子里都是水！|The only problem was that the food was too spicy. I kept drinking water while I ate, and in the end my stomach was full of water!
+! 单元小结：说时间 · Review: talking about time|29|一……就…… / 都……了 / 是……的 / ……以前|These patterns from Lessons 1 and 2 say that something happened right away, is already late, happened at a certain time, or happened before something else.
+- 我一起床就喝一杯水。|I drink a glass of water as soon as I get up.
+- 这家店是去年开的，去年以前这儿是一家书店。|This shop opened last year. Before that, it was a bookshop.
+! 单元小结：比一比 · Review: comparing|29|A 比 B + adj. / A 没有 B + adj. / A 和 B 一样 + adj. / 像……一样|Use 比 for “more than”, 没有 for “not as … as”, 和……一样 for “the same as”, and 像……一样 for “like”.
+- 火锅比方便面好吃多了。|Hotpot is much tastier than instant noodles.
+- 学校的食堂没有这家餐厅贵。|The school canteen isn’t as expensive as this restaurant.
+! 单元小结：说人和地方 · Review: describing people and places|29|离 / place + 有 / V + 着 / 有的……有的…… / 左右、多、几|These patterns say how far apart places are, what is in a place, what state something is in, and about how many there are.
+- 我家离公司不远，走路二十分钟左右。|My home isn’t far from the office, about twenty minutes on foot.
+- 餐厅里坐着很多人，有的在喝茶，有的在聊天儿。|Many people are sitting in the restaurant. Some are drinking tea and some are chatting.
+? t1|他们还要点菜吗？|不要，都吃饱了*|要，还没吃饱|要点一些酒水|“我们都吃饱了。”
+? t1|马克是怎么知道这家餐厅的？|朋友告诉他的*|自己找到的|林然告诉他的|“是中国朋友告诉我的。”
+? t1|马克做什么最快？|煮方便面*|做中国菜|做火锅|“我煮方便面煮得比谁都快。”
+? t2|火锅店为什么女士很喜欢去？|酒水免费*|菜不辣|离地铁很近|“女士的酒水免费。”
+? t2|“我”觉得那家店哪儿不好？|菜太辣*|价钱太贵|服务员态度不好|“就是菜太辣了。”
+? w|我＿＿去看电影，一年一两次。|偶尔*|经常|早|偶尔 = occasionally.
+? w|这家店的东西不贵，＿＿很公道。|价钱*|态度|环境|价钱 = price.
+? w|孩子不用买票，是＿＿的。|免费*|开张|公道|免费 = free of charge.
+? w|他吃了三碗饭，已经＿＿了。|饱*|辣|煮|饱 = full.
+? w|那边来了几＿＿客人。|位*|家|支|位 is the polite measure word for people.
+? g|我＿＿听＿＿知道是他。|一……就……*|都……了|有的……有的……|一……就…… = as soon as.
+? g|我家＿＿学校很近。|离*|比|跟|A 离 B 远 / 近.
+? g|火车＿＿飞机快。|没有*|离|像|A 没有 B + adjective = not as … as.
+? g|“这双鞋是在上海买的。”问的是什么？|在哪儿买的？*|什么时候买的？|跟谁买的？|是……的 stresses the place here.

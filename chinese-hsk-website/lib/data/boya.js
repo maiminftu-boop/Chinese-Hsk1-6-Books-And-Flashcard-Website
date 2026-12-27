@@ -1,0 +1,32 @@
+import starter2 from "@/source-data/boya/boya-starter-2.json";
+
+// Built by scripts/boya/build.py. A word that HSK also teaches with the same
+// meaning keeps its HSK level and id, so progress is shared between books.
+// The other words use the level "boya".
+const files = { "boya-starter-2": starter2 };
+
+export const BOYA_LEVEL = "boya";
+
+export function getBoyaLessons(bookId) {
+  const file = files[bookId];
+  if (!file) return [];
+  return file.lessons.map((lesson) => ({
+    ...lesson,
+    curriculum: "boya",
+    targetVocabularyIds: file.words
+      .filter((word) => word.lesson === lesson.unitId)
+      .map((word) => word.id),
+  }));
+}
+
+export function getBoyaLessonWords(bookId, number) {
+  return (files[bookId]?.words || []).filter(
+    (word) => word.lesson === Number(number),
+  );
+}
+
+export function getAllBoyaWords() {
+  return Object.entries(files).flatMap(([bookId, file]) =>
+    file.words.map((word) => ({ ...word, bookId })),
+  );
+}

@@ -11,6 +11,9 @@ export const snacks = {
   6: { hanzi: "糖葫芦", pinyin: "tánghúlu", tint: "#ffd9d6" },
 };
 
+// The Boya books. Kept apart from the snacks because it is not an HSK level.
+export const tea = { hanzi: "绿茶", pinyin: "lǜchá", tint: "#d9f2dd" };
+
 const line = {
   stroke: INK,
   strokeWidth: 4,
@@ -171,6 +174,7 @@ function Tea() {
 
 const shapes = {
   tea: Tea,
+  boya: Tea,
   1: Bao,
   2: Jiaozi,
   3: Tangyuan,
@@ -179,7 +183,7 @@ const shapes = {
   6: Tanghulu,
 };
 // Where the middle of the face sits on each snack.
-const faceY = { tea: 72, 1: 72, 2: 78, 3: 54, 4: 74, 5: 62, 6: 63 };
+const faceY = { tea: 72, boya: 72, 1: 72, 2: 78, 3: 54, 4: 74, 5: 62, 6: 63 };
 
 function Face({ mood, y }) {
   const thin = { ...line, strokeWidth: 3.5, fill: "none" };

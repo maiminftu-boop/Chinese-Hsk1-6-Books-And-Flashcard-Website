@@ -590,7 +590,7 @@ export default function VocabularyStudio({ allWords = [] }) {
                       {/* Badges & Actions */}
                       <div className="flex items-center gap-2.5 self-end sm:self-auto shrink-0">
                         <span className="rounded-md border border-slate-200 bg-white px-2 py-0.5 text-[11px] font-black text-slate-700">
-                          HSK {word.level}
+                          {word.level === "boya" ? "Boya" : `HSK ${word.level}`}
                         </span>
 
                         {cat.isHard ? (
@@ -624,12 +624,14 @@ export default function VocabularyStudio({ allWords = [] }) {
                         </button>
 
                         {/* Link to detail page */}
-                        <Link
-                          href={`/hsk/${word.level}/word/${word.id}`}
-                          className="rounded-lg border border-slate-200 bg-white px-2.5 py-1 text-xs font-bold text-slate-600 hover:border-teal-400 hover:text-teal-700 transition"
-                        >
-                          &rarr;
-                        </Link>
+                        {word.level === "boya" ? null : (
+                          <Link
+                            href={`/hsk/${word.level}/word/${word.id}`}
+                            className="rounded-lg border border-slate-200 bg-white px-2.5 py-1 text-xs font-bold text-slate-600 hover:border-teal-400 hover:text-teal-700 transition"
+                          >
+                            &rarr;
+                          </Link>
+                        )}
                       </div>
                     </div>
                   );

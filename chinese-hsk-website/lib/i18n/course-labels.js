@@ -32,6 +32,11 @@ const LABELS = {
   lesson: ["Lesson {n}", "Bài {n}"],
   wordCount: ["{n} words", "{n} từ"],
   upNext: ["Study now", "Học bài này"],
+  moreComing: [
+    "Lessons 1 to {n} are ready. The book has {m} lessons, and the rest are on their way.",
+    "Đã có bài 1 đến {n}. Sách có {m} bài, các bài sau đang được soạn tiếp.",
+  ],
+  backToLesson: ["Back to the lesson", "Quay lại bài học"],
   done: ["Done", "Đã xong"],
   allBooks: ["All textbooks", "Các giáo trình"],
   allLessons: ["All lessons in this book", "Mục lục quyển này"],

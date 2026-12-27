@@ -7,7 +7,22 @@ import { useAuth } from "@/components/auth/auth-provider";
 import { useLanguage } from "@/components/language/language-provider";
 import { getLocalizedMeaning } from "@/lib/i18n/dictionaries";
 import { usePersistentProgress } from "@/lib/progress/use-progress";
-import { hasWord, toggleWord } from "@/lib/progress/words";
+import { hasWord, toggleWord, wordKey } from "@/lib/progress/words";
+
+// Words that only a Boya book teaches have no page of their own.
+const hasPage = (word, level) => (word.level || level) !== "boya";
+
+function WordLink({ word, level, className, children }) {
+  if (!hasPage(word, level)) return <span>{children}</span>;
+  return (
+    <Link
+      href={`/hsk/${word.level || level}/word/${word.id}`}
+      className={className}
+    >
+      {children}
+    </Link>
+  );
+}
 
 export default function VocabularyList({ words = [], level }) {
   const { lang, tr } = useLanguage();
@@ -96,7 +111,7 @@ export default function VocabularyList({ words = [], level }) {
 
               return (
                 <div
-                  key={`m-${word.id}`}
+                  key={`m-${wordKey(word, level)}`}
                   className="rounded-2xl border border-slate-200 bg-white p-4 shadow-2xs space-y-3"
                 >
                   <div className="flex items-start justify-between gap-3">
@@ -104,17 +119,14 @@ export default function VocabularyList({ words = [], level }) {
                       <span className="grid h-7 w-7 place-items-center rounded-lg bg-slate-100 text-xs font-black text-slate-500 shrink-0">
                         {word.order}
                       </span>
-                      <Link
-                        href={`/hsk/${level}/word/${word.id}`}
-                        className="group"
-                      >
+                      <WordLink word={word} level={level} className="group">
                         <span className="hanzi-display block text-3xl font-black text-slate-950 group-hover:text-teal-700">
                           {word.hanzi}
                         </span>
                         <span className="block text-sm font-bold text-teal-700">
                           {word.pinyin}
                         </span>
-                      </Link>
+                      </WordLink>
                     </div>
 
                     <div className="flex items-center gap-2 shrink-0">
@@ -168,12 +180,16 @@ export default function VocabularyList({ words = [], level }) {
 
                   {/* Bottom Actions Row */}
                   <div className="flex items-center justify-between pt-1">
-                    <Link
-                      href={`/hsk/${level}/word/${word.id}`}
-                      className="text-xs font-black text-teal-700 hover:underline"
-                    >
-                      {tr("wordDetails")} →
-                    </Link>
+                    {hasPage(word, level) ? (
+                      <Link
+                        href={`/hsk/${word.level || level}/word/${word.id}`}
+                        className="text-xs font-black text-teal-700 hover:underline"
+                      >
+                        {tr("wordDetails")} →
+                      </Link>
+                    ) : (
+                      <span />
+                    )}
 
                     <button
                       type="button"
@@ -215,15 +231,16 @@ export default function VocabularyList({ words = [], level }) {
                   : tr("englishTranslationComingSoon"));
               return (
                 <div
-                  key={word.id}
+                  key={wordKey(word, level)}
                   className="grid grid-cols-[64px_1.2fr_1fr_120px_100px] items-center gap-3 border-b border-slate-100 px-4 py-3.5 last:border-b-0"
                 >
                   <span className="text-sm font-black text-slate-400">
                     {word.order}
                   </span>
 
-                  <Link
-                    href={`/hsk/${level}/word/${word.id}`}
+                  <WordLink
+                    word={word}
+                    level={level}
                     className="group rounded-xl transition"
                   >
                     <span className="hanzi-display block text-3xl font-black text-slate-950 group-hover:text-teal-700">
@@ -232,7 +249,7 @@ export default function VocabularyList({ words = [], level }) {
                     <span className="block text-sm font-bold text-teal-700">
                       {word.pinyin}
                     </span>
-                  </Link>
+                  </WordLink>
 
                   <div className="text-sm font-semibold leading-5 text-slate-600">
                     <span dir={lang === "ar" ? "rtl" : "ltr"} className="block">

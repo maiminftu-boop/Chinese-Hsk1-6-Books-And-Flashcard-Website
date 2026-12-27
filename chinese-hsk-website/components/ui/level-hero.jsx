@@ -1,8 +1,8 @@
-import { Mascot, snacks } from "@/components/ui/mascot";
+import { Mascot, snacks, tea } from "@/components/ui/mascot";
 
 // Heading block shared by every page that belongs to one HSK level.
 export function LevelHero({ level, title, text, children, aside }) {
-  const snack = snacks[level] || snacks[1];
+  const snack = level === "tea" ? tea : snacks[level] || snacks[1];
   return (
     <section
       className="flex flex-col gap-6 rounded-[2rem] p-6 sm:p-8 lg:flex-row lg:items-center lg:justify-between lg:p-10"

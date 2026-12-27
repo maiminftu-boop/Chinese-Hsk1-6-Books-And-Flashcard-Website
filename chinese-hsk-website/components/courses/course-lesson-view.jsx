@@ -109,9 +109,13 @@ export default function CourseLessonView({
 
       <div hidden={step !== "words"} className="space-y-4">
         <Link
-          href={`/flashcards/hsk/${level}/lesson/${
-            curriculum === "hsk3" ? "" : "standard-"
-          }${summary.number}`}
+          href={
+            curriculum === "boya"
+              ? `/courses/${book.id}/${summary.number}/flashcards`
+              : `/flashcards/hsk/${level}/lesson/${
+                  curriculum === "hsk3" ? "" : "standard-"
+                }${summary.number}`
+          }
           className="inline-flex min-h-11 items-center rounded-full bg-slate-900 px-5 text-sm font-black text-white"
         >
           {label("flashcards", { n: words.length })}
