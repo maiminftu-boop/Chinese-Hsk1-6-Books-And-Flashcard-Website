@@ -1,0 +1,119 @@
+# 1|生活的疑问|Life’s questions|2
+@ 外婆的本子|Grandma’s notebook
+短文|整理外婆的房间时，我在一个铁盒子里发现了一个旧本子。|While tidying Grandma’s room, I found an old notebook in a tin box.
+短文|第一页上写着题目：《生活的疑问》。|On the first page was a title: “Life’s Questions”.
+短文|每一页都只有几个问题，没有答案。|Every page held just a few questions and no answers.
+短文|我坐在地上，一篇一篇地念了起来。|I sat on the floor and began to read them out, one by one.
+短文|“六岁：蜘蛛每天织网，它累不累？造桥的人怎么知道桥不会掉下来？”|“Aged six: Spiders weave webs every day. Don’t they get tired? How do people who build bridges know they won’t fall down?”
+短文|“七岁：为什么爸爸的工具只有他能用？为什么弟弟可以玩儿，我非读书不可？”|“Aged seven: Why is Dad the only one who can use his tools? Why can my brother play while I have to study?”
+短文|“十五岁：我今天偷偷涂了妈妈的口红，为什么那么难看？”|“Aged fifteen: Today I secretly put on Mum’s lipstick. Why did it look so ugly?”
+短文|“为什么他的目光一看过来，我的手就发抖？我是不是很傻？”|“Why do my hands tremble whenever he looks my way? Am I being silly?”
+短文|“为什么一闭上眼睛，就看见他的影子？”|“Why do I see his face as soon as I close my eyes?”
+短文|读到这儿，我笑了出来：外婆说的“他”，一定就是外公！|At this I burst out laughing. The “he” Grandma meant must have been Grandpa!
+@ 越来越少的问题|Fewer and fewer questions
+短文|“二十岁：我离开了家，为什么总是想念妈妈做的面条？”|“Aged twenty: I’ve left home. Why do I always miss Mum’s noodles?”
+短文|“二十八岁：宝贝，你为什么精力无穷，半夜三点还不睡？”|“Aged twenty-eight: Darling, why do you have endless energy? It’s three in the morning and you’re still awake!”
+短文|“四十五岁：女儿也走了。为什么我仍然每天做三个人的饭？”|“Aged forty-five: My daughter has gone too. Why do I still cook for three every day?”
+短文|“妈，您为什么不等等我？我再也听不见您叫我的名字了，这多么让人难过！”|“Mum, why didn’t you wait for me? I’ll never hear you call my name again. How sad that is!”
+短文|“六十岁：我的青春是什么时候走的？头发怎么渐渐都白了？”|“Aged sixty: When did my youth leave? How has my hair gradually turned all white?”
+短文|“为什么一弯腰，腰就疼？院子里的花，我只好请孩子们来摘了。”|“Why does my back hurt whenever I bend down? I’ll have to ask the children to pick the flowers in the yard.”
+短文|后面的几页是空的。|The last few pages were blank.
+短文|我把这些问题抄成一篇文章，在外婆八十岁生日那天，朗读给全家人听。|I copied the questions out as an essay, and on Grandma’s eightieth birthday I read it aloud to the whole family.
+短文|没有人说话，妈妈的眼睛里掉下一滴眼泪。|Nobody spoke. A tear fell from Mum’s eye.
+短文|外婆却笑了：“这些事，每个人都要经历，哪儿有什么答案？”|But Grandma smiled. “Everybody goes through these things. What answers could there be?”
+短文|我忽然意识到，生活不只包括我们知道的事，也包括我们一直在问的事。|I suddenly realised that life includes not only the things we know but also the things we keep asking.
+短文|晚上，我在本子的空页上写下了自己的第一个问题。|That night, on a blank page of the notebook, I wrote down my own first question.
+! 动词 + 出来 · Out; make out|8|V + 出来；V + 出 + O + 来|出来 can mean moving out towards the speaker. It also shows that something appears or becomes clear: 写出来, 听出来, 想出来.
+- 教室里跑出来一只小狗。|A puppy ran out of the classroom.
+- 我听出来了，你是南方人。|I can tell from your voice that you’re from the south.
+! 非……不可 · Simply must|10|非 + V + 不可|This double negative means “must”. It can also say that something bad is bound to happen.
+- 这个电影太好了，我非再看一遍不可。|This film is so good that I simply have to see it again.
+- 你这样开车，非出事不可！|If you drive like that, you’re bound to have an accident!
+! 仍然 · Still|11|S + 仍然 + V / adj.|仍然 says that a situation hasn’t changed. It’s a little more formal than 还是.
+- 已经十二点了，他仍然在工作。|It’s already twelve, and he’s still working.
+- 十年过去了，她仍然那么漂亮。|Ten years have passed, and she’s still so beautiful.
+! 再也 · Never again|11|再也 + 不 + V + 了；再也 + 没 + V + 过|Something used to happen but doesn’t happen any more.
+- 我再也不吃臭豆腐了！|I’ll never eat stinky tofu again!
+- 毕业以后，我再也没见过他。|I have never seen him again since graduation.
+! 渐渐 · Gradually|12|渐渐 (地) + V / adj.|渐渐 describes a slow change over time. At the beginning of a sentence it needs 地.
+- 天渐渐黑了。|It gradually got dark.
+- 渐渐地，我习惯了这儿的生活。|Little by little, I got used to life here.
+? t1|外婆的本子里写了什么？|很多问题*|很多答案|每天的日记|“每一页都只有几个问题，没有答案。”
+? t1|外婆十五岁的时候偷偷做了什么？|涂口红*|摘花|玩儿工具|“我今天偷偷涂了妈妈的口红。”
+? t2|四十五岁的时候，外婆为什么还做三个人的饭？|习惯了，女儿其实已经走了*|家里有三个人|她吃得很多|“女儿也走了。为什么我仍然每天做三个人的饭？”
+? t2|“我”什么时候朗读了这篇文章？|外婆生日那天*|妈妈生日那天|上课的时候|“在外婆八十岁生日那天，朗读给全家人听。”
+? t2|外婆觉得这些问题有答案吗？|没有*|有，她都知道|以后会有|“哪儿有什么答案？”
+? w|这篇文章的＿＿是什么？|题目*|影子|工具|题目 = title.
+? w|外面太冷了，他冻得＿＿。|发抖*|想念|难看|发抖 = shiver.
+? w|孩子们＿＿无穷，玩儿了一天也不累。|精力*|目光|青春|精力 = energy.
+? w|一个月的费用是三千块，不＿＿吃饭。|包括*|经历|意识到|包括 = include.
+? w|请你把课文大声＿＿一遍。|朗读*|织|涂|朗读 = read aloud.
+? g|都十一点了，他＿＿没回来。|仍然*|再也|渐渐|仍然 = still.
+? g|这件事太重要了，你＿＿去＿＿。|非……不可*|不……不|虽然……可是|非 … 不可 = simply must.
+? g|那家饭馆不好吃，我＿＿不去了。|再也*|仍然|渐渐|再也不 … 了 = never again.
+? g|我想了半天，终于想＿＿一个好办法。|出来*|起来|下去|想出来 = come up with.
+? g|＿＿地，雨小了，风也停了。|渐渐*|仍然|偷偷|渐渐地 = little by little.
+# 2|第一次说谎|My first lie|14
+@ 蛋糕不见了|The cake is gone
+短文|每个人都免不了要说谎。|Everybody is bound to tell a lie at some time.
+短文|要是有人说“我很诚实，一句谎话也没说过”，那么这句话本身可能就是谎话。|If someone says, “I’m honest, I’ve never told a lie,” that sentence may itself be a lie.
+短文|我第一次说谎，是在幼儿园的时候。|My first lie was in kindergarten.
+短文|那天，方老师买了一个巨大的巧克力蛋糕，放在桌子上，等下午给一个小朋友过生日。|That day Ms Fang had bought a huge chocolate cake and put it on the table, for a child’s birthday in the afternoon.
+短文|中午大家都睡了，我睡不着，悄悄地走过去，用手指摸了一下，又摸了一下……|At noon everyone was asleep. I couldn’t sleep, so I tiptoed over and touched it with my finger, and then again …
+短文|等我停下来的时候，蛋糕已经少了一大块。|By the time I stopped, a big piece of the cake was gone.
+短文|下午，我们排成两列，站在桌子前边，都看着那个蛋糕。|In the afternoon we stood in two rows in front of the table, all looking at the cake.
+短文|方老师平静地问：“小朋友们，蛋糕是谁吃的？”|“Children, who ate the cake?” Ms Fang asked calmly.
+短文|我身体里的血液仿佛停止了流动。|The blood in my body seemed to stop flowing.
+短文|我本来应该说“是我”，可是一张嘴，说出来的却是：“是一只猫！我看见了！”|I should have said, “It was me,” but when I opened my mouth, what came out was, “It was a cat! I saw it!”
+短文|“猫？什么样的猫？”大家情绪激动起来。|“A cat? What kind of cat?” Everyone got excited.
+短文|“黑色的，很大，从窗户进来的……”我的语气很不自然，声音也有点儿发抖。|“A black one, very big, it came in through the window …” My tone was quite unnatural, and my voice shook a little.
+短文|方老师看了看关着的窗户，又看了看我，说：“好吧，那以后我们要小心那只猫。”|Ms Fang looked at the closed window, then at me. “All right,” she said. “Then we must watch out for that cat from now on.”
+@ 那只猫|That cat
+短文|从那天起，我再也没有安心过。|From that day on, I never had a moment’s peace.
+短文|别的小朋友都害怕那只猫，而我害怕的是他们。|The other children were afraid of the cat, and I was afraid of them.
+短文|当有人说起“猫”的时候，我的神经就高度紧张。|Whenever someone mentioned the word “cat”, my nerves were on edge.
+短文|我每天都在观察方老师：她显然知道什么，可是她为什么不说呢？|Every day I watched Ms Fang. She obviously knew something, so why didn’t she say it?
+短文|为了一块蛋糕，我愁了整整一个月。|Over one piece of cake I worried for a whole month.
+短文|日子一天一天过去，大家渐渐忘记了这件事，可是我忘不了。|The days went by, and everyone gradually forgot about it, but I couldn’t.
+短文|幼儿园毕业那天，我跑到方老师身边，小声说：“老师，那只猫……是我。”|On our last day at kindergarten I ran up to Ms Fang and whispered, “Miss, that cat … was me.”
+短文|她笑了，从口袋里拿出一张照片：那天中午我睡着{zháo}了，嘴边都是巧克力。|She smiled and took a photo from her pocket: me asleep that noon, with chocolate all round my mouth.
+短文|“这是我们俩的秘密，”她说，“我一直在等你自己说出来。”|“This is our secret,” she said. “I’ve been waiting for you to say it yourself.”
+短文|我彻底放心了，像小鸟一样跑了出去。|Completely relieved, I ran off as light as a bird.
+@ 说谎的教训|Lessons about lying
+短文|这是我有记忆以来的第一次说谎，长{zhǎng}大以后，我总结了几条教训。|It was the first lie I can remember, and when I grew up I drew a few lessons from it.
+短文|第一，说谎很普遍，我们每天都处在有谎话的环境里，所以听到的话不能都相信。|First, lying is very common. We live among lies every day, so we can’t believe everything we hear.
+短文|第二，说谎是一门学问：编一个巧妙的谎话，要记住无数的事情，太累了。|Second, lying is an art. To make up a clever lie, you have to remember countless things, and it’s exhausting.
+短文|第三，也是最重要的：说谎不值得。|Third, and most important: lying isn’t worth it.
+短文|为了一时的利益而说谎，却要担心很长时间，这绝对不是一个好主意。|To lie for a moment’s benefit and then worry for a long time is absolutely not a good idea.
+短文|对了，我现在也是幼儿园的老师。|By the way, I’m a kindergarten teacher now too.
+短文|上个星期，我桌子上的苹果不见了，一个小朋友呆呆地看着我说：“老师，是一只猫。”|Last week the apple on my desk disappeared. A little boy stared at me blankly and said, “Miss, it was a cat.”
+! 显然 · Obviously|21|显然 + V / adj.；很显然，…|显然 says that something is easy to see or understand from the facts.
+- 地上是湿的，昨天夜里显然下过雨。|The ground is wet. It obviously rained last night.
+- 很显然，他不想去。|Clearly, he doesn’t want to go.
+! 想起来 · Remember, recall|22|想起 (O) 来；想不起来|Something comes back into your mind. 想不起来 means you can’t recall it. Compare 想出来, to think up something new.
+- 我想起来了，我们在上海见过面！|Now I remember, we met in Shanghai!
+- 他的名字我一时想不起来了。|I can’t recall his name for the moment.
+! 以来 · Since|23|(自从 / 从) + time / event + 以来，…|以来 covers the time from a point in the past until now.
+- 毕业以来，他一直在这家公司工作。|He has worked at this company ever since he graduated.
+- 今年以来，这儿没下过一场雨。|It hasn’t rained here once this year.
+! 一时 · For a moment; for the time being|24|一时 + n.；一时 + V (often negative)|As a noun, 一时 is a short time. Before a verb it means “for the moment”, usually with something that can’t be done.
+- 别为了一时的高兴花太多钱。|Don’t spend too much money for a moment’s pleasure.
+- 雨太大了，我一时回不去。|It’s raining too hard. I can’t get back for now.
+! 为了……而…… · In order to|25|S + 为了 + A + 而 + B|A is the purpose and B is the action. The subject comes at the beginning. This is mainly for writing.
+- 他为了考上大学而努力学习。|He studies hard in order to get into university.
+- 很多人为了工作而牺牲休息时间。|Many people give up their rest for the sake of work.
+? t1|蛋糕是谁吃的？|“我”*|一只猫|方老师|“用手指摸了一下，又摸了一下。”
+? t1|“我”说是谁吃了蛋糕？|一只黑猫*|别的小朋友|方老师|“是一只猫！我看见了！”
+? t2|方老师怎么知道是“我”吃的？|看见“我”嘴边有巧克力*|别人告诉她的|猫告诉她的|“嘴边都是巧克力。”
+? t2|方老师为什么一直不说？|等“我”自己说出来*|她不知道|她忘记了|“我一直在等你自己说出来。”
+? t3|“我”觉得最重要的教训是什么？|说谎不值得*|说谎很普遍|说谎是学问|“第三，也是最重要的：说谎不值得。”
+? w|他很＿＿，从来不骗人。|诚实*|巧妙|平静|诚实 = honest.
+? w|别告诉别人，这是我们的＿＿。|秘密*|记忆|教训|秘密 = secret.
+? w|这本书写得真好，＿＿看两遍。|值得*|观察|停止|值得 = be worth.
+? w|现在用手机付钱非常＿＿。|普遍*|诚实|彻底|普遍 = common.
+? w|这次失败给了他很大的＿＿。|教训*|利益|情绪|教训 = lesson from a mistake.
+? g|他的脸那么红，＿＿喝酒了。|显然*|以来|仿佛|显然 = obviously.
+? g|这个字我学过，可是现在想不＿＿了。|起来*|出去|下来|想不起来 = can’t recall.
+? g|来中国＿＿，我交了很多朋友。|以来*|以前|一时|… 以来 = since.
+? g|作业太多，我＿＿做不完。|一时*|以来|为了|一时 + negative = for the moment can’t.
+? g|父母＿＿孩子的健康＿＿搬到了海边。|为了……而……*|因为……所以……|虽然……但是……|为了 A 而 B.

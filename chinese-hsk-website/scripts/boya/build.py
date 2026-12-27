@@ -14,7 +14,8 @@ os.chdir(os.path.dirname(os.path.abspath(__file__)))
 R='../../'
 # In the order of the series: words of earlier books count as known.
 BOOKS={'starter-2':dict(id='boya-starter-2',name='博雅汉语 初级起步篇 II'),
-       'faster-1':dict(id='boya-faster-1',name='博雅汉语 准中级加速篇 I')}
+       'faster-1':dict(id='boya-faster-1',name='博雅汉语 准中级加速篇 I'),
+       'faster-2':dict(id='boya-faster-2',name='博雅汉语 准中级加速篇 II')}
 book=sys.argv[1]
 hs={l:json.load(open(R+f'source-data/hsk/hsk-{l}.json')) for l in (1,2,3,4)}
 def read_words(name):
@@ -27,7 +28,7 @@ def read_words(name):
 WORDS=read_words(book)
 EARLIER=[w for b in list(BOOKS)[:list(BOOKS).index(book)] for ws in read_words(b).values() for w in ws]
 W={n:[w[0] for w in v] for n,v in WORDS.items()}
-NAME={'林然':'Lín Rán','许安':'Xǔ Ān','许宁':'Xǔ Níng','马克':'Mǎkè','安娜':'Ānnà','何静':'Hé Jìng','高明':'Gāo Míng','方华':'Fāng Huá','乐乐':'Lèle','天天':'Tiāntiān','小天':'Xiǎo Tiān','服务员':'Fúwùyuán','司机':'Sījī','陈老师':'Chén lǎoshī','同学':'Tóngxué','老张':'Lǎo Zhāng','赵阳':'Zhào Yáng','李梅':'Lǐ Méi','饲养员':'Sìyǎngyuán','妈妈':'Māma','许爸爸':'Xǔ bàba','许妈妈':'Xǔ māma','大家':'Dàjiā','小王':'Xiǎo Wáng','短文':'Duǎnwén','警察':'Jǐngchá','工作人员':'Gōngzuò rényuán','工人':'Gōngrén','画家':'Huàjiā','老师':'Lǎoshī','房东':'Fángdōng','路人':'Lùrén','李阿姨':'Lǐ āyí','经理':'Jīnglǐ','护士':'Hùshi','售货员':'Shòuhuòyuán','广播员':'Guǎngbōyuán'}
+NAME={'林然':'Lín Rán','许安':'Xǔ Ān','许宁':'Xǔ Níng','马克':'Mǎkè','安娜':'Ānnà','何静':'Hé Jìng','高明':'Gāo Míng','方华':'Fāng Huá','乐乐':'Lèle','天天':'Tiāntiān','小天':'Xiǎo Tiān','服务员':'Fúwùyuán','司机':'Sījī','陈老师':'Chén lǎoshī','同学':'Tóngxué','老张':'Lǎo Zhāng','赵阳':'Zhào Yáng','李梅':'Lǐ Méi','饲养员':'Sìyǎngyuán','妈妈':'Māma','许爸爸':'Xǔ bàba','许妈妈':'Xǔ māma','大家':'Dàjiā','小王':'Xiǎo Wáng','短文':'Duǎnwén','警察':'Jǐngchá','工作人员':'Gōngzuò rényuán','工人':'Gōngrén','画家':'Huàjiā','老师':'Lǎoshī','房东':'Fángdōng','路人':'Lùrén','李阿姨':'Lǐ āyí','经理':'Jīnglǐ','护士':'Hùshi','售货员':'Shòuhuòyuán','广播员':'Guǎngbōyuán','记者':'Jìzhě','孔子':'Kǒngzǐ'}
 PY={}
 for l in (1,2,3,4):
     for w in hs[l]:

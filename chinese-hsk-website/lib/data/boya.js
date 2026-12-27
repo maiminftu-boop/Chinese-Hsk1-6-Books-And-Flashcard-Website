@@ -1,11 +1,16 @@
 import faster1 from "@/source-data/boya/boya-faster-1.json";
+import faster2 from "@/source-data/boya/boya-faster-2.json";
 import starter2 from "@/source-data/boya/boya-starter-2.json";
 import { BOOKS } from "./courses";
 
 // Built by scripts/boya/build.py. A word that HSK also teaches with the same
 // meaning keeps its HSK level and id, so progress is shared between books.
 // The other words use the level "boya".
-const files = { "boya-starter-2": starter2, "boya-faster-1": faster1 };
+const files = {
+  "boya-starter-2": starter2,
+  "boya-faster-1": faster1,
+  "boya-faster-2": faster2,
+};
 
 export const BOYA_LEVEL = "boya";
 
