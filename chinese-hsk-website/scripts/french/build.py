@@ -149,6 +149,7 @@ for line in lines:
 assert [l["number"] for l in lessons] == list(range(1, 21))
 for l in lessons:
     assert len(l["dialogues"]) == 3 and len(l["exercises"]) == 8, l["number"]
+# Run audio.py after this, or the lessons lose their recordings.
 OUT.parent.mkdir(parents=True, exist_ok=True)
 OUT.write_text(json.dumps(lessons, ensure_ascii=False, indent=1) + "\n", "utf8")
 count = lambda f: sum(f(l) for l in lessons)

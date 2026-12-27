@@ -5,6 +5,7 @@ import { useState } from "react";
 import AudioButton from "@/components/audio/audio-button";
 import { Gender, useFrenchLearned } from "@/components/french/french-words";
 import { Mascot } from "@/components/ui/mascot";
+import { frenchAudio } from "@/lib/audio/french";
 import { useFrenchLabels } from "@/lib/i18n/french-labels";
 
 // Cards marked "not yet" go back to the end of the pile.
@@ -64,6 +65,7 @@ export default function FrenchDeck({ words, title, lessonHref }) {
           </button>
           <div className="flex justify-center">
             <AudioButton
+              src={frenchAudio(card)}
               text={card.fr}
               language="fr"
               caption={label("listen")}

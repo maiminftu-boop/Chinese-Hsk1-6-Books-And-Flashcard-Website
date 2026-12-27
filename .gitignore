@@ -12,6 +12,8 @@ Hsk Words For Each Level/
 Writing Grids/
 *.pdf
 *.mp3
+# Recordings served by the site
+!chinese-hsk-website/public/audio/**/*.mp3
 *.url
 graphify-out/
 .agents/

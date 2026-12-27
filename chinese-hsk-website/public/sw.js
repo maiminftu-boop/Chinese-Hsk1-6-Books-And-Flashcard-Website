@@ -43,7 +43,9 @@ self.addEventListener("fetch", (event) => {
   // Never cache Next.js HMR or live API mutations
   if (
     url.pathname.startsWith("/_next/webpack-hmr") ||
-    url.pathname.startsWith("/api/")
+    url.pathname.startsWith("/api/") ||
+    // Phones ask for audio in pieces, which the cache cannot hold.
+    url.pathname.startsWith("/audio/")
   ) {
     return;
   }

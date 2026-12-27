@@ -4,6 +4,9 @@ import { useState } from "react";
 import { useLanguage } from "@/components/language/language-provider";
 import { speak } from "@/lib/audio/speak";
 
+// One recording at a time, on the whole page.
+let stopPlaying = null;
+
 const NO_VOICE = {
   zh: [
     "This device has no Chinese voice.",
@@ -39,25 +42,31 @@ export default function AudioButton({
 
   const play = (event) => {
     event?.stopPropagation?.();
+    stopPlaying?.();
     if (src) {
-      try {
-        const audio = new Audio(src);
-        audio.playbackRate = playbackRate;
-        setIsPlaying(true);
-        audio.onended = () => setIsPlaying(false);
-        audio.onerror = () => {
-          if (text) speakText(text);
-          else setIsPlaying(false);
-        };
-        audio.play().catch(() => {
-          if (text) speakText(text);
-          else setIsPlaying(false);
-        });
-        return;
-      } catch {
-        if (text) speakText(text);
-        return;
-      }
+      window.speechSynthesis?.cancel();
+      const audio = new Audio(src);
+      audio.playbackRate = playbackRate;
+      let done = false;
+      const finish = () => {
+        if (done) return false;
+        done = true;
+        setIsPlaying(false);
+        return true;
+      };
+      stopPlaying = () => {
+        if (finish()) audio.pause();
+      };
+      // A missing file reports the error twice, but is spoken only once.
+      const useVoice = () => {
+        if (finish() && text) speakText(text);
+      };
+      setFailed(false);
+      setIsPlaying(true);
+      audio.onended = finish;
+      audio.onerror = useVoice;
+      audio.play().catch(useVoice);
+      return;
     }
     if (text) {
       speakText(text);

@@ -8,6 +8,7 @@ import CompletionToggle from "@/components/progress/completion-toggle";
 import { Card } from "@/components/ui/card";
 import { Mascot } from "@/components/ui/mascot";
 import WorkbookLesson from "@/components/workbook/workbook-lesson";
+import { frenchAudio } from "@/lib/audio/french";
 import { useFrenchLabels } from "@/lib/i18n/french-labels";
 
 const STEPS = ["words", "dialogues", "phrases", "exercises"];
@@ -130,7 +131,11 @@ export default function FrenchLesson({ lesson, lessonId, bookTitle, next }) {
                       </p>
                     ) : null}
                   </div>
-                  <AudioButton text={line.fr} language="fr" />
+                  <AudioButton
+                    src={frenchAudio(line)}
+                    text={line.fr}
+                    language="fr"
+                  />
                 </li>
               ))}
             </ol>
@@ -152,7 +157,11 @@ export default function FrenchLesson({ lesson, lessonId, bookTitle, next }) {
                   </p>
                   <p className="text-slate-700">{meaning(phrase)}</p>
                 </div>
-                <AudioButton text={phrase.fr} language="fr" />
+                <AudioButton
+                  src={frenchAudio(phrase)}
+                  text={phrase.fr}
+                  language="fr"
+                />
               </li>
             ))}
           </ul>

@@ -1,6 +1,7 @@
 "use client";
 
 import AudioButton from "@/components/audio/audio-button";
+import { frenchAudio } from "@/lib/audio/french";
 import { useFrenchLabels } from "@/lib/i18n/french-labels";
 import { usePersistentProgress } from "@/lib/progress/use-progress";
 import { hasWord, toggleWord } from "@/lib/progress/words";
@@ -74,7 +75,11 @@ export default function FrenchWords({ groups }) {
                     {meaning(word)}
                   </span>
                 </span>
-                <AudioButton text={word.fr} language="fr" />
+                <AudioButton
+                  src={frenchAudio(word)}
+                  text={word.fr}
+                  language="fr"
+                />
               </li>
             ))}
           </ul>
