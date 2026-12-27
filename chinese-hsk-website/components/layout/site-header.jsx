@@ -14,7 +14,7 @@ import LanguageSwitcher from "@/components/language/language-switcher";
 import { useStudyLanguage } from "@/components/study/study-language-provider";
 import { studyModes } from "@/components/study/study-modes";
 import { languages } from "@/lib/i18n/dictionaries";
-import { useStudyLabels } from "@/lib/i18n/study-labels";
+import { useSectionNote, useStudyLabels } from "@/lib/i18n/study-labels";
 
 export default function SiteHeader() {
   const pathname = usePathname();
@@ -23,6 +23,7 @@ export default function SiteHeader() {
   const { user, logout } = useAuth();
   const { language: study } = useStudyLanguage();
   const studyLabel = useStudyLabels();
+  const sectionNote = useSectionNote();
   const isChinese = study?.id === "zh";
   const homeHref = study && !isChinese ? "/dashboard" : "/";
   const learnLabel = study ? studyLabel(`${study.id}Learn`) : "";
@@ -42,7 +43,8 @@ export default function SiteHeader() {
     pathname?.startsWith("/hsk") ||
     pathname?.startsWith("/flashcards") ||
     pathname?.startsWith("/conversations") ||
-    pathname?.startsWith("/grammar");
+    pathname?.startsWith("/grammar") ||
+    pathname?.startsWith("/french");
 
   // Close menus on route change
   useEffect(() => {
@@ -216,7 +218,7 @@ export default function SiteHeader() {
                             {tr(mode.labelKey)}
                           </p>
                           <p className="mt-0.5 text-xs font-semibold text-slate-500 leading-snug">
-                            {href ? tr(mode.descKey) : studyLabel("noLessons")}
+                            {sectionNote(study.id, mode)}
                           </p>
                         </div>
                       </>

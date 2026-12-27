@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useLanguage } from "@/components/language/language-provider";
 import { studyModes } from "@/components/study/study-modes";
 import { getStudyLanguage } from "@/lib/data/study-languages";
-import { useStudyLabels } from "@/lib/i18n/study-labels";
+import { useSectionNote, useStudyLabels } from "@/lib/i18n/study-labels";
 
 const TILE =
   "flex h-full items-center gap-4 rounded-3xl border-2 border-slate-200 bg-white p-4 sm:p-5";
@@ -13,6 +13,7 @@ const TILE =
 export default function StudySections({ id }) {
   const { tr } = useLanguage();
   const label = useStudyLabels();
+  const note = useSectionNote();
   const { sections, tint } = getStudyLanguage(id);
 
   return (
@@ -36,7 +37,7 @@ export default function StudySections({ id }) {
                   {tr(mode.labelKey)}
                 </span>
                 <span className="mt-0.5 block text-sm font-semibold leading-snug text-slate-600">
-                  {href ? tr(mode.descKey) : label("noLessons")}
+                  {note(id, mode)}
                 </span>
               </span>
             </>

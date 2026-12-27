@@ -26,7 +26,17 @@ export const STUDY_LANGUAGES = [
     mascot: "croissant",
     tint: "#fff0c4",
     ready: false,
-    sections: {},
+    path: "/french",
+    levels: ["A1", "A2", "B1", "B2", "C1", "C2"],
+    // Grammar is one shared list and is not split by level.
+    unleveled: ["grammar"],
+    sections: {
+      courses: "/french/courses",
+      vocabulary: "/french/vocabulary",
+      flashcards: "/french/flashcards",
+      conversations: "/french/conversations",
+      grammar: "/french/grammar",
+    },
   },
   {
     id: "ja",
@@ -53,8 +63,19 @@ const CHINESE_PATHS = [
   "/dashboard/words",
 ];
 
-export const isChinesePath = (pathname = "") =>
-  pathname === "/" ||
-  CHINESE_PATHS.some(
-    (path) => pathname === path || pathname.startsWith(`${path}/`),
+const isUnder = (pathname, path) =>
+  pathname === path || pathname.startsWith(`${path}/`);
+
+// The language a page belongs to, or null for pages shared by all of them.
+export function getPathLanguage(pathname = "") {
+  if (
+    pathname === "/" ||
+    CHINESE_PATHS.some((path) => isUnder(pathname, path))
+  ) {
+    return "zh";
+  }
+  return (
+    STUDY_LANGUAGES.find(({ path }) => path && isUnder(pathname, path))?.id ||
+    null
   );
+}

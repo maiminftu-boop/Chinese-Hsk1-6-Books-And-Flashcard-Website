@@ -10,8 +10,8 @@ import {
   useState,
 } from "react";
 import {
+  getPathLanguage,
   getStudyLanguage,
-  isChinesePath,
   STUDY_COOKIE,
 } from "@/lib/data/study-languages";
 
@@ -45,7 +45,7 @@ export function StudyLanguageProvider({ children }) {
     setStudyState(id);
   }, []);
 
-  const id = isChinesePath(pathname || "") ? "zh" : study;
+  const id = getPathLanguage(pathname || "") || study;
   const value = useMemo(
     () => ({ language: getStudyLanguage(id), setStudy }),
     [id, setStudy],
