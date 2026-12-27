@@ -3,6 +3,7 @@ import { getManagedHskWords } from "@/lib/admin/course-words";
 import { getBoyaLessons, getBoyaLessonWords } from "@/lib/data/boya";
 import { BOOKS, getBook } from "@/lib/data/courses";
 import { findLessonExample } from "@/lib/data/lesson-examples";
+import { getWorkbookLesson } from "@/lib/data/workbook";
 
 const withoutLessonNumber = (title = "") =>
   title.replace(/^(第\d+课|Lesson \d+)[：:]\s*/, "");
@@ -88,6 +89,7 @@ export async function getCourseLesson(bookId, number) {
     conversation,
     summary: summarize(conversation),
     words: words.map((word, index) => ({ ...word, order: index + 1 })),
+    workbook: getWorkbookLesson(bookId, number),
     next: conversations[index + 1] ? summarize(conversations[index + 1]) : null,
   };
 }

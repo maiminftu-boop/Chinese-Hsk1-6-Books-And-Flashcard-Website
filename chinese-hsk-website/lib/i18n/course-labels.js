@@ -62,6 +62,7 @@ const LABELS = {
   reading: ["Text", "Bài khóa"],
   grammar: ["Grammar", "Ngữ pháp"],
   practice: ["Practice", "Bài tập"],
+  workbook: ["Workbook", "Workbook"],
   flashcards: ["Study {n} flashcards", "Học {n} thẻ từ"],
   continueTo: ["Next: {name}", "Tiếp: {name}"],
   finish: [

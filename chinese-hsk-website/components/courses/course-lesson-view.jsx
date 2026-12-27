@@ -11,6 +11,7 @@ import CompletionToggle from "@/components/progress/completion-toggle";
 import { Card } from "@/components/ui/card";
 import { Mascot } from "@/components/ui/mascot";
 import VocabularyList from "@/components/vocabulary/vocabulary-list";
+import WorkbookLesson from "@/components/workbook/workbook-lesson";
 import { boyaName, useCourseLabels } from "@/lib/i18n/course-labels";
 import { saveLastLesson } from "@/lib/progress/last-lesson";
 
@@ -21,6 +22,7 @@ export default function CourseLessonView({
   conversation,
   summary,
   words,
+  workbook,
   next,
 }) {
   const label = useCourseLabels();
@@ -35,6 +37,7 @@ export default function CourseLessonView({
     "reading",
     conversation.grammarNotes?.length ? "grammar" : null,
     questions.length ? "practice" : null,
+    workbook ? "workbook" : null,
   ].filter(Boolean);
   const [step, setStep] = useState(steps[0]);
   const name = boyaName(label, book);
@@ -151,6 +154,13 @@ export default function CourseLessonView({
           <LessonQuiz questions={questions} />
         </Card>
       </div>
+      {workbook ? (
+        <div hidden={step !== "workbook"}>
+          <Card>
+            <WorkbookLesson lessonId={conversation.id} workbook={workbook} />
+          </Card>
+        </div>
+      ) : null}
 
       {nextStep ? (
         <button

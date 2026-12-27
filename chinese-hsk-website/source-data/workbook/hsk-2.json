@@ -1,0 +1,4209 @@
+{
+ "1": {
+  "bookPage": 1,
+  "sections": [
+   {
+    "kind": "radical",
+    "items": [
+     {
+      "question": "我来＿＿你",
+      "options": [
+       "扌",
+       "冫",
+       "忄"
+      ],
+      "answerIndex": 0,
+      "part": "妾",
+      "pinyin": "jiē",
+      "character": "接",
+      "id": "radical-1"
+     },
+     {
+      "question": "今天很＿＿",
+      "options": [
+       "扌",
+       "冫",
+       "忄"
+      ],
+      "answerIndex": 1,
+      "part": "令",
+      "pinyin": "lěng",
+      "character": "冷",
+      "id": "radical-2"
+     },
+     {
+      "question": "我听不＿＿",
+      "options": [
+       "扌",
+       "冫",
+       "忄"
+      ],
+      "answerIndex": 2,
+      "part": "董",
+      "pinyin": "dǒng",
+      "character": "懂",
+      "id": "radical-3"
+     }
+    ]
+   },
+   {
+    "kind": "topic-words",
+    "items": [
+     {
+      "question": "这个奶茶真＿＿，再来一杯吧。",
+      "options": [
+       "茶杯",
+       "雨衣",
+       "好喝",
+       "好吃"
+      ],
+      "answerIndex": 2,
+      "id": "topic-words-1"
+     },
+     {
+      "question": "外面下雨，穿上＿＿再走。",
+      "options": [
+       "茶杯",
+       "雨衣",
+       "好喝",
+       "好吃"
+      ],
+      "answerIndex": 1,
+      "id": "topic-words-2"
+     },
+     {
+      "question": "桌子上有一个白色的＿＿，里面是红茶。",
+      "options": [
+       "茶杯",
+       "雨衣",
+       "好喝",
+       "好吃"
+      ],
+      "answerIndex": 0,
+      "id": "topic-words-3"
+     }
+    ]
+   },
+   {
+    "kind": "key-words",
+    "items": [
+     {
+      "question": "这是我第一＿＿来北京。",
+      "options": [
+       "次",
+       "不好意思",
+       "完",
+       "给",
+       "懂"
+      ],
+      "answerIndex": 0,
+      "id": "key-words-1"
+     },
+     {
+      "question": "老师说的话，我都听＿＿了。",
+      "options": [
+       "次",
+       "不好意思",
+       "完",
+       "给",
+       "懂"
+      ],
+      "answerIndex": 4,
+      "id": "key-words-2"
+     },
+     {
+      "question": "我＿＿妈妈买了一件衣服。",
+      "options": [
+       "次",
+       "不好意思",
+       "完",
+       "给",
+       "懂"
+      ],
+      "answerIndex": 3,
+      "id": "key-words-3"
+     },
+     {
+      "question": "我来晚了，真＿＿。",
+      "options": [
+       "次",
+       "不好意思",
+       "完",
+       "给",
+       "懂"
+      ],
+      "answerIndex": 1,
+      "id": "key-words-4"
+     }
+    ]
+   },
+   {
+    "kind": "match",
+    "replies": [
+     "我是坐火车来的。",
+     "不是，是我的老师。",
+     "现在三点了。",
+     "认识，我给你介绍一下。",
+     "王老师请我们吃。"
+    ],
+    "items": [
+     {
+      "question": "你是怎么来的？",
+      "answerIndex": 0,
+      "id": "match-1"
+     },
+     {
+      "question": "她是你姐姐吧？",
+      "answerIndex": 1,
+      "id": "match-2"
+     },
+     {
+      "question": "今天谁请客？",
+      "answerIndex": 4,
+      "id": "match-3"
+     },
+     {
+      "question": "你认识他吗？",
+      "answerIndex": 3,
+      "id": "match-4"
+     }
+    ]
+   },
+   {
+    "kind": "comprehension",
+    "items": [
+     {
+      "question": "王朋来北京做什么？",
+      "options": [
+       "旅游",
+       "学习",
+       "工作"
+      ],
+      "answerIndex": 2,
+      "passage": "王朋是昨天来北京的，他不是来旅游的，是来工作的。",
+      "id": "comprehension-1"
+     },
+     {
+      "question": "他要去哪儿？",
+      "options": [
+       "火车站",
+       "学校",
+       "饭店"
+      ],
+      "answerIndex": 0,
+      "passage": "姐姐让我去火车站接她的朋友。她的朋友是第一次来中国，不会说中文。",
+      "id": "comprehension-2"
+     },
+     {
+      "question": "谁请客？",
+      "options": [
+       "朋友",
+       "“我”",
+       "李老师"
+      ],
+      "answerIndex": 2,
+      "passage": "今天中午，李老师请我们吃了北京烤鸭。烤鸭很好吃，老师还给我们介绍了几个中国菜。",
+      "id": "comprehension-3"
+     }
+    ]
+   },
+   {
+    "kind": "write",
+    "items": [
+     {
+      "question": "我＿＿经吃饭了。",
+      "pinyin": "yǐ",
+      "answer": "已",
+      "id": "write-1"
+     },
+     {
+      "question": "请你说一＿＿你的名字。",
+      "pinyin": "xià",
+      "answer": "下",
+      "id": "write-2"
+     },
+     {
+      "question": "我是来＿＿游的。",
+      "pinyin": "lǚ",
+      "answer": "旅",
+      "id": "write-3"
+     }
+    ]
+   },
+   {
+    "kind": "order",
+    "items": [
+     {
+      "words": [
+       "的",
+       "是",
+       "旅游",
+       "我们",
+       "来"
+      ],
+      "end": "。",
+      "answers": [
+       "我们是来旅游的"
+      ],
+      "id": "order-1"
+     },
+     {
+      "words": [
+       "我",
+       "吃饭",
+       "她",
+       "请"
+      ],
+      "end": "。",
+      "answers": [
+       "她请我吃饭",
+       "我请她吃饭"
+      ],
+      "id": "order-2"
+     },
+     {
+      "words": [
+       "你",
+       "学生",
+       "是",
+       "吧"
+      ],
+      "end": "？",
+      "answers": [
+       "你是学生吧"
+      ],
+      "id": "order-3"
+     }
+    ]
+   }
+  ]
+ },
+ "2": {
+  "bookPage": 11,
+  "sections": [
+   {
+    "kind": "radical",
+    "items": [
+     {
+      "question": "学校很＿＿",
+      "options": [
+       "辶",
+       "攵",
+       "刂"
+      ],
+      "answerIndex": 0,
+      "part": "元",
+      "pinyin": "yuǎn",
+      "character": "远",
+      "id": "radical-1"
+     },
+     {
+      "question": "在＿＿室里",
+      "options": [
+       "辶",
+       "攵",
+       "刂"
+      ],
+      "answerIndex": 1,
+      "part": "孝",
+      "pinyin": "jiào",
+      "character": "教",
+      "id": "radical-2"
+     },
+     {
+      "question": "你＿＿去了",
+      "options": [
+       "辶",
+       "攵",
+       "刂"
+      ],
+      "answerIndex": 2,
+      "part": "另",
+      "pinyin": "bié",
+      "character": "别",
+      "id": "radical-3"
+     }
+    ]
+   },
+   {
+    "kind": "topic-words",
+    "items": [
+     {
+      "question": "坐公交车？那我们去前面的＿＿等吧。",
+      "options": [
+       "火车",
+       "火车站",
+       "公交站",
+       "下次"
+      ],
+      "answerIndex": 2,
+      "id": "topic-words-1"
+     },
+     {
+      "question": "飞机票太贵了，我们去＿＿坐火车吧。",
+      "options": [
+       "火车",
+       "火车站",
+       "公交站",
+       "下次"
+      ],
+      "answerIndex": 1,
+      "id": "topic-words-2"
+     },
+     {
+      "question": "今天没时间，＿＿再去吧。",
+      "options": [
+       "火车",
+       "火车站",
+       "公交站",
+       "下次"
+      ],
+      "answerIndex": 3,
+      "id": "topic-words-3"
+     }
+    ]
+   },
+   {
+    "kind": "key-words",
+    "items": [
+     {
+      "question": "这个电脑太贵了，要一＿＿块钱。",
+      "options": [
+       "打车",
+       "教室",
+       "车站",
+       "万",
+       "远"
+      ],
+      "answerIndex": 3,
+      "id": "key-words-1"
+     },
+     {
+      "question": "北京大学不＿＿，十分钟就到了。",
+      "options": [
+       "打车",
+       "教室",
+       "车站",
+       "万",
+       "远"
+      ],
+      "answerIndex": 4,
+      "id": "key-words-2"
+     },
+     {
+      "question": "学生们都在＿＿里上课。",
+      "options": [
+       "打车",
+       "教室",
+       "车站",
+       "万",
+       "远"
+      ],
+      "answerIndex": 1,
+      "id": "key-words-3"
+     },
+     {
+      "question": "下雨了，我们还是＿＿去吧。",
+      "options": [
+       "打车",
+       "教室",
+       "车站",
+       "万",
+       "远"
+      ],
+      "answerIndex": 0,
+      "id": "key-words-4"
+     }
+    ]
+   },
+   {
+    "kind": "match",
+    "replies": [
+     "二十多个人。",
+     "还是坐公交车吧。",
+     "五十多岁。",
+     "我在网上买的。",
+     "那你别出去了。"
+    ],
+    "items": [
+     {
+      "question": "你爸爸多大了？",
+      "answerIndex": 2,
+      "id": "match-1"
+     },
+     {
+      "question": "我们怎么去北大？",
+      "answerIndex": 1,
+      "id": "match-2"
+     },
+     {
+      "question": "教室里有多少人？",
+      "answerIndex": 0,
+      "id": "match-3"
+     },
+     {
+      "question": "外面下雨了。",
+      "answerIndex": 4,
+      "id": "match-4"
+     }
+    ]
+   },
+   {
+    "kind": "comprehension",
+    "items": [
+     {
+      "question": "下雪的时候，他怎么去学校？",
+      "options": [
+       "坐公交车",
+       "打车",
+       "开车"
+      ],
+      "answerIndex": 1,
+      "passage": "我家到学校不远，坐公交车要十多分钟。下雪的时候公交车很少，我就打车去。",
+      "id": "comprehension-1"
+     },
+     {
+      "question": "他们想什么时候去？",
+      "options": [
+       "中午",
+       "晚上",
+       "现在"
+      ],
+      "answerIndex": 1,
+      "passage": "这家饭店不大，有十多张桌子，中午来吃饭的人很多，我们还是晚上去吧。",
+      "id": "comprehension-2"
+     },
+     {
+      "question": "他们要去做什么？",
+      "options": [
+       "吃饭",
+       "看电影",
+       "上课"
+      ],
+      "answerIndex": 1,
+      "passage": "王老师买的电影票是七点的，现在六点多了，公交车还没来。王老师说：“我们还是打车去吧！”",
+      "id": "comprehension-3"
+     }
+    ]
+   },
+   {
+    "kind": "write",
+    "items": [
+     {
+      "question": "我们打＿＿去吧。",
+      "pinyin": "chē",
+      "answer": "车",
+      "id": "write-1"
+     },
+     {
+      "question": "今天天＿＿不好。",
+      "pinyin": "qì",
+      "answer": "气",
+      "id": "write-2"
+     },
+     {
+      "question": "这个苹果三＿＿钱。",
+      "pinyin": "kuài",
+      "answer": "块",
+      "id": "write-3"
+     }
+    ]
+   },
+   {
+    "kind": "order",
+    "items": [
+     {
+      "words": [
+       "坐",
+       "我们",
+       "还是",
+       "公交车",
+       "吧",
+       "去"
+      ],
+      "end": "。",
+      "answers": [
+       "我们还是坐公交车去吧"
+      ],
+      "id": "order-1"
+     },
+     {
+      "words": [
+       "苹果",
+       "十",
+       "个",
+       "买了",
+       "他",
+       "多"
+      ],
+      "end": "。",
+      "answers": [
+       "他买了十多个苹果"
+      ],
+      "id": "order-2"
+     },
+     {
+      "words": [
+       "做",
+       "是",
+       "饭",
+       "我妈妈",
+       "这",
+       "的"
+      ],
+      "end": "。",
+      "answers": [
+       "这是我妈妈做的饭"
+      ],
+      "id": "order-3"
+     }
+    ]
+   }
+  ]
+ },
+ "3": {
+  "bookPage": 21,
+  "sections": [
+   {
+    "kind": "radical",
+    "items": [
+     {
+      "question": "去＿＿手",
+      "options": [
+       "氵",
+       "宀",
+       "辶"
+      ],
+      "answerIndex": 0,
+      "part": "先",
+      "pinyin": "xǐ",
+      "character": "洗",
+      "id": "radical-1"
+     },
+     {
+      "question": "我吃＿＿了",
+      "options": [
+       "氵",
+       "宀",
+       "辶"
+      ],
+      "answerIndex": 1,
+      "part": "元",
+      "pinyin": "wán",
+      "character": "完",
+      "id": "radical-2"
+     },
+     {
+      "question": "＿＿你一本书",
+      "options": [
+       "氵",
+       "宀",
+       "辶"
+      ],
+      "answerIndex": 2,
+      "part": "关",
+      "pinyin": "sòng",
+      "character": "送",
+      "id": "radical-3"
+     }
+    ]
+   },
+   {
+    "kind": "topic-words",
+    "items": [
+     {
+      "question": "我的电脑在＿＿上。",
+      "options": [
+       "洗车",
+       "书桌",
+       "回来",
+       "回国"
+      ],
+      "answerIndex": 1,
+      "id": "topic-words-1"
+     },
+     {
+      "question": "爸爸星期天在家＿＿。",
+      "options": [
+       "洗车",
+       "书桌",
+       "回来",
+       "回国"
+      ],
+      "answerIndex": 0,
+      "id": "topic-words-2"
+     },
+     {
+      "question": "在中国学习了两年，我明天就＿＿了。",
+      "options": [
+       "洗车",
+       "书桌",
+       "回来",
+       "回国"
+      ],
+      "answerIndex": 3,
+      "id": "topic-words-3"
+     }
+    ]
+   },
+   {
+    "kind": "key-words",
+    "items": [
+     {
+      "question": "她＿＿天七点起床。",
+      "options": [
+       "自己",
+       "这么",
+       "一起",
+       "出去",
+       "每"
+      ],
+      "answerIndex": 4,
+      "id": "key-words-1"
+     },
+     {
+      "question": "这个菜是我＿＿做的。",
+      "options": [
+       "自己",
+       "这么",
+       "一起",
+       "出去",
+       "每"
+      ],
+      "answerIndex": 0,
+      "id": "key-words-2"
+     },
+     {
+      "question": "苹果＿＿便宜，多买几个吧。",
+      "options": [
+       "自己",
+       "这么",
+       "一起",
+       "出去",
+       "每"
+      ],
+      "answerIndex": 1,
+      "id": "key-words-3"
+     },
+     {
+      "question": "我们＿＿去看电影，好吗？",
+      "options": [
+       "自己",
+       "这么",
+       "一起",
+       "出去",
+       "每"
+      ],
+      "answerIndex": 2,
+      "id": "key-words-4"
+     }
+    ]
+   },
+   {
+    "kind": "match",
+    "replies": [
+     "我们去洗洗手。",
+     "没看完，还有一点儿。",
+     "很不错，你也看看吧。",
+     "五点多。",
+     "我没有时间。"
+    ],
+    "items": [
+     {
+      "question": "你的书看完了吗？",
+      "answerIndex": 1,
+      "id": "match-1"
+     },
+     {
+      "question": "你为什么不去旅游？",
+      "answerIndex": 4,
+      "id": "match-2"
+     },
+     {
+      "question": "妈妈什么时候回来？",
+      "answerIndex": 3,
+      "id": "match-3"
+     },
+     {
+      "question": "这个电影怎么样？",
+      "answerIndex": 2,
+      "id": "match-4"
+     }
+    ]
+   },
+   {
+    "kind": "comprehension",
+    "items": [
+     {
+      "question": "他昨天什么时候到家的？",
+      "options": [
+       "九点",
+       "十一点",
+       "十二点"
+      ],
+      "answerIndex": 1,
+      "passage": "昨天我看完电影就回家了，到家的时候已经十一点了。",
+      "id": "comprehension-1"
+     },
+     {
+      "question": "星期六他不做什么？",
+      "options": [
+       "出去玩",
+       "看书",
+       "洗衣服"
+      ],
+      "answerIndex": 0,
+      "passage": "星期六我不出去，在家休息休息，看看书，洗洗衣服。",
+      "id": "comprehension-2"
+     },
+     {
+      "question": "他和谁去西安？",
+      "options": [
+       "老师",
+       "妈妈",
+       "同学"
+      ],
+      "answerIndex": 2,
+      "passage": "我想去西安旅游，朋友说那儿的东西很好吃。我的同学也想去，我们就买了两张火车票。",
+      "id": "comprehension-3"
+     }
+    ]
+   },
+   {
+    "kind": "write",
+    "items": [
+     {
+      "question": "我们在＿＿吃饭吧。",
+      "pinyin": "jiā",
+      "answer": "家",
+      "id": "write-1"
+     },
+     {
+      "question": "汉字你都＿＿完了吗？",
+      "pinyin": "xiě",
+      "answer": "写",
+      "id": "write-2"
+     },
+     {
+      "question": "明天我和他一＿＿去。",
+      "pinyin": "qǐ",
+      "answer": "起",
+      "id": "write-3"
+     }
+    ]
+   },
+   {
+    "kind": "order",
+    "items": [
+     {
+      "words": [
+       "为什么",
+       "吃饭",
+       "你",
+       "不"
+      ],
+      "end": "？",
+      "answers": [
+       "你为什么不吃饭",
+       "为什么你不吃饭"
+      ],
+      "id": "order-1"
+     },
+     {
+      "words": [
+       "了",
+       "看完",
+       "已经",
+       "这本书",
+       "我"
+      ],
+      "end": "。",
+      "answers": [
+       "我已经看完这本书了"
+      ],
+      "id": "order-2"
+     },
+     {
+      "words": [
+       "走走",
+       "出去",
+       "吧",
+       "我们"
+      ],
+      "end": "。",
+      "answers": [
+       "我们出去走走吧"
+      ],
+      "id": "order-3"
+     }
+    ]
+   }
+  ]
+ },
+ "4": {
+  "bookPage": 31,
+  "sections": [
+   {
+    "kind": "radical",
+    "items": [
+     {
+      "question": "＿＿色的书包",
+      "options": [
+       "纟",
+       "衤",
+       "辶"
+      ],
+      "answerIndex": 0,
+      "part": "录",
+      "pinyin": "lǜ",
+      "character": "绿",
+      "id": "radical-1"
+     },
+     {
+      "question": "买一条＿＿子",
+      "options": [
+       "纟",
+       "衤",
+       "辶"
+      ],
+      "answerIndex": 1,
+      "part": "库",
+      "pinyin": "kù",
+      "character": "裤",
+      "id": "radical-2"
+     },
+     {
+      "question": "商场很＿＿",
+      "options": [
+       "纟",
+       "衤",
+       "辶"
+      ],
+      "answerIndex": 2,
+      "part": "斤",
+      "pinyin": "jìn",
+      "character": "近",
+      "id": "radical-3"
+     }
+    ]
+   },
+   {
+    "kind": "topic-words",
+    "items": [
+     {
+      "question": "妈妈做的＿＿最好吃。",
+      "options": [
+       "休息室",
+       "饭菜",
+       "黑色",
+       "白猫"
+      ],
+      "answerIndex": 1,
+      "id": "topic-words-1"
+     },
+     {
+      "question": "累了就去＿＿坐坐。",
+      "options": [
+       "休息室",
+       "饭菜",
+       "黑色",
+       "白猫"
+      ],
+      "answerIndex": 0,
+      "id": "topic-words-2"
+     },
+     {
+      "question": "那只＿＿是谁的？",
+      "options": [
+       "休息室",
+       "饭菜",
+       "黑色",
+       "白猫"
+      ],
+      "answerIndex": 3,
+      "id": "topic-words-3"
+     }
+    ]
+   },
+   {
+    "kind": "key-words",
+    "items": [
+     {
+      "question": "她买了一＿＿红裤子。",
+      "options": [
+       "因为",
+       "条",
+       "颜色",
+       "书包",
+       "过去"
+      ],
+      "answerIndex": 1,
+      "id": "key-words-1"
+     },
+     {
+      "question": "＿＿天气不好，所以我没去。",
+      "options": [
+       "因为",
+       "条",
+       "颜色",
+       "书包",
+       "过去"
+      ],
+      "answerIndex": 0,
+      "id": "key-words-2"
+     },
+     {
+      "question": "我的书都在＿＿里。",
+      "options": [
+       "因为",
+       "条",
+       "颜色",
+       "书包",
+       "过去"
+      ],
+      "answerIndex": 3,
+      "id": "key-words-3"
+     },
+     {
+      "question": "你喜欢什么＿＿？红色吗？",
+      "options": [
+       "因为",
+       "条",
+       "颜色",
+       "书包",
+       "过去"
+      ],
+      "answerIndex": 2,
+      "id": "key-words-4"
+     }
+    ]
+   },
+   {
+    "kind": "match",
+    "replies": [
+     "两百块。",
+     "我要黑色的。",
+     "因为我要睡觉了。",
+     "商场在前边。",
+     "没去过，很想去。"
+    ],
+    "items": [
+     {
+      "question": "你去过上海吗？",
+      "answerIndex": 4,
+      "id": "match-1"
+     },
+     {
+      "question": "你要哪件衣服？",
+      "answerIndex": 1,
+      "id": "match-2"
+     },
+     {
+      "question": "你为什么不喝茶？",
+      "answerIndex": 2,
+      "id": "match-3"
+     },
+     {
+      "question": "这条裤子多少钱？",
+      "answerIndex": 0,
+      "id": "match-4"
+     }
+    ]
+   },
+   {
+    "kind": "comprehension",
+    "items": [
+     {
+      "question": "“我”喜欢什么颜色？",
+      "options": [
+       "白色",
+       "黑色",
+       "红色"
+      ],
+      "answerIndex": 2,
+      "passage": "姐姐喜欢白色的衣服，我喜欢红色的。妈妈说：“你们穿什么颜色都好看。”",
+      "id": "comprehension-1"
+     },
+     {
+      "question": "他在商场做什么了？",
+      "options": [
+       "看了看",
+       "吃了饭",
+       "买了衣服"
+      ],
+      "answerIndex": 0,
+      "passage": "因为今天是星期天，所以商场里的人很多。我没买东西，看了看就回家了。",
+      "id": "comprehension-2"
+     },
+     {
+      "question": "他们明天去做什么？",
+      "options": [
+       "吃烤鸭",
+       "买东西",
+       "看电影"
+      ],
+      "answerIndex": 0,
+      "passage": "我没吃过北京烤鸭。中国朋友说，明天她带我去一家老饭店，那儿的烤鸭很好吃。",
+      "id": "comprehension-3"
+     }
+    ]
+   },
+   {
+    "kind": "write",
+    "items": [
+     {
+      "question": "你穿＿＿色的很好看。",
+      "pinyin": "hóng",
+      "answer": "红",
+      "id": "write-1"
+     },
+     {
+      "question": "我想买一条＿＿子。",
+      "pinyin": "kù",
+      "answer": "裤",
+      "id": "write-2"
+     },
+     {
+      "question": "＿＿为下雨，所以我没去。",
+      "pinyin": "yīn",
+      "answer": "因",
+      "id": "write-3"
+     }
+    ]
+   },
+   {
+    "kind": "order",
+    "items": [
+     {
+      "words": [
+       "没",
+       "北京",
+       "我",
+       "去过"
+      ],
+      "end": "。",
+      "answers": [
+       "我没去过北京"
+      ],
+      "id": "order-1"
+     },
+     {
+      "words": [
+       "所以",
+       "没去",
+       "很累",
+       "我",
+       "因为"
+      ],
+      "end": "。",
+      "answers": [
+       "因为很累所以我没去"
+      ],
+      "id": "order-2"
+     },
+     {
+      "words": [
+       "的",
+       "是",
+       "买",
+       "我",
+       "昨天",
+       "这"
+      ],
+      "end": "。",
+      "answers": [
+       "这是我昨天买的"
+      ],
+      "id": "order-3"
+     }
+    ]
+   }
+  ]
+ },
+ "5": {
+  "bookPage": 41,
+  "sections": [
+   {
+    "kind": "radical",
+    "items": [
+     {
+      "question": "这里有很多＿＿",
+      "options": [
+       "艹",
+       "广",
+       "冫"
+      ],
+      "answerIndex": 0,
+      "part": "化",
+      "pinyin": "huā",
+      "character": "花",
+      "id": "radical-1"
+     },
+     {
+      "question": "去商＿＿买水",
+      "options": [
+       "艹",
+       "广",
+       "冫"
+      ],
+      "answerIndex": 1,
+      "part": "占",
+      "pinyin": "diàn",
+      "character": "店",
+      "id": "radical-2"
+     },
+     {
+      "question": "＿＿备礼物",
+      "options": [
+       "艹",
+       "广",
+       "冫"
+      ],
+      "answerIndex": 2,
+      "part": "隹",
+      "pinyin": "zhǔn",
+      "character": "准",
+      "id": "radical-3"
+     }
+    ]
+   },
+   {
+    "kind": "topic-words",
+    "items": [
+     {
+      "question": "我在车站＿＿呢，公交车还没来。",
+      "options": [
+       "奶茶",
+       "请进",
+       "等车",
+       "奶茶店"
+      ],
+      "answerIndex": 2,
+      "id": "topic-words-1"
+     },
+     {
+      "question": "您好，＿＿，请坐。",
+      "options": [
+       "奶茶",
+       "请进",
+       "等车",
+       "奶茶店"
+      ],
+      "answerIndex": 1,
+      "id": "topic-words-2"
+     },
+     {
+      "question": "我们去＿＿买两杯喝的吧。",
+      "options": [
+       "奶茶",
+       "请进",
+       "等车",
+       "奶茶店"
+      ],
+      "answerIndex": 3,
+      "id": "topic-words-3"
+     }
+    ]
+   },
+   {
+    "kind": "key-words",
+    "items": [
+     {
+      "question": "我＿＿了一点儿水果，大家吃吧。",
+      "options": [
+       "礼物",
+       "跟",
+       "准备",
+       "出去",
+       "进来"
+      ],
+      "answerIndex": 2,
+      "id": "key-words-1"
+     },
+     {
+      "question": "下班以后，我＿＿你一起走。",
+      "options": [
+       "礼物",
+       "跟",
+       "准备",
+       "出去",
+       "进来"
+      ],
+      "answerIndex": 1,
+      "id": "key-words-2"
+     },
+     {
+      "question": "外边冷，快＿＿吧！",
+      "options": [
+       "礼物",
+       "跟",
+       "准备",
+       "出去",
+       "进来"
+      ],
+      "answerIndex": 4,
+      "id": "key-words-3"
+     },
+     {
+      "question": "这是我送给你的生日＿＿。",
+      "options": [
+       "礼物",
+       "跟",
+       "准备",
+       "出去",
+       "进来"
+      ],
+      "answerIndex": 0,
+      "id": "key-words-4"
+     }
+    ]
+   },
+   {
+    "kind": "match",
+    "replies": [
+     "准备好了，是一本书。",
+     "我在楼下等你。",
+     "是奶奶，快开门。",
+     "好，我看完这个就睡。",
+     "跟我同学。"
+    ],
+    "items": [
+     {
+      "question": "都十二点了，快睡吧。",
+      "answerIndex": 3,
+      "id": "match-1"
+     },
+     {
+      "question": "是谁来了？",
+      "answerIndex": 2,
+      "id": "match-2"
+     },
+     {
+      "question": "你跟谁一起去？",
+      "answerIndex": 4,
+      "id": "match-3"
+     },
+     {
+      "question": "礼物准备好了吗？",
+      "answerIndex": 0,
+      "id": "match-4"
+     }
+    ]
+   },
+   {
+    "kind": "comprehension",
+    "items": [
+     {
+      "question": "他想送什么？",
+      "options": [
+       "茶",
+       "书",
+       "杯子"
+      ],
+      "answerIndex": 2,
+      "passage": "明天是小月的生日，我想送她一个杯子。妈妈说，小月喜欢喝茶，这个礼物很好。",
+      "id": "comprehension-1"
+     },
+     {
+      "question": "奶奶在哪儿？",
+      "options": [
+       "家里",
+       "楼下",
+       "车站"
+      ],
+      "answerIndex": 1,
+      "passage": "奶奶打电话说，她已经到楼下了。我和爸爸就下去接她。",
+      "id": "comprehension-2"
+     },
+     {
+      "question": "他带了什么去朋友家？",
+      "options": [
+       "水果",
+       "菜",
+       "茶"
+      ],
+      "answerIndex": 0,
+      "passage": "我第一次去中国朋友家的时候，带了一些水果。朋友的妈妈做了很多菜，让我多吃一点儿。回家的时候，她还送了我一些茶。",
+      "id": "comprehension-3"
+     }
+    ]
+   },
+   {
+    "kind": "write",
+    "items": [
+     {
+      "question": "你＿＿我一下，我就来。",
+      "pinyin": "děng",
+      "answer": "等",
+      "id": "write-1"
+     },
+     {
+      "question": "我给妈妈准备了礼＿＿。",
+      "pinyin": "wù",
+      "answer": "物",
+      "id": "write-2"
+     },
+     {
+      "question": "请＿＿来坐吧。",
+      "pinyin": "jìn",
+      "answer": "进",
+      "id": "write-3"
+     }
+    ]
+   },
+   {
+    "kind": "order",
+    "items": [
+     {
+      "words": [
+       "走",
+       "回来",
+       "他",
+       "学校",
+       "了",
+       "从"
+      ],
+      "end": "。",
+      "answers": [
+       "他从学校走回来了"
+      ],
+      "id": "order-1"
+     },
+     {
+      "words": [
+       "了",
+       "十点",
+       "都",
+       "起床",
+       "他",
+       "还没"
+      ],
+      "end": "。",
+      "answers": [
+       "都十点了他还没起床"
+      ],
+      "id": "order-2"
+     },
+     {
+      "words": [
+       "拿",
+       "苹果",
+       "来",
+       "一个",
+       "奶奶"
+      ],
+      "end": "。",
+      "answers": [
+       "奶奶拿来一个苹果"
+      ],
+      "id": "order-3"
+     }
+    ]
+   }
+  ]
+ },
+ "6": {
+  "bookPage": 51,
+  "sections": [
+   {
+    "kind": "radical",
+    "items": [
+     {
+      "question": "这几天很＿＿",
+      "options": [
+       "忄",
+       "⺮",
+       "辶"
+      ],
+      "answerIndex": 0,
+      "part": "亡",
+      "pinyin": "máng",
+      "character": "忙",
+      "id": "radical-1"
+     },
+     {
+      "question": "新的画＿＿",
+      "options": [
+       "忄",
+       "⺮",
+       "辶"
+      ],
+      "answerIndex": 1,
+      "part": "毛",
+      "pinyin": "bǐ",
+      "character": "笔",
+      "id": "radical-2"
+     },
+     {
+      "question": "＿＿生日",
+      "options": [
+       "忄",
+       "⺮",
+       "辶"
+      ],
+      "answerIndex": 2,
+      "part": "寸",
+      "pinyin": "guò",
+      "character": "过",
+      "id": "radical-3"
+     }
+    ]
+   },
+   {
+    "kind": "topic-words",
+    "items": [
+     {
+      "question": "我到北京了，手机＿＿就给你打电话。",
+      "options": [
+       "红笔",
+       "手机",
+       "开机",
+       "鸡肉"
+      ],
+      "answerIndex": 2,
+      "id": "topic-words-1"
+     },
+     {
+      "question": "我想吃＿＿，不想吃鱼。",
+      "options": [
+       "红笔",
+       "手机",
+       "开机",
+       "鸡肉"
+      ],
+      "answerIndex": 3,
+      "id": "topic-words-2"
+     },
+     {
+      "question": "老师用＿＿写了一个“好”。",
+      "options": [
+       "红笔",
+       "手机",
+       "开机",
+       "鸡肉"
+      ],
+      "answerIndex": 0,
+      "id": "topic-words-3"
+     }
+    ]
+   },
+   {
+    "kind": "key-words",
+    "items": [
+     {
+      "question": "小雪，生日＿＿！",
+      "options": [
+       "快乐",
+       "忘",
+       "舒服",
+       "打开",
+       "长"
+      ],
+      "answerIndex": 0,
+      "id": "key-words-1"
+     },
+     {
+      "question": "请＿＿书，我们上课了。",
+      "options": [
+       "快乐",
+       "忘",
+       "舒服",
+       "打开",
+       "长"
+      ],
+      "answerIndex": 3,
+      "id": "key-words-2"
+     },
+     {
+      "question": "我不太＿＿，想休息一下。",
+      "options": [
+       "快乐",
+       "忘",
+       "舒服",
+       "打开",
+       "长"
+      ],
+      "answerIndex": 2,
+      "id": "key-words-3"
+     },
+     {
+      "question": "这条裤子太＿＿了，我不能穿。",
+      "options": [
+       "快乐",
+       "忘",
+       "舒服",
+       "打开",
+       "长"
+      ],
+      "answerIndex": 4,
+      "id": "key-words-4"
+     }
+    ]
+   },
+   {
+    "kind": "match",
+    "replies": [
+     "蛋糕是白色的。",
+     "今天是我的生日。",
+     "开吧，房间里太热了。",
+     "早早地睡了。",
+     "有水果、面包什么的。"
+    ],
+    "items": [
+     {
+      "question": "你今天怎么这么高兴？",
+      "answerIndex": 1,
+      "id": "match-1"
+     },
+     {
+      "question": "家里还有什么吃的？",
+      "answerIndex": 4,
+      "id": "match-2"
+     },
+     {
+      "question": "我能开门吗？",
+      "answerIndex": 2,
+      "id": "match-3"
+     },
+     {
+      "question": "弟弟呢？",
+      "answerIndex": 3,
+      "id": "match-4"
+     }
+    ]
+   },
+   {
+    "kind": "comprehension",
+    "items": [
+     {
+      "question": "朋友送了什么？",
+      "options": [
+       "书和画笔",
+       "水果",
+       "蛋糕"
+      ],
+      "answerIndex": 0,
+      "passage": "生日那天，朋友们送了我很多礼物，有书、画笔什么的，我高高兴兴地跟他们一起吃了蛋糕。",
+      "id": "comprehension-1"
+     },
+     {
+      "question": "妹妹为什么早回家？",
+      "options": [
+       "没有课",
+       "小猫病了",
+       "她病了"
+      ],
+      "answerIndex": 1,
+      "passage": "小猫病了，今天没吃东西。妹妹早早地回家，带它去看医生。",
+      "id": "comprehension-2"
+     },
+     {
+      "question": "爸爸想怎么过生日？",
+      "options": [
+       "去旅游",
+       "买大蛋糕",
+       "一家人吃饭"
+      ],
+      "answerIndex": 2,
+      "passage": "爸爸说，生日不买大蛋糕也没关系，一家人舒舒服服地在家吃饭就很好。",
+      "id": "comprehension-3"
+     }
+    ]
+   },
+   {
+    "kind": "write",
+    "items": [
+     {
+      "question": "小雪，生日＿＿乐！",
+      "pinyin": "kuài",
+      "answer": "快",
+      "id": "write-1"
+     },
+     {
+      "question": "这条裤子很＿＿。",
+      "pinyin": "cháng",
+      "answer": "长",
+      "id": "write-2"
+     },
+     {
+      "question": "我想好好＿＿休息一下。",
+      "pinyin": "de",
+      "answer": "地",
+      "id": "write-3"
+     }
+    ]
+   },
+   {
+    "kind": "order",
+    "items": [
+     {
+      "words": [
+       "孩子们",
+       "了",
+       "高高兴兴",
+       "地",
+       "回家"
+      ],
+      "end": "。",
+      "answers": [
+       "孩子们高高兴兴地回家了"
+      ],
+      "id": "order-1"
+     },
+     {
+      "words": [
+       "我",
+       "买了",
+       "妈妈",
+       "给",
+       "蛋糕"
+      ],
+      "end": "。",
+      "answers": [
+       "我给妈妈买了蛋糕",
+       "妈妈给我买了蛋糕"
+      ],
+      "id": "order-2"
+     },
+     {
+      "words": [
+       "来",
+       "地",
+       "他",
+       "了",
+       "早早"
+      ],
+      "end": "。",
+      "answers": [
+       "他早早地来了"
+      ],
+      "id": "order-3"
+     }
+    ]
+   }
+  ]
+ },
+ "7": {
+  "bookPage": 61,
+  "sections": [
+   {
+    "kind": "radical",
+    "items": [
+     {
+      "question": "每天＿＿步",
+      "options": [
+       "⻊",
+       "彳",
+       "王"
+      ],
+      "answerIndex": 0,
+      "part": "包",
+      "pinyin": "pǎo",
+      "character": "跑",
+      "id": "radical-1"
+     },
+     {
+      "question": "说得＿＿好",
+      "options": [
+       "⻊",
+       "彳",
+       "王"
+      ],
+      "answerIndex": 1,
+      "part": "艮",
+      "pinyin": "hěn",
+      "character": "很",
+      "id": "radical-2"
+     },
+     {
+      "question": "打篮＿＿",
+      "options": [
+       "⻊",
+       "彳",
+       "王"
+      ],
+      "answerIndex": 2,
+      "part": "求",
+      "pinyin": "qiú",
+      "character": "球",
+      "id": "radical-3"
+     }
+    ]
+   },
+   {
+    "kind": "topic-words",
+    "items": [
+     {
+      "question": "今天的饺子是＿＿的，不是鸡肉的。",
+      "options": [
+       "画师",
+       "运动",
+       "鱼肉",
+       "运动服"
+      ],
+      "answerIndex": 2,
+      "id": "topic-words-1"
+     },
+     {
+      "question": "去打球的时候，我穿＿＿。",
+      "options": [
+       "画师",
+       "运动",
+       "鱼肉",
+       "运动服"
+      ],
+      "answerIndex": 3,
+      "id": "topic-words-2"
+     },
+     {
+      "question": "他画得很好，他是一位＿＿。",
+      "options": [
+       "画师",
+       "运动",
+       "鱼肉",
+       "运动服"
+      ],
+      "answerIndex": 0,
+      "id": "topic-words-3"
+     }
+    ]
+   },
+   {
+    "kind": "key-words",
+    "items": [
+     {
+      "question": "请＿＿右走，那儿有一个商店。",
+      "options": [
+       "爱好",
+       "跑步",
+       "踢",
+       "游泳",
+       "往"
+      ],
+      "answerIndex": 4,
+      "id": "key-words-1"
+     },
+     {
+      "question": "我的＿＿是看书和旅游。",
+      "options": [
+       "爱好",
+       "跑步",
+       "踢",
+       "游泳",
+       "往"
+      ],
+      "answerIndex": 0,
+      "id": "key-words-2"
+     },
+     {
+      "question": "我去公园＿＿，每天跑三十分钟。",
+      "options": [
+       "爱好",
+       "跑步",
+       "踢",
+       "游泳",
+       "往"
+      ],
+      "answerIndex": 1,
+      "id": "key-words-3"
+     },
+     {
+      "question": "天气热的时候，我和弟弟常去水里＿＿。",
+      "options": [
+       "爱好",
+       "跑步",
+       "踢",
+       "游泳",
+       "往"
+      ],
+      "answerIndex": 3,
+      "id": "key-words-4"
+     }
+    ]
+   },
+   {
+    "kind": "match",
+    "replies": [
+     "一下课就回。",
+     "游泳和打篮球。",
+     "说得很好。",
+     "很早，九点就睡了。",
+     "这个菜很贵。"
+    ],
+    "items": [
+     {
+      "question": "他中文说得怎么样？",
+      "answerIndex": 2,
+      "id": "match-1"
+     },
+     {
+      "question": "你喜欢什么运动？",
+      "answerIndex": 1,
+      "id": "match-2"
+     },
+     {
+      "question": "你什么时候回家？",
+      "answerIndex": 0,
+      "id": "match-3"
+     },
+     {
+      "question": "你昨天睡得早吗？",
+      "answerIndex": 3,
+      "id": "match-4"
+     }
+    ]
+   },
+   {
+    "kind": "comprehension",
+    "items": [
+     {
+      "question": "哥哥什么运动做得好？",
+      "options": [
+       "踢足球",
+       "打篮球",
+       "游泳"
+      ],
+      "answerIndex": 1,
+      "passage": "我哥哥爱运动，他篮球打得很好，足球踢得不太好。",
+      "id": "comprehension-1"
+     },
+     {
+      "question": "妹妹到家先做什么？",
+      "options": [
+       "吃饭",
+       "画画",
+       "写汉字"
+      ],
+      "answerIndex": 2,
+      "passage": "妹妹一到家就写汉字，写完就去学画画。她画得很漂亮。",
+      "id": "comprehension-2"
+     },
+     {
+      "question": "星期天早上谁没去运动？",
+      "options": [
+       "妈妈",
+       "爸爸",
+       "“我”"
+      ],
+      "answerIndex": 2,
+      "passage": "星期天早上，爸爸去跑步，妈妈去游泳，我起得很晚，在家看电视。",
+      "id": "comprehension-3"
+     }
+    ]
+   },
+   {
+    "kind": "write",
+    "items": [
+     {
+      "question": "他汉字写＿＿很好。",
+      "pinyin": "de",
+      "answer": "得",
+      "id": "write-1"
+     },
+     {
+      "question": "你的＿＿好是什么？",
+      "pinyin": "ài",
+      "answer": "爱",
+      "id": "write-2"
+     },
+     {
+      "question": "我们去＿＿球吧。",
+      "pinyin": "tī",
+      "answer": "踢",
+      "id": "write-3"
+     }
+    ]
+   },
+   {
+    "kind": "order",
+    "items": [
+     {
+      "words": [
+       "他",
+       "打篮球",
+       "打",
+       "很好",
+       "得"
+      ],
+      "end": "。",
+      "answers": [
+       "他打篮球打得很好"
+      ],
+      "id": "order-1"
+     },
+     {
+      "words": [
+       "回家",
+       "就",
+       "我",
+       "一",
+       "下课"
+      ],
+      "end": "。",
+      "answers": [
+       "我一下课就回家"
+      ],
+      "id": "order-2"
+     },
+     {
+      "words": [
+       "很快",
+       "得",
+       "跑",
+       "她"
+      ],
+      "end": "。",
+      "answers": [
+       "她跑得很快"
+      ],
+      "id": "order-3"
+     }
+    ]
+   }
+  ]
+ },
+ "8": {
+  "bookPage": 71,
+  "sections": [
+   {
+    "kind": "radical",
+    "items": [
+     {
+      "question": "去＿＿馆",
+      "options": [
+       "饣",
+       "灬",
+       "艹"
+      ],
+      "answerIndex": 0,
+      "part": "反",
+      "pinyin": "fàn",
+      "character": "饭",
+      "id": "radical-1"
+     },
+     {
+      "question": "我来＿＿菜",
+      "options": [
+       "饣",
+       "灬",
+       "艹"
+      ],
+      "answerIndex": 1,
+      "part": "占",
+      "pinyin": "diǎn",
+      "character": "点",
+      "id": "radical-2"
+     },
+     {
+      "question": "＿＿了很多钱",
+      "options": [
+       "饣",
+       "灬",
+       "艹"
+      ],
+      "answerIndex": 2,
+      "part": "化",
+      "pinyin": "huā",
+      "character": "花",
+      "id": "radical-3"
+     }
+    ]
+   },
+   {
+    "kind": "topic-words",
+    "items": [
+     {
+      "question": "我们去＿＿坐坐，喝点儿茶。",
+      "options": [
+       "夫妻",
+       "茶馆",
+       "桌椅",
+       "椅子"
+      ],
+      "answerIndex": 1,
+      "id": "topic-words-1"
+     },
+     {
+      "question": "新教室的＿＿都是白色的。",
+      "options": [
+       "夫妻",
+       "茶馆",
+       "桌椅",
+       "椅子"
+      ],
+      "answerIndex": 2,
+      "id": "topic-words-2"
+     },
+     {
+      "question": "他们＿＿都是老师。",
+      "options": [
+       "夫妻",
+       "茶馆",
+       "桌椅",
+       "椅子"
+      ],
+      "answerIndex": 0,
+      "id": "topic-words-3"
+     }
+    ]
+   },
+   {
+    "kind": "key-words",
+    "items": [
+     {
+      "question": "今天＿＿昨天热。",
+      "options": [
+       "记得",
+       "右边",
+       "点",
+       "虽然",
+       "比"
+      ],
+      "answerIndex": 4,
+      "id": "key-words-1"
+     },
+     {
+      "question": "＿＿很累，但是我很高兴。",
+      "options": [
+       "记得",
+       "右边",
+       "点",
+       "虽然",
+       "比"
+      ],
+      "answerIndex": 3,
+      "id": "key-words-2"
+     },
+     {
+      "question": "你还＿＿我吗？我是你的小学同学。",
+      "options": [
+       "记得",
+       "右边",
+       "点",
+       "虽然",
+       "比"
+      ],
+      "answerIndex": 0,
+      "id": "key-words-3"
+     },
+     {
+      "question": "您好，我们想＿＿菜。",
+      "options": [
+       "记得",
+       "右边",
+       "点",
+       "虽然",
+       "比"
+      ],
+      "answerIndex": 2,
+      "id": "key-words-4"
+     }
+    ]
+   },
+   {
+    "kind": "match",
+    "replies": [
+     "白的比红的贵。",
+     "不记得了，我忘了。",
+     "三百多块。",
+     "饭馆在左边。",
+     "虽然很长，但是很好看。"
+    ],
+    "items": [
+     {
+      "question": "这两个杯子，哪个贵？",
+      "answerIndex": 0,
+      "id": "match-1"
+     },
+     {
+      "question": "你买衣服花了多少钱？",
+      "answerIndex": 2,
+      "id": "match-2"
+     },
+     {
+      "question": "昨天的电影好看吗？",
+      "answerIndex": 4,
+      "id": "match-3"
+     },
+     {
+      "question": "你记得她叫什么名字吗？",
+      "answerIndex": 1,
+      "id": "match-4"
+     }
+    ]
+   },
+   {
+    "kind": "comprehension",
+    "items": [
+     {
+      "question": "谁高？",
+      "options": [
+       "哥哥",
+       "一样高",
+       "“我”"
+      ],
+      "answerIndex": 2,
+      "passage": "哥哥比我大三岁，但是我比他高。",
+      "id": "comprehension-1"
+     },
+     {
+      "question": "他们为什么常去？",
+      "options": [
+       "很近",
+       "饭馆很大",
+       "菜好吃"
+      ],
+      "answerIndex": 2,
+      "passage": "虽然这家饭馆有点儿远，但是菜很好吃，也不贵，我们每个星期都去。",
+      "id": "comprehension-2"
+     },
+     {
+      "question": "昨天谁忘了？",
+      "options": [
+       "朋友",
+       "“我”",
+       "妻子"
+      ],
+      "answerIndex": 1,
+      "passage": "昨天是我和妻子认识五年的日子，我忘了，但是她记得。她点了我爱吃的菜，我很不好意思。",
+      "id": "comprehension-3"
+     }
+    ]
+   },
+   {
+    "kind": "write",
+    "items": [
+     {
+      "question": "我＿＿弟弟大两岁。",
+      "pinyin": "bǐ",
+      "answer": "比",
+      "id": "write-1"
+     },
+     {
+      "question": "＿＿然下雨，但是他来了。",
+      "pinyin": "suī",
+      "answer": "虽",
+      "id": "write-2"
+     },
+     {
+      "question": "左＿＿是饭馆。",
+      "pinyin": "biān",
+      "answer": "边",
+      "id": "write-3"
+     }
+    ]
+   },
+   {
+    "kind": "order",
+    "items": [
+     {
+      "words": [
+       "冷",
+       "今天",
+       "昨天",
+       "比"
+      ],
+      "end": "。",
+      "answers": [
+       "今天比昨天冷",
+       "昨天比今天冷"
+      ],
+      "id": "order-1"
+     },
+     {
+      "words": [
+       "虽然",
+       "很忙",
+       "但是",
+       "他",
+       "了",
+       "来"
+      ],
+      "end": "。",
+      "answers": [
+       "虽然很忙但是他来了"
+      ],
+      "id": "order-2"
+     },
+     {
+      "words": [
+       "花了",
+       "我",
+       "买书",
+       "一百块"
+      ],
+      "end": "。",
+      "answers": [
+       "我买书花了一百块"
+      ],
+      "id": "order-3"
+     }
+    ]
+   }
+  ]
+ },
+ "9": {
+  "bookPage": 81,
+  "sections": [
+   {
+    "kind": "radical",
+    "items": [
+     {
+      "question": "去学＿＿",
+      "options": [
+       "木",
+       "口",
+       "⻊"
+      ],
+      "answerIndex": 0,
+      "part": "交",
+      "pinyin": "xiào",
+      "character": "校",
+      "id": "radical-1"
+     },
+     {
+      "question": "＿＿咖啡",
+      "options": [
+       "木",
+       "口",
+       "⻊"
+      ],
+      "answerIndex": 1,
+      "part": "曷",
+      "pinyin": "hē",
+      "character": "喝",
+      "id": "radical-2"
+     },
+     {
+      "question": "走＿＿上班",
+      "options": [
+       "木",
+       "口",
+       "⻊"
+      ],
+      "answerIndex": 2,
+      "part": "各",
+      "pinyin": "lù",
+      "character": "路",
+      "id": "radical-3"
+     }
+    ]
+   },
+   {
+    "kind": "topic-words",
+    "items": [
+     {
+      "question": "我们去＿＿坐一会儿吧。",
+      "options": [
+       "商店",
+       "咖啡店",
+       "男生",
+       "咖啡杯"
+      ],
+      "answerIndex": 1,
+      "id": "topic-words-1"
+     },
+     {
+      "question": "我们班有十个＿＿，八个女生。",
+      "options": [
+       "商店",
+       "咖啡店",
+       "男生",
+       "咖啡杯"
+      ],
+      "answerIndex": 2,
+      "id": "topic-words-2"
+     },
+     {
+      "question": "这个＿＿很漂亮，我想买一个。",
+      "options": [
+       "商店",
+       "咖啡店",
+       "男生",
+       "咖啡杯"
+      ],
+      "answerIndex": 3,
+      "id": "topic-words-3"
+     }
+    ]
+   },
+   {
+    "kind": "key-words",
+    "items": [
+     {
+      "question": "我家＿＿公司很远。",
+      "options": [
+       "周",
+       "走路",
+       "门口",
+       "离",
+       "到"
+      ],
+      "answerIndex": 3,
+      "id": "key-words-1"
+     },
+     {
+      "question": "一＿＿有七天。",
+      "options": [
+       "周",
+       "走路",
+       "门口",
+       "离",
+       "到"
+      ],
+      "answerIndex": 0,
+      "id": "key-words-2"
+     },
+     {
+      "question": "那个男孩儿在＿＿等人。",
+      "options": [
+       "周",
+       "走路",
+       "门口",
+       "离",
+       "到"
+      ],
+      "answerIndex": 2,
+      "id": "key-words-3"
+     },
+     {
+      "question": "我买＿＿票了，我们可以去看电影了。",
+      "options": [
+       "周",
+       "走路",
+       "门口",
+       "离",
+       "到"
+      ],
+      "answerIndex": 4,
+      "id": "key-words-4"
+     }
+    ]
+   },
+   {
+    "kind": "match",
+    "replies": [
+     "一个男孩儿。",
+     "学了一年多。",
+     "我想喝咖啡。",
+     "找到了，在书包里。",
+     "不远，走路五分钟。"
+    ],
+    "items": [
+     {
+      "question": "你学了多长时间中文？",
+      "answerIndex": 1,
+      "id": "match-1"
+     },
+     {
+      "question": "银行离这儿远吗？",
+      "answerIndex": 4,
+      "id": "match-2"
+     },
+     {
+      "question": "你找到手机了吗？",
+      "answerIndex": 3,
+      "id": "match-3"
+     },
+     {
+      "question": "谁坐在你旁边？",
+      "answerIndex": 0,
+      "id": "match-4"
+     }
+    ]
+   },
+   {
+    "kind": "comprehension",
+    "items": [
+     {
+      "question": "他在咖啡店做什么？",
+      "options": [
+       "等人",
+       "看书",
+       "上班"
+      ],
+      "answerIndex": 1,
+      "passage": "学校旁边有一家咖啡店，我常去那儿看书，一坐就是两个小时。",
+      "id": "comprehension-1"
+     },
+     {
+      "question": "他上班要多长时间？",
+      "options": [
+       "十五分钟",
+       "一个小时",
+       "五十分钟"
+      ],
+      "answerIndex": 0,
+      "passage": "我每天走路上班，因为公司离我家很近，走十五分钟就到了。",
+      "id": "comprehension-2"
+     },
+     {
+      "question": "他在哪儿买到的牛奶？",
+      "options": [
+       "学校",
+       "商店",
+       "超市"
+      ],
+      "answerIndex": 2,
+      "passage": "妈妈让我去买牛奶，我去了两家商店都没买到，后来在超市买到了。",
+      "id": "comprehension-3"
+     }
+    ]
+   },
+   {
+    "kind": "write",
+    "items": [
+     {
+      "question": "我家＿＿学校很近。",
+      "pinyin": "lí",
+      "answer": "离",
+      "id": "write-1"
+     },
+     {
+      "question": "我每天走＿＿上班。",
+      "pinyin": "lù",
+      "answer": "路",
+      "id": "write-2"
+     },
+     {
+      "question": "银行在学校＿＿边。",
+      "pinyin": "páng",
+      "answer": "旁",
+      "id": "write-3"
+     }
+    ]
+   },
+   {
+    "kind": "order",
+    "items": [
+     {
+      "words": [
+       "我家",
+       "很近",
+       "学校",
+       "离"
+      ],
+      "end": "。",
+      "answers": [
+       "我家离学校很近",
+       "学校离我家很近"
+      ],
+      "id": "order-1"
+     },
+     {
+      "words": [
+       "一个小时",
+       "等了",
+       "我",
+       "他"
+      ],
+      "end": "。",
+      "answers": [
+       "我等了他一个小时",
+       "他等了我一个小时"
+      ],
+      "id": "order-2"
+     },
+     {
+      "words": [
+       "书",
+       "你",
+       "我的",
+       "看到",
+       "了",
+       "吗"
+      ],
+      "end": "？",
+      "answers": [
+       "你看到我的书了吗"
+      ],
+      "id": "order-3"
+     }
+    ]
+   }
+  ]
+ },
+ "10": {
+  "bookPage": 91,
+  "sections": [
+   {
+    "kind": "radical",
+    "items": [
+     {
+      "question": "明天考＿＿",
+      "options": [
+       "讠",
+       "日",
+       "钅"
+      ],
+      "answerIndex": 0,
+      "part": "式",
+      "pinyin": "shì",
+      "character": "试",
+      "id": "radical-1"
+     },
+     {
+      "question": "＿＿天见",
+      "options": [
+       "讠",
+       "日",
+       "钅"
+      ],
+      "answerIndex": 1,
+      "part": "月",
+      "pinyin": "míng",
+      "character": "明",
+      "id": "radical-2"
+     },
+     {
+      "question": "我写＿＿了",
+      "options": [
+       "讠",
+       "日",
+       "钅"
+      ],
+      "answerIndex": 2,
+      "part": "昔",
+      "pinyin": "cuò",
+      "character": "错",
+      "id": "radical-3"
+     }
+    ]
+   },
+   {
+    "kind": "topic-words",
+    "items": [
+     {
+      "question": "对不起，我＿＿了，是八点，不是七点。",
+      "options": [
+       "后面",
+       "门后",
+       "汉字本",
+       "说错"
+      ],
+      "answerIndex": 3,
+      "id": "topic-words-1"
+     },
+     {
+      "question": "开门看看，你的书包在＿＿呢。",
+      "options": [
+       "后面",
+       "门后",
+       "汉字本",
+       "说错"
+      ],
+      "answerIndex": 1,
+      "id": "topic-words-2"
+     },
+     {
+      "question": "我买了两个＿＿，每天写汉字。",
+      "options": [
+       "后面",
+       "门后",
+       "汉字本",
+       "说错"
+      ],
+      "answerIndex": 2,
+      "id": "topic-words-3"
+     }
+    ]
+   },
+   {
+    "kind": "key-words",
+    "items": [
+     {
+      "question": "这个＿＿我不会做，你能帮我看看吗？",
+      "options": [
+       "考试",
+       "开学",
+       "题",
+       "后面",
+       "本子"
+      ],
+      "answerIndex": 2,
+      "id": "key-words-1"
+     },
+     {
+      "question": "快要＿＿了，我给儿子买了新书包。",
+      "options": [
+       "考试",
+       "开学",
+       "题",
+       "后面",
+       "本子"
+      ],
+      "answerIndex": 1,
+      "id": "key-words-2"
+     },
+     {
+      "question": "我坐在王明的＿＿，他比我高。",
+      "options": [
+       "考试",
+       "开学",
+       "题",
+       "后面",
+       "本子"
+      ],
+      "answerIndex": 3,
+      "id": "key-words-3"
+     },
+     {
+      "question": "我想买一个＿＿写汉字。",
+      "options": [
+       "考试",
+       "开学",
+       "题",
+       "后面",
+       "本子"
+      ],
+      "answerIndex": 4,
+      "id": "key-words-4"
+     }
+    ]
+   },
+   {
+    "kind": "match",
+    "replies": [
+     "我喝茶。",
+     "我是坐火车来的。",
+     "下个月就要回去了。",
+     "还没准备好呢。",
+     "写错了，再写一个吧。"
+    ],
+    "items": [
+     {
+      "question": "你喝茶还是喝咖啡？",
+      "answerIndex": 0,
+      "id": "match-1"
+     },
+     {
+      "question": "快要考试了，你准备得怎么样？",
+      "answerIndex": 3,
+      "id": "match-2"
+     },
+     {
+      "question": "你什么时候回国？",
+      "answerIndex": 2,
+      "id": "match-3"
+     },
+     {
+      "question": "这个字我写对了吗？",
+      "answerIndex": 4,
+      "id": "match-4"
+     }
+    ]
+   },
+   {
+    "kind": "comprehension",
+    "items": [
+     {
+      "question": "弟弟为什么睡得晚？",
+      "options": [
+       "要考试了",
+       "看电视",
+       "不舒服"
+      ],
+      "answerIndex": 0,
+      "passage": "就要考试了，弟弟每天学习到很晚。妈妈让他早点儿睡觉。",
+      "id": "comprehension-1"
+     },
+     {
+      "question": "他想让老师做什么？",
+      "options": [
+       "再说一下题",
+       "开学",
+       "看他的本子"
+      ],
+      "answerIndex": 0,
+      "passage": "老师，我做错的题太多了，您能不能再给我们说一下这个题？",
+      "id": "comprehension-2"
+     },
+     {
+      "question": "女儿穿了什么颜色的？",
+      "options": [
+       "黑色的",
+       "白色的",
+       "红色的"
+      ],
+      "answerIndex": 2,
+      "passage": "明天就要开学了，女儿问我：“我穿红色的还是穿白色的？”我说都好看，她就穿了红色的。",
+      "id": "comprehension-3"
+     }
+    ]
+   },
+   {
+    "kind": "write",
+    "items": [
+     {
+      "question": "我们明天＿＿试。",
+      "pinyin": "kǎo",
+      "answer": "考",
+      "id": "write-1"
+     },
+     {
+      "question": "你坐前面还是后＿＿？",
+      "pinyin": "miàn",
+      "answer": "面",
+      "id": "write-2"
+     },
+     {
+      "question": "这个题你做＿＿了。",
+      "pinyin": "cuò",
+      "answer": "错",
+      "id": "write-3"
+     }
+    ]
+   },
+   {
+    "kind": "order",
+    "items": [
+     {
+      "words": [
+       "坐车",
+       "走路",
+       "还是",
+       "你"
+      ],
+      "end": "？",
+      "answers": [
+       "你坐车还是走路",
+       "你走路还是坐车"
+      ],
+      "id": "order-1"
+     },
+     {
+      "words": [
+       "快要",
+       "考试",
+       "了",
+       "我们"
+      ],
+      "end": "。",
+      "answers": [
+       "我们快要考试了"
+      ],
+      "id": "order-2"
+     },
+     {
+      "words": [
+       "就要",
+       "火车",
+       "来",
+       "了"
+      ],
+      "end": "。",
+      "answers": [
+       "火车就要来了"
+      ],
+      "id": "order-3"
+     }
+    ]
+   }
+  ]
+ },
+ "11": {
+  "bookPage": 101,
+  "sections": [
+   {
+    "kind": "radical",
+    "items": [
+     {
+      "question": "身＿＿很好",
+      "options": [
+       "亻",
+       "疒",
+       "艹"
+      ],
+      "answerIndex": 0,
+      "part": "本",
+      "pinyin": "tǐ",
+      "character": "体",
+      "id": "radical-1"
+     },
+     {
+      "question": "他生＿＿了",
+      "options": [
+       "亻",
+       "疒",
+       "艹"
+      ],
+      "answerIndex": 1,
+      "part": "丙",
+      "pinyin": "bìng",
+      "character": "病",
+      "id": "radical-2"
+     },
+     {
+      "question": "去买＿＿",
+      "options": [
+       "亻",
+       "疒",
+       "艹"
+      ],
+      "answerIndex": 2,
+      "part": "约",
+      "pinyin": "yào",
+      "character": "药",
+      "id": "radical-3"
+     }
+    ]
+   },
+   {
+    "kind": "topic-words",
+    "items": [
+     {
+      "question": "去游泳别忘了带＿＿。",
+      "options": [
+       "泳裤",
+       "水果店",
+       "游泳",
+       "身旁"
+      ],
+      "answerIndex": 0,
+      "id": "topic-words-1"
+     },
+     {
+      "question": "这家＿＿的苹果很好吃。",
+      "options": [
+       "泳裤",
+       "水果店",
+       "游泳",
+       "身旁"
+      ],
+      "answerIndex": 1,
+      "id": "topic-words-2"
+     },
+     {
+      "question": "她＿＿坐着一个小女孩儿。",
+      "options": [
+       "泳裤",
+       "水果店",
+       "游泳",
+       "身旁"
+      ],
+      "answerIndex": 3,
+      "id": "topic-words-3"
+     }
+    ]
+   },
+   {
+    "kind": "key-words",
+    "items": [
+     {
+      "question": "我们班里，他的个子＿＿高。",
+      "options": [
+       "进",
+       "最",
+       "经常",
+       "疼",
+       "药店"
+      ],
+      "answerIndex": 1,
+      "id": "key-words-1"
+     },
+     {
+      "question": "她去＿＿买药了，一会儿就回来。",
+      "options": [
+       "进",
+       "最",
+       "经常",
+       "疼",
+       "药店"
+      ],
+      "answerIndex": 4,
+      "id": "key-words-2"
+     },
+     {
+      "question": "她＿＿去看奶奶，一个星期去三次。",
+      "options": [
+       "进",
+       "最",
+       "经常",
+       "疼",
+       "药店"
+      ],
+      "answerIndex": 2,
+      "id": "key-words-3"
+     },
+     {
+      "question": "我头＿＿，想睡一会儿。",
+      "options": [
+       "进",
+       "最",
+       "经常",
+       "疼",
+       "药店"
+      ],
+      "answerIndex": 3,
+      "id": "key-words-4"
+     }
+    ]
+   },
+   {
+    "kind": "match",
+    "replies": [
+     "饺子，我每周都吃。",
+     "很好，每天都去跑步。",
+     "药店八点开门。",
+     "头疼，想回家休息。",
+     "开着呢，你进来吧。"
+    ],
+    "items": [
+     {
+      "question": "你怎么了？",
+      "answerIndex": 3,
+      "id": "match-1"
+     },
+     {
+      "question": "你最喜欢什么菜？",
+      "answerIndex": 0,
+      "id": "match-2"
+     },
+     {
+      "question": "奶奶身体好吗？",
+      "answerIndex": 1,
+      "id": "match-3"
+     },
+     {
+      "question": "门开着吗？",
+      "answerIndex": 4,
+      "id": "match-4"
+     }
+    ]
+   },
+   {
+    "kind": "comprehension",
+    "items": [
+     {
+      "question": "姐姐在哪儿？",
+      "options": [
+       "药店",
+       "学校门口",
+       "家里"
+      ],
+      "answerIndex": 1,
+      "passage": "姐姐穿着一条红裤子，手里拿着一本书，在学校门口等我。",
+      "id": "comprehension-1"
+     },
+     {
+      "question": "医生让他做什么？",
+      "options": [
+       "多休息",
+       "多吃药",
+       "去药店"
+      ],
+      "answerIndex": 0,
+      "passage": "医生说我没什么大病，多喝水、多休息就好，不要吃药。",
+      "id": "comprehension-2"
+     },
+     {
+      "question": "他为什么早上跑步？",
+      "options": [
+       "路上人少",
+       "跟朋友一起",
+       "不上班"
+      ],
+      "answerIndex": 0,
+      "passage": "我最喜欢的运动是跑步。我经常早上去跑，路上人少，很舒服。",
+      "id": "comprehension-3"
+     }
+    ]
+   },
+   {
+    "kind": "write",
+    "items": [
+     {
+      "question": "他的身＿＿很好。",
+      "pinyin": "tǐ",
+      "answer": "体",
+      "id": "write-1"
+     },
+     {
+      "question": "这是我＿＿喜欢的书。",
+      "pinyin": "zuì",
+      "answer": "最",
+      "id": "write-2"
+     },
+     {
+      "question": "外面下＿＿雨。",
+      "pinyin": "zhe",
+      "answer": "着",
+      "id": "write-3"
+     }
+    ]
+   },
+   {
+    "kind": "order",
+    "items": [
+     {
+      "words": [
+       "最",
+       "中国菜",
+       "他",
+       "吃",
+       "喜欢"
+      ],
+      "end": "。",
+      "answers": [
+       "他最喜欢吃中国菜"
+      ],
+      "id": "order-1"
+     },
+     {
+      "words": [
+       "她",
+       "一件",
+       "穿着",
+       "白衣服"
+      ],
+      "end": "。",
+      "answers": [
+       "她穿着一件白衣服"
+      ],
+      "id": "order-2"
+     },
+     {
+      "words": [
+       "去",
+       "经常",
+       "走路",
+       "我",
+       "学校"
+      ],
+      "end": "。",
+      "answers": [
+       "我经常走路去学校"
+      ],
+      "id": "order-3"
+     }
+    ]
+   }
+  ]
+ },
+ "12": {
+  "bookPage": 111,
+  "sections": [
+   {
+    "kind": "radical",
+    "items": [
+     {
+      "question": "坐地＿＿",
+      "options": [
+       "钅",
+       "阝",
+       "木"
+      ],
+      "answerIndex": 0,
+      "part": "失",
+      "pinyin": "tiě",
+      "character": "铁",
+      "id": "radical-1"
+     },
+     {
+      "question": "今天是＿＿天",
+      "options": [
+       "钅",
+       "阝",
+       "木"
+      ],
+      "answerIndex": 1,
+      "part": "月",
+      "pinyin": "yīn",
+      "character": "阴",
+      "id": "radical-2"
+     },
+     {
+      "question": "那个大＿＿",
+      "options": [
+       "钅",
+       "阝",
+       "木"
+      ],
+      "answerIndex": 2,
+      "part": "娄",
+      "pinyin": "lóu",
+      "character": "楼",
+      "id": "radical-3"
+     }
+    ]
+   },
+   {
+    "kind": "topic-words",
+    "items": [
+     {
+      "question": "今天是＿＿，可能会下雨。",
+      "options": [
+       "地铁站",
+       "阴天",
+       "晴天",
+       "地铁"
+      ],
+      "answerIndex": 1,
+      "id": "topic-words-1"
+     },
+     {
+      "question": "下了三天雨，今天是个＿＿，我们去公园玩儿吧。",
+      "options": [
+       "地铁站",
+       "阴天",
+       "晴天",
+       "地铁"
+      ],
+      "answerIndex": 2,
+      "id": "topic-words-2"
+     },
+     {
+      "question": "＿＿离我家很近，走五分钟就到。",
+      "options": [
+       "地铁站",
+       "阴天",
+       "晴天",
+       "地铁"
+      ],
+      "answerIndex": 0,
+      "id": "topic-words-3"
+     }
+    ]
+   },
+   {
+    "kind": "key-words",
+    "items": [
+     {
+      "question": "我＿＿就喜欢画画。",
+      "options": [
+       "外面",
+       "楼",
+       "地铁",
+       "事情",
+       "从小"
+      ],
+      "answerIndex": 4,
+      "id": "key-words-1"
+     },
+     {
+      "question": "＿＿很冷，多穿点儿衣服。",
+      "options": [
+       "外面",
+       "楼",
+       "地铁",
+       "事情",
+       "从小"
+      ],
+      "answerIndex": 0,
+      "id": "key-words-2"
+     },
+     {
+      "question": "这里没有公交车，我们坐＿＿去吧。",
+      "options": [
+       "外面",
+       "楼",
+       "地铁",
+       "事情",
+       "从小"
+      ],
+      "answerIndex": 2,
+      "id": "key-words-3"
+     },
+     {
+      "question": "我还有一点儿＿＿没做完，你别等我了。",
+      "options": [
+       "外面",
+       "楼",
+       "地铁",
+       "事情",
+       "从小"
+      ],
+      "answerIndex": 3,
+      "id": "key-words-4"
+     }
+    ]
+   },
+   {
+    "kind": "match",
+    "replies": [
+     "坐地铁，比走路快得多。",
+     "北京比上海冷多了。",
+     "喜欢跟哥哥踢球。",
+     "这个楼很高。",
+     "他比我跑得快。"
+    ],
+    "items": [
+     {
+      "question": "北京冷还是上海冷？",
+      "answerIndex": 1,
+      "id": "match-1"
+     },
+     {
+      "question": "他跑得快吗？",
+      "answerIndex": 4,
+      "id": "match-2"
+     },
+     {
+      "question": "你小时候喜欢做什么？",
+      "answerIndex": 2,
+      "id": "match-3"
+     },
+     {
+      "question": "你今天怎么来的？",
+      "answerIndex": 0,
+      "id": "match-4"
+     }
+    ]
+   },
+   {
+    "kind": "comprehension",
+    "items": [
+     {
+      "question": "现在谁高？",
+      "options": [
+       "一样高",
+       "“我”",
+       "弟弟"
+      ],
+      "answerIndex": 2,
+      "passage": "小时候，我比弟弟高得多。现在他比我高多了。",
+      "id": "comprehension-1"
+     },
+     {
+      "question": "他现在怎么上班？",
+      "options": [
+       "开车",
+       "坐地铁",
+       "坐公交车"
+      ],
+      "answerIndex": 1,
+      "passage": "以前我坐公交车上班，要一个小时。现在坐地铁，三十分钟就到，快多了。",
+      "id": "comprehension-2"
+     },
+     {
+      "question": "妈妈的爱好是什么？",
+      "options": [
+       "跳舞",
+       "画画",
+       "唱歌"
+      ],
+      "answerIndex": 2,
+      "passage": "妈妈从小就喜欢唱歌，她唱得比我好得多。她说，有什么不高兴的事情，唱唱歌就好了。",
+      "id": "comprehension-3"
+     }
+    ]
+   },
+   {
+    "kind": "write",
+    "items": [
+     {
+      "question": "明天是个＿＿天。",
+      "pinyin": "qíng",
+      "answer": "晴",
+      "id": "write-1"
+     },
+     {
+      "question": "我家在那个＿＿里。",
+      "pinyin": "lóu",
+      "answer": "楼",
+      "id": "write-2"
+     },
+     {
+      "question": "你有什么事＿＿？",
+      "pinyin": "qíng",
+      "answer": "情",
+      "id": "write-3"
+     }
+    ]
+   },
+   {
+    "kind": "order",
+    "items": [
+     {
+      "words": [
+       "多了",
+       "比",
+       "北京",
+       "冷",
+       "这里"
+      ],
+      "end": "。",
+      "answers": [
+       "这里比北京冷多了",
+       "北京比这里冷多了"
+      ],
+      "id": "order-1"
+     },
+     {
+      "words": [
+       "我",
+       "得",
+       "快",
+       "跑",
+       "比",
+       "他"
+      ],
+      "end": "。",
+      "answers": [
+       "他跑得比我快",
+       "我跑得比他快",
+       "他比我跑得快",
+       "我比他跑得快"
+      ],
+      "id": "order-2"
+     },
+     {
+      "words": [
+       "天气",
+       "得多",
+       "今天的",
+       "好",
+       "昨天",
+       "比"
+      ],
+      "end": "。",
+      "answers": [
+       "今天的天气比昨天好得多"
+      ],
+      "id": "order-3"
+     }
+    ]
+   }
+  ]
+ },
+ "13": {
+  "bookPage": 121,
+  "sections": [
+   {
+    "kind": "radical",
+    "items": [
+     {
+      "question": "我告＿＿你",
+      "options": [
+       "讠",
+       "阝",
+       "攵"
+      ],
+      "answerIndex": 0,
+      "part": "斥",
+      "pinyin": "sù",
+      "character": "诉",
+      "id": "radical-1"
+     },
+     {
+      "question": "同学们＿＿来了",
+      "options": [
+       "讠",
+       "阝",
+       "攵"
+      ],
+      "answerIndex": 1,
+      "part": "者",
+      "pinyin": "dōu",
+      "character": "都",
+      "id": "radical-2"
+     },
+     {
+      "question": "＿＿我们中文",
+      "options": [
+       "讠",
+       "阝",
+       "攵"
+      ],
+      "answerIndex": 2,
+      "part": "孝",
+      "pinyin": "jiāo",
+      "character": "教",
+      "id": "radical-3"
+     }
+    ]
+   },
+   {
+    "kind": "topic-words",
+    "items": [
+     {
+      "question": "他在网上的＿＿叫“小雨”。",
+      "options": [
+       "花",
+       "大楼",
+       "网名",
+       "红花"
+      ],
+      "answerIndex": 2,
+      "id": "topic-words-1"
+     },
+     {
+      "question": "桌子上的＿＿真漂亮，是谁送的？",
+      "options": [
+       "花",
+       "大楼",
+       "网名",
+       "红花"
+      ],
+      "answerIndex": 3,
+      "id": "topic-words-2"
+     },
+     {
+      "question": "我们公司在那个＿＿里。",
+      "options": [
+       "花",
+       "大楼",
+       "网名",
+       "红花"
+      ],
+      "answerIndex": 1,
+      "id": "topic-words-3"
+     }
+    ]
+   },
+   {
+    "kind": "key-words",
+    "items": [
+     {
+      "question": "王老师＿＿我们中文。",
+      "options": [
+       "那样",
+       "希望",
+       "教",
+       "告诉",
+       "可能"
+      ],
+      "answerIndex": 2,
+      "id": "key-words-1"
+     },
+     {
+      "question": "新年快到了，我＿＿你能来我家玩儿。",
+      "options": [
+       "那样",
+       "希望",
+       "教",
+       "告诉",
+       "可能"
+      ],
+      "answerIndex": 1,
+      "id": "key-words-2"
+     },
+     {
+      "question": "我＿＿你一件事情，你别跟他说。",
+      "options": [
+       "那样",
+       "希望",
+       "教",
+       "告诉",
+       "可能"
+      ],
+      "answerIndex": 3,
+      "id": "key-words-3"
+     },
+     {
+      "question": "他今天没来，＿＿生病了。",
+      "options": [
+       "那样",
+       "希望",
+       "教",
+       "告诉",
+       "可能"
+      ],
+      "answerIndex": 4,
+      "id": "key-words-4"
+     }
+    ]
+   },
+   {
+    "kind": "match",
+    "replies": [
+     "可能会下。",
+     "大三岁。",
+     "我送给她一个手机。",
+     "没有，都回家了。",
+     "我喜欢上网。"
+    ],
+    "items": [
+     {
+      "question": "姐姐比你大几岁？",
+      "answerIndex": 1,
+      "id": "match-1"
+     },
+     {
+      "question": "你给妈妈买什么了？",
+      "answerIndex": 2,
+      "id": "match-2"
+     },
+     {
+      "question": "明天会下雨吗？",
+      "answerIndex": 0,
+      "id": "match-3"
+     },
+     {
+      "question": "教室里面有人吗？",
+      "answerIndex": 3,
+      "id": "match-4"
+     }
+    ]
+   },
+   {
+    "kind": "comprehension",
+    "items": [
+     {
+      "question": "他想买哪个？",
+      "options": [
+       "都不买",
+       "贵的",
+       "便宜的"
+      ],
+      "answerIndex": 1,
+      "passage": "这个手机比那个贵三百块，但是比那个好多了，我还是买这个吧。",
+      "id": "comprehension-1"
+     },
+     {
+      "question": "衣服是给谁的？",
+      "options": [
+       "姐姐",
+       "妈妈",
+       "奶奶"
+      ],
+      "answerIndex": 2,
+      "passage": "新年快到了，我准备送给奶奶一件红色的衣服，希望她喜欢。",
+      "id": "comprehension-2"
+     },
+     {
+      "question": "大家觉得王老师的课怎么样？",
+      "options": [
+       "没意思",
+       "时间太长",
+       "很有意思"
+      ],
+      "answerIndex": 2,
+      "passage": "王老师教我们中文，她经常告诉我们中国有意思的事情，大家都爱上她的课。",
+      "id": "comprehension-3"
+     }
+    ]
+   },
+   {
+    "kind": "write",
+    "items": [
+     {
+      "question": "我＿＿望明天不下雨。",
+      "pinyin": "xī",
+      "answer": "希",
+      "id": "write-1"
+     },
+     {
+      "question": "谁＿＿你们中文？",
+      "pinyin": "jiāo",
+      "answer": "教",
+      "id": "write-2"
+     },
+     {
+      "question": "请你＿＿诉他。",
+      "pinyin": "gào",
+      "answer": "告",
+      "id": "write-3"
+     }
+    ]
+   },
+   {
+    "kind": "order",
+    "items": [
+     {
+      "words": [
+       "大",
+       "哥哥",
+       "我",
+       "比",
+       "两岁"
+      ],
+      "end": "。",
+      "answers": [
+       "哥哥比我大两岁"
+      ],
+      "id": "order-1"
+     },
+     {
+      "words": [
+       "送给",
+       "她",
+       "一本书",
+       "我"
+      ],
+      "end": "。",
+      "answers": [
+       "我送给她一本书",
+       "她送给我一本书"
+      ],
+      "id": "order-2"
+     },
+     {
+      "words": [
+       "告诉",
+       "名字",
+       "你的",
+       "请",
+       "我"
+      ],
+      "end": "。",
+      "answers": [
+       "请告诉我你的名字"
+      ],
+      "id": "order-3"
+     }
+    ]
+   }
+  ]
+ },
+ "14": {
+  "bookPage": 131,
+  "sections": [
+   {
+    "kind": "radical",
+    "items": [
+     {
+      "question": "她的＿＿睛很大",
+      "options": [
+       "目",
+       "亻",
+       "⻊"
+      ],
+      "answerIndex": 0,
+      "part": "艮",
+      "pinyin": "yǎn",
+      "character": "眼",
+      "id": "radical-1"
+     },
+     {
+      "question": "一＿＿老师",
+      "options": [
+       "目",
+       "亻",
+       "⻊"
+      ],
+      "answerIndex": 1,
+      "part": "立",
+      "pinyin": "wèi",
+      "character": "位",
+      "id": "radical-2"
+     },
+     {
+      "question": "一起＿＿舞",
+      "options": [
+       "目",
+       "亻",
+       "⻊"
+      ],
+      "answerIndex": 2,
+      "part": "兆",
+      "pinyin": "tiào",
+      "character": "跳",
+      "id": "radical-3"
+     }
+    ]
+   },
+   {
+    "kind": "topic-words",
+    "items": [
+     {
+      "question": "我的＿＿里还有一百块钱。",
+      "options": [
+       "钱包",
+       "女生",
+       "学生",
+       "楼前"
+      ],
+      "answerIndex": 0,
+      "id": "topic-words-1"
+     },
+     {
+      "question": "我们班＿＿比男生多。",
+      "options": [
+       "钱包",
+       "女生",
+       "学生",
+       "楼前"
+      ],
+      "answerIndex": 1,
+      "id": "topic-words-2"
+     },
+     {
+      "question": "＿＿有很多车，我们从后面走吧。",
+      "options": [
+       "钱包",
+       "女生",
+       "学生",
+       "楼前"
+      ],
+      "answerIndex": 3,
+      "id": "topic-words-3"
+     }
+    ]
+   },
+   {
+    "kind": "key-words",
+    "items": [
+     {
+      "question": "一个人在家太＿＿了，我们出去吧。",
+      "options": [
+       "过年",
+       "前面",
+       "没意思",
+       "房子",
+       "跳舞"
+      ],
+      "answerIndex": 2,
+      "id": "key-words-1"
+     },
+     {
+      "question": "＿＿的时候，我们一家人一起吃饺子。",
+      "options": [
+       "过年",
+       "前面",
+       "没意思",
+       "房子",
+       "跳舞"
+      ],
+      "answerIndex": 0,
+      "id": "key-words-2"
+     },
+     {
+      "question": "他们家的＿＿很大，有五个房间。",
+      "options": [
+       "过年",
+       "前面",
+       "没意思",
+       "房子",
+       "跳舞"
+      ],
+      "answerIndex": 3,
+      "id": "key-words-3"
+     },
+     {
+      "question": "她唱歌唱得好，＿＿也跳得好。",
+      "options": [
+       "过年",
+       "前面",
+       "没意思",
+       "房子",
+       "跳舞"
+      ],
+      "answerIndex": 4,
+      "id": "key-words-4"
+     }
+    ]
+   },
+   {
+    "kind": "match",
+    "replies": [
+     "是我姐姐的女儿。",
+     "我们走上去吧。",
+     "放着一些水果。",
+     "回，票都买好了。",
+     "好看，你买吧。"
+    ],
+    "items": [
+     {
+      "question": "桌子上放着什么？",
+      "answerIndex": 2,
+      "id": "match-1"
+     },
+     {
+      "question": "过年你回家吗？",
+      "answerIndex": 3,
+      "id": "match-2"
+     },
+     {
+      "question": "你看，这条裤子多好看啊！",
+      "answerIndex": 4,
+      "id": "match-3"
+     },
+     {
+      "question": "那个小孩儿是谁？",
+      "answerIndex": 0,
+      "id": "match-4"
+     }
+    ]
+   },
+   {
+    "kind": "comprehension",
+    "items": [
+     {
+      "question": "小女孩儿来做什么？",
+      "options": [
+       "找老师",
+       "找妈妈",
+       "买本子"
+      ],
+      "answerIndex": 0,
+      "passage": "门口站着一个小女孩儿，眼睛大大的，手里拿着一个本子。她说她找王老师。",
+      "id": "comprehension-1"
+     },
+     {
+      "question": "他在哪儿过年？",
+      "options": [
+       "自己家",
+       "学校",
+       "朋友家"
+      ],
+      "answerIndex": 2,
+      "passage": "过年的时候，很多人都回家了，我一个人在北京，多没意思啊！朋友就叫我去他家过年。",
+      "id": "comprehension-2"
+     },
+     {
+      "question": "他想怎么上楼？",
+      "options": [
+       "跑上去",
+       "不上去了",
+       "走上去"
+      ],
+      "answerIndex": 2,
+      "passage": "这个楼不高，我们走上去吧，走路也是运动啊！",
+      "id": "comprehension-3"
+     }
+    ]
+   },
+   {
+    "kind": "write",
+    "items": [
+     {
+      "question": "她的眼＿＿真大。",
+      "pinyin": "jing",
+      "answer": "睛",
+      "id": "write-1"
+     },
+     {
+      "question": "我们一起＿＿年吧。",
+      "pinyin": "guò",
+      "answer": "过",
+      "id": "write-2"
+     },
+     {
+      "question": "他＿＿在门口。",
+      "pinyin": "zhàn",
+      "answer": "站",
+      "id": "write-3"
+     }
+    ]
+   },
+   {
+    "kind": "order",
+    "items": [
+     {
+      "words": [
+       "放着",
+       "书",
+       "桌子上",
+       "一本"
+      ],
+      "end": "。",
+      "answers": [
+       "桌子上放着一本书"
+      ],
+      "id": "order-1"
+     },
+     {
+      "words": [
+       "多",
+       "啊",
+       "好",
+       "天气",
+       "今天"
+      ],
+      "end": "！",
+      "answers": [
+       "今天天气多好啊"
+      ],
+      "id": "order-2"
+     },
+     {
+      "words": [
+       "走",
+       "从",
+       "下来",
+       "他",
+       "楼上",
+       "了"
+      ],
+      "end": "。",
+      "answers": [
+       "他从楼上走下来了"
+      ],
+      "id": "order-3"
+     }
+    ]
+   }
+  ]
+ },
+ "15": {
+  "bookPage": 141,
+  "sections": [
+   {
+    "kind": "radical",
+    "items": [
+     {
+      "question": "李小＿＿",
+      "options": [
+       "女",
+       "夕",
+       "木"
+      ],
+      "answerIndex": 0,
+      "part": "且",
+      "pinyin": "jiě",
+      "character": "姐",
+      "id": "radical-1"
+     },
+     {
+      "question": "你叫什么＿＿字",
+      "options": [
+       "女",
+       "夕",
+       "木"
+      ],
+      "answerIndex": 1,
+      "part": "口",
+      "pinyin": "míng",
+      "character": "名",
+      "id": "radical-2"
+     },
+     {
+      "question": "去＿＿场",
+      "options": [
+       "女",
+       "夕",
+       "木"
+      ],
+      "answerIndex": 2,
+      "part": "几",
+      "pinyin": "jī",
+      "character": "机",
+      "id": "radical-3"
+     }
+    ]
+   },
+   {
+    "kind": "topic-words",
+    "items": [
+     {
+      "question": "这本书真好看，＿＿是什么？",
+      "options": [
+       "高中",
+       "车票",
+       "高中生",
+       "书名"
+      ],
+      "answerIndex": 3,
+      "id": "topic-words-1"
+     },
+     {
+      "question": "我已经买好＿＿了，是八点的火车。",
+      "options": [
+       "高中",
+       "车票",
+       "高中生",
+       "书名"
+      ],
+      "answerIndex": 1,
+      "id": "topic-words-2"
+     },
+     {
+      "question": "她是＿＿，明年上大学。",
+      "options": [
+       "高中",
+       "车票",
+       "高中生",
+       "书名"
+      ],
+      "answerIndex": 2,
+      "id": "topic-words-3"
+     }
+    ]
+   },
+   {
+    "kind": "key-words",
+    "items": [
+     {
+      "question": "我去过两＿＿北京。",
+      "options": [
+       "机票",
+       "出国",
+       "机场",
+       "次",
+       "路"
+      ],
+      "answerIndex": 3,
+      "id": "key-words-1"
+     },
+     {
+      "question": "去北京的＿＿多少钱？",
+      "options": [
+       "机票",
+       "出国",
+       "机场",
+       "次",
+       "路"
+      ],
+      "answerIndex": 0,
+      "id": "key-words-2"
+     },
+     {
+      "question": "我想＿＿学习中文。",
+      "options": [
+       "机票",
+       "出国",
+       "机场",
+       "次",
+       "路"
+      ],
+      "answerIndex": 1,
+      "id": "key-words-3"
+     },
+     {
+      "question": "九点的飞机，我七点就到＿＿了。",
+      "options": [
+       "机票",
+       "出国",
+       "机场",
+       "次",
+       "路"
+      ],
+      "answerIndex": 2,
+      "id": "key-words-4"
+     }
+    ]
+   },
+   {
+    "kind": "match",
+    "replies": [
+     "明年九月。",
+     "不贵，三十块。",
+     "有一米八。",
+     "两次。",
+     "我在高中学过。"
+    ],
+    "items": [
+     {
+      "question": "你去过几次中国？",
+      "answerIndex": 3,
+      "id": "match-1"
+     },
+     {
+      "question": "你爸爸有多高？",
+      "answerIndex": 2,
+      "id": "match-2"
+     },
+     {
+      "question": "颐和园的门票贵吗？",
+      "answerIndex": 1,
+      "id": "match-3"
+     },
+     {
+      "question": "你什么时候出国？",
+      "answerIndex": 0,
+      "id": "match-4"
+     }
+    ]
+   },
+   {
+    "kind": "comprehension",
+    "items": [
+     {
+      "question": "关于颐和园，可以知道什么？",
+      "options": [
+       "门票贵",
+       "人很少",
+       "很大"
+      ],
+      "answerIndex": 2,
+      "passage": "我去过一次颐和园，那儿很大，我走了三个多小时也没看完，下次还想去。",
+      "id": "comprehension-1"
+     },
+     {
+      "question": "“我”有多高？",
+      "options": [
+       "一米七多",
+       "一米六",
+       "一米七"
+      ],
+      "answerIndex": 0,
+      "passage": "姐姐有一米七高，我比她高一点儿。",
+      "id": "comprehension-2"
+     },
+     {
+      "question": "他下次怎么去机场？",
+      "options": [
+       "坐地铁",
+       "打车",
+       "开车"
+      ],
+      "answerIndex": 0,
+      "passage": "我的飞机是下午三点的，但是去机场的路上车很多，我到的时候已经两点了。下次我要坐地铁去。",
+      "id": "comprehension-3"
+     }
+    ]
+   },
+   {
+    "kind": "write",
+    "items": [
+     {
+      "question": "我想买一张机＿＿。",
+      "pinyin": "piào",
+      "answer": "票",
+      "id": "write-1"
+     },
+     {
+      "question": "我去机＿＿接朋友。",
+      "pinyin": "chǎng",
+      "answer": "场",
+      "id": "write-2"
+     },
+     {
+      "question": "我想＿＿去一次中国。",
+      "pinyin": "zài",
+      "answer": "再",
+      "id": "write-3"
+     }
+    ]
+   },
+   {
+    "kind": "order",
+    "items": [
+     {
+      "words": [
+       "我",
+       "两次",
+       "去过",
+       "上海"
+      ],
+      "end": "。",
+      "answers": [
+       "我去过两次上海",
+       "我去过上海两次"
+      ],
+      "id": "order-1"
+     },
+     {
+      "words": [
+       "一米八",
+       "他",
+       "高",
+       "有"
+      ],
+      "end": "。",
+      "answers": [
+       "他有一米八高"
+      ],
+      "id": "order-2"
+     },
+     {
+      "words": [
+       "想",
+       "我",
+       "这个电影",
+       "一次",
+       "看",
+       "再"
+      ],
+      "end": "。",
+      "answers": [
+       "我想再看一次这个电影"
+      ],
+      "id": "order-3"
+     }
+    ]
+   }
+  ]
+ }
+}
