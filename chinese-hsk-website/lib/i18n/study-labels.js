@@ -15,8 +15,8 @@ const LABELS = {
   ja: ["Japanese", "Tiếng Nhật"],
   noLessons: ["No lessons yet", "Chưa có bài"],
   frText: [
-    "Levels A1 to B2 are ready, with the textbooks Vite et bien 1 and Édito. The separate grammar section and levels C1 and C2 come later.",
-    "Đã có cấp A1 đến B2, theo giáo trình Vite et bien 1 và Édito. Mục ngữ pháp riêng và cấp C1, C2 sẽ thêm sau.",
+    "Levels A1 to B2 are ready, with the textbooks Vite et bien 1 and Édito, plus a grammar book. Levels C1 and C2 come later.",
+    "Đã có cấp A1 đến B2, theo giáo trình Vite et bien 1 và Édito, cùng một quyển ngữ pháp riêng. Cấp C1, C2 sẽ thêm sau.",
   ],
   jaText: [
     "Japanese will follow the JLPT levels, N5 to N1. No lessons have been added yet.",

@@ -1,0 +1,46 @@
+# infinitive|vi|en|présent (6)|futur stem|participe passé|aux|passé simple (il form)|subjonctif: je, nous, ils (only if irregular)|impératif (only if irregular)|nous stem (only if irregular)
+être|thì, là, ở|to be|suis es est sommes êtes sont|ser|été|avoir|fut|sois sois soit soyons soyez soient|sois soyons soyez|ét
+avoir|có|to have|ai as a avons avez ont|aur|eu|avoir|eut|aie aies ait ayons ayez aient|aie ayons ayez|
+aller|đi|to go|vais vas va allons allez vont|ir|allé|être|alla|aille ailles aille allions alliez aillent|va allons allez|
+faire|làm|to do, to make|fais fais fait faisons faites font|fer|fait|avoir|fit|fasse fasses fasse fassions fassiez fassent||
+pouvoir|có thể|can, to be able to|peux peux peut pouvons pouvez peuvent|pourr|pu|avoir|put|puisse puisses puisse puissions puissiez puissent|-|
+vouloir|muốn|to want|veux veux veut voulons voulez veulent|voudr|voulu|avoir|voulut|veuille veuilles veuille voulions vouliez veuillent|veuille veuillons veuillez|
+devoir|phải|must, to owe|dois dois doit devons devez doivent|devr|dû|avoir|dut||-|
+savoir|biết|to know|sais sais sait savons savez savent|saur|su|avoir|sut|sache saches sache sachions sachiez sachent|sache sachons sachez|
+parler|nói|to speak|parle parles parle parlons parlez parlent|parler|parlé|avoir|parla|||
+manger|ăn|to eat|mange manges mange mangeons mangez mangent|manger|mangé|avoir|mangea|||
+commencer|bắt đầu|to begin|commence commences commence commençons commencez commencent|commencer|commencé|avoir|commença|||
+acheter|mua|to buy|achète achètes achète achetons achetez achètent|achèter|acheté|avoir|acheta|||
+préférer|thích hơn|to prefer|préfère préfères préfère préférons préférez préfèrent|préférer|préféré|avoir|préféra|||
+appeler|gọi|to call|appelle appelles appelle appelons appelez appellent|appeller|appelé|avoir|appela|||
+payer|trả tiền|to pay|paie paies paie payons payez paient|paier|payé|avoir|paya|||
+envoyer|gửi|to send|envoie envoies envoie envoyons envoyez envoient|enverr|envoyé|avoir|envoya|||
+finir|kết thúc|to finish|finis finis finit finissons finissez finissent|finir|fini|avoir|finit|||
+choisir|chọn|to choose|choisis choisis choisit choisissons choisissez choisissent|choisir|choisi|avoir|choisit|||
+attendre|đợi|to wait for|attends attends attend attendons attendez attendent|attendr|attendu|avoir|attendit|||
+vendre|bán|to sell|vends vends vend vendons vendez vendent|vendr|vendu|avoir|vendit|||
+partir|rời đi|to leave|pars pars part partons partez partent|partir|parti|être|partit|||
+sortir|đi ra|to go out|sors sors sort sortons sortez sortent|sortir|sorti|être|sortit|||
+dormir|ngủ|to sleep|dors dors dort dormons dormez dorment|dormir|dormi|avoir|dormit|||
+servir|phục vụ|to serve|sers sers sert servons servez servent|servir|servi|avoir|servit|||
+venir|đến|to come|viens viens vient venons venez viennent|viendr|venu|être|vint|||
+tenir|cầm, giữ|to hold|tiens tiens tient tenons tenez tiennent|tiendr|tenu|avoir|tint|||
+ouvrir|mở|to open|ouvre ouvres ouvre ouvrons ouvrez ouvrent|ouvrir|ouvert|avoir|ouvrit|||
+courir|chạy|to run|cours cours court courons courez courent|courr|couru|avoir|courut|||
+mourir|chết|to die|meurs meurs meurt mourons mourez meurent|mourr|mort|être|mourut|||
+naître|sinh ra|to be born|nais nais naît naissons naissez naissent|naîtr|né|être|naquit|||
+prendre|lấy|to take|prends prends prend prenons prenez prennent|prendr|pris|avoir|prit|||
+mettre|đặt, mặc|to put|mets mets met mettons mettez mettent|mettr|mis|avoir|mit|||
+dire|nói, bảo|to say|dis dis dit disons dites disent|dir|dit|avoir|dit|||
+lire|đọc|to read|lis lis lit lisons lisez lisent|lir|lu|avoir|lut|||
+écrire|viết|to write|écris écris écrit écrivons écrivez écrivent|écrir|écrit|avoir|écrivit|||
+voir|nhìn thấy|to see|vois vois voit voyons voyez voient|verr|vu|avoir|vit|||
+croire|tin|to believe|crois crois croit croyons croyez croient|croir|cru|avoir|crut|||
+boire|uống|to drink|bois bois boit buvons buvez boivent|boir|bu|avoir|but|||
+recevoir|nhận|to receive|reçois reçois reçoit recevons recevez reçoivent|recevr|reçu|avoir|reçut|||
+connaître|quen, biết|to know|connais connais connaît connaissons connaissez connaissent|connaîtr|connu|avoir|connut|||
+vivre|sống|to live|vis vis vit vivons vivez vivent|vivr|vécu|avoir|vécut|||
+suivre|theo|to follow|suis suis suit suivons suivez suivent|suivr|suivi|avoir|suivit|||
+conduire|lái xe|to drive|conduis conduis conduit conduisons conduisez conduisent|conduir|conduit|avoir|conduisit|||
+rire|cười|to laugh|ris ris rit rions riez rient|rir|ri|avoir|rit|||
+craindre|sợ|to fear|crains crains craint craignons craignez craignent|craindr|craint|avoir|craignit|||

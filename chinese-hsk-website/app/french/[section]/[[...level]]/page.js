@@ -1,5 +1,11 @@
 import { notFound } from "next/navigation";
 import FrenchDeck from "@/components/french/french-deck";
+import {
+  GrammarChapter,
+  GrammarContents,
+  GrammarShelf,
+  GrammarVerbs,
+} from "@/components/french/french-grammar";
 import FrenchLesson from "@/components/french/french-lesson";
 import {
   FrenchUnits,
@@ -13,6 +19,12 @@ import {
   getFrenchWords,
   getNextFrenchLesson,
 } from "@/lib/data/french";
+import {
+  getGrammarBook,
+  getGrammarBooks,
+  getGrammarChapter,
+  summarizeGrammarBook,
+} from "@/lib/data/french-grammar";
 import { getStudyLanguage } from "@/lib/data/study-languages";
 
 const french = getStudyLanguage("fr");
@@ -22,7 +34,14 @@ const UNIT_SECTIONS = ["courses", "flashcards"];
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return Object.keys(french.sections).flatMap((section) => {
+  const grammar = getGrammarBooks().flatMap(({ slug, chapters }) =>
+    [
+      [slug],
+      [slug, "verbs"],
+      ...chapters.map(({ number }) => [slug, String(number)]),
+    ].map((level) => ({ section: "grammar", level })),
+  );
+  const pages = Object.keys(french.sections).flatMap((section) => {
     const levels = french.unleveled.includes(section) ? [] : french.levels;
     return [
       { section, level: [] },
@@ -37,11 +56,32 @@ export function generateStaticParams() {
       ]),
     ];
   });
+  return [...pages, ...grammar];
+}
+
+// The shelf, a book, one of its chapters or its verb tables.
+function GrammarPage({ path: [slug, page] }) {
+  if (!slug) {
+    return (
+      <LevelSection languageId="fr" section="grammar" level={null}>
+        <GrammarShelf books={getGrammarBooks().map(summarizeGrammarBook)} />
+      </LevelSection>
+    );
+  }
+  const book = getGrammarBook(slug);
+  if (!book) notFound();
+  if (!page) return <GrammarContents book={summarizeGrammarBook(book)} />;
+  const link = { slug: book.slug, title: book.title };
+  if (page === "verbs") return <GrammarVerbs book={link} verbs={book.verbs} />;
+  const found = getGrammarChapter(book, page);
+  if (!found) notFound();
+  return <GrammarChapter book={link} {...found} />;
 }
 
 export default async function FrenchSectionPage({ params }) {
   const { section, level: path = [] } = await params;
   if (!french.sections[section]) notFound();
+  if (section === "grammar") return <GrammarPage path={path} />;
   const level = french.unleveled.includes(section)
     ? null
     : path[0]?.toUpperCase() || french.levels[0];

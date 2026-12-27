@@ -98,7 +98,9 @@ def exercise(kind, body, rng):
             main, *others = part.split("||")
             end = re.search(r"\s?[.!?]$", main).group()
             words = main[: -len(end)].split("/")
-            answers = [words] + [o.split("/") for o in others]
+            # The other orders use the words as they are written in the first.
+            chips = {w.lower(): w for w in words}
+            answers = [words] + [[chips.get(w.lower(), w) for w in o.split("/")] for o in others]
             for a in answers:
                 assert sorted(a) == sorted(words), (a, words)
             mixed = words[:]
@@ -214,5 +216,6 @@ def build(prefix):
         print("already taught, kept once:", "; ".join(repeated), file=sys.stderr)
 
 
-for name in sys.argv[1:] or BOOKS:
-    build(name)
+if __name__ == "__main__":
+    for name in sys.argv[1:] or BOOKS:
+        build(name)

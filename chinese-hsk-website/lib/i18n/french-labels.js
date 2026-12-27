@@ -48,6 +48,30 @@ const LABELS = {
     "Continue with {level}, unit {n}",
     "Học tiếp {level}, bài {n}",
   ],
+  shelf: ["Grammar books", "Kệ sách ngữ pháp"],
+  grammarBook: [
+    "Levels {level}, {n} chapters, {q} questions",
+    "Trình độ {level}, {n} chương, {q} câu bài tập",
+  ],
+  chaptersDone: ["{n}/{m} chapters done", "Xong {n}/{m} chương"],
+  allBooks: ["Grammar books", "Kệ sách ngữ pháp"],
+  grammarIntro: [
+    "Follows the chapters of Practice Makes Perfect: Complete French All-in-One, sorted by topic. The explanations, examples and exercises are new.",
+    "Theo các chương của sách Practice Makes Perfect: Complete French All-in-One, xếp lại theo chủ đề. Phần giải thích, ví dụ và bài tập được soạn mới.",
+  ],
+  continueChapter: ["Study: {name}", "Học: {name}"],
+  chapter: ["Chapter {n}", "Chương {n}"],
+  appendix: ["Appendix", "Phụ lục"],
+  chapterCounts: ["{n} topics, {q} questions", "{n} mục, {q} câu bài tập"],
+  inChapter: ["In this chapter", "Trong chương này"],
+  finishChapter: [
+    "Finished this chapter? Mark it so you know where you are.",
+    "Học xong chương này chưa? Đánh dấu để nhớ mình học tới đâu nha.",
+  ],
+  nextChapter: ["Next chapter: {name}", "Chương tiếp theo: {name}"],
+  verbTables: ["Verb tables", "Bảng chia động từ"],
+  verbCount: ["{n} verbs", "{n} động từ"],
+  findVerb: ["Find a verb", "Tìm động từ"],
   unitsDone: ["{n}/{m} units done", "Xong {n}/{m} bài"],
 };
 
