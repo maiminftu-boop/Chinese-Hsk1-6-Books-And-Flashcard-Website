@@ -18,7 +18,8 @@ BOOKS={'starter-2':dict(id='boya-starter-2',name='博雅汉语 初级起步篇 I
        'faster-2':dict(id='boya-faster-2',name='博雅汉语 准中级加速篇 II'),
        'sprint-1':dict(id='boya-sprint-1',name='博雅汉语 中级冲刺篇 I'),
        'sprint-2':dict(id='boya-sprint-2',name='博雅汉语 中级冲刺篇 II'),
-       'flying-1':dict(id='boya-flying-1',name='博雅汉语 高级飞翔篇 I')}
+       'flying-1':dict(id='boya-flying-1',name='博雅汉语 高级飞翔篇 I'),
+       'flying-2':dict(id='boya-flying-2',name='博雅汉语 高级飞翔篇 II')}
 book=sys.argv[1]
 hs={l:json.load(open(R+f'source-data/hsk/hsk-{l}.json')) for l in (1,2,3,4)}
 def read_words(name):
