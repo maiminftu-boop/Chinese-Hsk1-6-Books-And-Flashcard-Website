@@ -91,6 +91,8 @@ def py(s):
     r=re.sub(r'\bdì (yī|èr|sān|sì|wǔ|liù|qī|bā|jiǔ|shí)\b',r'dì-\1',r)
     r=re.sub(r'(^|[.?!…] |: “|^“|[.?!…]”? “)([a-zāáǎàēéěèīíǐìōóǒòǹ])',lambda m:m[1]+m[2].upper(),r)
     r=re.sub(r'\s*‘\s*',' ‘',r); r=re.sub(r'\s*’(\s+|(?=[,.!?”]))',r'’\1',r)
+    # A new sentence after a quotation starts with a capital, a tag such as “… he said” does not.
+    r=re.sub(r'([.?!]” )(\w)(?!\w* ?(?:\w+ )?(?:shuō wán|wèn))',lambda m:m[1]+m[2].upper(),r)
     r=r.replace(' · ','·')
     return r
 clean=lambda s:re.sub(r'\{[^}]*\}','',s)

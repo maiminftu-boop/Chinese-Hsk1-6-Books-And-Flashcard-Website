@@ -1,0 +1,205 @@
+# 16|从哪一头儿吃香蕉|Which end do you eat a banana from?|99
+@ 香蕉的两头儿|The two ends of a banana
+短文|有一次，我和同屋一起吃香蕉。我从细的那头儿开始剥，他从尾巴那头儿开始剥。|Once my roommate and I were eating bananas. I started peeling from the thin end, and he started from the tail.
+短文|我笑他：“你怎么从尾巴吃？”他也笑我：“是你吃错了吧！我们家三代人总是这么剥。”|I laughed at him: “Why are you eating it from the tail?” He laughed back: “You’re the one who’s got it wrong! Three generations of my family have always peeled them like this.”
+短文|我试了试他的方式，结果剥得又快又干净。|I tried his way, and it peeled quickly and neatly.
+短文|其实差别很小，香蕉还是那根香蕉。可是二十年来，我从来没想过可以换一头儿。|In fact, the difference is small. A banana is still a banana. But in twenty years it had never occurred to me to try the other end.
+短文|他说了一句话，给我留下了很深刻的印象：“习惯不是道理。”|He said one sentence that left a deep impression on me: “A habit is not a reason.”
+@ 舅舅戒烟|My uncle gives up smoking
+短文|这句话也启发了我舅舅。他抽了三十年烟，戒烟失败了五次。|Those words made my uncle think too. He had smoked for thirty years and had failed to quit five times.
+短文|每次才戒了两三天，他就难受极了，说：“人活着就要开心，这不是受罪吗？算了，不戒了！”|Each time, after only two or three days, he felt miserable and said, “We live to be happy. Isn’t this just suffering? Forget it, I’m not quitting!”
+短文|我对他说：“您换个角度想一想吧。别想少抽了多少烟，算算能多花多少钱。”|I said to him, “Try looking at it from another angle. Don’t think about how many cigarettes you’re missing. Work out how much more money you’ll have to spend.”
+短文|他拿出笔来一算：一天二十块，一个月六百，一年七千三，十年就是七万三千块！|He took out a pen and did the sums: twenty yuan a day, six hundred a month, 7,300 a year. In ten years, that’s 73,000 yuan!
+短文|想法一改变，事情就容易了。他每天往一个盒子里放二十块钱，看着钱越来越多，就坚持下去了。|Once his thinking changed, things got easier. Every day he put twenty yuan in a box, and as he watched the money grow, he kept going.
+短文|现在，舅舅戒烟已经一年多了，还用那些钱带舅妈去了一次海南。|Now my uncle hasn’t smoked for over a year, and he used the money to take my aunt on a trip to Hainan.
+短文|遇到任何难事，都不是必须用一种办法。换一头儿试试，也许就成功了！|With any difficulty, there isn’t just one way you must follow. Try the other end, and maybe you’ll succeed!
+! 才（2） · Only|101|才 + number / amount / time|Before a number or an amount, 才 means the speaker feels it’s little, early or short.
+- 现在才六点，再睡一会儿吧。|It’s only six. Sleep a bit longer.
+- 这本书才十块钱，真便宜。|This book is only ten yuan. That’s really cheap.
+! V下去 · Go on doing|101|V + 下去|After a verb, 下去 means that an action or state goes on.
+- 你说得很好，请说下去。|You’re doing well. Please go on.
+- 这么难，我真学不下去了。|It’s so hard that I really can’t go on studying.
+! 百以上的数 · Numbers above a hundred|102|千 = 1,000；万 = 10,000|Chinese counts in units of 万 (ten thousand), so 73,000 is 七万三千. Say 零 once for zeros in the middle: 1,080 is 一千零八十.
+- 我们学校有一万两千个学生。|Our university has twelve thousand students.
+- 这台电脑五千零八十块。|This computer costs 5,080 yuan.
+? t1|同屋是从哪一头儿剥香蕉的？|尾巴那头儿*|细的那头儿|中间|“他从尾巴那头儿开始剥。”
+? t1|“我”以前为什么没试过别的方式？|从来没想过*|那样不好吃|同屋不让|“我从来没想过可以换一头儿。”
+? t2|舅舅以前戒烟戒了几次都没成功？|五次*|两三次|三十次|“戒烟失败了五次。”
+? t2|舅舅为什么能坚持下去？|看见钱越来越多*|身体不好|不想花钱去海南|“看着钱越来越多，就坚持下去了。”
+? t2|七万三千块是多长时间的烟钱？|十年*|一年|三十年|“十年就是七万三千块。”
+? w|他给我的第一＿＿很好。|印象*|方式|角度|印象 = impression.
+? w|你说得很有＿＿，我听你的。|道理*|差别|尾巴|道理 = reason, sense.
+? w|过马路＿＿看红绿灯。|必须*|总是|任何|必须 = must.
+? w|他感冒了，头疼，很＿＿。|难受*|深刻|失败|难受 = unwell.
+? w|这两件衣服有什么＿＿？我看都一样。|差别*|想法|印象|差别 = difference.
+? g|他来中国＿＿三个月，汉语就说得这么好了！|才*|就|都|才 + time: only.
+? g|别停，你唱＿＿吧！|下去*|上去|起来|V 下去 = go on doing.
+? g|“一万零五百”是多少？|10,500*|1,500|15,000|万 = 10,000. 一万零五百 = 10,500.
+# 17|李军的日记|Li Jun’s diary|104
+@ 聚会以前|Before the reunion
+短文|八月六日，星期六，晴。|Saturday, August 6. Sunny.
+短文|三年前的暑假，我们高中毕业了。离开学校的那天，大家约好，三年以后一定要回母校聚一聚。|In the summer three years ago, we finished senior high school. On the day we left, we all agreed to get together at our old school three years later.
+短文|这三年，除了过春节的时候发发信息，我们从来没聚过。|In those three years, except for sending messages at Spring Festival, we never got together.
+短文|上个月，大家开始在网上讨论：哪天去？都请谁？最后，我们把日子定在了八月五号。|Last month we started discussing it online. Which day? Who should we invite? In the end we settled on August 5.
+短文|说实话，我有点儿担心。三年的变化那么大，见了面，还能找到共同的话题吗？|To tell the truth, I was a little worried. So much changes in three years. When we met, would we still find something in common to talk about?
+@ 愉快的聚会|A happy reunion
+短文|没想到，一见面，谁也不觉得陌生。大家握手、问好，似乎比以前还亲热。|To my surprise, no one felt like a stranger when we met. We shook hands, said hello, and seemed even closer than before.
+短文|除了老同学以外，我们的数学老师也来了，头发都白了，可是还能够叫出每个人的名字。|Besides our old classmates, our maths teacher came too. His hair had turned white, but he could still call each of us by name.
+短文|吃饭的时候，我们一边喝酒，一边回忆曾经做过的傻事和坏事。|At dinner we drank and recalled the silly and naughty things we had once done.
+短文|原来，那年是小王把老师的眼镜放进冰箱的！老师听了，笑得比谁都痛快。|It turned out that it was Xiao Wang who had put the teacher’s glasses in the fridge that year! When he heard this, the teacher laughed harder than anyone.
+短文|我们聊了一晚上，聊到天亮，谁都不想睡觉。|We talked all night until it got light, and nobody wanted to sleep.
+短文|今天上午，我们又去看了教室、操场和体育馆，一边走一边照相，最后在校门口合影留念。|This morning we went to see the classrooms, the sports ground and the gym, taking photos as we walked. At the end we took a group photo at the school gate as a memento.
+短文|作为礼物，老师给我们每人送了一本书。这真是一次愉快的聚会！|As a present, our teacher gave each of us a book. What a happy reunion!
+! 除了……（以外） · Besides; except|106|除了 A (以外)，还 / 也 + B；除了 A (以外)，都 + …|With 还 or 也, 除了 means “besides” and A is included. With 都, it means “except” and A is left out.
+- 除了汉语以外，她还会说法语。|Besides Chinese, she also speaks French.
+- 除了小王，大家都到了。|Everyone is here except Xiao Wang.
+! 一边……一边…… · While|107|一边 + V₁，一边 + V₂|One person does two things at the same time.
+- 她喜欢一边听音乐一边做饭。|She likes to listen to music while she cooks.
+- 别一边走路一边看手机。|Don’t look at your phone while you walk.
+! 真是 + 一 + mw. + n. · What a …!|107|真是 + 一 + mw. + (adj.) + n.|This is an exclamation about a person, a thing or an event.
+- 他真是一个好爸爸！|What a good father he is!
+- 今天真是一个好天气！|What lovely weather today!
+! 感叹小结 · Ways to exclaim|107|真 + adj.；太 + adj. + 了；好 + adj. + 啊；多 + adj. + 啊|All of these show strong feeling. Remember that 太 usually goes with 了, and 多 with 啊.
+- 这儿的风景多美啊！|How beautiful the view is here!
+- 这个孩子太聪明了！|This child is so clever!
+? t1|他们为什么约在今年暑假聚会？|三年前就约好了*|老师请他们去|有人要结婚|“大家约好，三年以后一定要回母校聚一聚。”
+? t1|见面以前，李军担心什么？|没有共同的话题*|找不到学校|没有人来|“还能找到共同的话题吗？”
+? t2|除了老同学，还有谁来了？|数学老师*|校长|同学的孩子|“我们的数学老师也来了。”
+? t2|谁把老师的眼镜放进了冰箱？|小王*|李军|老师自己|“是小王把老师的眼镜放进冰箱的。”
+? t2|他们聊到什么时候？|天亮*|晚上十二点|第二天中午|“我们聊了一晚上，聊到天亮。”
+? w|我第一次来这个城市，觉得很＿＿。|陌生*|亲热|痛快|陌生 = unfamiliar.
+? w|他们见面以后先＿＿，然后坐下来谈工作。|握手*|离开|照相|握手 = shake hands.
+? w|几年没见，家乡的＿＿真大！|变化*|话题|日子|变化 = change.
+? w|这个问题很重要，我们开会＿＿一下吧。|讨论*|回忆|合影|讨论 = discuss.
+? w|祝你旅行＿＿！|愉快*|似乎|共同|愉快 = happy, pleasant.
+? g|＿＿星期天，我每天都上班。|除了*|因为|不但|除了 … 都 = every day except Sunday.
+? g|他们＿＿喝茶＿＿聊天儿。|一边……一边……*|虽然……但是……|只要……就……|Two actions at the same time.
+? g|哪个句子是对的？|这真是一个好办法！*|这是真一个好办法！|这一个真是好办法！|真是 + 一 + measure word + noun.
+? g|你看，这只小狗＿＿可爱啊！|多*|太|很|多 + adjective + 啊!
+# 18|我看过京剧|I’ve seen Peking opera|110
+@ 看京剧|Watching Peking opera
+短文|上个周末，许安的爷爷请我去看了一场京剧。这是我第一次看京剧。|Last weekend Xu An’s grandfather invited me to see a Peking opera. It was my first time.
+短文|演员的衣服漂亮极了，他们一边唱一边跳，演出非常精彩。|The performers’ costumes were gorgeous. They sang and danced at the same time, and the performance was thrilling.
+短文|可是台词我一句也没听懂，内容是什么，我完全不知道。|But I didn’t understand a single line, and I had no idea at all what it was about.
+短文|旁边的爷爷一会儿笑，一会儿点头，我却只能跟着别人一起拍手。|Beside me, Grandpa kept laughing and nodding, while all I could do was clap along with everyone else.
+@ 马克的苦恼|Mark’s worry
+短文|回宿舍的路上，我越想越苦恼。|On the way back to the dorm, the more I thought about it, the more upset I got.
+短文|我刚来中国的时候，词汇量很小，听力也很差，一点儿新闻都听不懂，当时还要请人辅导。|When I first came to China, my vocabulary was tiny and my listening was poor. I couldn’t understand the news at all, and I needed a tutor then.
+短文|现在学了一年多，词汇量增加了好几倍，听广播、看电视都没有问题，我以为自己已经取得了很大的进步。|Now, after more than a year, my vocabulary is several times bigger, and I have no trouble with radio or TV. I thought I had made great progress.
+短文|为什么还是什么都听不懂呢？难道我的汉语还是那么差吗？|So why did I still understand nothing? Was my Chinese really still that bad?
+@ 许安的回答|Xu An’s answer
+许安|马克，怎么不高兴？难道京剧不好看吗？|Mark, why so glum? Surely the opera was good?
+马克|好看是好看，可是我一个字也没听懂。我是不是太笨了？|It was good, but I didn’t understand a single word. Am I just stupid?
+许安|哈哈，别苦恼了！京剧不是用普通话唱的，我也听不懂！|Haha, cheer up! Peking opera isn’t sung in Mandarin. I can’t understand it either!
+马克|真的？你可是北京人啊！|Really? But you’re from Beijing!
+许安|真的。除了爷爷，我们家谁也听不懂。看的时候，要先了解故事的内容。|Really. Nobody in my family understands it except Grandpa. You need to know the story before you watch.
+马克|原来是这样。我天天看新闻，对中国的政治、经济、教育、社会情况都了解一些，可是京剧、书法等艺术方面的知识，我一点儿也没有。|So that’s it. I watch the news every day, so I know a bit about China’s politics, economy, education and society. But I know nothing at all about arts such as Peking opera and calligraphy.
+许安|这有什么难的？下次我请爷爷先给你讲故事，再带你去看。|That’s easy to fix. Next time I’ll ask Grandpa to tell you the story first and then take you to see it.
+! 强调否定 · Not even one; nothing at all|112|一 + mw. (+ n.) + 也 / 都 + 不 / 没 + V；一点儿也不 + adj.；谁 / 什么 / 哪儿 + 也 + 不 / 没 + V|These make a negative stronger. The word being stressed comes before 也 or 都.
+- 我一个人也不认识。|I don’t know a single person.
+- 今天太累了，我哪儿也不想去。|I’m so tired today that I don’t want to go anywhere.
+! 难道 · Surely not …?|113|难道 + …… + 吗？|A question with 难道 doesn’t ask for information. The speaker is surprised or thinks the opposite is true.
+- 都十点了，难道他还没起床吗？|It’s ten o’clock. Don’t tell me he’s still in bed!
+- 这么简单的字，难道你不认识？|It’s such a simple character. Surely you know it?
+? t1|谁请马克看京剧？|许安的爷爷*|许安|他的老师|“许安的爷爷请我去看了一场京剧。”
+? t1|看京剧的时候，马克听懂了多少？|一句也没听懂*|一半|大部分|“台词我一句也没听懂。”
+? t2|马克的汉语现在怎么样？|能听懂广播*|词汇量很小|需要辅导|“听广播、看电视都没有问题。”
+? t3|许安听得懂京剧吗？|也听不懂*|完全听得懂|能听懂一半|“我也听不懂！”
+? t3|许安家谁听得懂京剧？|只有爷爷*|大家都懂|许安和爷爷|“除了爷爷，我们家谁也听不懂。”
+? w|他的发音很好，＿＿说得像中国人一样。|普通话*|台词|新闻|普通话 = Mandarin.
+? w|这本书的＿＿很有意思。|内容*|情况|演员|内容 = content.
+? w|今年来旅游的人＿＿了一倍。|增加*|取得|辅导|增加 = increase.
+? w|他在比赛中＿＿了好成绩。|取得*|增加|苦恼|取得 = achieve.
+? w|我很喜欢画画儿、音乐＿＿艺术。|等*|差|量|等 = and so on.
+? g|我＿＿钱也没有了。|一块*|一点儿也|什么|一 + measure word + noun + 也没有.
+? g|你怎么不吃？＿＿你不喜欢中国菜吗？|难道*|虽然|除了|难道 … 吗: the speaker is surprised.
+? g|哪个句子是对的？|他什么也没买。*|他也没买什么也。|他没买也什么。|什么 + 也 + 没 + V.
+? g|这个菜一点儿＿＿不辣。|也*|就|才|一点儿也不 = not at all.
+# 19|如果有一天……|If one day …|116
+@ 一次视频电话|A video call
+短文|星期天，林然跟姥姥视频聊天儿。聊着聊着，姥姥就睡着{zháo}了。|On Sunday Lin Ran was video-chatting with her grandmother. In the middle of the chat, Grandma fell asleep.
+短文|妈妈小声说：“姥姥八十三岁了，不再像以前那样爱说话了。”|Mum said softly, “Grandma is eighty-three. She doesn’t love talking the way she used to.”
+短文|林然想起小时候，姥姥一边做饭一边给她讲故事，每天从早到晚都很忙碌。|Lin Ran remembered how, when she was little, Grandma told her stories while she cooked and was busy from morning till night.
+短文|那时候姥姥走路特别快，林然跑着才跟得上。|Back then Grandma walked so fast that Lin Ran had to run to keep up.
+短文|现在，姥姥反应慢了，爬不了楼，也看不了书了。脆的苹果咬不动，只能喝点儿稀饭。|Now Grandma reacts slowly, can’t climb stairs and can’t read any more. She can’t bite a crisp apple and can only have a little porridge.
+@ 姥姥老了|Grandma is old
+短文|上次回家，林然发现姥姥做的菜很咸，有点儿难吃，厨房里还有味儿。|Last time she went home, Lin Ran found that Grandma’s cooking was salty and didn’t taste good, and there was a smell in the kitchen.
+短文|弟弟说：“好臭啊！”妈妈马上对他说：“千万别嫌姥姥。她鼻子不好，自己闻不到。”|Her little brother said, “It stinks!” Mum said to him at once, “Never look down on Grandma. Her nose isn’t good, and she can’t smell it herself.”
+短文|“你们出生以后，是谁照顾你们的？你妈妈读书、工作的时候，是谁抽空儿接你们放学的？”|“Who looked after you after you were born? When I was studying and working, who found the time to pick you up from school?”
+短文|弟弟脸红了，走过去帮姥姥洗碗。|He blushed and went over to help Grandma with the dishes.
+短文|妈妈说，姥姥给我们的不只是饭菜，她还教会了我们生活的能力，把人生的经验都告诉了我们。|Mum said that Grandma gave us more than meals. She taught us how to live and passed on to us everything she had learned in life.
+@ 看见自己的未来|Seeing our own future
+短文|每个人都会老。今天的姥姥，就是未来的我们。|Everyone grows old. Grandma today is us in the future.
+短文|老人的牙齿坏了，我们可以把菜做得软一点儿；他们走不动了，我们可以慢慢地陪他们走。|If an old person’s teeth are bad, we can cook softer food. If they can’t walk far, we can walk slowly beside them.
+短文|他们需要的不是钱，是别人的关心，是跟家里人一起享受一顿晚饭的时间。|What they need isn’t money. It’s someone who cares, and time to enjoy a dinner with the family.
+短文|如果有一天，姥姥连我们的名字都忘了，请一定告诉她：“没关系，我们记得您。”|If one day Grandma forgets even our names, be sure to tell her, “It’s all right. We remember you.”
+! 不再 · No longer|118|S + 不再 + V / adj. (+ 了)|Something was true before but isn’t any more, or won’t be from now on.
+- 他不再抽烟了。|He doesn’t smoke any more.
+- 我决定不再等他了。|I’ve decided not to wait for him any longer.
+! V着V着 · In the middle of doing|118|V + 着 + V + 着 + (就) + V₂ + 了|While the first action is going on, something else happens without being planned.
+- 孩子哭着哭着就睡着{zháo}了。|The child cried and cried and then fell asleep.
+- 我们走着走着，忽然下雨了。|We were walking along when it suddenly started to rain.
+! V得了 / V不了 · Can or can’t manage|119|V + 得了 / 不了 (liǎo)|了 is read liǎo here. It tells whether you’re able to do something or can finish it all.
+- 菜太多了，我们两个人吃不了。|There’s too much food. The two of us can’t eat it all.
+- 明天的会你来得了吗？|Can you make it to tomorrow’s meeting?
+! 祈使小结 · Asking and telling people|119|应该 / 要 / 得 (děi) / 别 / 千万别 / 请 / …吧|别 and 不要 say “don’t”. 千万 makes the advice stronger. 吧 at the end makes it softer.
+- 外面很冷，你千万别感冒了。|It’s very cold out. Whatever you do, don’t catch a cold.
+- 你得{děi}早点儿睡觉。|You must go to bed earlier.
+! 时态小结 · 了, 着, 过, 在, 呢 together|120|V 了 / … 了 / V 着 / V 过 / (正) 在 V (呢)|了 after a verb means done, and at the end of a sentence it shows a change. 着 is a state, 过 an experience, and 在 … 呢 an action going on now.
+- 我吃了饭就去。|I’ll go as soon as I’ve eaten.
+- 他们正在开会呢，门关着。|They’re in a meeting right now, and the door is closed.
+? t1|视频的时候，姥姥怎么了？|睡着了*|生气了|不想说话|“聊着聊着，姥姥就睡着了。”
+? t1|姥姥现在能吃什么？|稀饭*|脆苹果|什么都能吃|“只能喝点儿稀饭。”
+? t2|厨房里为什么有味儿，姥姥不知道？|她鼻子不好*|她不在家|她不想说|“她鼻子不好，自己闻不到。”
+? t2|听了妈妈的话，弟弟做了什么？|帮姥姥洗碗*|出去玩儿|自己做饭|“走过去帮姥姥洗碗。”
+? t3|老人最需要的是什么？|关心和时间*|钱|好吃的菜|“他们需要的不是钱，是别人的关心。”
+? w|妈妈病了，我请假在家＿＿她。|照顾*|享受|嫌|照顾 = look after.
+? w|他在这方面很有＿＿，你可以问问他。|经验*|牙齿|反应|经验 = experience.
+? w|再忙也要＿＿给父母打个电话。|抽空儿*|出生|忙碌|抽空儿 = find time.
+? w|这个菜太＿＿了，又咸又酸。|难吃*|脆|老|难吃 = bad-tasting.
+? w|晚上一个人出去，＿＿要小心。|千万*|未来|能力|千万 = be sure to.
+? g|他搬走以后，我们＿＿联系了。|不再*|再不|没再也|不再 + V = no longer.
+? g|这么多作业，今天我做＿＿。|不了*|得了|了不|V 不了 = can’t manage.
+? g|她说＿＿说＿＿就哭了。|着……着……*|了……了……|过……过……|V 着 V 着 + 就 …: in the middle of talking.
+? g|门开＿＿，你进来吧。|着*|过|在|着 shows a state that continues.
+# 20|好咖啡总是放在热杯子里的|Good coffee always comes in a hot cup|124
+@ 小路上的咖啡香|The smell of coffee in the lane
+短文|去年寒假，方华和爱人去欧洲旅行。|Last winter holiday, Fang Hua and her husband travelled to Europe.
+短文|一天清晨，他们经过一个美丽的小城。街道是用石块儿拼成的，踏在上面，会发出好听的声音。|Early one morning they passed through a beautiful little town. The streets were made of stones pieced together, and they made a lovely sound underfoot.
+短文|他们没有目的地，跟着一只小猫穿过了两条小路，走着走着就迷路了。|They had no destination. They followed a kitten through two lanes, and before they knew it they were lost.
+短文|忽然，一阵风吹过来，飘来了咖啡的香味儿。两个人一起笑了：“目的地找到了！”|Suddenly a breeze came by, carrying the smell of coffee. They both laughed. “We’ve found our destination!”
+@ 热杯子|A hot cup
+短文|咖啡店很小，除了他们以外，还有几个老人，三三两两地坐着看报。|The café was tiny. Besides them there were a few old people sitting in twos and threes, reading the paper.
+短文|老板是一位白头发的老奶奶。她先用热水洗杯子，洗得非常认真、仔细，然后才开始煮咖啡。|The owner was an old lady with white hair. First she rinsed the cups with hot water, very seriously and carefully, and only then did she start to make the coffee.
+短文|方华捧起那个又厚又洁白的瓷杯，惊讶地说：“咦，杯子是热的！”|Fang Hua picked up the thick white china cup in both hands and said in surprise, “Oh, the cup is hot!”
+短文|老奶奶端着牛奶，转身笑了笑：“当然！好咖啡总是放在热杯子里的。杯子要是凉的，咖啡一会儿就凉了，味道也淡了。”|Carrying the milk, the old lady turned round and smiled. “Of course! Good coffee always comes in a hot cup. If the cup is cold, the coffee soon gets cold and loses its taste.”
+短文|“可是洗杯子要花很多时间啊，难道客人不着急吗？”“喝得出来的人，就等得了。”|“But rinsing the cups takes so long. Don’t the customers get impatient?” “Those who can taste the difference can wait.”
+@ 方华的变化|Fang Hua changes
+短文|回国以后，方华常常想起那个热杯子。|Back home, Fang Hua often thought of that hot cup.
+短文|以前上课，她一进教室就开始讲，讲完就走，连学生的名字也叫不出来。|Before, she used to start teaching as soon as she entered the classroom and leave when she had finished. She couldn’t even name her students.
+短文|现在，她每天早来十分钟，跟学生一个一个地问好，聊几句，然后再上课。|Now she comes ten minutes early every day, greets the students one by one, chats a little, and then starts the lesson.
+短文|没想到，这十分钟带动了整个班，大家说话的声音越来越大，笑声也越来越多。|To her surprise, those ten minutes brought the whole class to life. People spoke up more and more, and there was more and more laughter.
+短文|方华想：“我愿做一个温暖的杯子，这样，孩子们的每一天都会是香香的。”|Fang Hua thought, “I’d like to be a warm cup, so that every day smells sweet for the children.”
+! 单元小结：强调 · Review: making it stronger|126|才 + number；一……也 / 都 + 不 / 没；难道……吗；真是一……|Lessons 16 to 18: these patterns show that something is little, that there is none at all, or that the speaker is surprised or impressed.
+- 他才学了半年，难道就能当翻译了吗？|He’s studied for only half a year. Can he really work as an interpreter already?
+- 这儿我一个人也不认识。|I don’t know a single person here.
+! 单元小结：同时和变化 · Review: at the same time, and change|126|一边……一边…… / V 着 V 着 / V 下去 / 不再|Lessons 16, 17 and 19: two things at once, something that happens along the way, going on, and stopping for good.
+- 他们一边喝咖啡一边聊，聊着聊着天就黑了。|They chatted over coffee, and before they knew it, it was dark.
+- 我不再着急了，慢慢学下去就行。|I’m not anxious any more. I’ll just keep learning at my own pace.
+! 单元小结：范围和能力 · Review: range and ability|127|除了……还 / 都 / V 得了 / V 不了|Lessons 17 and 19: “besides”, “except”, “can manage” and “can’t manage”.
+- 除了咖啡，这家店还卖茶。|Besides coffee, this shop also sells tea.
+- 这么大的杯子，我一个人喝不了。|This cup is so big that I can’t drink it all by myself.
+? t1|方华他们是怎么找到咖啡店的？|闻到了香味儿*|看了地图|问了老人|“飘来了咖啡的香味儿。”
+? t1|那个小城的街道是用什么拼成的？|石块儿*|瓷|纸|“街道是用石块儿拼成的。”
+? t2|方华为什么惊讶？|杯子是热的*|咖啡很贵|老板是老奶奶|“咦，杯子是热的！”
+? t2|用凉杯子会怎么样？|咖啡很快就凉了*|咖啡更香|杯子会坏|“杯子要是凉的，咖啡一会儿就凉了。”
+? t3|方华现在上课以前做什么？|跟学生问好、聊天儿*|喝咖啡|洗杯子|“跟学生一个一个地问好，聊几句。”
+? w|外面＿＿下起了大雨。|忽然*|仔细|温暖|忽然 = suddenly.
+? w|考试的时候要＿＿看题。|仔细*|惊讶|美丽|仔细 = careful.
+? w|这本书很＿＿，有八百多页。|厚*|淡|凉|厚 = thick.
+? w|服务员＿＿来了两杯茶。|端*|踏|拼|端 = carry with both hands.
+? w|刮过一＿＿大风，树叶都掉了。|阵*|套|座|阵 is the measure word for a gust of wind.
+? g|他想着想着＿＿笑了。|就*|才|都|V 着 V 着 + 就 …
+? g|＿＿星期一，咖啡店天天开门。|除了*|难道|一边|除了 = except.
+? g|这杯子太热了，我拿＿＿。|不了*|下去|不再|V 不了 = can’t manage.
+? g|才七点，咖啡店里＿＿人也没有。|一个*|什么|谁|一 + measure word + noun + 也没有.

@@ -5302,6 +5302,1579 @@
    "meaning": {
     "en": "to bear; to hold back"
    }
+  },
+  {
+   "id": "句",
+   "level": "boya",
+   "lesson": 16,
+   "hanzi": "句",
+   "pinyin": "jù",
+   "partOfSpeech": "mw.",
+   "meaning": {
+    "en": "measure word for sentences and remarks"
+   }
+  },
+  {
+   "id": "留下",
+   "level": "boya",
+   "lesson": 16,
+   "hanzi": "留下",
+   "pinyin": "liúxià",
+   "partOfSpeech": "v.",
+   "meaning": {
+    "en": "to leave behind"
+   }
+  },
+  {
+   "id": "深刻",
+   "level": "boya",
+   "lesson": 16,
+   "hanzi": "深刻",
+   "pinyin": "shēnkè",
+   "partOfSpeech": "adj.",
+   "meaning": {
+    "en": "deep; profound"
+   }
+  },
+  {
+   "id": "yinxiang",
+   "level": 4,
+   "lesson": 16,
+   "hanzi": "印象",
+   "pinyin": "yìnxiàng",
+   "partOfSpeech": "n.",
+   "meaning": {
+    "en": "impression"
+   }
+  },
+  {
+   "id": "xiangjiao",
+   "level": 3,
+   "lesson": 16,
+   "hanzi": "香蕉",
+   "pinyin": "xiāngjiāo",
+   "partOfSpeech": "n.",
+   "meaning": {
+    "en": "banana"
+   }
+  },
+  {
+   "id": "zongshi",
+   "level": 3,
+   "lesson": 16,
+   "hanzi": "总是",
+   "pinyin": "zǒngshì",
+   "partOfSpeech": "adv.",
+   "meaning": {
+    "en": "always"
+   }
+  },
+  {
+   "id": "尾巴",
+   "level": "boya",
+   "lesson": 16,
+   "hanzi": "尾巴",
+   "pinyin": "wěiba",
+   "partOfSpeech": "n.",
+   "meaning": {
+    "en": "tail; end"
+   }
+  },
+  {
+   "id": "剥",
+   "level": "boya",
+   "lesson": 16,
+   "hanzi": "剥",
+   "pinyin": "bāo",
+   "partOfSpeech": "v.",
+   "meaning": {
+    "en": "to peel"
+   }
+  },
+  {
+   "id": "xi",
+   "level": 4,
+   "lesson": 16,
+   "hanzi": "细",
+   "pinyin": "xì",
+   "partOfSpeech": "adj.",
+   "meaning": {
+    "en": "thin; slender"
+   }
+  },
+  {
+   "id": "头儿",
+   "level": "boya",
+   "lesson": 16,
+   "hanzi": "头儿",
+   "pinyin": "tóur",
+   "partOfSpeech": "n.",
+   "meaning": {
+    "en": "end; tip"
+   }
+  },
+  {
+   "id": "chabie",
+   "level": 4,
+   "lesson": 16,
+   "hanzi": "差别",
+   "pinyin": "chābié",
+   "partOfSpeech": "n.",
+   "meaning": {
+    "en": "difference"
+   }
+  },
+  {
+   "id": "启发",
+   "level": "boya",
+   "lesson": 16,
+   "hanzi": "启发",
+   "pinyin": "qǐfā",
+   "partOfSpeech": "v.",
+   "meaning": {
+    "en": "to inspire; to make someone think"
+   }
+  },
+  {
+   "id": "gaibian",
+   "level": 4,
+   "lesson": 16,
+   "hanzi": "改变",
+   "pinyin": "gǎibiàn",
+   "partOfSpeech": "v.",
+   "meaning": {
+    "en": "to change"
+   }
+  },
+  {
+   "id": "fangshi",
+   "level": 4,
+   "lesson": 16,
+   "hanzi": "方式",
+   "pinyin": "fāngshì",
+   "partOfSpeech": "n.",
+   "meaning": {
+    "en": "way; manner"
+   }
+  },
+  {
+   "id": "戒烟",
+   "level": "boya",
+   "lesson": 16,
+   "hanzi": "戒烟",
+   "pinyin": "jièyān",
+   "partOfSpeech": "v.",
+   "meaning": {
+    "en": "to give up smoking"
+   }
+  },
+  {
+   "id": "nanshou",
+   "level": 4,
+   "lesson": 16,
+   "hanzi": "难受",
+   "pinyin": "nánshòu",
+   "partOfSpeech": "adj.",
+   "meaning": {
+    "en": "unwell; miserable"
+   }
+  },
+  {
+   "id": "huo-2",
+   "level": 4,
+   "lesson": 16,
+   "hanzi": "活",
+   "pinyin": "huó",
+   "partOfSpeech": "v.",
+   "meaning": {
+    "en": "to live"
+   }
+  },
+  {
+   "id": "wan-2",
+   "level": 2,
+   "lesson": 16,
+   "hanzi": "万",
+   "pinyin": "wàn",
+   "partOfSpeech": "num.",
+   "meaning": {
+    "en": "ten thousand"
+   }
+  },
+  {
+   "id": "受罪",
+   "level": "boya",
+   "lesson": 16,
+   "hanzi": "受罪",
+   "pinyin": "shòuzuì",
+   "partOfSpeech": "v.",
+   "meaning": {
+    "en": "to suffer; to have a hard time"
+   }
+  },
+  {
+   "id": "算了",
+   "level": "boya",
+   "lesson": 16,
+   "hanzi": "算了",
+   "pinyin": "suànle",
+   "partOfSpeech": "v.",
+   "meaning": {
+    "en": "forget it; let it be"
+   }
+  },
+  {
+   "id": "shībài",
+   "level": 4,
+   "lesson": 16,
+   "hanzi": "失败",
+   "pinyin": "shībài",
+   "partOfSpeech": "v.",
+   "meaning": {
+    "en": "to fail"
+   }
+  },
+  {
+   "id": "xiangfa",
+   "level": 4,
+   "lesson": 16,
+   "hanzi": "想法",
+   "pinyin": "xiǎngfǎ",
+   "partOfSpeech": "n.",
+   "meaning": {
+    "en": "idea; thought"
+   }
+  },
+  {
+   "id": "道理",
+   "level": "boya",
+   "lesson": 16,
+   "hanzi": "道理",
+   "pinyin": "dàoli",
+   "partOfSpeech": "n.",
+   "meaning": {
+    "en": "reason; truth"
+   }
+  },
+  {
+   "id": "renhe",
+   "level": 4,
+   "lesson": 16,
+   "hanzi": "任何",
+   "pinyin": "rènhé",
+   "partOfSpeech": "pron.",
+   "meaning": {
+    "en": "any"
+   }
+  },
+  {
+   "id": "角度",
+   "level": "boya",
+   "lesson": 16,
+   "hanzi": "角度",
+   "pinyin": "jiǎodù",
+   "partOfSpeech": "n.",
+   "meaning": {
+    "en": "angle; point of view"
+   }
+  },
+  {
+   "id": "bixu",
+   "level": 3,
+   "lesson": 16,
+   "hanzi": "必须",
+   "pinyin": "bìxū",
+   "partOfSpeech": "adv.",
+   "meaning": {
+    "en": "must"
+   }
+  },
+  {
+   "id": "shǔjià",
+   "level": 4,
+   "lesson": 17,
+   "hanzi": "暑假",
+   "pinyin": "shǔjià",
+   "partOfSpeech": "n.",
+   "meaning": {
+    "en": "summer holiday"
+   }
+  },
+  {
+   "id": "约",
+   "level": "boya",
+   "lesson": 17,
+   "hanzi": "约",
+   "pinyin": "yuē",
+   "partOfSpeech": "v.",
+   "meaning": {
+    "en": "to arrange (to meet)"
+   }
+  },
+  {
+   "id": "母校",
+   "level": "boya",
+   "lesson": 17,
+   "hanzi": "母校",
+   "pinyin": "mǔxiào",
+   "partOfSpeech": "n.",
+   "meaning": {
+    "en": "one’s old school"
+   }
+  },
+  {
+   "id": "chule",
+   "level": 3,
+   "lesson": 17,
+   "hanzi": "除了",
+   "pinyin": "chúle",
+   "partOfSpeech": "prep.",
+   "meaning": {
+    "en": "except; besides"
+   }
+  },
+  {
+   "id": "conglai",
+   "level": 4,
+   "lesson": 17,
+   "hanzi": "从来",
+   "pinyin": "cónglái",
+   "partOfSpeech": "adv.",
+   "meaning": {
+    "en": "always; ever (with 不 or 没)"
+   }
+  },
+  {
+   "id": "nenggou",
+   "level": 4,
+   "lesson": 17,
+   "hanzi": "能够",
+   "pinyin": "nénggòu",
+   "partOfSpeech": "aux.",
+   "meaning": {
+    "en": "can; to be able to"
+   }
+  },
+  {
+   "id": "ju",
+   "level": 4,
+   "lesson": 17,
+   "hanzi": "聚",
+   "pinyin": "jù",
+   "partOfSpeech": "v.",
+   "meaning": {
+    "en": "to get together"
+   }
+  },
+  {
+   "id": "taolun",
+   "level": 4,
+   "lesson": 17,
+   "hanzi": "讨论",
+   "pinyin": "tǎolùn",
+   "partOfSpeech": "v.",
+   "meaning": {
+    "en": "to discuss"
+   }
+  },
+  {
+   "id": "likai",
+   "level": 3,
+   "lesson": 17,
+   "hanzi": "离开",
+   "pinyin": "líkāi",
+   "partOfSpeech": "v.",
+   "meaning": {
+    "en": "to leave"
+   }
+  },
+  {
+   "id": "rizi",
+   "level": 4,
+   "lesson": 17,
+   "hanzi": "日子",
+   "pinyin": "rìzi",
+   "partOfSpeech": "n.",
+   "meaning": {
+    "en": "day; date"
+   }
+  },
+  {
+   "id": "实话",
+   "level": "boya",
+   "lesson": 17,
+   "hanzi": "实话",
+   "pinyin": "shíhuà",
+   "partOfSpeech": "n.",
+   "meaning": {
+    "en": "truth"
+   }
+  },
+  {
+   "id": "bianhua",
+   "level": 3,
+   "lesson": 17,
+   "hanzi": "变化",
+   "pinyin": "biànhuà",
+   "partOfSpeech": "n.",
+   "meaning": {
+    "en": "change"
+   }
+  },
+  {
+   "id": "gongtong",
+   "level": 4,
+   "lesson": 17,
+   "hanzi": "共同",
+   "pinyin": "gòngtóng",
+   "partOfSpeech": "adj.",
+   "meaning": {
+    "en": "common; shared"
+   }
+  },
+  {
+   "id": "话题",
+   "level": "boya",
+   "lesson": 17,
+   "hanzi": "话题",
+   "pinyin": "huàtí",
+   "partOfSpeech": "n.",
+   "meaning": {
+    "en": "topic"
+   }
+  },
+  {
+   "id": "陌生",
+   "level": "boya",
+   "lesson": 17,
+   "hanzi": "陌生",
+   "pinyin": "mòshēng",
+   "partOfSpeech": "adj.",
+   "meaning": {
+    "en": "strange; unfamiliar"
+   }
+  },
+  {
+   "id": "似乎",
+   "level": "boya",
+   "lesson": 17,
+   "hanzi": "似乎",
+   "pinyin": "sìhū",
+   "partOfSpeech": "adv.",
+   "meaning": {
+    "en": "it seems; as if"
+   }
+  },
+  {
+   "id": "亲热",
+   "level": "boya",
+   "lesson": 17,
+   "hanzi": "亲热",
+   "pinyin": "qīnrè",
+   "partOfSpeech": "adj.",
+   "meaning": {
+    "en": "warm; affectionate"
+   }
+  },
+  {
+   "id": "问好",
+   "level": "boya",
+   "lesson": 17,
+   "hanzi": "问好",
+   "pinyin": "wènhǎo",
+   "partOfSpeech": "v.",
+   "meaning": {
+    "en": "to say hello"
+   }
+  },
+  {
+   "id": "握手",
+   "level": "boya",
+   "lesson": 17,
+   "hanzi": "握手",
+   "pinyin": "wòshǒu",
+   "partOfSpeech": "v.",
+   "meaning": {
+    "en": "to shake hands"
+   }
+  },
+  {
+   "id": "yibian",
+   "level": 3,
+   "lesson": 17,
+   "hanzi": "一边",
+   "pinyin": "yìbiān",
+   "partOfSpeech": "adv.",
+   "meaning": {
+    "en": "at the same time (一边……一边……)"
+   }
+  },
+  {
+   "id": "huiyi",
+   "level": 4,
+   "lesson": 17,
+   "hanzi": "回忆",
+   "pinyin": "huíyì",
+   "partOfSpeech": "v.",
+   "meaning": {
+    "en": "to recall"
+   }
+  },
+  {
+   "id": "坏事",
+   "level": "boya",
+   "lesson": 17,
+   "hanzi": "坏事",
+   "pinyin": "huàishì",
+   "partOfSpeech": "n.",
+   "meaning": {
+    "en": "bad thing; mischief"
+   }
+  },
+  {
+   "id": "傻",
+   "level": "boya",
+   "lesson": 17,
+   "hanzi": "傻",
+   "pinyin": "shǎ",
+   "partOfSpeech": "adj.",
+   "meaning": {
+    "en": "silly"
+   }
+  },
+  {
+   "id": "痛快",
+   "level": "boya",
+   "lesson": 17,
+   "hanzi": "痛快",
+   "pinyin": "tòngkuai",
+   "partOfSpeech": "adj.",
+   "meaning": {
+    "en": "to one’s heart’s content; joyful"
+   }
+  },
+  {
+   "id": "liao",
+   "level": 3,
+   "lesson": 17,
+   "hanzi": "聊",
+   "pinyin": "liáo",
+   "partOfSpeech": "v.",
+   "meaning": {
+    "en": "to chat"
+   }
+  },
+  {
+   "id": "天亮",
+   "level": "boya",
+   "lesson": 17,
+   "hanzi": "天亮",
+   "pinyin": "tiānliàng",
+   "partOfSpeech": "v.",
+   "meaning": {
+    "en": "to get light; daybreak"
+   }
+  },
+  {
+   "id": "tiyuguan",
+   "level": 3,
+   "lesson": 17,
+   "hanzi": "体育馆",
+   "pinyin": "tǐyùguǎn",
+   "partOfSpeech": "n.",
+   "meaning": {
+    "en": "gym; sports hall"
+   }
+  },
+  {
+   "id": "曾经",
+   "level": "boya",
+   "lesson": 17,
+   "hanzi": "曾经",
+   "pinyin": "céngjīng",
+   "partOfSpeech": "adv.",
+   "meaning": {
+    "en": "once; ever"
+   }
+  },
+  {
+   "id": "zhaoxiang",
+   "level": 3,
+   "lesson": 17,
+   "hanzi": "照相",
+   "pinyin": "zhàoxiàng",
+   "partOfSpeech": "v.",
+   "meaning": {
+    "en": "to take photos"
+   }
+  },
+  {
+   "id": "合影",
+   "level": "boya",
+   "lesson": 17,
+   "hanzi": "合影",
+   "pinyin": "héyǐng",
+   "partOfSpeech": "v.",
+   "meaning": {
+    "en": "to take a group photo"
+   }
+  },
+  {
+   "id": "zuowei-2",
+   "level": 4,
+   "lesson": 17,
+   "hanzi": "作为",
+   "pinyin": "zuòwéi",
+   "partOfSpeech": "prep.",
+   "meaning": {
+    "en": "as"
+   }
+  },
+  {
+   "id": "留念",
+   "level": "boya",
+   "lesson": 17,
+   "hanzi": "留念",
+   "pinyin": "liúniàn",
+   "partOfSpeech": "v.",
+   "meaning": {
+    "en": "to keep as a memento"
+   }
+  },
+  {
+   "id": "yukuai",
+   "level": 4,
+   "lesson": 17,
+   "hanzi": "愉快",
+   "pinyin": "yúkuài",
+   "partOfSpeech": "adj.",
+   "meaning": {
+    "en": "happy; pleasant"
+   }
+  },
+  {
+   "id": "jingju",
+   "level": 4,
+   "lesson": 18,
+   "hanzi": "京剧",
+   "pinyin": "jīngjù",
+   "partOfSpeech": "n.",
+   "meaning": {
+    "en": "Peking opera"
+   }
+  },
+  {
+   "id": "yanyuan",
+   "level": 4,
+   "lesson": 18,
+   "hanzi": "演员",
+   "pinyin": "yǎnyuán",
+   "partOfSpeech": "n.",
+   "meaning": {
+    "en": "actor; performer"
+   }
+  },
+  {
+   "id": "台词",
+   "level": "boya",
+   "lesson": 18,
+   "hanzi": "台词",
+   "pinyin": "táicí",
+   "partOfSpeech": "n.",
+   "meaning": {
+    "en": "actor’s lines"
+   }
+  },
+  {
+   "id": "yanchu",
+   "level": 4,
+   "lesson": 18,
+   "hanzi": "演出",
+   "pinyin": "yǎnchū",
+   "partOfSpeech": "v.",
+   "meaning": {
+    "en": "to perform; performance"
+   }
+  },
+  {
+   "id": "neirong",
+   "level": 4,
+   "lesson": 18,
+   "hanzi": "内容",
+   "pinyin": "nèiróng",
+   "partOfSpeech": "n.",
+   "meaning": {
+    "en": "content"
+   }
+  },
+  {
+   "id": "wanquan",
+   "level": 4,
+   "lesson": 18,
+   "hanzi": "完全",
+   "pinyin": "wánquán",
+   "partOfSpeech": "adv.",
+   "meaning": {
+    "en": "completely"
+   }
+  },
+  {
+   "id": "dangshi",
+   "level": 4,
+   "lesson": 18,
+   "hanzi": "当时",
+   "pinyin": "dāngshí",
+   "partOfSpeech": "n.",
+   "meaning": {
+    "en": "at that time"
+   }
+  },
+  {
+   "id": "tingli",
+   "level": 4,
+   "lesson": 18,
+   "hanzi": "听力",
+   "pinyin": "tīnglì",
+   "partOfSpeech": "n.",
+   "meaning": {
+    "en": "listening (skill)"
+   }
+  },
+  {
+   "id": "辅导",
+   "level": "boya",
+   "lesson": 18,
+   "hanzi": "辅导",
+   "pinyin": "fǔdǎo",
+   "partOfSpeech": "v.",
+   "meaning": {
+    "en": "to tutor; to coach"
+   }
+  },
+  {
+   "id": "词汇",
+   "level": "boya",
+   "lesson": 18,
+   "hanzi": "词汇",
+   "pinyin": "cíhuì",
+   "partOfSpeech": "n.",
+   "meaning": {
+    "en": "vocabulary"
+   }
+  },
+  {
+   "id": "liàng",
+   "level": 4,
+   "lesson": 18,
+   "hanzi": "量",
+   "pinyin": "liàng",
+   "partOfSpeech": "n.",
+   "meaning": {
+    "en": "quantity"
+   }
+  },
+  {
+   "id": "zengjia",
+   "level": 4,
+   "lesson": 18,
+   "hanzi": "增加",
+   "pinyin": "zēngjiā",
+   "partOfSpeech": "v.",
+   "meaning": {
+    "en": "to increase"
+   }
+  },
+  {
+   "id": "xinwen",
+   "level": 3,
+   "lesson": 18,
+   "hanzi": "新闻",
+   "pinyin": "xīnwén",
+   "partOfSpeech": "n.",
+   "meaning": {
+    "en": "news"
+   }
+  },
+  {
+   "id": "guangbo",
+   "level": 4,
+   "lesson": 18,
+   "hanzi": "广播",
+   "pinyin": "guǎngbō",
+   "partOfSpeech": "n.",
+   "meaning": {
+    "en": "broadcast"
+   }
+  },
+  {
+   "id": "qude",
+   "level": 4,
+   "lesson": 18,
+   "hanzi": "取得",
+   "pinyin": "qǔdé",
+   "partOfSpeech": "v.",
+   "meaning": {
+    "en": "to achieve; to gain"
+   }
+  },
+  {
+   "id": "nandao",
+   "level": 4,
+   "lesson": 18,
+   "hanzi": "难道",
+   "pinyin": "nándào",
+   "partOfSpeech": "adv.",
+   "meaning": {
+    "en": "surely not …? (in a rhetorical question)"
+   }
+  },
+  {
+   "id": "cha-2",
+   "level": 3,
+   "lesson": 18,
+   "hanzi": "差",
+   "pinyin": "chà",
+   "partOfSpeech": "adj.",
+   "meaning": {
+    "en": "poor; not good"
+   }
+  },
+  {
+   "id": "苦恼",
+   "level": "boya",
+   "lesson": 18,
+   "hanzi": "苦恼",
+   "pinyin": "kǔnǎo",
+   "partOfSpeech": "adj.",
+   "meaning": {
+    "en": "worried; upset"
+   }
+  },
+  {
+   "id": "putonghua",
+   "level": 4,
+   "lesson": 18,
+   "hanzi": "普通话",
+   "pinyin": "pǔtōnghuà",
+   "partOfSpeech": "n.",
+   "meaning": {
+    "en": "Mandarin"
+   }
+  },
+  {
+   "id": "政治",
+   "level": "boya",
+   "lesson": 18,
+   "hanzi": "政治",
+   "pinyin": "zhèngzhì",
+   "partOfSpeech": "n.",
+   "meaning": {
+    "en": "politics"
+   }
+  },
+  {
+   "id": "jiaoyu",
+   "level": 4,
+   "lesson": 18,
+   "hanzi": "教育",
+   "pinyin": "jiàoyù",
+   "partOfSpeech": "n.",
+   "meaning": {
+    "en": "education"
+   }
+  },
+  {
+   "id": "shehui",
+   "level": 4,
+   "lesson": 18,
+   "hanzi": "社会",
+   "pinyin": "shèhuì",
+   "partOfSpeech": "n.",
+   "meaning": {
+    "en": "society"
+   }
+  },
+  {
+   "id": "qingkuang",
+   "level": 4,
+   "lesson": 18,
+   "hanzi": "情况",
+   "pinyin": "qíngkuàng",
+   "partOfSpeech": "n.",
+   "meaning": {
+    "en": "situation"
+   }
+  },
+  {
+   "id": "yishu",
+   "level": 4,
+   "lesson": 18,
+   "hanzi": "艺术",
+   "pinyin": "yìshù",
+   "partOfSpeech": "n.",
+   "meaning": {
+    "en": "art"
+   }
+  },
+  {
+   "id": "deng",
+   "level": 4,
+   "lesson": 18,
+   "hanzi": "等",
+   "pinyin": "děng",
+   "partOfSpeech": "part.",
+   "meaning": {
+    "en": "and so on"
+   }
+  },
+  {
+   "id": "zhishi",
+   "level": 4,
+   "lesson": 18,
+   "hanzi": "知识",
+   "pinyin": "zhīshi",
+   "partOfSpeech": "n.",
+   "meaning": {
+    "en": "knowledge"
+   }
+  },
+  {
+   "id": "难吃",
+   "level": "boya",
+   "lesson": 19,
+   "hanzi": "难吃",
+   "pinyin": "nánchī",
+   "partOfSpeech": "adj.",
+   "meaning": {
+    "en": "bad-tasting"
+   }
+  },
+  {
+   "id": "脆",
+   "level": "boya",
+   "lesson": 19,
+   "hanzi": "脆",
+   "pinyin": "cuì",
+   "partOfSpeech": "adj.",
+   "meaning": {
+    "en": "crisp"
+   }
+  },
+  {
+   "id": "稀饭",
+   "level": "boya",
+   "lesson": 19,
+   "hanzi": "稀饭",
+   "pinyin": "xīfàn",
+   "partOfSpeech": "n.",
+   "meaning": {
+    "en": "rice porridge"
+   }
+  },
+  {
+   "id": "反应",
+   "level": "boya",
+   "lesson": 19,
+   "hanzi": "反应",
+   "pinyin": "fǎnyìng",
+   "partOfSpeech": "n.",
+   "meaning": {
+    "en": "reaction"
+   }
+  },
+  {
+   "id": "lǎo",
+   "level": 3,
+   "lesson": 19,
+   "hanzi": "老",
+   "pinyin": "lǎo",
+   "partOfSpeech": "adj.",
+   "meaning": {
+    "en": "old"
+   }
+  },
+  {
+   "id": "别人",
+   "level": "boya",
+   "lesson": 19,
+   "hanzi": "别人",
+   "pinyin": "biéren",
+   "partOfSpeech": "pron.",
+   "meaning": {
+    "en": "other people"
+   }
+  },
+  {
+   "id": "zhaogu",
+   "level": 3,
+   "lesson": 19,
+   "hanzi": "照顾",
+   "pinyin": "zhàogù",
+   "partOfSpeech": "v.",
+   "meaning": {
+    "en": "to look after"
+   }
+  },
+  {
+   "id": "guanxin",
+   "level": 3,
+   "lesson": 19,
+   "hanzi": "关心",
+   "pinyin": "guānxīn",
+   "partOfSpeech": "v.",
+   "meaning": {
+    "en": "to care about"
+   }
+  },
+  {
+   "id": "有味儿",
+   "level": "boya",
+   "lesson": 19,
+   "hanzi": "有味儿",
+   "pinyin": "yǒu wèir",
+   "partOfSpeech": "v.",
+   "meaning": {
+    "en": "to smell (bad)"
+   }
+  },
+  {
+   "id": "味儿",
+   "level": "boya",
+   "lesson": 19,
+   "hanzi": "味儿",
+   "pinyin": "wèir",
+   "partOfSpeech": "n.",
+   "meaning": {
+    "en": "smell; taste"
+   }
+  },
+  {
+   "id": "千万",
+   "level": "boya",
+   "lesson": 19,
+   "hanzi": "千万",
+   "pinyin": "qiānwàn",
+   "partOfSpeech": "adv.",
+   "meaning": {
+    "en": "be sure (to / not to)"
+   }
+  },
+  {
+   "id": "嫌",
+   "level": "boya",
+   "lesson": 19,
+   "hanzi": "嫌",
+   "pinyin": "xián",
+   "partOfSpeech": "v.",
+   "meaning": {
+    "en": "to dislike; to mind"
+   }
+  },
+  {
+   "id": "臭",
+   "level": "boya",
+   "lesson": 19,
+   "hanzi": "臭",
+   "pinyin": "chòu",
+   "partOfSpeech": "adj.",
+   "meaning": {
+    "en": "smelly"
+   }
+  },
+  {
+   "id": "抽空儿",
+   "level": "boya",
+   "lesson": 19,
+   "hanzi": "抽空儿",
+   "pinyin": "chōu kòngr",
+   "partOfSpeech": "v.",
+   "meaning": {
+    "en": "to find time"
+   }
+  },
+  {
+   "id": "享受",
+   "level": "boya",
+   "lesson": 19,
+   "hanzi": "享受",
+   "pinyin": "xiǎngshòu",
+   "partOfSpeech": "v.",
+   "meaning": {
+    "en": "to enjoy"
+   }
+  },
+  {
+   "id": "ai",
+   "level": 1,
+   "lesson": 19,
+   "hanzi": "爱",
+   "pinyin": "ài",
+   "partOfSpeech": "v.",
+   "meaning": {
+    "en": "to love; to like"
+   }
+  },
+  {
+   "id": "牙齿",
+   "level": "boya",
+   "lesson": 19,
+   "hanzi": "牙齿",
+   "pinyin": "yáchǐ",
+   "partOfSpeech": "n.",
+   "meaning": {
+    "en": "tooth"
+   }
+  },
+  {
+   "id": "咬",
+   "level": "boya",
+   "lesson": 19,
+   "hanzi": "咬",
+   "pinyin": "yǎo",
+   "partOfSpeech": "v.",
+   "meaning": {
+    "en": "to bite"
+   }
+  },
+  {
+   "id": "dong",
+   "level": 2,
+   "lesson": 19,
+   "hanzi": "动",
+   "pinyin": "dòng",
+   "partOfSpeech": "v.",
+   "meaning": {
+    "en": "to move"
+   }
+  },
+  {
+   "id": "chusheng",
+   "level": 3,
+   "lesson": 19,
+   "hanzi": "出生",
+   "pinyin": "chūshēng",
+   "partOfSpeech": "v.",
+   "meaning": {
+    "en": "to be born"
+   }
+  },
+  {
+   "id": "忙碌",
+   "level": "boya",
+   "lesson": 19,
+   "hanzi": "忙碌",
+   "pinyin": "mánglù",
+   "partOfSpeech": "adj.",
+   "meaning": {
+    "en": "busy"
+   }
+  },
+  {
+   "id": "nengli",
+   "level": 4,
+   "lesson": 19,
+   "hanzi": "能力",
+   "pinyin": "nénglì",
+   "partOfSpeech": "n.",
+   "meaning": {
+    "en": "ability"
+   }
+  },
+  {
+   "id": "rensheng",
+   "level": 4,
+   "lesson": 19,
+   "hanzi": "人生",
+   "pinyin": "rénshēng",
+   "partOfSpeech": "n.",
+   "meaning": {
+    "en": "life"
+   }
+  },
+  {
+   "id": "jingyan",
+   "level": 4,
+   "lesson": 19,
+   "hanzi": "经验",
+   "pinyin": "jīngyàn",
+   "partOfSpeech": "n.",
+   "meaning": {
+    "en": "experience"
+   }
+  },
+  {
+   "id": "dushu",
+   "level": 1,
+   "lesson": 19,
+   "hanzi": "读书",
+   "pinyin": "dúshū",
+   "partOfSpeech": "v.",
+   "meaning": {
+    "en": "to study; to go to school"
+   }
+  },
+  {
+   "id": "了",
+   "level": "boya",
+   "lesson": 19,
+   "hanzi": "了",
+   "pinyin": "liǎo",
+   "partOfSpeech": "v.",
+   "meaning": {
+    "en": "(after 得 or 不) to be able to"
+   }
+  },
+  {
+   "id": "未来",
+   "level": "boya",
+   "lesson": 19,
+   "hanzi": "未来",
+   "pinyin": "wèilái",
+   "partOfSpeech": "n.",
+   "meaning": {
+    "en": "future"
+   }
+  },
+  {
+   "id": "hanjia",
+   "level": 4,
+   "lesson": 20,
+   "hanzi": "寒假",
+   "pinyin": "hánjià",
+   "partOfSpeech": "n.",
+   "meaning": {
+    "en": "winter holiday"
+   }
+  },
+  {
+   "id": "àiren",
+   "level": 3,
+   "lesson": 20,
+   "hanzi": "爱人",
+   "pinyin": "àiren",
+   "partOfSpeech": "n.",
+   "meaning": {
+    "en": "husband or wife"
+   }
+  },
+  {
+   "id": "jingguo",
+   "level": 3,
+   "lesson": 20,
+   "hanzi": "经过",
+   "pinyin": "jīngguò",
+   "partOfSpeech": "v.",
+   "meaning": {
+    "en": "to pass by; to go through"
+   }
+  },
+  {
+   "id": "meili",
+   "level": 4,
+   "lesson": 20,
+   "hanzi": "美丽",
+   "pinyin": "měilì",
+   "partOfSpeech": "adj.",
+   "meaning": {
+    "en": "beautiful"
+   }
+  },
+  {
+   "id": "清晨",
+   "level": "boya",
+   "lesson": 20,
+   "hanzi": "清晨",
+   "pinyin": "qīngchén",
+   "partOfSpeech": "n.",
+   "meaning": {
+    "en": "early morning"
+   }
+  },
+  {
+   "id": "跟-2",
+   "level": "boya",
+   "lesson": 20,
+   "hanzi": "跟",
+   "pinyin": "gēn",
+   "partOfSpeech": "v.",
+   "meaning": {
+    "en": "to follow"
+   }
+  },
+  {
+   "id": "穿过",
+   "level": "boya",
+   "lesson": 20,
+   "hanzi": "穿过",
+   "pinyin": "chuānguò",
+   "partOfSpeech": "v.",
+   "meaning": {
+    "en": "to go through"
+   }
+  },
+  {
+   "id": "石块儿",
+   "level": "boya",
+   "lesson": 20,
+   "hanzi": "石块儿",
+   "pinyin": "shíkuàir",
+   "partOfSpeech": "n.",
+   "meaning": {
+    "en": "stone"
+   }
+  },
+  {
+   "id": "拼",
+   "level": "boya",
+   "lesson": 20,
+   "hanzi": "拼",
+   "pinyin": "pīn",
+   "partOfSpeech": "v.",
+   "meaning": {
+    "en": "to piece together"
+   }
+  },
+  {
+   "id": "jiedao",
+   "level": 4,
+   "lesson": 20,
+   "hanzi": "街道",
+   "pinyin": "jiēdào",
+   "partOfSpeech": "n.",
+   "meaning": {
+    "en": "street"
+   }
+  },
+  {
+   "id": "mudidi",
+   "level": 4,
+   "lesson": 20,
+   "hanzi": "目的地",
+   "pinyin": "mùdìdì",
+   "partOfSpeech": "n.",
+   "meaning": {
+    "en": "destination"
+   }
+  },
+  {
+   "id": "踏",
+   "level": "boya",
+   "lesson": 20,
+   "hanzi": "踏",
+   "pinyin": "tà",
+   "partOfSpeech": "v.",
+   "meaning": {
+    "en": "to step on; to tread"
+   }
+  },
+  {
+   "id": "huran",
+   "level": 4,
+   "lesson": 20,
+   "hanzi": "忽然",
+   "pinyin": "hūrán",
+   "partOfSpeech": "adv.",
+   "meaning": {
+    "en": "suddenly"
+   }
+  },
+  {
+   "id": "阵",
+   "level": "boya",
+   "lesson": 20,
+   "hanzi": "阵",
+   "pinyin": "zhèn",
+   "partOfSpeech": "mw.",
+   "meaning": {
+    "en": "measure word for a short burst (of wind, smell, rain)"
+   }
+  },
+  {
+   "id": "飘",
+   "level": "boya",
+   "lesson": 20,
+   "hanzi": "飘",
+   "pinyin": "piāo",
+   "partOfSpeech": "v.",
+   "meaning": {
+    "en": "to drift; to float"
+   }
+  },
+  {
+   "id": "三三两两",
+   "level": "boya",
+   "lesson": 20,
+   "hanzi": "三三两两",
+   "pinyin": "sānsānliǎngliǎng",
+   "partOfSpeech": "phr.",
+   "meaning": {
+    "en": "in twos and threes"
+   }
+  },
+  {
+   "id": "瓷",
+   "level": "boya",
+   "lesson": 20,
+   "hanzi": "瓷",
+   "pinyin": "cí",
+   "partOfSpeech": "n.",
+   "meaning": {
+    "en": "china; porcelain"
+   }
+  },
+  {
+   "id": "hou",
+   "level": 4,
+   "lesson": 20,
+   "hanzi": "厚",
+   "pinyin": "hòu",
+   "partOfSpeech": "adj.",
+   "meaning": {
+    "en": "thick"
+   }
+  },
+  {
+   "id": "捧",
+   "level": "boya",
+   "lesson": 20,
+   "hanzi": "捧",
+   "pinyin": "pěng",
+   "partOfSpeech": "v.",
+   "meaning": {
+    "en": "to hold in both hands"
+   }
+  },
+  {
+   "id": "惊讶",
+   "level": "boya",
+   "lesson": 20,
+   "hanzi": "惊讶",
+   "pinyin": "jīngyà",
+   "partOfSpeech": "adj.",
+   "meaning": {
+    "en": "surprised"
+   }
+  },
+  {
+   "id": "咦",
+   "level": "boya",
+   "lesson": 20,
+   "hanzi": "咦",
+   "pinyin": "yí",
+   "partOfSpeech": "interj.",
+   "meaning": {
+    "en": "hey; oh (surprise)"
+   }
+  },
+  {
+   "id": "转身",
+   "level": "boya",
+   "lesson": 20,
+   "hanzi": "转身",
+   "pinyin": "zhuǎnshēn",
+   "partOfSpeech": "v.",
+   "meaning": {
+    "en": "to turn round"
+   }
+  },
+  {
+   "id": "liang",
+   "level": 4,
+   "lesson": 20,
+   "hanzi": "凉",
+   "pinyin": "liáng",
+   "partOfSpeech": "adj.",
+   "meaning": {
+    "en": "cool; cold"
+   }
+  },
+  {
+   "id": "淡",
+   "level": "boya",
+   "lesson": 20,
+   "hanzi": "淡",
+   "pinyin": "dàn",
+   "partOfSpeech": "adj.",
+   "meaning": {
+    "en": "light; weak (in taste)"
+   }
+  },
+  {
+   "id": "端",
+   "level": "boya",
+   "lesson": 20,
+   "hanzi": "端",
+   "pinyin": "duān",
+   "partOfSpeech": "v.",
+   "meaning": {
+    "en": "to carry level with both hands"
+   }
+  },
+  {
+   "id": "愿",
+   "level": "boya",
+   "lesson": 20,
+   "hanzi": "愿",
+   "pinyin": "yuàn",
+   "partOfSpeech": "v.",
+   "meaning": {
+    "en": "to wish; to be willing"
+   }
+  },
+  {
+   "id": "renzhen",
+   "level": 3,
+   "lesson": 20,
+   "hanzi": "认真",
+   "pinyin": "rènzhēn",
+   "partOfSpeech": "adj.",
+   "meaning": {
+    "en": "serious; careful"
+   }
+  },
+  {
+   "id": "zixi",
+   "level": 4,
+   "lesson": 20,
+   "hanzi": "仔细",
+   "pinyin": "zǐxì",
+   "partOfSpeech": "adj.",
+   "meaning": {
+    "en": "careful; attentive"
+   }
+  },
+  {
+   "id": "洁白",
+   "level": "boya",
+   "lesson": 20,
+   "hanzi": "洁白",
+   "pinyin": "jiébái",
+   "partOfSpeech": "adj.",
+   "meaning": {
+    "en": "pure white"
+   }
+  },
+  {
+   "id": "温暖",
+   "level": "boya",
+   "lesson": 20,
+   "hanzi": "温暖",
+   "pinyin": "wēnnuǎn",
+   "partOfSpeech": "adj.",
+   "meaning": {
+    "en": "warm"
+   }
+  },
+  {
+   "id": "带动",
+   "level": "boya",
+   "lesson": 20,
+   "hanzi": "带动",
+   "pinyin": "dàidòng",
+   "partOfSpeech": "v.",
+   "meaning": {
+    "en": "to set in motion; to spur on"
+   }
   }
  ],
  "lessons": [
@@ -12229,6 +13802,2147 @@
      "explanation": "没 + V + 过.",
      "id": "boya-starter-2-15-14",
      "answerIndex": 0
+    }
+   ]
+  },
+  {
+   "id": "boya-starter-2-lesson-16",
+   "unitId": 16,
+   "status": "ready",
+   "title": {
+    "zh": "从哪一头儿吃香蕉",
+    "en": "Which end do you eat a banana from?"
+   },
+   "textbook": {
+    "name": "博雅汉语 初级起步篇 II",
+    "lesson": 16,
+    "page": 99
+   },
+   "scenes": [
+    {
+     "id": "1",
+     "title": {
+      "zh": "香蕉的两头儿",
+      "en": "The two ends of a banana"
+     }
+    },
+    {
+     "id": "2",
+     "title": {
+      "zh": "舅舅戒烟",
+      "en": "My uncle gives up smoking"
+     }
+    }
+   ],
+   "dialogue": [
+    {
+     "id": "16-1-1",
+     "sceneId": "1",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "有一次，我和同屋一起吃香蕉。我从细的那头儿开始剥，他从尾巴那头儿开始剥。",
+     "pinyin": "Yǒu yí cì, wǒ hé tóngwū yìqǐ chī xiāngjiāo. Wǒ cóng xì de nà tóur kāishǐ bāo, tā cóng wěiba nà tóur kāishǐ bāo.",
+     "translation": {
+      "en": "Once my roommate and I were eating bananas. I started peeling from the thin end, and he started from the tail."
+     },
+     "audio": null
+    },
+    {
+     "id": "16-1-2",
+     "sceneId": "1",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "我笑他：“你怎么从尾巴吃？”他也笑我：“是你吃错了吧！我们家三代人总是这么剥。”",
+     "pinyin": "Wǒ xiào tā: “Nǐ zěnme cóng wěiba chī?” Tā yě xiào wǒ: “Shì nǐ chī cuò le ba! Wǒmen jiā sān dài rén zǒngshì zhème bāo.”",
+     "translation": {
+      "en": "I laughed at him: “Why are you eating it from the tail?” He laughed back: “You’re the one who’s got it wrong! Three generations of my family have always peeled them like this.”"
+     },
+     "audio": null
+    },
+    {
+     "id": "16-1-3",
+     "sceneId": "1",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "我试了试他的方式，结果剥得又快又干净。",
+     "pinyin": "Wǒ shìle shì tā de fāngshì, jiéguǒ bāo de yòu kuài yòu gānjìng.",
+     "translation": {
+      "en": "I tried his way, and it peeled quickly and neatly."
+     },
+     "audio": null
+    },
+    {
+     "id": "16-1-4",
+     "sceneId": "1",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "其实差别很小，香蕉还是那根香蕉。可是二十年来，我从来没想过可以换一头儿。",
+     "pinyin": "Qíshí chābié hěn xiǎo, xiāngjiāo háishi nà gēn xiāngjiāo. Kěshì èrshí nián lái, wǒ cónglái méi xiǎngguo kěyǐ huàn yì tóur.",
+     "translation": {
+      "en": "In fact, the difference is small. A banana is still a banana. But in twenty years it had never occurred to me to try the other end."
+     },
+     "audio": null
+    },
+    {
+     "id": "16-1-5",
+     "sceneId": "1",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "他说了一句话，给我留下了很深刻的印象：“习惯不是道理。”",
+     "pinyin": "Tā shuōle yí jù huà, gěi wǒ liúxiàle hěn shēnkè de yìnxiàng: “Xíguàn bú shì dàoli.”",
+     "translation": {
+      "en": "He said one sentence that left a deep impression on me: “A habit is not a reason.”"
+     },
+     "audio": null
+    },
+    {
+     "id": "16-2-1",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "这句话也启发了我舅舅。他抽了三十年烟，戒烟失败了五次。",
+     "pinyin": "Zhè jù huà yě qǐfāle wǒ jiùjiu. Tā chōule sānshí nián yān, jièyān shībàile wǔ cì.",
+     "translation": {
+      "en": "Those words made my uncle think too. He had smoked for thirty years and had failed to quit five times."
+     },
+     "audio": null
+    },
+    {
+     "id": "16-2-2",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "每次才戒了两三天，他就难受极了，说：“人活着就要开心，这不是受罪吗？算了，不戒了！”",
+     "pinyin": "Měi cì cái jièle liǎng-sān tiān, tā jiù nánshòu jí le, shuō: “Rén huózhe jiù yào kāixīn, zhè bú shì shòuzuì ma? Suànle, bú jiè le!”",
+     "translation": {
+      "en": "Each time, after only two or three days, he felt miserable and said, “We live to be happy. Isn’t this just suffering? Forget it, I’m not quitting!”"
+     },
+     "audio": null
+    },
+    {
+     "id": "16-2-3",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "我对他说：“您换个角度想一想吧。别想少抽了多少烟，算算能多花多少钱。”",
+     "pinyin": "Wǒ duì tā shuō: “Nín huàn ge jiǎodù xiǎng yi xiǎng ba. Bié xiǎng shǎo chōule duōshao yān, suànsuan néng duō huā duōshao qián.”",
+     "translation": {
+      "en": "I said to him, “Try looking at it from another angle. Don’t think about how many cigarettes you’re missing. Work out how much more money you’ll have to spend.”"
+     },
+     "audio": null
+    },
+    {
+     "id": "16-2-4",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "他拿出笔来一算：一天二十块，一个月六百，一年七千三，十年就是七万三千块！",
+     "pinyin": "Tā ná chū bǐ lái yí suàn: yì tiān èrshí kuài, yí ge yuè liùbǎi, yì nián qīqiān sān, shí nián jiùshì qī wàn sānqiān kuài!",
+     "translation": {
+      "en": "He took out a pen and did the sums: twenty yuan a day, six hundred a month, 7,300 a year. In ten years, that’s 73,000 yuan!"
+     },
+     "audio": null
+    },
+    {
+     "id": "16-2-5",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "想法一改变，事情就容易了。他每天往一个盒子里放二十块钱，看着钱越来越多，就坚持下去了。",
+     "pinyin": "Xiǎngfǎ yì gǎibiàn, shìqing jiù róngyì le. Tā měi tiān wǎng yí ge hézi li fàng èrshí kuài qián, kànzhe qián yuè lái yuè duō, jiù jiānchí xiàqu le.",
+     "translation": {
+      "en": "Once his thinking changed, things got easier. Every day he put twenty yuan in a box, and as he watched the money grow, he kept going."
+     },
+     "audio": null
+    },
+    {
+     "id": "16-2-6",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "现在，舅舅戒烟已经一年多了，还用那些钱带舅妈去了一次海南。",
+     "pinyin": "Xiànzài, jiùjiu jièyān yǐjīng yì nián duō le, hái yòng nàxiē qián dài jiùmā qùle yí cì Hǎinán.",
+     "translation": {
+      "en": "Now my uncle hasn’t smoked for over a year, and he used the money to take my aunt on a trip to Hainan."
+     },
+     "audio": null
+    },
+    {
+     "id": "16-2-7",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "遇到任何难事，都不是必须用一种办法。换一头儿试试，也许就成功了！",
+     "pinyin": "Yùdào rènhé nán shì, dōu bú shì bìxū yòng yì zhǒng bànfǎ. Huàn yì tóur shìshi, yěxǔ jiù chénggōng le!",
+     "translation": {
+      "en": "With any difficulty, there isn’t just one way you must follow. Try the other end, and maybe you’ll succeed!"
+     },
+     "audio": null
+    }
+   ],
+   "grammarNotes": [
+    {
+     "point": "才（2） · Only",
+     "bookPage": 101,
+     "pattern": "才 + number / amount / time",
+     "explanation": "Before a number or an amount, 才 means the speaker feels it’s little, early or short.",
+     "examples": [
+      {
+       "hanzi": "现在才六点，再睡一会儿吧。",
+       "pinyin": "Xiànzài cái liù diǎn, zài shuì yíhuìr ba.",
+       "en": "It’s only six. Sleep a bit longer."
+      },
+      {
+       "hanzi": "这本书才十块钱，真便宜。",
+       "pinyin": "Zhè běn shū cái shí kuài qián, zhēn piányi.",
+       "en": "This book is only ten yuan. That’s really cheap."
+      }
+     ]
+    },
+    {
+     "point": "V下去 · Go on doing",
+     "bookPage": 101,
+     "pattern": "V + 下去",
+     "explanation": "After a verb, 下去 means that an action or state goes on.",
+     "examples": [
+      {
+       "hanzi": "你说得很好，请说下去。",
+       "pinyin": "Nǐ shuō de hěn hǎo, qǐng shuō xiàqu.",
+       "en": "You’re doing well. Please go on."
+      },
+      {
+       "hanzi": "这么难，我真学不下去了。",
+       "pinyin": "Zhème nán, wǒ zhēn xué bu xiàqu le.",
+       "en": "It’s so hard that I really can’t go on studying."
+      }
+     ]
+    },
+    {
+     "point": "百以上的数 · Numbers above a hundred",
+     "bookPage": 102,
+     "pattern": "千 = 1,000；万 = 10,000",
+     "explanation": "Chinese counts in units of 万 (ten thousand), so 73,000 is 七万三千. Say 零 once for zeros in the middle: 1,080 is 一千零八十.",
+     "examples": [
+      {
+       "hanzi": "我们学校有一万两千个学生。",
+       "pinyin": "Wǒmen xuéxiào yǒu yí wàn liǎngqiān ge xuésheng.",
+       "en": "Our university has twelve thousand students."
+      },
+      {
+       "hanzi": "这台电脑五千零八十块。",
+       "pinyin": "Zhè tái diànnǎo wǔqiān líng bāshí kuài.",
+       "en": "This computer costs 5,080 yuan."
+      }
+     ]
+    }
+   ],
+   "comprehensionQuestions": [
+    {
+     "section": "text",
+     "sceneId": "1",
+     "question": "同屋是从哪一头儿剥香蕉的？",
+     "options": [
+      "细的那头儿",
+      "尾巴那头儿",
+      "中间"
+     ],
+     "explanation": "“他从尾巴那头儿开始剥。”",
+     "id": "boya-starter-2-16-1",
+     "answerIndex": 1
+    },
+    {
+     "section": "text",
+     "sceneId": "1",
+     "question": "“我”以前为什么没试过别的方式？",
+     "options": [
+      "从来没想过",
+      "那样不好吃",
+      "同屋不让"
+     ],
+     "explanation": "“我从来没想过可以换一头儿。”",
+     "id": "boya-starter-2-16-2",
+     "answerIndex": 0
+    },
+    {
+     "section": "text",
+     "sceneId": "2",
+     "question": "舅舅以前戒烟戒了几次都没成功？",
+     "options": [
+      "两三次",
+      "三十次",
+      "五次"
+     ],
+     "explanation": "“戒烟失败了五次。”",
+     "id": "boya-starter-2-16-3",
+     "answerIndex": 2
+    },
+    {
+     "section": "text",
+     "sceneId": "2",
+     "question": "舅舅为什么能坚持下去？",
+     "options": [
+      "身体不好",
+      "不想花钱去海南",
+      "看见钱越来越多"
+     ],
+     "explanation": "“看着钱越来越多，就坚持下去了。”",
+     "id": "boya-starter-2-16-4",
+     "answerIndex": 2
+    },
+    {
+     "section": "text",
+     "sceneId": "2",
+     "question": "七万三千块是多长时间的烟钱？",
+     "options": [
+      "一年",
+      "十年",
+      "三十年"
+     ],
+     "explanation": "“十年就是七万三千块。”",
+     "id": "boya-starter-2-16-5",
+     "answerIndex": 1
+    },
+    {
+     "section": "words",
+     "sceneId": null,
+     "question": "他给我的第一＿＿很好。",
+     "options": [
+      "印象",
+      "方式",
+      "角度"
+     ],
+     "explanation": "印象 = impression.",
+     "id": "boya-starter-2-16-6",
+     "answerIndex": 0
+    },
+    {
+     "section": "words",
+     "sceneId": null,
+     "question": "你说得很有＿＿，我听你的。",
+     "options": [
+      "道理",
+      "差别",
+      "尾巴"
+     ],
+     "explanation": "道理 = reason, sense.",
+     "id": "boya-starter-2-16-7",
+     "answerIndex": 0
+    },
+    {
+     "section": "words",
+     "sceneId": null,
+     "question": "过马路＿＿看红绿灯。",
+     "options": [
+      "总是",
+      "任何",
+      "必须"
+     ],
+     "explanation": "必须 = must.",
+     "id": "boya-starter-2-16-8",
+     "answerIndex": 2
+    },
+    {
+     "section": "words",
+     "sceneId": null,
+     "question": "他感冒了，头疼，很＿＿。",
+     "options": [
+      "深刻",
+      "难受",
+      "失败"
+     ],
+     "explanation": "难受 = unwell.",
+     "id": "boya-starter-2-16-9",
+     "answerIndex": 1
+    },
+    {
+     "section": "words",
+     "sceneId": null,
+     "question": "这两件衣服有什么＿＿？我看都一样。",
+     "options": [
+      "想法",
+      "差别",
+      "印象"
+     ],
+     "explanation": "差别 = difference.",
+     "id": "boya-starter-2-16-10",
+     "answerIndex": 1
+    },
+    {
+     "section": "grammar",
+     "sceneId": null,
+     "question": "他来中国＿＿三个月，汉语就说得这么好了！",
+     "options": [
+      "才",
+      "就",
+      "都"
+     ],
+     "explanation": "才 + time: only.",
+     "id": "boya-starter-2-16-11",
+     "answerIndex": 0
+    },
+    {
+     "section": "grammar",
+     "sceneId": null,
+     "question": "别停，你唱＿＿吧！",
+     "options": [
+      "上去",
+      "起来",
+      "下去"
+     ],
+     "explanation": "V 下去 = go on doing.",
+     "id": "boya-starter-2-16-12",
+     "answerIndex": 2
+    },
+    {
+     "section": "grammar",
+     "sceneId": null,
+     "question": "“一万零五百”是多少？",
+     "options": [
+      "1,500",
+      "15,000",
+      "10,500"
+     ],
+     "explanation": "万 = 10,000. 一万零五百 = 10,500.",
+     "id": "boya-starter-2-16-13",
+     "answerIndex": 2
+    }
+   ]
+  },
+  {
+   "id": "boya-starter-2-lesson-17",
+   "unitId": 17,
+   "status": "ready",
+   "title": {
+    "zh": "李军的日记",
+    "en": "Li Jun’s diary"
+   },
+   "textbook": {
+    "name": "博雅汉语 初级起步篇 II",
+    "lesson": 17,
+    "page": 104
+   },
+   "scenes": [
+    {
+     "id": "1",
+     "title": {
+      "zh": "聚会以前",
+      "en": "Before the reunion"
+     }
+    },
+    {
+     "id": "2",
+     "title": {
+      "zh": "愉快的聚会",
+      "en": "A happy reunion"
+     }
+    }
+   ],
+   "dialogue": [
+    {
+     "id": "17-1-1",
+     "sceneId": "1",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "八月六日，星期六，晴。",
+     "pinyin": "Bā yuè liù rì, xīngqīliù, qíng.",
+     "translation": {
+      "en": "Saturday, August 6. Sunny."
+     },
+     "audio": null
+    },
+    {
+     "id": "17-1-2",
+     "sceneId": "1",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "三年前的暑假，我们高中毕业了。离开学校的那天，大家约好，三年以后一定要回母校聚一聚。",
+     "pinyin": "Sān nián qián de shǔjià, wǒmen gāozhōng bìyè le. Líkāi xuéxiào de nà tiān, dàjiā yuē hǎo, sān nián yǐhòu yídìng yào huí mǔxiào jù yi jù.",
+     "translation": {
+      "en": "In the summer three years ago, we finished senior high school. On the day we left, we all agreed to get together at our old school three years later."
+     },
+     "audio": null
+    },
+    {
+     "id": "17-1-3",
+     "sceneId": "1",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "这三年，除了过春节的时候发发信息，我们从来没聚过。",
+     "pinyin": "Zhè sān nián, chúle guò Chūnjié de shíhou fāfa xìnxī, wǒmen cónglái méi jùguo.",
+     "translation": {
+      "en": "In those three years, except for sending messages at Spring Festival, we never got together."
+     },
+     "audio": null
+    },
+    {
+     "id": "17-1-4",
+     "sceneId": "1",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "上个月，大家开始在网上讨论：哪天去？都请谁？最后，我们把日子定在了八月五号。",
+     "pinyin": "Shàng ge yuè, dàjiā kāishǐ zài wǎngshang tǎolùn: nǎ tiān qù? Dōu qǐng shéi? Zuìhòu, wǒmen bǎ rìzi dìng zàile bā yuè wǔ hào.",
+     "translation": {
+      "en": "Last month we started discussing it online. Which day? Who should we invite? In the end we settled on August 5."
+     },
+     "audio": null
+    },
+    {
+     "id": "17-1-5",
+     "sceneId": "1",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "说实话，我有点儿担心。三年的变化那么大，见了面，还能找到共同的话题吗？",
+     "pinyin": "Shuō shíhuà, wǒ yǒudiǎnr dānxīn. Sān nián de biànhuà nàme dà, jiànle miàn, hái néng zhǎo dào gòngtóng de huàtí ma?",
+     "translation": {
+      "en": "To tell the truth, I was a little worried. So much changes in three years. When we met, would we still find something in common to talk about?"
+     },
+     "audio": null
+    },
+    {
+     "id": "17-2-1",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "没想到，一见面，谁也不觉得陌生。大家握手、问好，似乎比以前还亲热。",
+     "pinyin": "Méi xiǎng dào, yí jiànmiàn, shéi yě bù juéde mòshēng. Dàjiā wòshǒu, wènhǎo, sìhū bǐ yǐqián hái qīnrè.",
+     "translation": {
+      "en": "To my surprise, no one felt like a stranger when we met. We shook hands, said hello, and seemed even closer than before."
+     },
+     "audio": null
+    },
+    {
+     "id": "17-2-2",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "除了老同学以外，我们的数学老师也来了，头发都白了，可是还能够叫出每个人的名字。",
+     "pinyin": "Chúle lǎo tóngxué yǐwài, wǒmen de shùxué lǎoshī yě lái le, tóufa dōu bái le, kěshì hái nénggòu jiào chū měi ge rén de míngzi.",
+     "translation": {
+      "en": "Besides our old classmates, our maths teacher came too. His hair had turned white, but he could still call each of us by name."
+     },
+     "audio": null
+    },
+    {
+     "id": "17-2-3",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "吃饭的时候，我们一边喝酒，一边回忆曾经做过的傻事和坏事。",
+     "pinyin": "Chī fàn de shíhou, wǒmen yìbiān hē jiǔ, yìbiān huíyì céngjīng zuòguo de shǎ shì hé huàishì.",
+     "translation": {
+      "en": "At dinner we drank and recalled the silly and naughty things we had once done."
+     },
+     "audio": null
+    },
+    {
+     "id": "17-2-4",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "原来，那年是小王把老师的眼镜放进冰箱的！老师听了，笑得比谁都痛快。",
+     "pinyin": "Yuánlái, nà nián shì Xiǎo Wáng bǎ lǎoshī de yǎnjìng fàng jìn bīngxiāng de! Lǎoshī tīng le, xiào de bǐ shéi dōu tòngkuai.",
+     "translation": {
+      "en": "It turned out that it was Xiao Wang who had put the teacher’s glasses in the fridge that year! When he heard this, the teacher laughed harder than anyone."
+     },
+     "audio": null
+    },
+    {
+     "id": "17-2-5",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "我们聊了一晚上，聊到天亮，谁都不想睡觉。",
+     "pinyin": "Wǒmen liáole yì wǎnshang, liáo dào tiānliàng, shéi dōu bù xiǎng shuìjiào.",
+     "translation": {
+      "en": "We talked all night until it got light, and nobody wanted to sleep."
+     },
+     "audio": null
+    },
+    {
+     "id": "17-2-6",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "今天上午，我们又去看了教室、操场和体育馆，一边走一边照相，最后在校门口合影留念。",
+     "pinyin": "Jīntiān shàngwǔ, wǒmen yòu qù kànle jiàoshì, cāochǎng hé tǐyùguǎn, yìbiān zǒu yìbiān zhàoxiàng, zuìhòu zài xiào ménkǒu héyǐng liúniàn.",
+     "translation": {
+      "en": "This morning we went to see the classrooms, the sports ground and the gym, taking photos as we walked. At the end we took a group photo at the school gate as a memento."
+     },
+     "audio": null
+    },
+    {
+     "id": "17-2-7",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "作为礼物，老师给我们每人送了一本书。这真是一次愉快的聚会！",
+     "pinyin": "Zuòwéi lǐwù, lǎoshī gěi wǒmen měi rén sòngle yì běn shū. Zhè zhēn shì yí cì yúkuài de jùhuì!",
+     "translation": {
+      "en": "As a present, our teacher gave each of us a book. What a happy reunion!"
+     },
+     "audio": null
+    }
+   ],
+   "grammarNotes": [
+    {
+     "point": "除了……（以外） · Besides; except",
+     "bookPage": 106,
+     "pattern": "除了 A (以外)，还 / 也 + B；除了 A (以外)，都 + …",
+     "explanation": "With 还 or 也, 除了 means “besides” and A is included. With 都, it means “except” and A is left out.",
+     "examples": [
+      {
+       "hanzi": "除了汉语以外，她还会说法语。",
+       "pinyin": "Chúle Hànyǔ yǐwài, tā hái huì shuō Fǎyǔ.",
+       "en": "Besides Chinese, she also speaks French."
+      },
+      {
+       "hanzi": "除了小王，大家都到了。",
+       "pinyin": "Chúle Xiǎo Wáng, dàjiā dōu dào le.",
+       "en": "Everyone is here except Xiao Wang."
+      }
+     ]
+    },
+    {
+     "point": "一边……一边…… · While",
+     "bookPage": 107,
+     "pattern": "一边 + V₁，一边 + V₂",
+     "explanation": "One person does two things at the same time.",
+     "examples": [
+      {
+       "hanzi": "她喜欢一边听音乐一边做饭。",
+       "pinyin": "Tā xǐhuan yìbiān tīng yīnyuè yìbiān zuò fàn.",
+       "en": "She likes to listen to music while she cooks."
+      },
+      {
+       "hanzi": "别一边走路一边看手机。",
+       "pinyin": "Bié yìbiān zǒulù yìbiān kàn shǒujī.",
+       "en": "Don’t look at your phone while you walk."
+      }
+     ]
+    },
+    {
+     "point": "真是 + 一 + mw. + n. · What a …!",
+     "bookPage": 107,
+     "pattern": "真是 + 一 + mw. + (adj.) + n.",
+     "explanation": "This is an exclamation about a person, a thing or an event.",
+     "examples": [
+      {
+       "hanzi": "他真是一个好爸爸！",
+       "pinyin": "Tā zhēn shì yí ge hǎo bàba!",
+       "en": "What a good father he is!"
+      },
+      {
+       "hanzi": "今天真是一个好天气！",
+       "pinyin": "Jīntiān zhēn shì yí ge hǎo tiānqì!",
+       "en": "What lovely weather today!"
+      }
+     ]
+    },
+    {
+     "point": "感叹小结 · Ways to exclaim",
+     "bookPage": 107,
+     "pattern": "真 + adj.；太 + adj. + 了；好 + adj. + 啊；多 + adj. + 啊",
+     "explanation": "All of these show strong feeling. Remember that 太 usually goes with 了, and 多 with 啊.",
+     "examples": [
+      {
+       "hanzi": "这儿的风景多美啊！",
+       "pinyin": "Zhèr de fēngjǐng duō měi a!",
+       "en": "How beautiful the view is here!"
+      },
+      {
+       "hanzi": "这个孩子太聪明了！",
+       "pinyin": "Zhège háizi tài cōngmíng le!",
+       "en": "This child is so clever!"
+      }
+     ]
+    }
+   ],
+   "comprehensionQuestions": [
+    {
+     "section": "text",
+     "sceneId": "1",
+     "question": "他们为什么约在今年暑假聚会？",
+     "options": [
+      "老师请他们去",
+      "有人要结婚",
+      "三年前就约好了"
+     ],
+     "explanation": "“大家约好，三年以后一定要回母校聚一聚。”",
+     "id": "boya-starter-2-17-1",
+     "answerIndex": 2
+    },
+    {
+     "section": "text",
+     "sceneId": "1",
+     "question": "见面以前，李军担心什么？",
+     "options": [
+      "找不到学校",
+      "没有共同的话题",
+      "没有人来"
+     ],
+     "explanation": "“还能找到共同的话题吗？”",
+     "id": "boya-starter-2-17-2",
+     "answerIndex": 1
+    },
+    {
+     "section": "text",
+     "sceneId": "2",
+     "question": "除了老同学，还有谁来了？",
+     "options": [
+      "数学老师",
+      "校长",
+      "同学的孩子"
+     ],
+     "explanation": "“我们的数学老师也来了。”",
+     "id": "boya-starter-2-17-3",
+     "answerIndex": 0
+    },
+    {
+     "section": "text",
+     "sceneId": "2",
+     "question": "谁把老师的眼镜放进了冰箱？",
+     "options": [
+      "小王",
+      "李军",
+      "老师自己"
+     ],
+     "explanation": "“是小王把老师的眼镜放进冰箱的。”",
+     "id": "boya-starter-2-17-4",
+     "answerIndex": 0
+    },
+    {
+     "section": "text",
+     "sceneId": "2",
+     "question": "他们聊到什么时候？",
+     "options": [
+      "晚上十二点",
+      "第二天中午",
+      "天亮"
+     ],
+     "explanation": "“我们聊了一晚上，聊到天亮。”",
+     "id": "boya-starter-2-17-5",
+     "answerIndex": 2
+    },
+    {
+     "section": "words",
+     "sceneId": null,
+     "question": "我第一次来这个城市，觉得很＿＿。",
+     "options": [
+      "亲热",
+      "陌生",
+      "痛快"
+     ],
+     "explanation": "陌生 = unfamiliar.",
+     "id": "boya-starter-2-17-6",
+     "answerIndex": 1
+    },
+    {
+     "section": "words",
+     "sceneId": null,
+     "question": "他们见面以后先＿＿，然后坐下来谈工作。",
+     "options": [
+      "离开",
+      "握手",
+      "照相"
+     ],
+     "explanation": "握手 = shake hands.",
+     "id": "boya-starter-2-17-7",
+     "answerIndex": 1
+    },
+    {
+     "section": "words",
+     "sceneId": null,
+     "question": "几年没见，家乡的＿＿真大！",
+     "options": [
+      "变化",
+      "话题",
+      "日子"
+     ],
+     "explanation": "变化 = change.",
+     "id": "boya-starter-2-17-8",
+     "answerIndex": 0
+    },
+    {
+     "section": "words",
+     "sceneId": null,
+     "question": "这个问题很重要，我们开会＿＿一下吧。",
+     "options": [
+      "回忆",
+      "合影",
+      "讨论"
+     ],
+     "explanation": "讨论 = discuss.",
+     "id": "boya-starter-2-17-9",
+     "answerIndex": 2
+    },
+    {
+     "section": "words",
+     "sceneId": null,
+     "question": "祝你旅行＿＿！",
+     "options": [
+      "似乎",
+      "共同",
+      "愉快"
+     ],
+     "explanation": "愉快 = happy, pleasant.",
+     "id": "boya-starter-2-17-10",
+     "answerIndex": 2
+    },
+    {
+     "section": "grammar",
+     "sceneId": null,
+     "question": "＿＿星期天，我每天都上班。",
+     "options": [
+      "因为",
+      "除了",
+      "不但"
+     ],
+     "explanation": "除了 … 都 = every day except Sunday.",
+     "id": "boya-starter-2-17-11",
+     "answerIndex": 1
+    },
+    {
+     "section": "grammar",
+     "sceneId": null,
+     "question": "他们＿＿喝茶＿＿聊天儿。",
+     "options": [
+      "一边……一边……",
+      "虽然……但是……",
+      "只要……就……"
+     ],
+     "explanation": "Two actions at the same time.",
+     "id": "boya-starter-2-17-12",
+     "answerIndex": 0
+    },
+    {
+     "section": "grammar",
+     "sceneId": null,
+     "question": "哪个句子是对的？",
+     "options": [
+      "这真是一个好办法！",
+      "这是真一个好办法！",
+      "这一个真是好办法！"
+     ],
+     "explanation": "真是 + 一 + measure word + noun.",
+     "id": "boya-starter-2-17-13",
+     "answerIndex": 0
+    },
+    {
+     "section": "grammar",
+     "sceneId": null,
+     "question": "你看，这只小狗＿＿可爱啊！",
+     "options": [
+      "太",
+      "很",
+      "多"
+     ],
+     "explanation": "多 + adjective + 啊!",
+     "id": "boya-starter-2-17-14",
+     "answerIndex": 2
+    }
+   ]
+  },
+  {
+   "id": "boya-starter-2-lesson-18",
+   "unitId": 18,
+   "status": "ready",
+   "title": {
+    "zh": "我看过京剧",
+    "en": "I’ve seen Peking opera"
+   },
+   "textbook": {
+    "name": "博雅汉语 初级起步篇 II",
+    "lesson": 18,
+    "page": 110
+   },
+   "scenes": [
+    {
+     "id": "1",
+     "title": {
+      "zh": "看京剧",
+      "en": "Watching Peking opera"
+     }
+    },
+    {
+     "id": "2",
+     "title": {
+      "zh": "马克的苦恼",
+      "en": "Mark’s worry"
+     }
+    },
+    {
+     "id": "3",
+     "title": {
+      "zh": "许安的回答",
+      "en": "Xu An’s answer"
+     }
+    }
+   ],
+   "dialogue": [
+    {
+     "id": "18-1-1",
+     "sceneId": "1",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "上个周末，许安的爷爷请我去看了一场京剧。这是我第一次看京剧。",
+     "pinyin": "Shàng ge zhōumò, Xǔ Ān de yéye qǐng wǒ qù kànle yì chǎng jīngjù. Zhè shì wǒ dì-yī cì kàn jīngjù.",
+     "translation": {
+      "en": "Last weekend Xu An’s grandfather invited me to see a Peking opera. It was my first time."
+     },
+     "audio": null
+    },
+    {
+     "id": "18-1-2",
+     "sceneId": "1",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "演员的衣服漂亮极了，他们一边唱一边跳，演出非常精彩。",
+     "pinyin": "Yǎnyuán de yīfu piàoliang jí le, tāmen yìbiān chàng yìbiān tiào, yǎnchū fēicháng jīngcǎi.",
+     "translation": {
+      "en": "The performers’ costumes were gorgeous. They sang and danced at the same time, and the performance was thrilling."
+     },
+     "audio": null
+    },
+    {
+     "id": "18-1-3",
+     "sceneId": "1",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "可是台词我一句也没听懂，内容是什么，我完全不知道。",
+     "pinyin": "Kěshì táicí wǒ yí jù yě méi tīng dǒng, nèiróng shì shénme, wǒ wánquán bù zhīdào.",
+     "translation": {
+      "en": "But I didn’t understand a single line, and I had no idea at all what it was about."
+     },
+     "audio": null
+    },
+    {
+     "id": "18-1-4",
+     "sceneId": "1",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "旁边的爷爷一会儿笑，一会儿点头，我却只能跟着别人一起拍手。",
+     "pinyin": "Pángbiān de yéye yíhuìr xiào, yíhuìr diǎntóu, wǒ què zhǐnéng gēnzhe biéren yìqǐ pāi shǒu.",
+     "translation": {
+      "en": "Beside me, Grandpa kept laughing and nodding, while all I could do was clap along with everyone else."
+     },
+     "audio": null
+    },
+    {
+     "id": "18-2-1",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "回宿舍的路上，我越想越苦恼。",
+     "pinyin": "Huí sùshè de lùshang, wǒ yuè xiǎng yuè kǔnǎo.",
+     "translation": {
+      "en": "On the way back to the dorm, the more I thought about it, the more upset I got."
+     },
+     "audio": null
+    },
+    {
+     "id": "18-2-2",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "我刚来中国的时候，词汇量很小，听力也很差，一点儿新闻都听不懂，当时还要请人辅导。",
+     "pinyin": "Wǒ gāng lái Zhōngguó de shíhou, cíhuì liàng hěn xiǎo, tīnglì yě hěn chà, yìdiǎnr xīnwén dōu tīng bu dǒng, dāngshí hái yào qǐng rén fǔdǎo.",
+     "translation": {
+      "en": "When I first came to China, my vocabulary was tiny and my listening was poor. I couldn’t understand the news at all, and I needed a tutor then."
+     },
+     "audio": null
+    },
+    {
+     "id": "18-2-3",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "现在学了一年多，词汇量增加了好几倍，听广播、看电视都没有问题，我以为自己已经取得了很大的进步。",
+     "pinyin": "Xiànzài xuéle yì nián duō, cíhuì liàng zēngjiāle hǎo jǐ bèi, tīng guǎngbō, kàn diànshì dōu méiyǒu wèntí, wǒ yǐwéi zìjǐ yǐjīng qǔdéle hěn dà de jìnbù.",
+     "translation": {
+      "en": "Now, after more than a year, my vocabulary is several times bigger, and I have no trouble with radio or TV. I thought I had made great progress."
+     },
+     "audio": null
+    },
+    {
+     "id": "18-2-4",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "为什么还是什么都听不懂呢？难道我的汉语还是那么差吗？",
+     "pinyin": "Wèishénme háishi shénme dōu tīng bu dǒng ne? Nándào wǒ de Hànyǔ háishi nàme chà ma?",
+     "translation": {
+      "en": "So why did I still understand nothing? Was my Chinese really still that bad?"
+     },
+     "audio": null
+    },
+    {
+     "id": "18-3-1",
+     "sceneId": "3",
+     "role": "许安 (Xǔ Ān)",
+     "hanzi": "马克，怎么不高兴？难道京剧不好看吗？",
+     "pinyin": "Mǎkè, zěnme bù gāoxìng? Nándào jīngjù bù hǎokàn ma?",
+     "translation": {
+      "en": "Mark, why so glum? Surely the opera was good?"
+     },
+     "audio": null
+    },
+    {
+     "id": "18-3-2",
+     "sceneId": "3",
+     "role": "马克 (Mǎkè)",
+     "hanzi": "好看是好看，可是我一个字也没听懂。我是不是太笨了？",
+     "pinyin": "Hǎokàn shì hǎokàn, kěshì wǒ yí ge zì yě méi tīng dǒng. Wǒ shì bu shì tài bèn le?",
+     "translation": {
+      "en": "It was good, but I didn’t understand a single word. Am I just stupid?"
+     },
+     "audio": null
+    },
+    {
+     "id": "18-3-3",
+     "sceneId": "3",
+     "role": "许安 (Xǔ Ān)",
+     "hanzi": "哈哈，别苦恼了！京剧不是用普通话唱的，我也听不懂！",
+     "pinyin": "Hāhā, bié kǔnǎo le! Jīngjù bú shì yòng pǔtōnghuà chàng de, wǒ yě tīng bu dǒng!",
+     "translation": {
+      "en": "Haha, cheer up! Peking opera isn’t sung in Mandarin. I can’t understand it either!"
+     },
+     "audio": null
+    },
+    {
+     "id": "18-3-4",
+     "sceneId": "3",
+     "role": "马克 (Mǎkè)",
+     "hanzi": "真的？你可是北京人啊！",
+     "pinyin": "Zhēn de? Nǐ kěshì Běijīng rén a!",
+     "translation": {
+      "en": "Really? But you’re from Beijing!"
+     },
+     "audio": null
+    },
+    {
+     "id": "18-3-5",
+     "sceneId": "3",
+     "role": "许安 (Xǔ Ān)",
+     "hanzi": "真的。除了爷爷，我们家谁也听不懂。看的时候，要先了解故事的内容。",
+     "pinyin": "Zhēn de. Chúle yéye, wǒmen jiā shéi yě tīng bu dǒng. Kàn de shíhou, yào xiān liǎojiě gùshi de nèiróng.",
+     "translation": {
+      "en": "Really. Nobody in my family understands it except Grandpa. You need to know the story before you watch."
+     },
+     "audio": null
+    },
+    {
+     "id": "18-3-6",
+     "sceneId": "3",
+     "role": "马克 (Mǎkè)",
+     "hanzi": "原来是这样。我天天看新闻，对中国的政治、经济、教育、社会情况都了解一些，可是京剧、书法等艺术方面的知识，我一点儿也没有。",
+     "pinyin": "Yuánlái shì zhèyàng. Wǒ tiāntiān kàn xīnwén, duì Zhōngguó de zhèngzhì, jīngjì, jiàoyù, shèhuì qíngkuàng dōu liǎojiě yìxiē, kěshì jīngjù, shūfǎ děng yìshù fāngmiàn de zhīshi, wǒ yìdiǎnr yě méiyǒu.",
+     "translation": {
+      "en": "So that’s it. I watch the news every day, so I know a bit about China’s politics, economy, education and society. But I know nothing at all about arts such as Peking opera and calligraphy."
+     },
+     "audio": null
+    },
+    {
+     "id": "18-3-7",
+     "sceneId": "3",
+     "role": "许安 (Xǔ Ān)",
+     "hanzi": "这有什么难的？下次我请爷爷先给你讲故事，再带你去看。",
+     "pinyin": "Zhè yǒu shénme nán de? Xià cì wǒ qǐng yéye xiān gěi nǐ jiǎng gùshi, zài dài nǐ qù kàn.",
+     "translation": {
+      "en": "That’s easy to fix. Next time I’ll ask Grandpa to tell you the story first and then take you to see it."
+     },
+     "audio": null
+    }
+   ],
+   "grammarNotes": [
+    {
+     "point": "强调否定 · Not even one; nothing at all",
+     "bookPage": 112,
+     "pattern": "一 + mw. (+ n.) + 也 / 都 + 不 / 没 + V；一点儿也不 + adj.；谁 / 什么 / 哪儿 + 也 + 不 / 没 + V",
+     "explanation": "These make a negative stronger. The word being stressed comes before 也 or 都.",
+     "examples": [
+      {
+       "hanzi": "我一个人也不认识。",
+       "pinyin": "Wǒ yí ge rén yě bú rènshi.",
+       "en": "I don’t know a single person."
+      },
+      {
+       "hanzi": "今天太累了，我哪儿也不想去。",
+       "pinyin": "Jīntiān tài lèi le, wǒ nǎr yě bù xiǎng qù.",
+       "en": "I’m so tired today that I don’t want to go anywhere."
+      }
+     ]
+    },
+    {
+     "point": "难道 · Surely not …?",
+     "bookPage": 113,
+     "pattern": "难道 + …… + 吗？",
+     "explanation": "A question with 难道 doesn’t ask for information. The speaker is surprised or thinks the opposite is true.",
+     "examples": [
+      {
+       "hanzi": "都十点了，难道他还没起床吗？",
+       "pinyin": "Dōu shí diǎn le, nándào tā hái méi qǐchuáng ma?",
+       "en": "It’s ten o’clock. Don’t tell me he’s still in bed!"
+      },
+      {
+       "hanzi": "这么简单的字，难道你不认识？",
+       "pinyin": "Zhème jiǎndān de zì, nándào nǐ bú rènshi?",
+       "en": "It’s such a simple character. Surely you know it?"
+      }
+     ]
+    }
+   ],
+   "comprehensionQuestions": [
+    {
+     "section": "text",
+     "sceneId": "1",
+     "question": "谁请马克看京剧？",
+     "options": [
+      "许安的爷爷",
+      "许安",
+      "他的老师"
+     ],
+     "explanation": "“许安的爷爷请我去看了一场京剧。”",
+     "id": "boya-starter-2-18-1",
+     "answerIndex": 0
+    },
+    {
+     "section": "text",
+     "sceneId": "1",
+     "question": "看京剧的时候，马克听懂了多少？",
+     "options": [
+      "一半",
+      "大部分",
+      "一句也没听懂"
+     ],
+     "explanation": "“台词我一句也没听懂。”",
+     "id": "boya-starter-2-18-2",
+     "answerIndex": 2
+    },
+    {
+     "section": "text",
+     "sceneId": "2",
+     "question": "马克的汉语现在怎么样？",
+     "options": [
+      "词汇量很小",
+      "能听懂广播",
+      "需要辅导"
+     ],
+     "explanation": "“听广播、看电视都没有问题。”",
+     "id": "boya-starter-2-18-3",
+     "answerIndex": 1
+    },
+    {
+     "section": "text",
+     "sceneId": "3",
+     "question": "许安听得懂京剧吗？",
+     "options": [
+      "完全听得懂",
+      "也听不懂",
+      "能听懂一半"
+     ],
+     "explanation": "“我也听不懂！”",
+     "id": "boya-starter-2-18-4",
+     "answerIndex": 1
+    },
+    {
+     "section": "text",
+     "sceneId": "3",
+     "question": "许安家谁听得懂京剧？",
+     "options": [
+      "只有爷爷",
+      "大家都懂",
+      "许安和爷爷"
+     ],
+     "explanation": "“除了爷爷，我们家谁也听不懂。”",
+     "id": "boya-starter-2-18-5",
+     "answerIndex": 0
+    },
+    {
+     "section": "words",
+     "sceneId": null,
+     "question": "他的发音很好，＿＿说得像中国人一样。",
+     "options": [
+      "台词",
+      "新闻",
+      "普通话"
+     ],
+     "explanation": "普通话 = Mandarin.",
+     "id": "boya-starter-2-18-6",
+     "answerIndex": 2
+    },
+    {
+     "section": "words",
+     "sceneId": null,
+     "question": "这本书的＿＿很有意思。",
+     "options": [
+      "情况",
+      "演员",
+      "内容"
+     ],
+     "explanation": "内容 = content.",
+     "id": "boya-starter-2-18-7",
+     "answerIndex": 2
+    },
+    {
+     "section": "words",
+     "sceneId": null,
+     "question": "今年来旅游的人＿＿了一倍。",
+     "options": [
+      "取得",
+      "增加",
+      "辅导"
+     ],
+     "explanation": "增加 = increase.",
+     "id": "boya-starter-2-18-8",
+     "answerIndex": 1
+    },
+    {
+     "section": "words",
+     "sceneId": null,
+     "question": "他在比赛中＿＿了好成绩。",
+     "options": [
+      "取得",
+      "增加",
+      "苦恼"
+     ],
+     "explanation": "取得 = achieve.",
+     "id": "boya-starter-2-18-9",
+     "answerIndex": 0
+    },
+    {
+     "section": "words",
+     "sceneId": null,
+     "question": "我很喜欢画画儿、音乐＿＿艺术。",
+     "options": [
+      "等",
+      "差",
+      "量"
+     ],
+     "explanation": "等 = and so on.",
+     "id": "boya-starter-2-18-10",
+     "answerIndex": 0
+    },
+    {
+     "section": "grammar",
+     "sceneId": null,
+     "question": "我＿＿钱也没有了。",
+     "options": [
+      "一点儿也",
+      "什么",
+      "一块"
+     ],
+     "explanation": "一 + measure word + noun + 也没有.",
+     "id": "boya-starter-2-18-11",
+     "answerIndex": 2
+    },
+    {
+     "section": "grammar",
+     "sceneId": null,
+     "question": "你怎么不吃？＿＿你不喜欢中国菜吗？",
+     "options": [
+      "虽然",
+      "难道",
+      "除了"
+     ],
+     "explanation": "难道 … 吗: the speaker is surprised.",
+     "id": "boya-starter-2-18-12",
+     "answerIndex": 1
+    },
+    {
+     "section": "grammar",
+     "sceneId": null,
+     "question": "哪个句子是对的？",
+     "options": [
+      "他也没买什么也。",
+      "他什么也没买。",
+      "他没买也什么。"
+     ],
+     "explanation": "什么 + 也 + 没 + V.",
+     "id": "boya-starter-2-18-13",
+     "answerIndex": 1
+    },
+    {
+     "section": "grammar",
+     "sceneId": null,
+     "question": "这个菜一点儿＿＿不辣。",
+     "options": [
+      "也",
+      "就",
+      "才"
+     ],
+     "explanation": "一点儿也不 = not at all.",
+     "id": "boya-starter-2-18-14",
+     "answerIndex": 0
+    }
+   ]
+  },
+  {
+   "id": "boya-starter-2-lesson-19",
+   "unitId": 19,
+   "status": "ready",
+   "title": {
+    "zh": "如果有一天……",
+    "en": "If one day …"
+   },
+   "textbook": {
+    "name": "博雅汉语 初级起步篇 II",
+    "lesson": 19,
+    "page": 116
+   },
+   "scenes": [
+    {
+     "id": "1",
+     "title": {
+      "zh": "一次视频电话",
+      "en": "A video call"
+     }
+    },
+    {
+     "id": "2",
+     "title": {
+      "zh": "姥姥老了",
+      "en": "Grandma is old"
+     }
+    },
+    {
+     "id": "3",
+     "title": {
+      "zh": "看见自己的未来",
+      "en": "Seeing our own future"
+     }
+    }
+   ],
+   "dialogue": [
+    {
+     "id": "19-1-1",
+     "sceneId": "1",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "星期天，林然跟姥姥视频聊天儿。聊着聊着，姥姥就睡着了。",
+     "pinyin": "Xīngqītiān, Lín Rán gēn lǎolao shìpín liáotiānr. Liáozhe liáozhe, lǎolao jiù shuì zháo le.",
+     "translation": {
+      "en": "On Sunday Lin Ran was video-chatting with her grandmother. In the middle of the chat, Grandma fell asleep."
+     },
+     "audio": null
+    },
+    {
+     "id": "19-1-2",
+     "sceneId": "1",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "妈妈小声说：“姥姥八十三岁了，不再像以前那样爱说话了。”",
+     "pinyin": "Māma xiǎoshēng shuō: “Lǎolao bāshísān suì le, bú zài xiàng yǐqián nàyàng ài shuōhuà le.”",
+     "translation": {
+      "en": "Mum said softly, “Grandma is eighty-three. She doesn’t love talking the way she used to.”"
+     },
+     "audio": null
+    },
+    {
+     "id": "19-1-3",
+     "sceneId": "1",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "林然想起小时候，姥姥一边做饭一边给她讲故事，每天从早到晚都很忙碌。",
+     "pinyin": "Lín Rán xiǎng qǐ xiǎoshíhou, lǎolao yìbiān zuò fàn yìbiān gěi tā jiǎng gùshi, měi tiān cóng zǎo dào wǎn dōu hěn mánglù.",
+     "translation": {
+      "en": "Lin Ran remembered how, when she was little, Grandma told her stories while she cooked and was busy from morning till night."
+     },
+     "audio": null
+    },
+    {
+     "id": "19-1-4",
+     "sceneId": "1",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "那时候姥姥走路特别快，林然跑着才跟得上。",
+     "pinyin": "Nà shíhou lǎolao zǒulù tèbié kuài, Lín Rán pǎozhe cái gēn de shàng.",
+     "translation": {
+      "en": "Back then Grandma walked so fast that Lin Ran had to run to keep up."
+     },
+     "audio": null
+    },
+    {
+     "id": "19-1-5",
+     "sceneId": "1",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "现在，姥姥反应慢了，爬不了楼，也看不了书了。脆的苹果咬不动，只能喝点儿稀饭。",
+     "pinyin": "Xiànzài, lǎolao fǎnyìng màn le, pá bu liǎo lóu, yě kàn bu liǎo shū le. Cuì de píngguǒ yǎo bu dòng, zhǐnéng hē diǎnr xīfàn.",
+     "translation": {
+      "en": "Now Grandma reacts slowly, can’t climb stairs and can’t read any more. She can’t bite a crisp apple and can only have a little porridge."
+     },
+     "audio": null
+    },
+    {
+     "id": "19-2-1",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "上次回家，林然发现姥姥做的菜很咸，有点儿难吃，厨房里还有味儿。",
+     "pinyin": "Shàng cì huí jiā, Lín Rán fāxiàn lǎolao zuò de cài hěn xián, yǒudiǎnr nánchī, chúfáng li hái yǒu wèir.",
+     "translation": {
+      "en": "Last time she went home, Lin Ran found that Grandma’s cooking was salty and didn’t taste good, and there was a smell in the kitchen."
+     },
+     "audio": null
+    },
+    {
+     "id": "19-2-2",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "弟弟说：“好臭啊！”妈妈马上对他说：“千万别嫌姥姥。她鼻子不好，自己闻不到。”",
+     "pinyin": "Dìdi shuō: “Hǎo chòu a!” Māma mǎshàng duì tā shuō: “Qiānwàn bié xián lǎolao. Tā bízi bù hǎo, zìjǐ wén bu dào.”",
+     "translation": {
+      "en": "Her little brother said, “It stinks!” Mum said to him at once, “Never look down on Grandma. Her nose isn’t good, and she can’t smell it herself.”"
+     },
+     "audio": null
+    },
+    {
+     "id": "19-2-3",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "“你们出生以后，是谁照顾你们的？你妈妈读书、工作的时候，是谁抽空儿接你们放学的？”",
+     "pinyin": "“Nǐmen chūshēng yǐhòu, shì shéi zhàogù nǐmen de? Nǐ māma dúshū, gōngzuò de shíhou, shì shéi chōukòngr jiē nǐmen fàngxué de?”",
+     "translation": {
+      "en": "“Who looked after you after you were born? When I was studying and working, who found the time to pick you up from school?”"
+     },
+     "audio": null
+    },
+    {
+     "id": "19-2-4",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "弟弟脸红了，走过去帮姥姥洗碗。",
+     "pinyin": "Dìdi liǎn hóng le, zǒu guòqu bāng lǎolao xǐ wǎn.",
+     "translation": {
+      "en": "He blushed and went over to help Grandma with the dishes."
+     },
+     "audio": null
+    },
+    {
+     "id": "19-2-5",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "妈妈说，姥姥给我们的不只是饭菜，她还教会了我们生活的能力，把人生的经验都告诉了我们。",
+     "pinyin": "Māma shuō, lǎolao gěi wǒmen de bùzhǐ shì fàn cài, tā hái jiāo huìle wǒmen shēnghuó de nénglì, bǎ rénshēng de jīngyàn dōu gàosule wǒmen.",
+     "translation": {
+      "en": "Mum said that Grandma gave us more than meals. She taught us how to live and passed on to us everything she had learned in life."
+     },
+     "audio": null
+    },
+    {
+     "id": "19-3-1",
+     "sceneId": "3",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "每个人都会老。今天的姥姥，就是未来的我们。",
+     "pinyin": "Měi ge rén dōu huì lǎo. Jīntiān de lǎolao, jiùshì wèilái de wǒmen.",
+     "translation": {
+      "en": "Everyone grows old. Grandma today is us in the future."
+     },
+     "audio": null
+    },
+    {
+     "id": "19-3-2",
+     "sceneId": "3",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "老人的牙齿坏了，我们可以把菜做得软一点儿；他们走不动了，我们可以慢慢地陪他们走。",
+     "pinyin": "Lǎorén de yáchǐ huài le, wǒmen kěyǐ bǎ cài zuò de ruǎn yìdiǎnr; tāmen zǒu bu dòng le, wǒmen kěyǐ mànmàn de péi tāmen zǒu.",
+     "translation": {
+      "en": "If an old person’s teeth are bad, we can cook softer food. If they can’t walk far, we can walk slowly beside them."
+     },
+     "audio": null
+    },
+    {
+     "id": "19-3-3",
+     "sceneId": "3",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "他们需要的不是钱，是别人的关心，是跟家里人一起享受一顿晚饭的时间。",
+     "pinyin": "Tāmen xūyào de bú shì qián, shì biéren de guānxīn, shì gēn jiālǐrén yìqǐ xiǎngshòu yí dùn wǎnfàn de shíjiān.",
+     "translation": {
+      "en": "What they need isn’t money. It’s someone who cares, and time to enjoy a dinner with the family."
+     },
+     "audio": null
+    },
+    {
+     "id": "19-3-4",
+     "sceneId": "3",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "如果有一天，姥姥连我们的名字都忘了，请一定告诉她：“没关系，我们记得您。”",
+     "pinyin": "Rúguǒ yǒu yì tiān, lǎolao lián wǒmen de míngzi dōu wàng le, qǐng yídìng gàosu tā: “Méi guānxi, wǒmen jìde nín.”",
+     "translation": {
+      "en": "If one day Grandma forgets even our names, be sure to tell her, “It’s all right. We remember you.”"
+     },
+     "audio": null
+    }
+   ],
+   "grammarNotes": [
+    {
+     "point": "不再 · No longer",
+     "bookPage": 118,
+     "pattern": "S + 不再 + V / adj. (+ 了)",
+     "explanation": "Something was true before but isn’t any more, or won’t be from now on.",
+     "examples": [
+      {
+       "hanzi": "他不再抽烟了。",
+       "pinyin": "Tā bú zài chōu yān le.",
+       "en": "He doesn’t smoke any more."
+      },
+      {
+       "hanzi": "我决定不再等他了。",
+       "pinyin": "Wǒ juédìng bú zài děng tā le.",
+       "en": "I’ve decided not to wait for him any longer."
+      }
+     ]
+    },
+    {
+     "point": "V着V着 · In the middle of doing",
+     "bookPage": 118,
+     "pattern": "V + 着 + V + 着 + (就) + V₂ + 了",
+     "explanation": "While the first action is going on, something else happens without being planned.",
+     "examples": [
+      {
+       "hanzi": "孩子哭着哭着就睡着了。",
+       "pinyin": "Háizi kūzhe kūzhe jiù shuì zháo le.",
+       "en": "The child cried and cried and then fell asleep."
+      },
+      {
+       "hanzi": "我们走着走着，忽然下雨了。",
+       "pinyin": "Wǒmen zǒuzhe zǒuzhe, hūrán xià yǔ le.",
+       "en": "We were walking along when it suddenly started to rain."
+      }
+     ]
+    },
+    {
+     "point": "V得了 / V不了 · Can or can’t manage",
+     "bookPage": 119,
+     "pattern": "V + 得了 / 不了 (liǎo)",
+     "explanation": "了 is read liǎo here. It tells whether you’re able to do something or can finish it all.",
+     "examples": [
+      {
+       "hanzi": "菜太多了，我们两个人吃不了。",
+       "pinyin": "Cài tài duō le, wǒmen liǎng ge rén chī bu liǎo.",
+       "en": "There’s too much food. The two of us can’t eat it all."
+      },
+      {
+       "hanzi": "明天的会你来得了吗？",
+       "pinyin": "Míngtiān de huì nǐ lái de liǎo ma?",
+       "en": "Can you make it to tomorrow’s meeting?"
+      }
+     ]
+    },
+    {
+     "point": "祈使小结 · Asking and telling people",
+     "bookPage": 119,
+     "pattern": "应该 / 要 / 得 (děi) / 别 / 千万别 / 请 / …吧",
+     "explanation": "别 and 不要 say “don’t”. 千万 makes the advice stronger. 吧 at the end makes it softer.",
+     "examples": [
+      {
+       "hanzi": "外面很冷，你千万别感冒了。",
+       "pinyin": "Wàimian hěn lěng, nǐ qiānwàn bié gǎnmào le.",
+       "en": "It’s very cold out. Whatever you do, don’t catch a cold."
+      },
+      {
+       "hanzi": "你得早点儿睡觉。",
+       "pinyin": "Nǐ děi zǎo diǎnr shuìjiào.",
+       "en": "You must go to bed earlier."
+      }
+     ]
+    },
+    {
+     "point": "时态小结 · 了, 着, 过, 在, 呢 together",
+     "bookPage": 120,
+     "pattern": "V 了 / … 了 / V 着 / V 过 / (正) 在 V (呢)",
+     "explanation": "了 after a verb means done, and at the end of a sentence it shows a change. 着 is a state, 过 an experience, and 在 … 呢 an action going on now.",
+     "examples": [
+      {
+       "hanzi": "我吃了饭就去。",
+       "pinyin": "Wǒ chīle fàn jiù qù.",
+       "en": "I’ll go as soon as I’ve eaten."
+      },
+      {
+       "hanzi": "他们正在开会呢，门关着。",
+       "pinyin": "Tāmen zhèngzài kāihuì ne, mén guānzhe.",
+       "en": "They’re in a meeting right now, and the door is closed."
+      }
+     ]
+    }
+   ],
+   "comprehensionQuestions": [
+    {
+     "section": "text",
+     "sceneId": "1",
+     "question": "视频的时候，姥姥怎么了？",
+     "options": [
+      "生气了",
+      "睡着了",
+      "不想说话"
+     ],
+     "explanation": "“聊着聊着，姥姥就睡着了。”",
+     "id": "boya-starter-2-19-1",
+     "answerIndex": 1
+    },
+    {
+     "section": "text",
+     "sceneId": "1",
+     "question": "姥姥现在能吃什么？",
+     "options": [
+      "稀饭",
+      "脆苹果",
+      "什么都能吃"
+     ],
+     "explanation": "“只能喝点儿稀饭。”",
+     "id": "boya-starter-2-19-2",
+     "answerIndex": 0
+    },
+    {
+     "section": "text",
+     "sceneId": "2",
+     "question": "厨房里为什么有味儿，姥姥不知道？",
+     "options": [
+      "她不在家",
+      "她不想说",
+      "她鼻子不好"
+     ],
+     "explanation": "“她鼻子不好，自己闻不到。”",
+     "id": "boya-starter-2-19-3",
+     "answerIndex": 2
+    },
+    {
+     "section": "text",
+     "sceneId": "2",
+     "question": "听了妈妈的话，弟弟做了什么？",
+     "options": [
+      "出去玩儿",
+      "自己做饭",
+      "帮姥姥洗碗"
+     ],
+     "explanation": "“走过去帮姥姥洗碗。”",
+     "id": "boya-starter-2-19-4",
+     "answerIndex": 2
+    },
+    {
+     "section": "text",
+     "sceneId": "3",
+     "question": "老人最需要的是什么？",
+     "options": [
+      "钱",
+      "关心和时间",
+      "好吃的菜"
+     ],
+     "explanation": "“他们需要的不是钱，是别人的关心。”",
+     "id": "boya-starter-2-19-5",
+     "answerIndex": 1
+    },
+    {
+     "section": "words",
+     "sceneId": null,
+     "question": "妈妈病了，我请假在家＿＿她。",
+     "options": [
+      "照顾",
+      "享受",
+      "嫌"
+     ],
+     "explanation": "照顾 = look after.",
+     "id": "boya-starter-2-19-6",
+     "answerIndex": 0
+    },
+    {
+     "section": "words",
+     "sceneId": null,
+     "question": "他在这方面很有＿＿，你可以问问他。",
+     "options": [
+      "经验",
+      "牙齿",
+      "反应"
+     ],
+     "explanation": "经验 = experience.",
+     "id": "boya-starter-2-19-7",
+     "answerIndex": 0
+    },
+    {
+     "section": "words",
+     "sceneId": null,
+     "question": "再忙也要＿＿给父母打个电话。",
+     "options": [
+      "出生",
+      "忙碌",
+      "抽空儿"
+     ],
+     "explanation": "抽空儿 = find time.",
+     "id": "boya-starter-2-19-8",
+     "answerIndex": 2
+    },
+    {
+     "section": "words",
+     "sceneId": null,
+     "question": "这个菜太＿＿了，又咸又酸。",
+     "options": [
+      "脆",
+      "难吃",
+      "老"
+     ],
+     "explanation": "难吃 = bad-tasting.",
+     "id": "boya-starter-2-19-9",
+     "answerIndex": 1
+    },
+    {
+     "section": "words",
+     "sceneId": null,
+     "question": "晚上一个人出去，＿＿要小心。",
+     "options": [
+      "未来",
+      "千万",
+      "能力"
+     ],
+     "explanation": "千万 = be sure to.",
+     "id": "boya-starter-2-19-10",
+     "answerIndex": 1
+    },
+    {
+     "section": "grammar",
+     "sceneId": null,
+     "question": "他搬走以后，我们＿＿联系了。",
+     "options": [
+      "不再",
+      "再不",
+      "没再也"
+     ],
+     "explanation": "不再 + V = no longer.",
+     "id": "boya-starter-2-19-11",
+     "answerIndex": 0
+    },
+    {
+     "section": "grammar",
+     "sceneId": null,
+     "question": "这么多作业，今天我做＿＿。",
+     "options": [
+      "得了",
+      "了不",
+      "不了"
+     ],
+     "explanation": "V 不了 = can’t manage.",
+     "id": "boya-starter-2-19-12",
+     "answerIndex": 2
+    },
+    {
+     "section": "grammar",
+     "sceneId": null,
+     "question": "她说＿＿说＿＿就哭了。",
+     "options": [
+      "了……了……",
+      "过……过……",
+      "着……着……"
+     ],
+     "explanation": "V 着 V 着 + 就 …: in the middle of talking.",
+     "id": "boya-starter-2-19-13",
+     "answerIndex": 2
+    },
+    {
+     "section": "grammar",
+     "sceneId": null,
+     "question": "门开＿＿，你进来吧。",
+     "options": [
+      "过",
+      "着",
+      "在"
+     ],
+     "explanation": "着 shows a state that continues.",
+     "id": "boya-starter-2-19-14",
+     "answerIndex": 1
+    }
+   ]
+  },
+  {
+   "id": "boya-starter-2-lesson-20",
+   "unitId": 20,
+   "status": "ready",
+   "title": {
+    "zh": "好咖啡总是放在热杯子里的",
+    "en": "Good coffee always comes in a hot cup"
+   },
+   "textbook": {
+    "name": "博雅汉语 初级起步篇 II",
+    "lesson": 20,
+    "page": 124
+   },
+   "scenes": [
+    {
+     "id": "1",
+     "title": {
+      "zh": "小路上的咖啡香",
+      "en": "The smell of coffee in the lane"
+     }
+    },
+    {
+     "id": "2",
+     "title": {
+      "zh": "热杯子",
+      "en": "A hot cup"
+     }
+    },
+    {
+     "id": "3",
+     "title": {
+      "zh": "方华的变化",
+      "en": "Fang Hua changes"
+     }
+    }
+   ],
+   "dialogue": [
+    {
+     "id": "20-1-1",
+     "sceneId": "1",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "去年寒假，方华和爱人去欧洲旅行。",
+     "pinyin": "Qùnián hánjià, Fāng Huá hé àiren qù Ōuzhōu lǚxíng.",
+     "translation": {
+      "en": "Last winter holiday, Fang Hua and her husband travelled to Europe."
+     },
+     "audio": null
+    },
+    {
+     "id": "20-1-2",
+     "sceneId": "1",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "一天清晨，他们经过一个美丽的小城。街道是用石块儿拼成的，踏在上面，会发出好听的声音。",
+     "pinyin": "Yì tiān qīngchén, tāmen jīngguò yí ge měilì de xiǎo chéng. Jiēdào shì yòng shíkuàir pīnchéng de, tà zài shàngmian, huì fāchū hǎotīng de shēngyīn.",
+     "translation": {
+      "en": "Early one morning they passed through a beautiful little town. The streets were made of stones pieced together, and they made a lovely sound underfoot."
+     },
+     "audio": null
+    },
+    {
+     "id": "20-1-3",
+     "sceneId": "1",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "他们没有目的地，跟着一只小猫穿过了两条小路，走着走着就迷路了。",
+     "pinyin": "Tāmen méiyǒu mùdìdì, gēnzhe yì zhǐ xiǎo māo chuānguòle liǎng tiáo xiǎo lù, zǒuzhe zǒuzhe jiù mílù le.",
+     "translation": {
+      "en": "They had no destination. They followed a kitten through two lanes, and before they knew it they were lost."
+     },
+     "audio": null
+    },
+    {
+     "id": "20-1-4",
+     "sceneId": "1",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "忽然，一阵风吹过来，飘来了咖啡的香味儿。两个人一起笑了：“目的地找到了！”",
+     "pinyin": "Hūrán, yí zhèn fēng chuī guòlai, piāo láile kāfēi de xiāngwèir. Liǎng ge rén yìqǐ xiào le: “Mùdìdì zhǎo dào le!”",
+     "translation": {
+      "en": "Suddenly a breeze came by, carrying the smell of coffee. They both laughed. “We’ve found our destination!”"
+     },
+     "audio": null
+    },
+    {
+     "id": "20-2-1",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "咖啡店很小，除了他们以外，还有几个老人，三三两两地坐着看报。",
+     "pinyin": "Kāfēi diàn hěn xiǎo, chúle tāmen yǐwài, hái yǒu jǐ ge lǎorén, sānsānliǎngliǎng de zuòzhe kàn bào.",
+     "translation": {
+      "en": "The café was tiny. Besides them there were a few old people sitting in twos and threes, reading the paper."
+     },
+     "audio": null
+    },
+    {
+     "id": "20-2-2",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "老板是一位白头发的老奶奶。她先用热水洗杯子，洗得非常认真、仔细，然后才开始煮咖啡。",
+     "pinyin": "Lǎobǎn shì yí wèi bái tóufa de lǎo nǎinai. Tā xiān yòng rè shuǐ xǐ bēizi, xǐ de fēicháng rènzhēn, zǐxì, ránhòu cái kāishǐ zhǔ kāfēi.",
+     "translation": {
+      "en": "The owner was an old lady with white hair. First she rinsed the cups with hot water, very seriously and carefully, and only then did she start to make the coffee."
+     },
+     "audio": null
+    },
+    {
+     "id": "20-2-3",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "方华捧起那个又厚又洁白的瓷杯，惊讶地说：“咦，杯子是热的！”",
+     "pinyin": "Fāng Huá pěng qǐ nàge yòu hòu yòu jiébái de cí bēi, jīngyà de shuō: “Yí, bēizi shì rè de!”",
+     "translation": {
+      "en": "Fang Hua picked up the thick white china cup in both hands and said in surprise, “Oh, the cup is hot!”"
+     },
+     "audio": null
+    },
+    {
+     "id": "20-2-4",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "老奶奶端着牛奶，转身笑了笑：“当然！好咖啡总是放在热杯子里的。杯子要是凉的，咖啡一会儿就凉了，味道也淡了。”",
+     "pinyin": "Lǎo nǎinai duānzhe niúnǎi, zhuǎnshēn xiàole xiào: “Dāngrán! Hǎo kāfēi zǒngshì fàng zài rè bēizi li de. Bēizi yàoshi liáng de, kāfēi yíhuìr jiù liáng le, wèidao yě dàn le.”",
+     "translation": {
+      "en": "Carrying the milk, the old lady turned round and smiled. “Of course! Good coffee always comes in a hot cup. If the cup is cold, the coffee soon gets cold and loses its taste.”"
+     },
+     "audio": null
+    },
+    {
+     "id": "20-2-5",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "“可是洗杯子要花很多时间啊，难道客人不着急吗？”“喝得出来的人，就等得了。”",
+     "pinyin": "“Kěshì xǐ bēizi yào huā hěn duō shíjiān a, nándào kèrén bù zháojí ma?” “Hē de chūlai de rén, jiù děng de liǎo.”",
+     "translation": {
+      "en": "“But rinsing the cups takes so long. Don’t the customers get impatient?” “Those who can taste the difference can wait.”"
+     },
+     "audio": null
+    },
+    {
+     "id": "20-3-1",
+     "sceneId": "3",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "回国以后，方华常常想起那个热杯子。",
+     "pinyin": "Huí guó yǐhòu, Fāng Huá chángcháng xiǎng qǐ nàge rè bēizi.",
+     "translation": {
+      "en": "Back home, Fang Hua often thought of that hot cup."
+     },
+     "audio": null
+    },
+    {
+     "id": "20-3-2",
+     "sceneId": "3",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "以前上课，她一进教室就开始讲，讲完就走，连学生的名字也叫不出来。",
+     "pinyin": "Yǐqián shàngkè, tā yí jìn jiàoshì jiù kāishǐ jiǎng, jiǎng wán jiù zǒu, lián xuésheng de míngzi yě jiào bu chūlai.",
+     "translation": {
+      "en": "Before, she used to start teaching as soon as she entered the classroom and leave when she had finished. She couldn’t even name her students."
+     },
+     "audio": null
+    },
+    {
+     "id": "20-3-3",
+     "sceneId": "3",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "现在，她每天早来十分钟，跟学生一个一个地问好，聊几句，然后再上课。",
+     "pinyin": "Xiànzài, tā měi tiān zǎo lái shí fēnzhōng, gēn xuésheng yí ge yí ge de wènhǎo, liáo jǐ jù, ránhòu zài shàngkè.",
+     "translation": {
+      "en": "Now she comes ten minutes early every day, greets the students one by one, chats a little, and then starts the lesson."
+     },
+     "audio": null
+    },
+    {
+     "id": "20-3-4",
+     "sceneId": "3",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "没想到，这十分钟带动了整个班，大家说话的声音越来越大，笑声也越来越多。",
+     "pinyin": "Méi xiǎng dào, zhè shí fēnzhōng dàidòngle zhěnggè bān, dàjiā shuōhuà de shēngyīn yuè lái yuè dà, xiàoshēng yě yuè lái yuè duō.",
+     "translation": {
+      "en": "To her surprise, those ten minutes brought the whole class to life. People spoke up more and more, and there was more and more laughter."
+     },
+     "audio": null
+    },
+    {
+     "id": "20-3-5",
+     "sceneId": "3",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "方华想：“我愿做一个温暖的杯子，这样，孩子们的每一天都会是香香的。”",
+     "pinyin": "Fāng Huá xiǎng: “Wǒ yuàn zuò yí ge wēnnuǎn de bēizi, zhèyàng, háizimen de měi yì tiān dōu huì shì xiāngxiāng de.”",
+     "translation": {
+      "en": "Fang Hua thought, “I’d like to be a warm cup, so that every day smells sweet for the children.”"
+     },
+     "audio": null
+    }
+   ],
+   "grammarNotes": [
+    {
+     "point": "单元小结：强调 · Review: making it stronger",
+     "bookPage": 126,
+     "pattern": "才 + number；一……也 / 都 + 不 / 没；难道……吗；真是一……",
+     "explanation": "Lessons 16 to 18: these patterns show that something is little, that there is none at all, or that the speaker is surprised or impressed.",
+     "examples": [
+      {
+       "hanzi": "他才学了半年，难道就能当翻译了吗？",
+       "pinyin": "Tā cái xuéle bàn nián, nándào jiù néng dāng fānyì le ma?",
+       "en": "He’s studied for only half a year. Can he really work as an interpreter already?"
+      },
+      {
+       "hanzi": "这儿我一个人也不认识。",
+       "pinyin": "Zhèr wǒ yí ge rén yě bú rènshi.",
+       "en": "I don’t know a single person here."
+      }
+     ]
+    },
+    {
+     "point": "单元小结：同时和变化 · Review: at the same time, and change",
+     "bookPage": 126,
+     "pattern": "一边……一边…… / V 着 V 着 / V 下去 / 不再",
+     "explanation": "Lessons 16, 17 and 19: two things at once, something that happens along the way, going on, and stopping for good.",
+     "examples": [
+      {
+       "hanzi": "他们一边喝咖啡一边聊，聊着聊着天就黑了。",
+       "pinyin": "Tāmen yìbiān hē kāfēi yìbiān liáo, liáozhe liáozhe tiān jiù hēi le.",
+       "en": "They chatted over coffee, and before they knew it, it was dark."
+      },
+      {
+       "hanzi": "我不再着急了，慢慢学下去就行。",
+       "pinyin": "Wǒ bú zài zháojí le, mànmàn xué xiàqu jiù xíng.",
+       "en": "I’m not anxious any more. I’ll just keep learning at my own pace."
+      }
+     ]
+    },
+    {
+     "point": "单元小结：范围和能力 · Review: range and ability",
+     "bookPage": 127,
+     "pattern": "除了……还 / 都 / V 得了 / V 不了",
+     "explanation": "Lessons 17 and 19: “besides”, “except”, “can manage” and “can’t manage”.",
+     "examples": [
+      {
+       "hanzi": "除了咖啡，这家店还卖茶。",
+       "pinyin": "Chúle kāfēi, zhè jiā diàn hái mài chá.",
+       "en": "Besides coffee, this shop also sells tea."
+      },
+      {
+       "hanzi": "这么大的杯子，我一个人喝不了。",
+       "pinyin": "Zhème dà de bēizi, wǒ yí ge rén hē bu liǎo.",
+       "en": "This cup is so big that I can’t drink it all by myself."
+      }
+     ]
+    }
+   ],
+   "comprehensionQuestions": [
+    {
+     "section": "text",
+     "sceneId": "1",
+     "question": "方华他们是怎么找到咖啡店的？",
+     "options": [
+      "看了地图",
+      "问了老人",
+      "闻到了香味儿"
+     ],
+     "explanation": "“飘来了咖啡的香味儿。”",
+     "id": "boya-starter-2-20-1",
+     "answerIndex": 2
+    },
+    {
+     "section": "text",
+     "sceneId": "1",
+     "question": "那个小城的街道是用什么拼成的？",
+     "options": [
+      "瓷",
+      "石块儿",
+      "纸"
+     ],
+     "explanation": "“街道是用石块儿拼成的。”",
+     "id": "boya-starter-2-20-2",
+     "answerIndex": 1
+    },
+    {
+     "section": "text",
+     "sceneId": "2",
+     "question": "方华为什么惊讶？",
+     "options": [
+      "杯子是热的",
+      "咖啡很贵",
+      "老板是老奶奶"
+     ],
+     "explanation": "“咦，杯子是热的！”",
+     "id": "boya-starter-2-20-3",
+     "answerIndex": 0
+    },
+    {
+     "section": "text",
+     "sceneId": "2",
+     "question": "用凉杯子会怎么样？",
+     "options": [
+      "咖啡很快就凉了",
+      "咖啡更香",
+      "杯子会坏"
+     ],
+     "explanation": "“杯子要是凉的，咖啡一会儿就凉了。”",
+     "id": "boya-starter-2-20-4",
+     "answerIndex": 0
+    },
+    {
+     "section": "text",
+     "sceneId": "3",
+     "question": "方华现在上课以前做什么？",
+     "options": [
+      "喝咖啡",
+      "洗杯子",
+      "跟学生问好、聊天儿"
+     ],
+     "explanation": "“跟学生一个一个地问好，聊几句。”",
+     "id": "boya-starter-2-20-5",
+     "answerIndex": 2
+    },
+    {
+     "section": "words",
+     "sceneId": null,
+     "question": "外面＿＿下起了大雨。",
+     "options": [
+      "仔细",
+      "忽然",
+      "温暖"
+     ],
+     "explanation": "忽然 = suddenly.",
+     "id": "boya-starter-2-20-6",
+     "answerIndex": 1
+    },
+    {
+     "section": "words",
+     "sceneId": null,
+     "question": "考试的时候要＿＿看题。",
+     "options": [
+      "惊讶",
+      "仔细",
+      "美丽"
+     ],
+     "explanation": "仔细 = careful.",
+     "id": "boya-starter-2-20-7",
+     "answerIndex": 1
+    },
+    {
+     "section": "words",
+     "sceneId": null,
+     "question": "这本书很＿＿，有八百多页。",
+     "options": [
+      "厚",
+      "淡",
+      "凉"
+     ],
+     "explanation": "厚 = thick.",
+     "id": "boya-starter-2-20-8",
+     "answerIndex": 0
+    },
+    {
+     "section": "words",
+     "sceneId": null,
+     "question": "服务员＿＿来了两杯茶。",
+     "options": [
+      "踏",
+      "拼",
+      "端"
+     ],
+     "explanation": "端 = carry with both hands.",
+     "id": "boya-starter-2-20-9",
+     "answerIndex": 2
+    },
+    {
+     "section": "words",
+     "sceneId": null,
+     "question": "刮过一＿＿大风，树叶都掉了。",
+     "options": [
+      "套",
+      "座",
+      "阵"
+     ],
+     "explanation": "阵 is the measure word for a gust of wind.",
+     "id": "boya-starter-2-20-10",
+     "answerIndex": 2
+    },
+    {
+     "section": "grammar",
+     "sceneId": null,
+     "question": "他想着想着＿＿笑了。",
+     "options": [
+      "才",
+      "就",
+      "都"
+     ],
+     "explanation": "V 着 V 着 + 就 …",
+     "id": "boya-starter-2-20-11",
+     "answerIndex": 1
+    },
+    {
+     "section": "grammar",
+     "sceneId": null,
+     "question": "＿＿星期一，咖啡店天天开门。",
+     "options": [
+      "除了",
+      "难道",
+      "一边"
+     ],
+     "explanation": "除了 = except.",
+     "id": "boya-starter-2-20-12",
+     "answerIndex": 0
+    },
+    {
+     "section": "grammar",
+     "sceneId": null,
+     "question": "这杯子太热了，我拿＿＿。",
+     "options": [
+      "不了",
+      "下去",
+      "不再"
+     ],
+     "explanation": "V 不了 = can’t manage.",
+     "id": "boya-starter-2-20-13",
+     "answerIndex": 0
+    },
+    {
+     "section": "grammar",
+     "sceneId": null,
+     "question": "才七点，咖啡店里＿＿人也没有。",
+     "options": [
+      "什么",
+      "谁",
+      "一个"
+     ],
+     "explanation": "一 + measure word + noun + 也没有.",
+     "id": "boya-starter-2-20-14",
+     "answerIndex": 2
     }
    ]
   }
