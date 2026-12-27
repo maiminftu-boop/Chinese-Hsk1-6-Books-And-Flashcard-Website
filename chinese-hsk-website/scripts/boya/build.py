@@ -16,7 +16,8 @@ R='../../'
 BOOKS={'starter-2':dict(id='boya-starter-2',name='博雅汉语 初级起步篇 II'),
        'faster-1':dict(id='boya-faster-1',name='博雅汉语 准中级加速篇 I'),
        'faster-2':dict(id='boya-faster-2',name='博雅汉语 准中级加速篇 II'),
-       'sprint-1':dict(id='boya-sprint-1',name='博雅汉语 中级冲刺篇 I')}
+       'sprint-1':dict(id='boya-sprint-1',name='博雅汉语 中级冲刺篇 I'),
+       'sprint-2':dict(id='boya-sprint-2',name='博雅汉语 中级冲刺篇 II')}
 book=sys.argv[1]
 hs={l:json.load(open(R+f'source-data/hsk/hsk-{l}.json')) for l in (1,2,3,4)}
 def read_words(name):
@@ -100,7 +101,7 @@ def py(s):
     r=re.sub(r'(^|[.?!…] |: “|^“|[.?!…]”? “)([a-zāáǎàēéěèīíǐìōóǒòǹ])',lambda m:m[1]+m[2].upper(),r)
     r=re.sub(r'\s*‘\s*',' ‘',r); r=re.sub(r'\s*’(\s+|(?=[,.!?”]))',r'’\1',r)
     r=re.sub(r'([.?!]’ )([a-zāáǎàēéěèīíǐìōóǒò])',lambda m:m[1]+m[2].upper(),r); r=re.sub(r'(\w) ’',r'\1’',r); r=r.replace('“ ‘','“‘')
-    r=re.sub(r'(?<=\w)… (Zài|Wǒ) ',lambda m:'… '+m[1].lower()+' ',r)
+    r=re.sub(r'(?<=\w)… (Zài|Wǒ|Zhè) ',lambda m:'… '+m[1].lower()+' ',r)
     # A new sentence after a quotation starts with a capital, a tag such as “… he said” does not.
     r=re.sub(r'([.?!…]” )(\w)(?!\w* ?(?:\w+ )?(?:shuō wán|wèn))',lambda m:m[1]+m[2].upper(),r)
     r=re.sub(r'(: ‘)(\w)',lambda m:m[1]+m[2].upper(),r).replace('“shíyī”','“Shí-Yī”')
