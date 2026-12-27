@@ -1,7 +1,7 @@
-import { Suspense } from "react";
 import { redirect } from "next/navigation";
+import { Suspense } from "react";
 import SignupCard from "@/components/auth/signup-card";
-import { Pill, Surface } from "@/components/ui/card";
+import { Mascot } from "@/components/ui/mascot";
 import { getSessionUserId } from "@/lib/auth/session";
 
 export const dynamic = "force-dynamic";
@@ -25,16 +25,9 @@ export default async function SignupPage({ searchParams }) {
 
   return (
     <div className="space-y-8 pb-12 pt-4">
-      <Surface className="p-7 text-center sm:p-10">
-        <Pill>Registration</Pill>
-        <h1 className="mt-4 text-4xl font-black text-slate-950 sm:text-6xl">
-          Start your learning journey
-        </h1>
-        <p className="mx-auto mt-3 max-w-xl text-base font-semibold text-slate-600 sm:text-lg">
-          Create an account to save learned words, track daily study streaks,
-          and backup your progress across devices.
-        </p>
-      </Surface>
+      <div className="-mb-7 flex justify-center">
+        <Mascot level={1} className="size-28" />
+      </div>
 
       <Suspense
         fallback={

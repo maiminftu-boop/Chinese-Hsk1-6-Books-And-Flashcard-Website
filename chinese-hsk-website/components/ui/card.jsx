@@ -1,7 +1,7 @@
 export function Card({ className = "", children }) {
   return (
     <section
-      className={`rounded-2xl border border-slate-200 bg-white p-6 shadow-sm ${className}`}
+      className={`rounded-3xl border-2 border-slate-200 bg-white p-6 ${className}`}
     >
       {children}
     </section>
@@ -11,7 +11,7 @@ export function Card({ className = "", children }) {
 export function Surface({ className = "", children }) {
   return (
     <div
-      className={`rounded-3xl border border-slate-200 bg-white p-6 shadow-sm ${className}`}
+      className={`rounded-[2rem] border-2 border-slate-200 bg-white p-6 ${className}`}
     >
       {children}
     </div>
@@ -28,7 +28,7 @@ export function Pill({ children, tone = "amber" }) {
   };
   return (
     <span
-      className={`inline-flex rounded-full px-3 py-1 text-xs font-black uppercase tracking-[0.16em] ring-1 ${tones[tone] || tones.slate}`}
+      className={`inline-flex rounded-full px-3 py-1 text-sm font-bold ring-1 ${tones[tone] || tones.slate}`}
     >
       {children}
     </span>

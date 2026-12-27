@@ -100,7 +100,7 @@ function DeckLink({ href, name, hanzi, note, count, label }) {
     <li>
       <Link
         href={href}
-        className="flex h-full flex-col rounded-2xl border border-slate-200 bg-white p-4 transition hover:border-teal-500"
+        className="flex h-full flex-col rounded-3xl border-2 border-slate-200 bg-white p-4 transition hover:border-teal-500"
       >
         <span className="flex items-center justify-between gap-2 text-sm font-bold text-slate-500">
           {name}

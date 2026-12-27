@@ -1,4 +1,4 @@
-const CACHE_NAME = "mandarin-flow-v1";
+const CACHE_NAME = "mandarin-flow-v2";
 const STATIC_PRECACHE = ["/", "/flashcards"];
 
 self.addEventListener("install", (event) => {

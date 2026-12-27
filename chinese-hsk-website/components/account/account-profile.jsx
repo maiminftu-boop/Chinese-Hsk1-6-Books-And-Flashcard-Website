@@ -133,9 +133,7 @@ export default function AccountProfile({
 function InfoRow({ label, value }) {
   return (
     <div className="rounded-2xl bg-slate-50 p-4">
-      <span className="block text-xs font-black uppercase tracking-[0.14em] text-slate-500">
-        {label}
-      </span>
+      <span className="block text-xs font-black text-slate-500">{label}</span>
       <span className="mt-1 block text-base text-slate-950">{value}</span>
     </div>
   );

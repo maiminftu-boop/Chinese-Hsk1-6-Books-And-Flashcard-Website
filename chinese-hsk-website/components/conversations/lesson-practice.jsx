@@ -3,6 +3,7 @@
 import { useState } from "react";
 import AudioButton from "@/components/audio/audio-button";
 import { useLanguage } from "@/components/language/language-provider";
+import { Mascot } from "@/components/ui/mascot";
 
 const LABELS = {
   grammar: { en: "Grammar", vi: "Ngữ pháp" },
@@ -22,8 +23,7 @@ function useLabel() {
   return (key) => LABELS[key][lang] || LABELS[key].en;
 }
 
-const headingClass =
-  "text-sm font-black uppercase tracking-wide text-slate-700";
+const headingClass = "text-sm font-black text-slate-700";
 
 export function GrammarNotes({ notes = [], playbackRate = 1 }) {
   const label = useLabel();
@@ -166,7 +166,7 @@ export function LessonQuiz({ questions = [] }) {
                                 [item.id]: optionIndex,
                               }))
                             }
-                            className={`rounded-lg border px-3.5 py-2 text-start text-base font-semibold ${tone}`}
+                            className={`rounded-2xl border-2 px-4 py-2 text-start text-base font-semibold ${tone}`}
                           >
                             {option}
                           </button>
@@ -174,15 +174,22 @@ export function LessonQuiz({ questions = [] }) {
                       })}
                     </div>
                     {done ? (
-                      <p className="mt-2 text-sm leading-6 text-slate-700">
-                        <strong>
-                          {chosen === item.answerIndex
-                            ? label("correct")
-                            : label("wrong")}
-                          .
-                        </strong>{" "}
-                        {item.explanation}
-                      </p>
+                      <div className="mt-2 flex items-center gap-2 text-sm leading-6 text-slate-700">
+                        <Mascot
+                          level={1}
+                          mood={chosen === item.answerIndex ? "cheer" : "think"}
+                          className="size-10"
+                        />
+                        <p>
+                          <strong>
+                            {chosen === item.answerIndex
+                              ? label("correct")
+                              : label("wrong")}
+                            .
+                          </strong>{" "}
+                          {item.explanation}
+                        </p>
+                      </div>
                     ) : null}
                   </li>
                 );

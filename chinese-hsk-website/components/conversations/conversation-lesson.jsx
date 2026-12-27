@@ -6,6 +6,7 @@ import AudioButton from "@/components/audio/audio-button";
 import { useLanguage } from "@/components/language/language-provider";
 import CompletionToggle from "@/components/progress/completion-toggle";
 import { Card, Pill } from "@/components/ui/card";
+import { Mascot, speakerSnack } from "@/components/ui/mascot";
 import { useFlashcardLabels } from "@/lib/i18n/flashcard-labels";
 import { GrammarNotes, LessonQuiz } from "./lesson-practice";
 
@@ -117,7 +118,7 @@ export default function ConversationLesson({
               </span>
             </button>
           </div>
-          <h2 className="mt-4 text-2xl font-black leading-tight tracking-tight text-slate-950 sm:text-3xl">
+          <h2 className="mt-4 text-2xl font-black leading-tight text-slate-950 sm:text-3xl">
             {title}
           </h2>
           {showZhSubtitle ? (
@@ -140,7 +141,7 @@ export default function ConversationLesson({
             <strong className="block font-mono text-xl font-black text-slate-900">
               {targetWords.length}
             </strong>
-            <span className="text-[10px] font-black uppercase tracking-wide text-slate-500">
+            <span className="text-[10px] font-black text-slate-500">
               {tr("targetWords")}
             </span>
           </div>
@@ -155,7 +156,7 @@ export default function ConversationLesson({
       {conversation.audio ? (
         <div className="flex items-center justify-between gap-4 border-y border-slate-200 py-3">
           <div>
-            <span className="text-xs font-black uppercase tracking-wide text-teal-800">
+            <span className="text-xs font-black text-teal-800">
               {tr("fullDialogueAudio")}
             </span>
             <p className="mt-1 text-sm text-slate-600">
@@ -173,7 +174,7 @@ export default function ConversationLesson({
       {dialogue.length ? (
         <section aria-label={tr("dialogueTranscript")} className="space-y-4">
           <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-200 pb-3">
-            <h3 className="text-sm font-black uppercase tracking-wide text-slate-700">
+            <h3 className="text-sm font-black text-slate-700">
               {tr("dialogueTranscript")}
             </h3>
             <div className="flex flex-wrap items-center gap-2">
@@ -227,7 +228,7 @@ export default function ConversationLesson({
               <div key={`${scene.id}-${sceneIndex}`} className="space-y-3">
                 {scenes.length > 1 ? (
                   <div className="flex items-center gap-3 px-1">
-                    <span className="text-[10px] font-black uppercase tracking-[0.16em] text-slate-400">
+                    <span className="text-[10px] font-black text-slate-400">
                       {tr("scene")} {sceneIndex + 1}
                       {sceneTitle(conversation, scene.id)}
                     </span>
@@ -244,19 +245,26 @@ export default function ConversationLesson({
                       speakers.indexOf(line.role),
                     );
                     const alignRight = speakerIndex % 2 === 1;
+                    const isPassage = line.role?.startsWith("短文");
 
                     return (
                       <div
                         key={`${line.id || "line"}-${line.displayIndex}`}
-                        className={`flex ${
-                          alignRight ? "justify-end" : "justify-start"
+                        className={`flex items-end gap-1.5 sm:gap-2.5 ${
+                          alignRight ? "flex-row-reverse" : ""
                         }`}
                       >
+                        {isPassage ? null : (
+                          <Mascot
+                            level={speakerSnack(line.role)}
+                            className="size-10 sm:size-14"
+                          />
+                        )}
                         <article
-                          className={`w-full max-w-[42rem] rounded-2xl border px-4 py-3 sm:w-[92%] ${
+                          className={`min-w-0 max-w-[42rem] flex-1 rounded-3xl border-2 px-4 py-3 ${
                             alignRight
-                              ? "border-teal-200 bg-teal-50/70"
-                              : "border-slate-200 bg-slate-50"
+                              ? "rounded-ee-md border-teal-200 bg-teal-50"
+                              : "rounded-es-md border-slate-200 bg-slate-50"
                           }`}
                         >
                           <div className="flex items-center justify-between gap-3">
@@ -310,7 +318,7 @@ export default function ConversationLesson({
       {targetWords.length ? (
         <section className="border-t border-slate-200 pt-5">
           <div className="flex items-baseline justify-between gap-3">
-            <h3 className="text-sm font-black uppercase tracking-wide text-slate-700">
+            <h3 className="text-sm font-black text-slate-700">
               {tr("targetVocabulary")}
             </h3>
             <span className="font-mono text-xs font-bold text-slate-400">

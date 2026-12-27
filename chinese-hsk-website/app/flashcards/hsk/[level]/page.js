@@ -33,11 +33,7 @@ export default async function LevelFlashcardsPage({ params, searchParams }) {
   if (selected.length) {
     return (
       <div className="mx-auto max-w-3xl space-y-6 pb-12">
-        <FlashcardLevelHero
-          accent={theme.accent}
-          level={level}
-          wordCount={selected.length}
-        />
+        <FlashcardLevelHero level={level} wordCount={selected.length} />
         <FlashcardDeck words={await getCards(level, selected)} />
       </div>
     );
@@ -49,11 +45,7 @@ export default async function LevelFlashcardsPage({ params, searchParams }) {
   ]);
   return (
     <div className="space-y-10">
-      <FlashcardLevelHero
-        accent={theme.accent}
-        level={level}
-        wordCount={words.length}
-      />
+      <FlashcardLevelHero level={level} wordCount={words.length} />
       <LevelDecksView
         level={Number(level)}
         lessons={lessons}

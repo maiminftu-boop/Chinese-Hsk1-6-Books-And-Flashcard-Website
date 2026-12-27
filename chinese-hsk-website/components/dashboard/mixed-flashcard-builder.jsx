@@ -132,7 +132,7 @@ export default function MixedFlashcardBuilder({
       <div className="mt-5 grid gap-6 md:grid-cols-12 items-start">
         {/* Step 1: Difficulty Selectors */}
         <div className="md:col-span-5 space-y-2.5">
-          <span className="block text-xs font-black uppercase tracking-wider text-slate-600">
+          <span className="block text-xs font-black text-slate-600">
             {tr("includeDifficulties")}
           </span>
           <div className="grid grid-cols-2 gap-2">
@@ -167,7 +167,7 @@ export default function MixedFlashcardBuilder({
 
         {/* Step 2: HSK Level Filters */}
         <div className="md:col-span-4 space-y-2.5">
-          <span className="block text-xs font-black uppercase tracking-wider text-slate-600">
+          <span className="block text-xs font-black text-slate-600">
             {tr("includeLevels")}
           </span>
           <div className="flex flex-wrap gap-2">
@@ -193,7 +193,7 @@ export default function MixedFlashcardBuilder({
 
         {/* Step 3: Options (Limit & Shuffle) */}
         <div className="md:col-span-3 space-y-2.5">
-          <span className="block text-xs font-black uppercase tracking-wider text-slate-600">
+          <span className="block text-xs font-black text-slate-600">
             {tr("sessionOptions")}
           </span>
           <div className="space-y-2">

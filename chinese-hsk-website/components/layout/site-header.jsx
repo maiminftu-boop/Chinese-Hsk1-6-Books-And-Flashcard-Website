@@ -163,7 +163,7 @@ export default function SiteHeader() {
   }, [drawerOpen]);
 
   return (
-    <header className="sticky top-0 z-40 border-b border-slate-200 bg-white/95 backdrop-blur-xs">
+    <header className="sticky top-0 z-40 bg-white">
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-1 sm:gap-4 px-2 py-2 sm:px-6 sm:py-3.5 lg:px-8">
         {/* Left: Mobile Hamburger & Brand Logo */}
         <div className="flex min-w-0 items-center gap-1.5 sm:gap-3">
@@ -196,7 +196,7 @@ export default function SiteHeader() {
             className="group flex min-w-0 items-center gap-1.5 rounded-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-700 focus-visible:ring-offset-2 sm:gap-3"
           >
             <Image
-              src="/logo.png"
+              src="/logo-bao.png"
               alt="Mandarin Flow HSK"
               width={40}
               height={40}
@@ -204,10 +204,10 @@ export default function SiteHeader() {
               className="h-8 w-8 sm:h-11 sm:w-11 rounded-xl shadow-xs transition group-hover:scale-105 shrink-0 object-contain"
             />
             <div className="flex flex-col justify-center min-w-0">
-              <span className="block text-xs sm:text-base font-black tracking-tight text-slate-950 leading-tight truncate max-w-[105px] xs:max-w-[145px] sm:max-w-none">
+              <span className="block text-xs sm:text-base font-black text-slate-950 leading-tight truncate max-w-[122px] sm:max-w-none">
                 <Localized k="appName" />
               </span>
-              <span className="hidden sm:block text-[10px] sm:text-xs font-semibold uppercase tracking-[0.18em] text-slate-500 leading-tight mt-0.5">
+              <span className="hidden sm:block text-[10px] sm:text-xs font-semibold text-slate-500 leading-tight mt-0.5">
                 <Localized k="brandSubtitle" />
               </span>
             </div>
@@ -293,7 +293,7 @@ export default function SiteHeader() {
                         {mode.icon}
                       </div>
                       <div className="min-w-0 flex-1">
-                        <p className="text-sm font-black tracking-tight">
+                        <p className="text-sm font-black ">
                           {tr(mode.labelKey)}
                         </p>
                         <p className="mt-0.5 text-xs font-semibold text-slate-500 leading-snug">
@@ -339,6 +339,11 @@ export default function SiteHeader() {
         </div>
       </div>
 
+      <div
+        aria-hidden="true"
+        className="awning pointer-events-none absolute inset-x-0 top-full"
+      />
+
       {/* Mobile Slide-Out Drawer & Backdrop (hidden on lg: >= 1024px) */}
       {drawerOpen && (
         <div
@@ -364,13 +369,13 @@ export default function SiteHeader() {
                 className="flex items-center gap-2.5 rounded-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-700 focus-visible:ring-offset-2"
               >
                 <Image
-                  src="/logo.png"
+                  src="/logo-bao.png"
                   alt="Mandarin Flow HSK"
                   width={40}
                   height={40}
                   className="h-10 w-10 rounded-xl shadow-xs shrink-0 object-contain"
                 />
-                <span className="text-base font-black tracking-tight text-slate-950">
+                <span className="text-base font-black text-slate-950">
                   <Localized k="appName" />
                 </span>
               </Link>
@@ -493,7 +498,7 @@ export default function SiteHeader() {
 
               {/* Study Modes Group */}
               <div>
-                <span className="block px-2 text-[11px] font-black uppercase tracking-[0.16em] text-slate-400">
+                <span className="block px-2 text-[11px] font-black text-slate-400">
                   {tr("navLearn")}
                 </span>
                 <div className="mt-2 space-y-1">
@@ -528,7 +533,7 @@ export default function SiteHeader() {
 
               {/* Quick HSK Levels Navigation */}
               <div className="border-t border-slate-100 pt-4">
-                <span className="block px-2 text-[11px] font-black uppercase tracking-[0.16em] text-slate-400">
+                <span className="block px-2 text-[11px] font-black text-slate-400">
                   {tr("chooseYourLevel")}
                 </span>
                 <div className="mt-2.5 grid grid-cols-3 gap-2">
@@ -551,7 +556,7 @@ export default function SiteHeader() {
 
               {/* Language selection in drawer */}
               <div className="border-t border-slate-100 pt-4">
-                <span className="block px-2 text-[11px] font-black uppercase tracking-[0.16em] text-slate-400">
+                <span className="block px-2 text-[11px] font-black text-slate-400">
                   {tr("language") || "Language"}
                 </span>
                 <div className="mt-2 grid grid-cols-2 gap-1.5">
@@ -569,7 +574,7 @@ export default function SiteHeader() {
                     >
                       <span>{language.label}</span>
                       <span
-                        className={`text-[10px] uppercase font-bold ${
+                        className={`text-[10px] font-bold ${
                           code === lang ? "text-teal-200" : "text-slate-400"
                         }`}
                       >

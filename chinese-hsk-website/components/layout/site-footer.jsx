@@ -19,9 +19,7 @@ export default function SiteFooter() {
         </div>
 
         <div>
-          <h3 className="font-black uppercase tracking-[0.18em] text-teal-700">
-            {tr("study")}
-          </h3>
+          <h3 className="font-black text-teal-700">{tr("study")}</h3>
           <div className="mt-4 grid gap-3 text-sm font-bold text-slate-600">
             <Link href="/hsk/1" className="transition hover:text-teal-700">
               HSK 1
@@ -42,9 +40,7 @@ export default function SiteFooter() {
         </div>
 
         <div>
-          <h3 className="font-black uppercase tracking-[0.18em] text-teal-700">
-            {tr("progress")}
-          </h3>
+          <h3 className="font-black text-teal-700">{tr("progress")}</h3>
           <div className="mt-4 grid gap-3 text-sm font-bold text-slate-600">
             <Link href="/dashboard" className="transition hover:text-teal-700">
               {tr("dashboard")}
@@ -59,9 +55,7 @@ export default function SiteFooter() {
         </div>
 
         <div>
-          <h3 className="font-black uppercase tracking-[0.18em] text-teal-700">
-            {tr("supportProject")}
-          </h3>
+          <h3 className="font-black text-teal-700">{tr("supportProject")}</h3>
           <p className="mt-4 text-sm font-semibold leading-6 text-slate-600">
             {tr("supportDesc")}
           </p>

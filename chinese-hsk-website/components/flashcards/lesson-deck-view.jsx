@@ -44,7 +44,7 @@ export default function LessonDeckView({ level, deck }) {
           >
             ← {label("backToLessons", { n: level })}
           </Link>
-          <h1 className="mt-2 text-2xl font-black tracking-tight text-slate-950 sm:text-3xl">
+          <h1 className="mt-2 text-2xl font-black text-slate-950 sm:text-3xl">
             {deck.title ? (
               <span lang="zh-Hans" className="hanzi-display font-normal">
                 {deck.title.zh}

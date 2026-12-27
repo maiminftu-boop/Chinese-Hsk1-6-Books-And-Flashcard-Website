@@ -24,7 +24,7 @@ export default function UnitHeroCard({ level, unit }) {
   return (
     <Card className="flex flex-col justify-between gap-4 sm:gap-5 p-4 sm:p-6 shadow-sm">
       <div>
-        <div className="flex items-center justify-between text-xs font-black uppercase tracking-[0.16em] text-slate-500">
+        <div className="flex items-center justify-between text-xs font-black text-slate-500">
           <span>{tr("unitProgress")}</span>
           <span className="text-teal-700 font-bold">{progressPercent}%</span>
         </div>

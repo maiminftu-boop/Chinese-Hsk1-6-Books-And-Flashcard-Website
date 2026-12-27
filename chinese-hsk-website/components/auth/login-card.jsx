@@ -83,7 +83,7 @@ export default function LoginCard({ initialError = "" }) {
         <div className="grid gap-1.5">
           <label
             htmlFor="login-email"
-            className="text-xs font-black uppercase tracking-wider text-slate-700"
+            className="text-xs font-black text-slate-700"
           >
             {tr("email")}
           </label>
@@ -103,7 +103,7 @@ export default function LoginCard({ initialError = "" }) {
           <div className="flex items-center justify-between">
             <label
               htmlFor="login-password"
-              className="text-xs font-black uppercase tracking-wider text-slate-700"
+              className="text-xs font-black text-slate-700"
             >
               {tr("password")}
             </label>

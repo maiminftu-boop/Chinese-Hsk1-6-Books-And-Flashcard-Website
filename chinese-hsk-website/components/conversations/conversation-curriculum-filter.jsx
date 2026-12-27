@@ -59,13 +59,21 @@ export default function ConversationCurriculumFilter({
     },
     {
       id: "hsk3",
-      label: isArabic ? "منهج HSK 3.0 الجديد" : isVi ? "HSK 3.0 mới" : "New HSK 3.0",
+      label: isArabic
+        ? "منهج HSK 3.0 الجديد"
+        : isVi
+          ? "HSK 3.0 mới"
+          : "New HSK 3.0",
       zh: "新 HSK 3.0",
       count: counts.hsk3,
     },
     {
       id: "standard",
-      label: isArabic ? "المنهج القياسي" : isVi ? "Giáo trình chuẩn" : "Standard",
+      label: isArabic
+        ? "المنهج القياسي"
+        : isVi
+          ? "Giáo trình chuẩn"
+          : "Standard",
       zh: "标准教程",
       count: counts.standard,
     },
@@ -159,7 +167,7 @@ export default function ConversationCurriculumFilter({
                     }`}
                   >
                     <span className="flex items-center justify-between gap-2">
-                      <span className="text-xs font-black uppercase tracking-wide text-slate-500">
+                      <span className="text-xs font-black text-slate-500">
                         {tr("lesson")} {conversation.unitId || index + 1}
                       </span>
                       {conversation.status === "needs-authoring" ? (
@@ -193,15 +201,15 @@ export default function ConversationCurriculumFilter({
             {isArabic
               ? `لا توجد دروس في هذا المنهج لـ HSK ${level}`
               : isVi
-              ? `HSK ${level} chưa có bài trong giáo trình này`
-              : `No lessons under this curriculum for HSK ${level}`}
+                ? `HSK ${level} chưa có bài trong giáo trình này`
+                : `No lessons under this curriculum for HSK ${level}`}
           </h2>
           <p className="mt-2 text-sm leading-6 text-slate-600">
             {isArabic
               ? "اختر منهجاً آخر من الأعلى لعرض دروسه."
               : isVi
-              ? "Chọn giáo trình khác ở phía trên."
-              : "Choose another curriculum above to browse its lessons."}
+                ? "Chọn giáo trình khác ở phía trên."
+                : "Choose another curriculum above to browse its lessons."}
           </p>
         </Card>
       )}

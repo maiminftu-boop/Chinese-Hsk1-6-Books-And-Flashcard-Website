@@ -4,7 +4,8 @@ import Link from "next/link";
 import { useMemo } from "react";
 import { useAuth } from "@/components/auth/auth-provider";
 import { useLanguage } from "@/components/language/language-provider";
-import { Card, Pill, ProgressBar, Surface } from "@/components/ui/card";
+import { Card, ProgressBar, Surface } from "@/components/ui/card";
+import { PageHero } from "@/components/ui/level-hero";
 import { getTodayReviewCount } from "@/lib/progress/storage";
 import { usePersistentProgress } from "@/lib/progress/use-progress";
 import { getWordStats, hasWord, wordKey } from "@/lib/progress/words";
@@ -126,34 +127,20 @@ export default function DashboardClient({ summaries, levelWords = [] }) {
         </div>
       ) : null}
 
-      <Surface className="grid gap-6 sm:gap-8 p-4 sm:p-7 lg:grid-cols-[1fr_360px] lg:items-center lg:p-10">
-        <div>
-          <Pill tone={isGuest ? "amber" : "teal"}>
-            {syncStatus === "synced"
-              ? tr("savedProgress")
-              : isGuest
-                ? tr("guestModeLocalPreview")
-                : tr("progress")}
-          </Pill>
-          <h1 className="mt-3.5 sm:mt-5 text-3xl sm:text-5xl lg:text-7xl font-black text-slate-950 break-words tracking-tight">
-            {tr("yourMandarinProgress")}
-          </h1>
-          <p className="mt-3 sm:mt-4 max-w-3xl text-sm sm:text-lg font-semibold leading-relaxed sm:leading-8 text-slate-600">
-            {tr("dashboardIntro")}
+      <PageHero
+        title={tr("yourMandarinProgress")}
+        text={tr("dashboardIntro")}
+        mascot={1}
+        mood={percent > 0 ? "cheer" : "happy"}
+      >
+        <div className="mt-5 max-w-md">
+          <p className="mb-2 flex justify-between font-bold text-slate-900">
+            <span>{tr("overallCourseProgress")}</span>
+            <span>{percent}%</span>
           </p>
+          <ProgressBar value={percent} />
         </div>
-        <Card className="bg-blue-50 text-slate-950 p-4 sm:p-6">
-          <div className="text-4xl sm:text-6xl font-black text-blue-900">
-            {percent}%
-          </div>
-          <p className="mt-0.5 sm:mt-1 text-xs sm:text-base font-bold text-slate-700">
-            {tr("overallCourseProgress")}
-          </p>
-          <div className="mt-4 sm:mt-5">
-            <ProgressBar value={percent} />
-          </div>
-        </Card>
-      </Surface>
+      </PageHero>
 
       <div className="grid gap-6 lg:grid-cols-[1fr_360px]">
         <Card>
@@ -366,7 +353,7 @@ export default function DashboardClient({ summaries, levelWords = [] }) {
         <div className="space-y-1.5">
           <div className="flex items-center gap-2">
             <span className="text-xl">🎴</span>
-            <span className="text-xs font-black uppercase tracking-wider text-teal-800">
+            <span className="text-xs font-black text-teal-800">
               {tr("deckMixerTitle")}
             </span>
           </div>
@@ -584,9 +571,7 @@ function WordGroup({ diffKey, empty, label, lang, level, words }) {
   return (
     <div className="rounded-2xl bg-white p-4">
       <div className="mb-3 flex items-center justify-between gap-3">
-        <h4 className="text-sm font-black uppercase tracking-[0.12em] text-slate-500">
-          {label}
-        </h4>
+        <h4 className="text-sm font-black text-slate-500">{label}</h4>
         <span className="text-sm font-black text-slate-950">
           {words.length}
         </span>

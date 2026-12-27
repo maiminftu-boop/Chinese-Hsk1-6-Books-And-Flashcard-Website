@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useLanguage } from "@/components/language/language-provider";
+import { Mascot } from "@/components/ui/mascot";
 
 export default function NotFound() {
   const { tr, lang } = useLanguage();
@@ -13,24 +14,19 @@ export default function NotFound() {
       dir={isRtl ? "rtl" : "ltr"}
     >
       <div className="w-full max-w-2xl text-center space-y-6 sm:space-y-8">
-        {/* Cultural Hero Visual: Numeric 404 + Animated Imperial Scarlet Seal [ 迷 ] */}
+        {/* 404 with a puzzled zongzi */}
         <div className="relative inline-flex items-center justify-center select-none">
-          <span className="text-8xl sm:text-9xl font-black tracking-tighter text-slate-200/90 leading-none">
+          <span className="text-8xl sm:text-9xl font-black text-slate-200/90 leading-none">
             404
           </span>
           <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
-            <div className="flex items-center gap-2 rounded-2xl bg-[#c92a2a] px-3.5 py-1.5 sm:px-4 sm:py-2 text-white shadow-xl shadow-rose-950/20 border border-red-700/80 animate-pulse">
-              <span className="text-xl sm:text-2xl font-black leading-none">迷</span>
-              <span className="text-[11px] sm:text-xs uppercase tracking-widest font-black text-amber-200 leading-none">
-                mí • lost
-              </span>
-            </div>
+            <Mascot level={4} mood="think" className="size-28" />
           </div>
         </div>
 
         {/* Localized Headline & Punchy Description */}
         <div className="space-y-2.5">
-          <h1 className="text-2xl sm:text-4xl font-black tracking-tight text-slate-950">
+          <h1 className="text-2xl sm:text-4xl font-black text-slate-950">
             {tr("notFoundTitle")}
           </h1>
           <p className="text-sm sm:text-base text-slate-600 max-w-md sm:max-w-lg mx-auto leading-relaxed font-medium">
@@ -71,7 +67,7 @@ export default function NotFound() {
 
         {/* Direct HSK Quick-Jump Strip */}
         <div className="pt-6 sm:pt-8 border-t border-slate-200/80 max-w-lg mx-auto">
-          <span className="block text-xs font-black uppercase tracking-wider text-slate-400 mb-3.5">
+          <span className="block text-xs font-black text-slate-400 mb-3.5">
             {tr("jumpToLevel")}
           </span>
           <div className="grid grid-cols-3 sm:grid-cols-6 gap-2">

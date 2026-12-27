@@ -1,7 +1,7 @@
-import { Suspense } from "react";
 import { redirect } from "next/navigation";
+import { Suspense } from "react";
 import LoginCard from "@/components/auth/login-card";
-import { Pill, Surface } from "@/components/ui/card";
+import { Mascot } from "@/components/ui/mascot";
 import { getSessionUserId } from "@/lib/auth/session";
 
 export const dynamic = "force-dynamic";
@@ -25,16 +25,9 @@ export default async function LoginPage({ searchParams }) {
 
   return (
     <div className="space-y-8 pb-12 pt-4">
-      <Surface className="p-7 text-center sm:p-10">
-        <Pill>Authentication</Pill>
-        <h1 className="mt-4 text-4xl font-black text-slate-950 sm:text-6xl">
-          Welcome back
-        </h1>
-        <p className="mx-auto mt-3 max-w-xl text-base font-semibold text-slate-600 sm:text-lg">
-          Log in to continue your daily Mandarin study streak and sync your
-          vocabulary progress.
-        </p>
-      </Surface>
+      <div className="-mb-7 flex justify-center">
+        <Mascot level={2} className="size-28" />
+      </div>
 
       <Suspense
         fallback={

@@ -3,15 +3,54 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 :root {
-  --background: #f7f8fb;
-  --foreground: #111827;
+  --background: #fff1f4;
+  --foreground: #45233d;
+}
+
+@theme {
+  /* Dim sum shop palette: plum ink on milk pink, with matcha for actions. The
+     names stay the same so every existing component picks up the colors. */
+  --color-slate-50: #fff7f9;
+  --color-slate-100: #fdebf0;
+  --color-slate-200: #f8d8e1;
+  --color-slate-300: #eebccb;
+  --color-slate-400: #ad7f95;
+  --color-slate-500: #85596f;
+  --color-slate-600: #6e475c;
+  --color-slate-700: #5b384d;
+  --color-slate-800: #4f2d43;
+  --color-slate-900: #45233d;
+  --color-slate-950: #3b1b34;
+  --color-teal-50: #effaf1;
+  --color-teal-100: #daf3df;
+  --color-teal-200: #b7e6c2;
+  --color-teal-300: #88d39b;
+  --color-teal-400: #55b976;
+  --color-teal-500: #37a161;
+  --color-teal-600: #2a8a50;
+  --color-teal-700: #217343;
+  --color-teal-800: #1b5d38;
+  --color-teal-900: #174c2f;
+  --color-teal-950: #0d2f1c;
+  --color-blue-50: #f7f3ff;
+  --color-blue-100: #ece4fe;
+  --color-blue-200: #dccffb;
+  --color-blue-300: #c3aff5;
+  --color-blue-400: #a68aeb;
+  --color-blue-500: #8d6ddc;
+  --color-blue-600: #7552c4;
+  --color-blue-700: #6040a6;
+  --color-blue-800: #4f3589;
+  --color-blue-900: #40296f;
+  --color-blue-950: #2a1a4d;
+  --font-weight-black: 800;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --font-sans:
-    "Hanzi Kai", "Aptos", "Segoe UI", "Noto Sans Arabic", "Noto Sans SC",
+    "Hanzi Kai", "Baloo 2", "Segoe UI", "Noto Sans Arabic", "Noto Sans SC",
     sans-serif;
   --font-serif: "Hanzi Kai", "Georgia", "Noto Serif SC", serif;
 }
@@ -21,29 +60,29 @@
 }
 
 ::selection {
-  background: #f7d977;
-  color: #111827;
+  background: #ffd86b;
+  color: #45233d;
 }
 
 html {
-  background: #f7f8fb;
+  background: var(--background);
 }
 
 body {
   min-height: 100vh;
-  background: #f7f8fb;
+  background: var(--background);
   color: var(--foreground);
   /* The Chinese font has one weight; do not let the browser fake a bold. */
   font-synthesis-weight: none;
   font-family:
-    "Hanzi Kai", "Aptos", "Segoe UI", "Noto Sans Arabic", "Noto Sans SC",
+    "Hanzi Kai", "Baloo 2", "Segoe UI", "Noto Sans Arabic", "Noto Sans SC",
     sans-serif;
 }
 
 select,
 option {
   background-color: #ffffff;
-  color: #182033;
+  color: #45233d;
 }
 [dir="rtl"] body {
   font-family: "Noto Sans Arabic", "Segoe UI", Tahoma, sans-serif;
@@ -84,4 +123,66 @@ option {
 
 .animate-float-soft {
   animation: float-soft 6s ease-in-out infinite;
+}
+
+/* Buttons look like little pressed sweets and sink when tapped. */
+:is(a, button):is(
+    .bg-teal-700,
+    .bg-slate-900,
+    .bg-rose-600,
+    .bg-amber-600,
+    .bg-blue-700
+  ):not(:disabled) {
+  box-shadow: inset 0 -3px 0 rgb(0 0 0 / 0.22);
+}
+:is(a, button):is(
+    .bg-teal-700,
+    .bg-slate-900,
+    .bg-rose-600,
+    .bg-amber-600,
+    .bg-blue-700
+  ):active {
+  box-shadow: inset 0 2px 0 rgb(0 0 0 / 0.22);
+}
+
+/* The scalloped shop awning under the header. */
+.awning {
+  height: 14px;
+  background:
+    radial-gradient(circle at 14px 0, #ff9fb2 13.5px, transparent 14px) 0 0 /
+    56px 14px,
+    radial-gradient(circle at 14px 0, #ffffff 13.5px, transparent 14px) 28px 0 /
+    56px 14px;
+  filter: drop-shadow(0 2px 1px rgb(69 35 61 / 0.12));
+}
+
+@keyframes mascot-hop {
+  0%,
+  100% {
+    transform: translateY(0) scale(1);
+  }
+  30% {
+    transform: translateY(2px) scale(1.06, 0.92);
+  }
+  60% {
+    transform: translateY(-14px) scale(0.97, 1.05);
+  }
+}
+
+.animate-hop {
+  animation: mascot-hop 600ms ease-out 2;
+}
+
+.group:is(:hover, :focus-visible) .hop-on-hover {
+  animation: mascot-hop 500ms ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
 }

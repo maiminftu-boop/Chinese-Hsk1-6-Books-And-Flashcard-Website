@@ -41,9 +41,6 @@ export default async function UnitFlashcardsPage({ params }) {
     <div className="space-y-8 pb-12">
       {/* Header with Breadcrumb */}
       <Surface className="relative overflow-hidden p-6 sm:p-8 shadow-sm">
-        <div
-          className={`absolute inset-x-0 top-0 h-2 bg-gradient-to-r ${theme.accent}`}
-        />
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
           <div>
             <div className="flex items-center gap-2">
@@ -54,7 +51,7 @@ export default async function UnitFlashcardsPage({ params }) {
                 ← Back to Unit {unit.id} Vocabulary
               </Link>
             </div>
-            <h1 className="mt-2 text-3xl font-black tracking-tight text-slate-950 sm:text-4xl">
+            <h1 className="mt-2 text-3xl font-black text-slate-950 sm:text-4xl">
               HSK {level} · Unit {unit.id} Flashcards
             </h1>
             <p className="mt-1 text-sm font-semibold text-slate-600">

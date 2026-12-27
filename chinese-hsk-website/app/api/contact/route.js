@@ -42,7 +42,9 @@ export async function POST(request) {
     }
 
     const sanitizedName =
-      String(name || "").trim().slice(0, 100) || "Anonymous Learner";
+      String(name || "")
+        .trim()
+        .slice(0, 100) || "Anonymous Learner";
     const allowedTopics = [
       "general",
       "suggestion",

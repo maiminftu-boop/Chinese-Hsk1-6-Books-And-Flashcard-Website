@@ -28,13 +28,9 @@ function ContactFormInner() {
     if (paramTopic) {
       const normalized = paramTopic.toLowerCase();
       if (
-        [
-          "general",
-          "suggestion",
-          "bug",
-          "material",
-          "support",
-        ].includes(normalized)
+        ["general", "suggestion", "bug", "material", "support"].includes(
+          normalized,
+        )
       ) {
         setTopic(normalized);
       }
@@ -214,7 +210,7 @@ function ContactFormInner() {
               <div>
                 <label
                   htmlFor="contact-name"
-                  className="block text-xs font-black uppercase tracking-wider text-slate-700 mb-2"
+                  className="block text-xs font-black text-slate-700 mb-2"
                 >
                   {tr("contactFormName")}
                 </label>
@@ -233,7 +229,7 @@ function ContactFormInner() {
               <div>
                 <label
                   htmlFor="contact-email"
-                  className="block text-xs font-black uppercase tracking-wider text-slate-700 mb-2"
+                  className="block text-xs font-black text-slate-700 mb-2"
                 >
                   <span>{tr("contactFormEmail")}</span>
                   <span className="text-teal-600 ms-1" aria-hidden="true">
@@ -261,7 +257,7 @@ function ContactFormInner() {
             <div>
               <label
                 htmlFor="contact-topic"
-                className="block text-xs font-black uppercase tracking-wider text-slate-700 mb-2"
+                className="block text-xs font-black text-slate-700 mb-2"
               >
                 {tr("contactFormTopic")}
               </label>
@@ -277,9 +273,7 @@ function ContactFormInner() {
                     {tr("contactTopicSuggestion")}
                   </option>
                   <option value="bug">{tr("contactTopicBug")}</option>
-                  <option value="material">
-                    {tr("contactTopicMaterial")}
-                  </option>
+                  <option value="material">{tr("contactTopicMaterial")}</option>
                   <option value="support">{tr("contactTopicSupport")}</option>
                   <option value="general">{tr("contactTopicGeneral")}</option>
                 </select>
@@ -307,7 +301,7 @@ function ContactFormInner() {
               <div className="flex items-center justify-between mb-2">
                 <label
                   htmlFor="contact-message"
-                  className="block text-xs font-black uppercase tracking-wider text-slate-700"
+                  className="block text-xs font-black text-slate-700"
                 >
                   <span>{tr("contactFormMessage")}</span>
                   <span className="text-teal-600 ms-1" aria-hidden="true">
@@ -477,7 +471,7 @@ function ContactFormInner() {
 
         {/* Suggestion Topics Card */}
         <div className="rounded-3xl border border-slate-200 bg-white p-6 sm:p-7 shadow-sm">
-          <h3 className="text-sm font-black uppercase tracking-wider text-slate-900">
+          <h3 className="text-sm font-black text-slate-900">
             {tr("contactHelpTitle")}
           </h3>
           <ul className="mt-4 space-y-3 text-xs font-semibold text-slate-600">
@@ -514,7 +508,7 @@ export default function ContactView() {
       {/* Hero Header */}
       <Surface className="p-7 text-center sm:p-10">
         <Pill tone="green">{tr("contactNav")}</Pill>
-        <h1 className="mt-4 text-3xl font-black text-slate-950 sm:text-5xl tracking-tight">
+        <h1 className="mt-4 text-3xl font-black text-slate-950 sm:text-5xl ">
           {tr("contactTitle")}
         </h1>
         <p className="mx-auto mt-3 max-w-2xl text-sm font-semibold text-slate-600 sm:text-base leading-relaxed">

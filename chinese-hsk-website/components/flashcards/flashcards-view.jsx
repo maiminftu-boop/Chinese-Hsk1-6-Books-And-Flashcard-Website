@@ -2,13 +2,14 @@
 
 import Link from "next/link";
 import { useLanguage } from "@/components/language/language-provider";
-import { Card, Pill, SectionHeading, Surface } from "@/components/ui/card";
-import { levelThemes } from "@/lib/data/design";
+import { SectionHeading } from "@/components/ui/card";
+import { LevelTile, PageHero } from "@/components/ui/level-hero";
+import { Mascot } from "@/components/ui/mascot";
 import { useFlashcardLabels } from "@/lib/i18n/flashcard-labels";
 import { usePersistentProgress } from "@/lib/progress/use-progress";
 import { isDue } from "@/lib/progress/words";
 
-export default function FlashcardsView({ summaries = [], deckCount = 0 }) {
+export default function FlashcardsView({ summaries = [] }) {
   const { tr } = useLanguage();
   const label = useFlashcardLabels();
   const { progress } = usePersistentProgress();
@@ -18,35 +19,25 @@ export default function FlashcardsView({ summaries = [], deckCount = 0 }) {
 
   return (
     <div className="space-y-10 pb-8">
-      <Surface className="grid gap-8 p-7 lg:grid-cols-[1fr_360px] lg:items-center lg:p-10">
-        <div>
-          <Pill>{tr("spacedRepetition")}</Pill>
-          <h1 className="mt-5 text-5xl font-black text-slate-950 sm:text-7xl">
-            {tr("flashcardsHeroTitle")}
-          </h1>
-          <p className="mt-4 max-w-3xl text-lg font-semibold leading-8 text-slate-600">
-            {tr("flashcardsHeroDesc")}
-          </p>
-        </div>
-        <Card className="bg-teal-50 text-slate-950">
-          <div className="text-6xl font-black text-teal-900">{deckCount}</div>
-          <p className="mt-1 font-bold text-slate-700">{tr("hskDecks")}</p>
-          <p className="mt-4 text-sm font-semibold text-slate-600">
-            {tr("pickLevelReviewQuick")}
-          </p>
-        </Card>
-      </Surface>
+      <PageHero
+        title={tr("flashcardsHeroTitle")}
+        text={tr("flashcardsHeroDesc")}
+        mascot={6}
+      />
 
       {due ? (
         <section
           data-no-static-translate
-          className="flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-amber-300 bg-amber-50 p-5 sm:p-6"
+          className="flex flex-wrap items-center justify-between gap-4 rounded-[2rem] bg-[#ffe08a] p-5 sm:p-6"
         >
-          <div>
-            <h2 className="text-xl font-black text-slate-950">
-              {label("reviewTitle")}
-            </h2>
-            <p className="mt-1 text-slate-700">{label("reviewText")}</p>
+          <div className="flex items-center gap-4">
+            <Mascot level={1} mood="think" className="size-16" />
+            <div>
+              <h2 className="text-xl font-black text-slate-950">
+                {label("reviewTitle")}
+              </h2>
+              <p className="text-slate-800">{label("reviewText")}</p>
+            </div>
           </div>
           <Link
             href="/flashcards/review"
@@ -58,11 +49,10 @@ export default function FlashcardsView({ summaries = [], deckCount = 0 }) {
       ) : null}
 
       {/* Mixed Flashcard Builder Callout */}
-      <div className="rounded-3xl border border-teal-200 bg-gradient-to-r from-teal-50 via-white to-emerald-50/60 p-6 sm:p-8 flex flex-col md:flex-row md:items-center justify-between gap-6 shadow-xs">
+      <div className="rounded-[2rem] border-2 border-slate-200 bg-white p-6 sm:p-8 flex flex-col md:flex-row md:items-center justify-between gap-6">
         <div className="space-y-1.5">
           <div className="flex items-center gap-2">
-            <span className="text-xl">🎴</span>
-            <span className="text-xs font-black uppercase tracking-wider text-teal-800">
+            <span className="text-xs font-black text-teal-800">
               {tr("deckMixerTitle")}
             </span>
           </div>
@@ -87,32 +77,21 @@ export default function FlashcardsView({ summaries = [], deckCount = 0 }) {
           title={tr("studyByLevel")}
           text={tr("studyByLevelDesc")}
         />
-        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-          {summaries.map((summary) => {
-            const theme = levelThemes[summary.level] || {
-              accent: "from-teal-400 to-emerald-500",
-            };
-            return (
-              <Link
-                key={summary.level}
-                href={`/flashcards/hsk/${summary.level}`}
-                className="group relative overflow-hidden rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-0.5 hover:border-teal-300"
+        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {summaries.map((summary) => (
+            <Link
+              key={summary.level}
+              href={`/flashcards/hsk/${summary.level}`}
+              className="group block rounded-[1.75rem] focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-teal-700"
+            >
+              <LevelTile
+                level={summary.level}
+                count={`${summary.wordCount} ${tr("cards")}`}
               >
-                <div
-                  className={`absolute inset-x-0 top-0 h-2 bg-gradient-to-r ${theme.accent}`}
-                />
-                <span className="text-3xl font-black text-slate-950">
-                  HSK {summary.level}
-                </span>
-                <span className="mt-3 block text-sm font-bold text-slate-500">
-                  {summary.wordCount} {tr("cards")}
-                </span>
-                <span className="mt-8 inline-flex rounded-full bg-teal-700 px-4 py-2 text-sm font-black text-white">
-                  {tr("openDeck")}
-                </span>
-              </Link>
-            );
-          })}
+                {tr("openDeck")}
+              </LevelTile>
+            </Link>
+          ))}
         </div>
       </section>
     </div>

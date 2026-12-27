@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
 import AudioButton from "@/components/audio/audio-button";
 import { useLanguage } from "@/components/language/language-provider";
+import { Mascot } from "@/components/ui/mascot";
 import { speakChinese } from "@/lib/audio/speak";
 import { useFlashcardLabels } from "@/lib/i18n/flashcard-labels";
 import { applyRating, nextIntervalDays } from "@/lib/progress/schedule";
@@ -244,97 +245,104 @@ export default function FlashcardDeck({
 
       {word ? (
         <>
-          <div
-            ref={cardRef}
-            className="relative scroll-mt-20 overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm"
-          >
-            <div
-              className="h-1.5 bg-slate-100"
-              role="progressbar"
-              aria-valuemin={0}
-              aria-valuemax={session.total}
-              aria-valuenow={done}
-            >
+          <div ref={cardRef} className="relative scroll-mt-32 pt-1">
+            <Mascot
+              level={word.level}
+              mood={flipped ? "happy" : "think"}
+              className="absolute -top-[3.4rem] right-5 size-16 md:left-[56%] md:right-auto"
+            />
+            <div className="relative overflow-hidden rounded-[2rem] border-2 border-slate-200 bg-white">
               <div
-                className="h-full bg-teal-600 transition-all duration-300"
-                style={{ width: `${(done / session.total) * 100}%` }}
-              />
-            </div>
-            <div className="flex items-center justify-between gap-3 px-4 pt-3 text-xs font-bold text-slate-500">
-              <span className="flex items-center gap-2">
-                <span className="tabular-nums">
-                  {session.queue.length} {label("left")}
-                </span>
-                {hasWord(groups.learned, word) ? (
-                  <span className="rounded-full bg-emerald-50 px-2 py-0.5 text-emerald-800">
-                    {label("learned")}
+                className="h-1.5 bg-slate-100"
+                role="progressbar"
+                aria-valuemin={0}
+                aria-valuemax={session.total}
+                aria-valuenow={done}
+              >
+                <div
+                  className="h-full bg-teal-600 transition-all duration-300"
+                  style={{ width: `${(done / session.total) * 100}%` }}
+                />
+              </div>
+              <div className="flex items-center justify-between gap-3 px-4 pt-3 text-xs font-bold text-slate-500">
+                <span className="flex items-center gap-2">
+                  <span className="tabular-nums">
+                    {session.queue.length} {label("left")}
                   </span>
-                ) : null}
-              </span>
-              <FavoriteButton
-                active={hasWord(groups.favoriteSet, word)}
-                label={label}
-                onClick={() =>
-                  saveProgress((current) => ({
-                    ...current,
-                    favorites: toggleWord(current.favorites, word),
-                  }))
-                }
-              />
-            </div>
-
-            <button
-              type="button"
-              data-flashcard
-              onClick={flip}
-              onTouchStart={(event) => {
-                const { clientX, clientY } = event.touches[0];
-                touchStart.current = { x: clientX, y: clientY };
-              }}
-              onTouchEnd={handleTouchEnd}
-              className="flex min-h-72 w-full cursor-pointer touch-pan-y select-none flex-col justify-center px-4 pb-6 pt-2 focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-teal-600 sm:min-h-80 sm:px-8"
-            >
-              {flipped ? (
-                <CardBack word={word} isArabic={isArabic} label={label} />
-              ) : (
-                <CardFront
-                  word={word}
-                  mode={settings.mode}
-                  isArabic={isArabic}
+                  {hasWord(groups.learned, word) ? (
+                    <span className="rounded-full bg-emerald-50 px-2 py-0.5 text-emerald-800">
+                      {label("learned")}
+                    </span>
+                  ) : null}
+                </span>
+                <FavoriteButton
+                  active={hasWord(groups.favoriteSet, word)}
                   label={label}
+                  onClick={() =>
+                    saveProgress((current) => ({
+                      ...current,
+                      favorites: toggleWord(current.favorites, word),
+                    }))
+                  }
                 />
-              )}
-            </button>
+              </div>
 
-            <div className="flex flex-wrap items-center justify-center gap-2 border-t border-slate-100 px-3 py-3">
-              <StepButton onClick={() => browse(-1)} title={label("previous")}>
-                ←
-              </StepButton>
-              {flipped || settings.mode !== "recall" ? (
-                <AudioButton
-                  src={word.audio?.word}
-                  text={word.hanzi}
-                  playbackRate={settings.rate}
-                  label={label("playWord")}
-                  caption={label("playWord")}
-                />
-              ) : null}
-              {flipped && word.example?.hanzi ? (
-                <AudioButton
-                  src={word.audio?.example}
-                  text={word.example.hanzi}
-                  playbackRate={settings.rate}
-                  label={label("playExample")}
-                  caption={label("playExample")}
-                />
-              ) : null}
-              <StepButton onClick={() => browse(1)} title={label("next")}>
-                →
-              </StepButton>
+              <button
+                type="button"
+                data-flashcard
+                onClick={flip}
+                onTouchStart={(event) => {
+                  const { clientX, clientY } = event.touches[0];
+                  touchStart.current = { x: clientX, y: clientY };
+                }}
+                onTouchEnd={handleTouchEnd}
+                className="flex min-h-72 w-full cursor-pointer touch-pan-y select-none flex-col justify-center px-4 pb-6 pt-2 focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-teal-600 sm:min-h-80 sm:px-8"
+              >
+                {flipped ? (
+                  <CardBack word={word} isArabic={isArabic} label={label} />
+                ) : (
+                  <CardFront
+                    word={word}
+                    mode={settings.mode}
+                    isArabic={isArabic}
+                    label={label}
+                  />
+                )}
+              </button>
+
+              <div className="flex flex-wrap items-center justify-center gap-2 border-t border-slate-100 px-3 py-3">
+                <StepButton
+                  onClick={() => browse(-1)}
+                  title={label("previous")}
+                >
+                  ←
+                </StepButton>
+                {flipped || settings.mode !== "recall" ? (
+                  <AudioButton
+                    src={word.audio?.word}
+                    text={word.hanzi}
+                    playbackRate={settings.rate}
+                    label={label("playWord")}
+                    caption={label("playWord")}
+                  />
+                ) : null}
+                {flipped && word.example?.hanzi ? (
+                  <AudioButton
+                    src={word.audio?.example}
+                    text={word.example.hanzi}
+                    playbackRate={settings.rate}
+                    label={label("playExample")}
+                    caption={label("playExample")}
+                  />
+                ) : null}
+                <StepButton onClick={() => browse(1)} title={label("next")}>
+                  →
+                </StepButton>
+              </div>
             </div>
           </div>
 
-          <div className="sticky bottom-3 z-10 rounded-xl shadow-lg md:static md:shadow-none">
+          <div className="sticky bottom-3 z-10 rounded-2xl shadow-lg md:static md:shadow-none">
             {flipped ? (
               <div className="grid grid-cols-4 gap-2" dir="ltr">
                 {RATINGS.map(({ quality, label: name, color }) => {
@@ -344,7 +352,7 @@ export default function FlashcardDeck({
                       key={quality}
                       type="button"
                       onClick={() => rate(quality)}
-                      className={`min-h-14 rounded-xl px-1 py-2 text-center text-white transition active:scale-[0.98] ${color}`}
+                      className={`min-h-14 rounded-2xl px-1 py-2 text-center text-white transition active:scale-[0.98] ${color}`}
                     >
                       <span className="block text-sm font-black">
                         {label(name)}
@@ -360,7 +368,7 @@ export default function FlashcardDeck({
               <button
                 type="button"
                 onClick={flip}
-                className="min-h-14 w-full rounded-xl bg-slate-900 text-sm font-black text-white transition hover:bg-slate-950 active:scale-[0.99]"
+                className="min-h-14 w-full rounded-2xl bg-slate-900 text-sm font-black text-white transition hover:bg-slate-950 active:scale-[0.99]"
               >
                 {label("showAnswer")}
               </button>
@@ -616,9 +624,19 @@ function SessionEnd({ session, label, finishLinks, onMissed, onRestart }) {
   }
   return (
     <div
-      className="flex min-h-72 flex-col items-center justify-center gap-4 rounded-2xl border border-slate-200 bg-white px-5 py-10 text-center"
+      className="flex min-h-72 flex-col items-center justify-center gap-4 rounded-[2rem] border-2 border-slate-200 bg-white px-5 py-10 text-center"
       aria-live="polite"
     >
+      <div className="flex items-end">
+        {(empty ? [1] : [2, 1, 3]).map((level) => (
+          <Mascot
+            key={level}
+            level={level}
+            mood={empty ? "think" : "cheer"}
+            className={`${level === 1 ? "size-28" : "size-20"} ${empty ? "" : "animate-hop"}`}
+          />
+        ))}
+      </div>
       <h2 className="text-2xl font-black text-slate-950">
         {label(empty ? "emptyTitle" : "doneTitle")}
       </h2>

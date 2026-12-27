@@ -104,13 +104,13 @@ export default function WordDetailView({
                 word.tags.map((tag) => (
                   <span
                     key={tag}
-                    className="rounded-full bg-slate-100 px-3 py-1 text-xs font-black uppercase tracking-[0.14em] text-slate-600"
+                    className="rounded-full bg-slate-100 px-3 py-1 text-xs font-black text-slate-600"
                   >
                     {tag}
                   </span>
                 ))
               ) : (
-                <span className="rounded-full bg-slate-100 px-3 py-1 text-xs font-black uppercase tracking-[0.14em] text-slate-600">
+                <span className="rounded-full bg-slate-100 px-3 py-1 text-xs font-black text-slate-600">
                   {tr("coreWord")}
                 </span>
               )}
@@ -138,7 +138,7 @@ export default function WordDetailView({
                       className="rounded-2xl border border-slate-200 bg-slate-50 p-4"
                     >
                       <div className="flex items-start justify-between gap-3">
-                        <p className="text-xs font-black uppercase tracking-[0.16em] text-slate-400">
+                        <p className="text-xs font-black text-slate-400">
                           {tr("example")} {index + 1}
                         </p>
                         {example.hanzi ? (

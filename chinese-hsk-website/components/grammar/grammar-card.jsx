@@ -16,7 +16,7 @@ export default function GrammarCard({ item, index }) {
     <Card className="space-y-4">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <Pill tone="slate">{item.lessonCode}</Pill>
-        <span className="text-xs font-black uppercase tracking-[0.16em] text-slate-400">
+        <span className="text-xs font-black text-slate-400">
           {String(index + 1).padStart(2, "0")}
         </span>
       </div>

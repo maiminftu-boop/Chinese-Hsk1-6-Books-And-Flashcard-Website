@@ -5,6 +5,7 @@ import { useState } from "react";
 import LevelCard from "@/components/hsk/level-card";
 import { useLanguage } from "@/components/language/language-provider";
 import { Card, Pill, SectionHeading } from "@/components/ui/card";
+import { Mascot } from "@/components/ui/mascot";
 import { courseHighlights, dailyTopics, studyModes } from "@/lib/data/design";
 
 export default function HomeSections({ summaries = [] }) {
@@ -28,10 +29,10 @@ export default function HomeSections({ summaries = [] }) {
 
   return (
     <>
-      <section className="grid gap-6 rounded-3xl border border-slate-200 bg-white p-5 shadow-sm sm:p-8 lg:grid-cols-[0.85fr_1.15fr] lg:items-center">
+      <section className="grid gap-6 rounded-[2rem] border-2 border-slate-200 bg-white p-5 sm:p-8 lg:grid-cols-[0.85fr_1.15fr] lg:items-center">
         <div className="space-y-3">
           <Pill tone="green">{tr("startHere")}</Pill>
-          <h2 className="text-3xl font-black tracking-tight text-slate-950 sm:text-4xl">
+          <h2 className="text-3xl font-black text-slate-950 sm:text-4xl">
             {tr("startHereTitle")}
           </h2>
           <p className="max-w-xl text-sm font-semibold leading-6 text-slate-600 sm:text-base sm:leading-7">
@@ -64,10 +65,10 @@ export default function HomeSections({ summaries = [] }) {
                 className="group flex min-h-16 items-center gap-3 rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 transition hover:border-teal-300 hover:bg-teal-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-700 focus-visible:ring-offset-2"
               >
                 <span className="grid h-9 w-9 shrink-0 place-items-center rounded-xl bg-white text-xs font-black text-teal-800 ring-1 ring-slate-200">
-                  {String(index + 1).padStart(2, "0")}
+                  {index + 1}
                 </span>
                 <span className="min-w-0 flex-1">
-                  <span className="block text-[10px] font-black uppercase tracking-[0.14em] text-slate-500">
+                  <span className="block text-[10px] font-black text-slate-500">
                     {tr("hskLevelLabel")} {selectedLevel}
                   </span>
                   <span className="block text-sm font-black text-slate-950">
@@ -137,9 +138,7 @@ export default function HomeSections({ summaries = [] }) {
         <div className="grid gap-3 sm:grid-cols-2">
           {studyModes.map((mode, index) => (
             <Card key={mode} className="flex items-center gap-4 p-4">
-              <span className="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-teal-700 text-sm font-black text-white">
-                {String(index + 1).padStart(2, "0")}
-              </span>
+              <Mascot level={(index % 6) + 1} className="size-12" />
               <span className="font-black text-slate-950">{tr(mode)}</span>
             </Card>
           ))}
@@ -147,7 +146,7 @@ export default function HomeSections({ summaries = [] }) {
       </section>
 
       {/* Daily Life Topics Coverage */}
-      <section className="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8 lg:p-10">
+      <section className="rounded-[2rem] border-2 border-slate-200 bg-white p-6 sm:p-8 lg:p-10">
         <div className="grid gap-8 lg:grid-cols-[0.85fr_1.15fr] lg:items-center">
           <div>
             <Pill tone="green">{tr("dailyLifeCoverage")}</Pill>

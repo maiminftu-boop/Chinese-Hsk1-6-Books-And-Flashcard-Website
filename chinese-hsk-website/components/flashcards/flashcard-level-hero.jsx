@@ -1,9 +1,9 @@
 "use client";
 
 import { useLanguage } from "@/components/language/language-provider";
-import { Pill, Surface } from "@/components/ui/card";
+import { LevelHero } from "@/components/ui/level-hero";
 
-export default function FlashcardLevelHero({ accent, level, wordCount }) {
+export default function FlashcardLevelHero({ level, wordCount }) {
   const { lang } = useLanguage();
   const copyByLang = {
     ar: {
@@ -25,18 +25,5 @@ export default function FlashcardLevelHero({ accent, level, wordCount }) {
   };
   const copy = copyByLang[lang] || copyByLang.en;
 
-  return (
-    <Surface className="relative overflow-hidden p-7 lg:p-10">
-      <div
-        className={`absolute inset-x-0 top-0 h-2 bg-gradient-to-r ${accent}`}
-      />
-      <Pill>HSK {level}</Pill>
-      <h1 className="mt-5 text-5xl font-black text-slate-950 sm:text-7xl">
-        {copy.title}
-      </h1>
-      <p className="mt-4 max-w-3xl text-lg font-semibold leading-8 text-slate-600">
-        {copy.body}
-      </p>
-    </Surface>
-  );
+  return <LevelHero level={level} title={copy.title} text={copy.body} />;
 }

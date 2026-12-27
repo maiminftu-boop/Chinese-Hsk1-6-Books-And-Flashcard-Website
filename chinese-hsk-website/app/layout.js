@@ -8,7 +8,7 @@ import SiteHeader from "@/components/layout/site-header";
 import ServiceWorkerRegister from "@/components/pwa/service-worker-register";
 
 export const viewport = {
-  themeColor: "#0f766e",
+  themeColor: "#ff9fb2",
   width: "device-width",
   initialScale: 1,
   viewportFit: "cover",
@@ -31,9 +31,10 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en" className="h-full scroll-smooth">
       <head>
+        <link rel="stylesheet" href="/fonts/baloo-2/baloo-2.css" />
         <link rel="stylesheet" href="/fonts/hanzi-kai/hanzi-kai.css" />
       </head>
-      <body className="min-h-full bg-[#f7f8fb] text-slate-900 antialiased">
+      <body className="min-h-full text-slate-900 antialiased">
         <LanguageProvider>
           <AuthProvider>
             <div className="min-h-screen overflow-x-clip">

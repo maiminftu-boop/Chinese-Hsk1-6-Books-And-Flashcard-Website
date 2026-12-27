@@ -16,7 +16,6 @@ export default async function LevelConversationsPage({ params }) {
   const { level } = await params;
   const conversations = await getManagedConversationsForLevel(level);
   const words = await getManagedHskWords(level);
-  const theme = levelThemes[Number(level)];
 
   // Create lightweight lookup to avoid serializing large word datasets across all conversation components
   const wordMap = Object.fromEntries(
@@ -29,29 +28,25 @@ export default async function LevelConversationsPage({ params }) {
   return (
     <div className="space-y-8 pb-8">
       <ConversationLevelHero
-        accent={theme.accent}
         level={level}
         conversationCount={conversations.length}
       />
-      {conversations.length ? (
-        <ConversationCurriculumFilter
-          conversations={conversations}
-          wordMap={wordMap}
-          accent={theme.accent}
-          level={level}
-        />
-      ) : (
-        <Card>
-          <Pill tone="blue">Conversation pending</Pill>
-          <h2 className="mt-4 text-2xl font-black text-slate-950">
-            HSK {level} conversation units can be added from adminbase.
-          </h2>
-          <p className="mt-3 text-sm font-semibold leading-7 text-slate-600">
-            No placeholder dialogue was added for this level. Add reviewed
-            lessons from the conversation manager when the content is ready.
-          </p>
-        </Card>
-      )}
+      {conversations.length
+        ? <ConversationCurriculumFilter
+            conversations={conversations}
+            wordMap={wordMap}
+            level={level}
+          />
+        : <Card>
+            <Pill tone="blue">Conversation pending</Pill>
+            <h2 className="mt-4 text-2xl font-black text-slate-950">
+              HSK {level} conversation units can be added from adminbase.
+            </h2>
+            <p className="mt-3 text-sm font-semibold leading-7 text-slate-600">
+              No placeholder dialogue was added for this level. Add reviewed
+              lessons from the conversation manager when the content is ready.
+            </p>
+          </Card>}
     </div>
   );
 }

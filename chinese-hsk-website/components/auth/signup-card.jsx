@@ -99,7 +99,7 @@ export default function SignupCard({ initialError = "" }) {
         <div className="grid gap-1.5">
           <label
             htmlFor="signup-name"
-            className="text-xs font-black uppercase tracking-wider text-slate-700"
+            className="text-xs font-black text-slate-700"
           >
             {tr("name")}
           </label>
@@ -117,7 +117,7 @@ export default function SignupCard({ initialError = "" }) {
         <div className="grid gap-1.5">
           <label
             htmlFor="signup-email"
-            className="text-xs font-black uppercase tracking-wider text-slate-700"
+            className="text-xs font-black text-slate-700"
           >
             {tr("email")}
           </label>
@@ -137,7 +137,7 @@ export default function SignupCard({ initialError = "" }) {
           <div className="flex items-center justify-between">
             <label
               htmlFor="signup-password"
-              className="text-xs font-black uppercase tracking-wider text-slate-700"
+              className="text-xs font-black text-slate-700"
             >
               {tr("password")}
             </label>
@@ -166,7 +166,7 @@ export default function SignupCard({ initialError = "" }) {
         <div className="grid gap-1.5">
           <label
             htmlFor="signup-confirm-password"
-            className="text-xs font-black uppercase tracking-wider text-slate-700"
+            className="text-xs font-black text-slate-700"
           >
             {tr("confirmPassword")}
           </label>

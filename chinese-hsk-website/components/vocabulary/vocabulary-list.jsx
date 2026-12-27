@@ -1,7 +1,7 @@
 "use client";
 
-import { useMemo, useState } from "react";
 import Link from "next/link";
+import { useMemo, useState } from "react";
 import AudioButton from "@/components/audio/audio-button";
 import { useAuth } from "@/components/auth/auth-provider";
 import { useLanguage } from "@/components/language/language-provider";
@@ -197,7 +197,7 @@ export default function VocabularyList({ words = [], level }) {
 
           {/* Desktop Table View (sm+) */}
           <div className="hidden sm:block overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
-            <div className="grid grid-cols-[64px_1.2fr_1fr_120px_100px] gap-3 border-b border-slate-200 bg-slate-50 px-4 py-3.5 text-xs font-black uppercase tracking-[0.16em] text-slate-500">
+            <div className="grid grid-cols-[64px_1.2fr_1fr_120px_100px] gap-3 border-b border-slate-200 bg-slate-50 px-4 py-3.5 text-xs font-black text-slate-500">
               <span>#</span>
               <span>{tr("chinese")}</span>
               <span>{tr("meaning")}</span>

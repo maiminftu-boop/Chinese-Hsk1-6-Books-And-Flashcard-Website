@@ -2,7 +2,7 @@ import Link from "next/link";
 import ConversationLesson from "@/components/conversations/conversation-lesson";
 import UnitHeroCard from "@/components/hsk/unit-hero-card";
 import { Localized } from "@/components/language/language-provider";
-import { Pill, Surface } from "@/components/ui/card";
+import { LevelHero } from "@/components/ui/level-hero";
 import VocabularyList from "@/components/vocabulary/vocabulary-list";
 import { getManagedConversationForUnit } from "@/lib/admin/course-conversations";
 import { getManagedHskWords, getManagedUnit } from "@/lib/admin/course-words";
@@ -26,7 +26,6 @@ export default async function UnitPage({ params }) {
   const unit = await getManagedUnit(level, unitId);
   const allWords = await getManagedHskWords(level);
   const conversation = await getManagedConversationForUnit(level, unitId);
-  const theme = levelThemes[Number(level)];
 
   if (!unit) {
     return (
@@ -60,29 +59,16 @@ export default async function UnitPage({ params }) {
   return (
     <div className="space-y-8 sm:space-y-10 pb-12">
       {/* Unit Hero Banner */}
-      <Surface className="relative overflow-hidden p-4 sm:p-7 lg:p-10 shadow-sm">
-        <div
-          className={`absolute inset-x-0 top-0 h-2 bg-gradient-to-r ${theme.accent}`}
-        />
-        <div className="flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between">
-          <div>
-            <div className="flex items-center gap-2">
-              <Pill>HSK {level}</Pill>
-              <span className="text-xs font-bold text-slate-600">
-                <Localized k="unit" /> {unit.id}
-              </span>
-            </div>
-            <h1 className="mt-3.5 sm:mt-4 text-2xl sm:text-4xl lg:text-5xl font-black text-slate-950 break-words tracking-tight">
-              <Localized k="words" /> {unit.start}–{unit.end}
-            </h1>
-            <p className="mt-3 sm:mt-4 max-w-2xl text-sm sm:text-base font-semibold leading-relaxed sm:leading-7 text-slate-600">
-              <Localized k="unitStudyAllVocab" />
-            </p>
-          </div>
-
-          <UnitHeroCard level={level} unit={unit} />
-        </div>
-      </Surface>
+      <LevelHero
+        level={Number(level)}
+        title={
+          <>
+            <Localized k="words" /> {unit.start}–{unit.end}
+          </>
+        }
+        text={<Localized k="unitStudyAllVocab" />}
+        aside={<UnitHeroCard level={level} unit={unit} />}
+      />
 
       {/* Full-width Learning Content */}
       <div className="space-y-12">

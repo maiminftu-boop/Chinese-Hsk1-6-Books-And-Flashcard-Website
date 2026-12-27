@@ -9,10 +9,16 @@ import MixedFlashcardBuilder from "@/components/dashboard/mixed-flashcard-builde
 import FlashcardDeck from "@/components/flashcards/flashcard-deck";
 import { useLanguage } from "@/components/language/language-provider";
 import { Card, Pill, Surface } from "@/components/ui/card";
-import { getLocalizedMeaning } from "@/lib/i18n/dictionaries";
 import { withExamples } from "@/lib/data/load-cards";
+import { getLocalizedMeaning } from "@/lib/i18n/dictionaries";
 import { usePersistentProgress } from "@/lib/progress/use-progress";
-import { getWordStats, hasWord, isDue, toggleWord, wordKey } from "@/lib/progress/words";
+import {
+  getWordStats,
+  hasWord,
+  isDue,
+  toggleWord,
+  wordKey,
+} from "@/lib/progress/words";
 
 export default function VocabularyStudio({ allWords = [] }) {
   const { lang, tr } = useLanguage();
@@ -244,7 +250,9 @@ export default function VocabularyStudio({ allWords = [] }) {
 
   // Launch Session from individual checkmarks
   const handleStartCustomSelected = async () => {
-    const selectedWords = allWords.filter((w) => selectedWordIds.has(wordKey(w)));
+    const selectedWords = allWords.filter((w) =>
+      selectedWordIds.has(wordKey(w)),
+    );
     if (mixerShuffle) {
       selectedWords.sort(() => Math.random() - 0.5);
     }
@@ -288,7 +296,7 @@ export default function VocabularyStudio({ allWords = [] }) {
             <span className="text-slate-300">/</span>
             <Pill tone="teal">{tr("vocabulary")}</Pill>
           </div>
-          <h1 className="mt-3 text-3xl sm:text-4xl lg:text-5xl font-black text-slate-950 tracking-tight">
+          <h1 className="mt-3 text-3xl sm:text-4xl lg:text-5xl font-black text-slate-950 ">
             {tr("vocabularyStudioTitle")}
           </h1>
           <p className="mt-2 max-w-3xl text-sm sm:text-base font-semibold text-slate-600">
@@ -338,7 +346,7 @@ export default function VocabularyStudio({ allWords = [] }) {
             <div className="flex items-center gap-3">
               <span className="text-xl">🎴</span>
               <div>
-                <span className="text-xs font-black uppercase tracking-wider text-teal-700">
+                <span className="text-xs font-black text-teal-700">
                   {tr("practiceMode")}
                 </span>
                 <p className="text-sm font-black">
@@ -488,7 +496,7 @@ export default function VocabularyStudio({ allWords = [] }) {
 
               {/* HSK Level Quick Filter */}
               <div className="flex flex-wrap items-center gap-2 pt-1">
-                <span className="text-xs font-black text-slate-500 uppercase tracking-wider">
+                <span className="text-xs font-black text-slate-500 ">
                   {tr("level") || "Level"}:
                 </span>
                 <button

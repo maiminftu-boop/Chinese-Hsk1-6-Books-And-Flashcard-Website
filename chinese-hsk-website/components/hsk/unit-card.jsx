@@ -3,12 +3,10 @@
 import Link from "next/link";
 import { Localized } from "@/components/language/language-provider";
 import { Card, Pill, ProgressBar } from "@/components/ui/card";
-import { levelThemes } from "@/lib/data/design";
 import { usePersistentProgress } from "@/lib/progress/use-progress";
 import { hasWord } from "@/lib/progress/words";
 
 export default function UnitCard({ unit, isCustom = false }) {
-  const theme = levelThemes[unit.level];
   const { progress } = usePersistentProgress();
   const words = unit.words || [];
   const learnedSet = new Set(progress?.learnedWords || []);
@@ -28,15 +26,12 @@ export default function UnitCard({ unit, isCustom = false }) {
 
   return (
     <Card className="group relative overflow-hidden transition duration-300 hover:-translate-y-1 shadow-xs p-4 sm:p-6">
-      <div
-        className={`absolute inset-y-0 left-0 w-1.5 bg-gradient-to-b ${theme.accent}`}
-      />
       <div className="space-y-4 sm:space-y-5 pl-1.5 sm:pl-2">
         <div className="flex items-center justify-between gap-2 sm:gap-3">
           <Pill tone="blue">
             <Localized k="unit" /> {unit.id}
           </Pill>
-          <span className="text-xs font-black uppercase tracking-[0.16em] text-slate-400">
+          <span className="text-xs font-black text-slate-400">
             {unit.wordCount} <Localized k="words" />
           </span>
         </div>

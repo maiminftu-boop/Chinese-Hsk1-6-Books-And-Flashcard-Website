@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useMemo, useState } from "react";
 import FlashcardDeck from "@/components/flashcards/flashcard-deck";
 import { useLanguage } from "@/components/language/language-provider";
+import { Mascot } from "@/components/ui/mascot";
 import { loadCardsByKey } from "@/lib/data/load-cards";
 import { useFlashcardLabels } from "@/lib/i18n/flashcard-labels";
 import { usePersistentProgress } from "@/lib/progress/use-progress";
@@ -49,7 +50,7 @@ export default function ReviewView() {
         >
           ← {tr("flashcards")}
         </Link>
-        <h1 className="mt-2 text-3xl font-black tracking-tight text-slate-950 sm:text-4xl">
+        <h1 className="mt-2 text-3xl font-black text-slate-950 sm:text-4xl">
           {label("reviewTitle")}
         </h1>
         <p className="mt-2 max-w-xl text-slate-600">{label("reviewText")}</p>
@@ -64,7 +65,12 @@ export default function ReviewView() {
       ) : syncStatus === "loading" ? (
         <p className="text-slate-600">{label("loading")}</p>
       ) : (
-        <div className="space-y-4 rounded-2xl border border-slate-200 bg-white p-6 sm:p-8">
+        <div className="space-y-4 rounded-[2rem] border-2 border-slate-200 bg-white p-6 sm:p-8">
+          <Mascot
+            level={3}
+            mood={count ? "happy" : "sleep"}
+            className="size-28"
+          />
           <p className="text-xl font-black text-slate-950">
             {count
               ? label("dueCount", { n: dueKeys.length })
