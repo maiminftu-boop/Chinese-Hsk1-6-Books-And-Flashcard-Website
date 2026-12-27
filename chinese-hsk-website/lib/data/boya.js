@@ -1,5 +1,6 @@
 import faster1 from "@/source-data/boya/boya-faster-1.json";
 import faster2 from "@/source-data/boya/boya-faster-2.json";
+import sprint1 from "@/source-data/boya/boya-sprint-1.json";
 import starter2 from "@/source-data/boya/boya-starter-2.json";
 import { BOOKS } from "./courses";
 
@@ -10,6 +11,7 @@ const files = {
   "boya-starter-2": starter2,
   "boya-faster-1": faster1,
   "boya-faster-2": faster2,
+  "boya-sprint-1": sprint1,
 };
 
 export const BOYA_LEVEL = "boya";
