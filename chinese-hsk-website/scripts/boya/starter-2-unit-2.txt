@@ -1,0 +1,217 @@
+# 6|广告栏上贴着一个通知|A notice on the noticeboard|32
+@ 看通知|Reading a notice
+何静|马克，你看，食堂旁边围着很多人，发生什么事儿了？|Look, Mark, there’s a crowd next to the canteen. What’s happened?
+马克|不知道，咱们过去看看吧。|I don’t know. Let’s go over and see.
+何静|原来是广告栏上贴着一个新通知。前面人太多了，我看不见。|Oh, there’s a new notice on the noticeboard. There are too many people in front. I can’t see it.
+马克|我个子高，我来读。这是一个活动的通知：“十月二十五日，国际交流学院将组织学生去郊区参观。”|I’m tall. I’ll read it. It’s a notice about an activity: “On October 25, the School of International Exchange will take students to visit the suburbs.”
+何静|太好了！我来北京以后还没去过郊区呢。怎么参加？|Great! I haven’t been to the suburbs since I came to Beijing. How do we join?
+马克|带学生证去学院办公室报名，星期五以前都可以。|Take your student card to the school office and sign up any time before Friday.
+何静|还要办别的手续吗？要不要交钱？|Is there any other paperwork? Do we have to pay?
+马克|上面没写。办公室就在二楼，你上去问问吧。|It doesn’t say. The office is on the second floor. Go up and ask.
+何静|糟糕，学生证在宿舍里！我马上回宿舍去拿。|Oh no, my student card is in the dorm! I’ll go back and get it right away.
+马克|别着急，慢点儿走，我在楼下等你回来。|Don’t rush. Take your time. I’ll wait downstairs till you’re back.
+@ 比赛通知|Notice of a competition
+短文|通知|Notice
+短文|为了鼓励大家多做运动，学校将在下个月举办大学生篮球比赛。|To encourage everyone to exercise more, the university will hold a student basketball competition next month.
+短文|不管你打得好不好，只要对体育感兴趣，就可以积极报名。|It doesn’t matter how well you play. If you’re interested in sports, sign up!
+短文|报名时间：这个星期五下午两点到五点。|Sign-up time: this Friday, 2 p.m. to 5 p.m.
+短文|报名地点：三号楼一层，学生会体育部。|Sign-up place: Sports Department of the Student Union, first floor, Building 3.
+短文|希望同学们把这个消息告诉更多的朋友。|Please pass the news on to more of your friends.
+! 简单趋向补语 · 来 / 去 after a verb|35|V + 来 / 去；V + place + 来 / 去|来 shows movement towards the speaker, and 去 movement away. A place goes between the verb and 来 or 去.
+- 外面冷，你快进来吧。|It’s cold outside. Come on in.
+- 他已经回家去了。|He has already gone home.
+! 存在句（2） · There is something … on / in a place|36|place + V + 着 + num. + mw. + n.|This says what is in a place and in what state. The verb describes the position, such as 贴, 放, 站 or 坐.
+- 桌子上放着两本书。|There are two books lying on the table.
+- 门口站着几个学生。|There are some students standing at the door.
+! 为了 · In order to|36|为了 + purpose，…|为了 gives the purpose. It usually comes at the beginning of the sentence.
+- 为了学好汉语，他每天都听中文歌。|To learn Chinese well, he listens to Chinese songs every day.
+- 为了身体好，爷爷天天早上去公园跑步。|To stay healthy, Grandpa goes running in the park every morning.
+? t1|食堂旁边为什么围着很多人？|他们在看通知*|他们在买东西|他们在等车|“原来是广告栏上贴着一个新通知。”
+? t1|去郊区参观，要在哪儿报名？|学院办公室*|食堂旁边|学生宿舍|“带学生证去学院办公室报名。”
+? t1|何静为什么要回宿舍？|拿学生证*|拿钱|休息一下|“我马上回宿舍去拿。”
+? t2|学校为什么举办篮球比赛？|为了鼓励大家运动*|为了找新老师|为了请大家吃饭|“为了鼓励大家多做运动。”
+? t2|谁可以报名？|对体育感兴趣的学生*|打得最好的学生|个子高的学生|“只要对体育感兴趣，就可以积极报名。”
+? w|你等我一下，我＿＿就到。|马上*|积极|为了|马上 = right away.
+? w|墙上＿＿着一张中国地图。|贴*|读|办|贴 = stick, paste.
+? w|这儿的风景真美，每年都有很多人来＿＿。|参观*|组织|通知|参观 = visit a place.
+? w|出国留学要办很多＿＿。|手续*|活动|地点|手续 = procedures, paperwork.
+? w|爸爸妈妈常常＿＿我多交朋友。|鼓励*|发生|举办|鼓励 = encourage.
+? g|我在楼上，你快＿＿吧！|上来*|上去|下来|The speaker is upstairs, so the movement is up and towards the speaker.
+? g|＿＿买房子，他每天工作十个小时。|为了*|因为了|对|为了 = in order to.
+? g|哪个句子是对的？|床上躺着一只小猫。*|一只小猫床上躺着。|床上一只小猫躺着在。|place + V + 着 + thing or animal
+# 7|冰箱塞得满满的|The fridge is packed|39
+@ 在水果店|At the fruit shop
+林然|妈，您看，这些苹果大大的、红红的，多好啊！咱们买几斤吧！|Mum, look at these big red apples. Aren’t they lovely? Let’s buy a few jin!
+妈妈|别买了，家里的水果还没吃完呢。|Don’t. We haven’t finished the fruit at home yet.
+林然|家里只有橘子，那么酸，谁也不想吃。|There are only tangerines at home. They’re so sour that nobody wants them.
+妈妈|上个星期，是你说报上写着橘子维生素多，一定要买的。|Last week it was you who said the newspaper said tangerines were full of vitamins and we had to buy some.
+林然|我也不知道会那么酸啊！苹果是甜的，再说，多吃苹果不生病。|I didn’t know they’d be that sour! Apples are sweet. Besides, eating apples keeps you from getting ill.
+妈妈|你每次都这么说，结果一半都放坏了。吃完了再买吧。|You say that every time, and in the end half of it goes bad. Let’s finish what we have before buying more.
+林然|放在冰箱里就不会坏了！|It won’t go bad if we put it in the fridge!
+妈妈|冰箱早就塞得满满的了，你的饮料放了两层。|The fridge has been packed for ages. Your drinks take up two shelves.
+林然|哈哈，看来我该少买点儿饮料了。|Haha, looks like it’s time I bought fewer drinks.
+@ 猜一猜|Have a guess
+短文|老师让同学们猜一种动物。|The teacher asks the students to guess an animal.
+短文|它胖胖的，脸圆圆的，身上的毛有黑的，也有白的。|It’s chubby, with a round face, and its fur is black and white.
+短文|它的耳朵和四肢都是黑色的。|Its ears and legs are black.
+短文|最有意思的是它的黑眼圈，看起来像戴着一副大墨镜，可爱极了。|The funniest thing is the black rings round its eyes. It looks as if it’s wearing big sunglasses. It’s terribly cute.
+短文|它每天要吃十几个小时，最爱吃的食物是竹子。|It eats for more than ten hours a day, and its favourite food is bamboo.
+短文|你们猜出来了吗？没错，就是大熊猫！|Have you guessed? That’s right, it’s the giant panda!
+! 形容词重叠 · Doubled adjectives|42|A → AA (的)；AB → AABB (的)|Doubling an adjective makes a description more vivid and often shows that the speaker likes the thing. Don’t use 很 with it.
+- 妹妹的眼睛大大的，真好看。|My little sister has lovely big eyes.
+- 她把房间打扫得干干净净的。|She cleaned the room until it was spotless.
+! 再说 · Besides|42|reason 1，再说，reason 2|再说 adds one more reason. The first reason is usually the more important one.
+- 今天太晚了，再说外面还下着雨，明天再去吧。|It’s too late today, and besides, it’s raining. Let’s go tomorrow.
+- 这双鞋太小了，再说也不便宜。|These shoes are too small, and besides, they aren’t cheap.
+! V₁再V₂ · Do one thing, then another|42|V₁ + (完 / 了) + 再 + V₂|The second action waits until the first one is finished.
+- 你写完作业再看电视。|Finish your homework before you watch TV.
+- 等雨停了再走吧。|Let’s wait till the rain stops before we go.
+! 该……了 · It’s time to|43|(S) + 该 + V + 了|Use this to say that it’s time for something, or that something is due.
+- 都十一点了，该睡觉了。|It’s eleven already. Time for bed.
+- 你的头发太长了，该剪了。|Your hair is too long. It’s time to have it cut.
+? t1|家里现在有什么水果？|橘子*|苹果|没有水果|“家里只有橘子。”
+? t1|妈妈为什么不想买苹果？|水果还没吃完*|苹果太酸|没带钱|“家里的水果还没吃完呢。”
+? t1|冰箱里放着很多什么？|饮料*|苹果|竹子|“你的饮料放了两层。”
+? t2|大熊猫身上什么地方是黑色的？|耳朵和四肢*|脸|全身|“它的耳朵和四肢都是黑色的。”
+? t2|大熊猫最爱吃什么？|竹子*|水果|草|“最爱吃的食物是竹子。”
+? w|夏天的时候，牛奶要放在＿＿里。|冰箱*|竹子|报|冰箱 = fridge.
+? w|这个橘子太＿＿了，我不吃。|酸*|胖|满|酸 = sour.
+? w|外面阳光很强，他＿＿着墨镜出去了。|戴*|塞|猜|戴 = wear (glasses, a hat).
+? w|你＿＿一下，我手里有什么？|猜*|放|戴|猜 = guess.
+? w|小狗＿＿的毛是白色的。|身上*|耳朵|食物|身上 = on the body.
+? g|哪个句子是对的？|她的头发长长的。*|她的头发很长长的。|她的头发长长很。|A doubled adjective does not take 很.
+? g|我不想去看电影，今天太累了，＿＿那个电影我看过。|再说*|结果|看来|再说 adds another reason.
+? g|咱们吃了饭＿＿去吧，不着急。|再*|又|还|V₁ 了再 V₂: first eat, then go.
+? g|八点了，＿＿上课＿＿。|该……了*|都……了|是……的|该……了 = it’s time to.
+# 8|比赛很精彩|What a great match|45
+@ 足球比赛|A football match
+林然|马克、许安，今天的比赛怎么样？谁赢了？|Mark, Xu An, how was the match today? Who won?
+许安|比赛很精彩，不过我们没赢。|It was a great match, but we didn’t win.
+林然|啊？输了？几比几？|What? You lost? What was the score?
+许安|也没输。一比一，踢平了。|We didn’t lose either. One all. It was a draw.
+马克|都怪我！最后五分钟，我浪费了一次射门的机会。|It’s all my fault! In the last five minutes I wasted a chance to score.
+许安|你别这么说。那个球要是踢进去，当然好，可是谁都有踢不好的时候。|Don’t say that. It would have been great if that ball had gone in, but everyone misses sometimes.
+林然|对，能踢平就很厉害了！下一场的对手是谁？|Right, a draw is really good! Who’s your next opponent?
+马克|是数学学院的，星期三下午。听说他们从来没输过。|The School of Mathematics, on Wednesday afternoon. I hear they’ve never lost.
+林然|别怕，那天我和安娜一块儿去给你们加油！|Don’t worry. Anna and I will come together that day to cheer you on!
+许安|有你们加油，胜利一定是我们的！|With you cheering, victory will be ours!
+马克|好！我先回去洗澡，洗完澡咱们一起去吃饭。|Great! I’ll go back and take a shower first, and then we’ll all go and eat.
+@ 倒霉的早上|An unlucky morning
+短文|今天早上，手机响了三次，我都没听见。|This morning my phone rang three times, and I didn’t hear it.
+短文|醒了以后一看，都八点十分了，八点半有考试！|When I woke up and looked, it was already ten past eight, and I had an exam at half past!
+短文|我急忙从床上爬起来，穿上衣服就跑下楼去。|I scrambled out of bed, threw on my clothes and ran downstairs.
+短文|推出自行车一看，车没气了。我只好扔下它，跑到公共汽车站。|I pushed my bike out and saw that the tyres were flat. I had to leave it and run to the bus stop.
+短文|车上人特别多，我好不容易才挤上去，可是走了一站，前面就堵车了。|The bus was packed. I barely managed to squeeze on, but after one stop we hit a traffic jam.
+短文|我又急忙下来，叫了一辆出租车。没想到，出租车慢得像乌龟一样！|I hurried off again and called a taxi. To my surprise, the taxi was as slow as a tortoise!
+短文|我跑进教室的时候，老师笑着说：“你来得真早，考试是明天。”|When I ran into the classroom, the teacher smiled and said, “You’re very early. The exam is tomorrow.”
+! 复合趋向补语 · Two-part direction words|48|V + 上 / 下 / 进 / 出 / 回 / 过 / 起 + 来 / 去|The first part tells the direction, and 来 or 去 tells whether it’s towards or away from the speaker. A place goes before 来 or 去: 跑下楼去.
+- 小猫从树上跳下来了。|The kitten jumped down from the tree.
+- 老师走进教室来了。|The teacher walked into the classroom.
+! 一 + V，…… · One look, and …|49|一 + 看 / 听 / 问 / 尝，…|After one short action, the speaker finds out something new. It’s often 看, 听, 问 or 尝.
+- 我打开门一看，是我哥哥。|I opened the door, and there was my brother.
+- 我一问，才知道他已经回国了。|When I asked, I found out that he had already gone home.
+! 好不容易 / 好容易 · With great difficulty|49|好不容易 / 好容易 + 才 + V|Both forms mean the same: it was not easy at all. 才 usually follows.
+- 这本书我好不容易才买到。|I had a hard time getting this book.
+- 山太高了，我们好容易才爬上去。|The mountain was so high that we barely made it to the top.
+? t1|今天的比赛结果是什么？|一比一*|马克他们赢了|马克他们输了|“一比一，踢平了。”
+? t1|马克为什么说“都怪我”？|他浪费了一次机会*|他来晚了|他没参加比赛|“我浪费了一次射门的机会。”
+? t1|下一场比赛是什么时候？|星期三下午*|今天晚上|这个周末|“是数学学院的，星期三下午。”
+? t2|他为什么没骑自行车？|车没气了*|车丢了|下雨了|“推出自行车一看，车没气了。”
+? t2|考试是哪一天？|明天*|今天|昨天|老师说：“考试是明天。”
+? w|这次比赛我们二比一，＿＿了！|赢*|输|平|二比一 in our favour: 赢 = win.
+? w|昨天的晚会非常＿＿，大家都很喜欢。|精彩*|急忙|浪费|精彩 = wonderful.
+? w|水很重要，不要＿＿。|浪费*|加油|胜利|浪费 = waste.
+? w|手机＿＿了，快接电话。|响*|醒|推|响 = ring.
+? w|他听到这个消息，＿＿跑回家去了。|急忙*|一块儿|厉害|急忙 = in a hurry.
+? g|妈妈在楼上，孩子跑＿＿找妈妈了。|上去*|下来|出来|The child goes up, away from the speaker.
+? g|这个电影的票，我＿＿才买到。|好不容易*|很容易|不好容易|好不容易才 = with great difficulty.
+? g|我打开门＿＿，是我的老同学。|一看*|看一|看见一|一 + 看: one look, and the speaker finds out who it is.
+# 9|我进不去了|I can’t get in|52
+@ 腿怎么了|What happened to your leg?
+安娜|马克，你的腿怎么了？走路一拐一拐的。|Mark, what happened to your leg? You’re limping.
+马克|别提了，都是因为一把钥匙。|Don’t ask. It’s all because of a key.
+安娜|钥匙？怎么回事儿？|A key? What happened?
+马克|昨天我出门的时候忘了带钥匙，下午回来，进不去了。|I forgot my key when I went out yesterday. When I came back in the afternoon, I couldn’t get in.
+安娜|你怎么不等同屋回来呢？|Why didn’t you wait for your roommate?
+马克|四点有考试，我的学生证在房间里，等同屋就来不及了。|I had an exam at four, and my student card was in the room. If I’d waited, I wouldn’t have made it.
+安娜|那你是怎么进去的？你们不是住三层吗？|So how did you get in? Don’t you live on the third floor?
+马克|隔壁是水房，两个窗户离得很近，我从水房的窗户爬过去的。|The washroom is next door, and the two windows are very close, so I climbed across from the washroom window.
+安娜|从三层的窗户爬？太危险了！|Climbing from a third-floor window? That’s so dangerous!
+马克|爬得还挺顺利的，可是往房间里跳的时候，一下子摔倒了。|The climb went quite smoothly, but when I jumped into the room, I fell over.
+安娜|以后千万别这么做了！钥匙忘了，可以找楼下的服务员开门。|Never do that again! If you forget your key, you can ask the staff downstairs to open the door.
+马克|我现在知道了。你看，我的腿都变成这样了，考试也没考好！|I know that now. Look what’s become of my leg, and I didn’t do well in the exam either!
+@ 墙上的“钉子”|The “nail” on the wall
+短文|老张眼睛近视，不戴眼镜就看不清楚东西。|Lao Zhang is short-sighted. Without his glasses he can’t see things clearly.
+短文|一天晚上，他脱下衣服，想往墙上的钉子上挂，可是衣服一下子就掉在了地上。|One evening he took off his coat and went to hang it on a nail in the wall, but it dropped straight to the floor.
+短文|他走过去一看，哪儿有钉子啊，是一只苍蝇！苍蝇立刻飞走了。|He walked over to look. There was no nail. It was a fly! It flew away at once.
+短文|睡觉以后，一只蚊子在他耳朵旁边飞来飞去，他怎么也睡不着{zháo}。|After he went to bed, a mosquito kept flying round his ears, and he just couldn’t get to sleep.
+短文|过了一会儿，他看见蚊子落在墙上不动了，就轻轻地爬起来。|After a while he saw the mosquito land on the wall and stay still, so he got up very quietly.
+短文|他一巴掌打下去，突然感到手很疼。|He slapped it hard, and suddenly felt a sharp pain in his hand.
+短文|开灯一看，这次不是蚊子，真的是一个钉子！|He turned on the light and looked. This time it wasn’t a mosquito. It really was a nail!
+! 可能补语 · Can and can’t: V得 / V不|55|V + 得 / 不 + result or direction|Put 得 or 不 in the middle to say that a result can or can’t be reached. For “can’t”, use V不…, not 不能 V….
+- 老师说得很慢，我听得懂。|The teacher speaks slowly, so I can understand.
+- 作业太多了，今天写不完。|There’s too much homework. I can’t finish it today.
+! 往 · Towards|55|往 + direction / place + V|往 comes before the verb and shows which way the action goes.
+- 往前走，到路口往左拐。|Go straight on, and turn left at the crossroads.
+- 别往窗户外面扔东西。|Don’t throw things out of the window.
+! V来V去 · Back and forth|55|V + 来 + V + 去|The same action is repeated many times, often without a clear result.
+- 孩子们在操场上跑来跑去。|The children are running back and forth on the sports ground.
+- 我想来想去，还是不知道送什么礼物。|I’ve thought and thought, and I still don’t know what present to give.
+? t1|马克昨天为什么进不去房间？|忘了带钥匙*|钥匙丢了|门坏了|“我出门的时候忘了带钥匙。”
+? t1|马克是从哪儿爬进房间的？|水房的窗户*|楼下的窗户|同屋的窗户|“我从水房的窗户爬过去的。”
+? t1|马克的腿是什么时候摔的？|往房间里跳的时候*|爬窗户以前|考试的时候|“往房间里跳的时候，一下子摔倒了。”
+? t2|老张的衣服为什么掉在地上？|那不是钉子，是苍蝇*|钉子太小了|衣服太重了|“哪儿有钉子啊，是一只苍蝇！”
+? t2|老张的手为什么疼？|他打到了钉子*|蚊子咬了他|他摔倒了|“这次不是蚊子，真的是一个钉子！”
+? w|我住在二＿＿，不用坐电梯。|层*|只|往|层 = floor, storey.
+? w|孩子一个人在河边玩儿很＿＿。|危险*|清楚|近视|危险 = dangerous.
+? w|火车还有五分钟就开了，＿＿了！|来不及*|变成|立刻|来不及 = not enough time.
+? w|进房间的时候要＿＿鞋。|脱*|挂|掉|脱 = take off.
+? w|刚才还是晴天，＿＿就下雨了。|突然*|清楚|轻|突然 = suddenly.
+? g|你说得太快了，我听＿＿懂。|不*|没|得不|V 不 + result = can’t.
+? g|去图书馆，＿＿东走五分钟就到。|往*|离|比|往 + direction + verb.
+? g|小鸟在天上飞＿＿飞＿＿。|来……去……*|上……下……去|去……来……|V 来 V 去 = back and forth.
+? g|门开着，我们＿＿。|进得去*|进不去|不进得去|The door is open, so we can get in: 进得去.
+# 10|山上的风景美极了|The view from the mountain is beautiful|58
+@ 去农村旅行|A trip to the countryside
+许安|何静，上周末你们去农村玩儿得怎么样？|He Jing, how was your trip to the countryside last weekend?
+何静|太有意思了！我们先参观了一所敬老院，给老人们唱了几首歌。|It was so much fun! First we visited a home for the elderly and sang some songs for the old people.
+许安|然后呢？|And then?
+何静|后来又去了一所幼儿园，跟孩子们一起做游戏，中午在农民家里吃饭。|Later we went to a nursery school and played games with the children. We had lunch at a farmer’s home.
+许安|农民家的饭一定很好吃。下午去哪儿了？|The food there must have been delicious. Where did you go in the afternoon?
+何静|去爬附近的一座山。听说是那个地区最高的，有八百多米。|We climbed a mountain nearby. They say it’s the highest in the region, over eight hundred metres.
+许安|八百多米？你爬得上去吗？|Over eight hundred metres? Could you make it to the top?
+何静|开始爬不动，后来朋友们一直鼓励我，我好不容易才爬了上去。|At first I couldn’t keep going, but my friends kept encouraging me, and I finally made it.
+许安|山上的风景怎么样？|What was the view like from the top?
+何静|美极了！天上飘着白白的云，山下是绿绿的草地，小鸟飞来飞去，像一幅画儿一样。|Beautiful! White clouds drifted in the sky, green grass lay below, and birds flew about. It was like a painting.
+许安|听你这么一说，我真后悔那天没去。|Hearing you say that, I really regret not going that day.
+何静|别后悔，我照了很多相片，明天拿来给你看。|Don’t worry. I took lots of photos. I’ll bring them for you to see tomorrow.
+@ 一张长城的相片|A photo of the Great Wall
+短文|安娜的桌子上放着一张相片，是去年秋天在长城照的。|On Anna’s desk there is a photo taken at the Great Wall last autumn.
+短文|那天阳光灿烂，天蓝蓝的，一点儿云也没有。|It was a day of bright sunshine, with a blue sky and not a cloud in sight.
+短文|古老的长城卧在山峰上，有的地方高，有的地方低，朝很远的地方延伸过去，像一条巨龙，雄伟极了。|The ancient Great Wall lies along the mountain peaks, high in some places and low in others, stretching far into the distance like a giant dragon. It’s magnificent.
+短文|安娜站在最高的地方，笑得很开心，右手的食指和中指摆成一个“V”字。|Anna is standing at the highest point with a big smile, the index and middle fingers of her right hand making a “V”.
+短文|她穿着一件白色的T恤衫，上面有一行{háng}红色的字：“我登上了长城！”|She’s wearing a white T-shirt with a line of red words on it: “I climbed the Great Wall!”
+短文|每次学习累了，她就看看这张相片，然后对自己说：“加油，长城都爬上去了，汉语也一定学得会！”|Whenever she’s tired of studying, she looks at the photo and tells herself, “Come on! You climbed the Great Wall, so you can learn Chinese too!”
+! 单元小结：趋向和可能 · Review: directions and “can / can’t”|61|V + (上 / 进 / 起 …) + 来 / 去；V + 得 / 不 + …；往 + place + V|Lessons 6, 8 and 9: add 来 or 去 for direction, and put 得 or 不 in the middle for “can” or “can’t”.
+- 山不高，我们都爬得上去。|The mountain isn’t high. We can all climb it.
+- 他往山下看了看，就走下去了。|He looked down the mountain and then walked down.
+! 单元小结：描写 · Review: describing|61|place + V + 着 + n.；AA 的 / AABB 的；V 来 V 去|Lessons 6, 7 and 9: these patterns describe what a place, a person or an action looks like.
+- 墙上挂着一幅画儿，颜色淡淡的。|A painting in soft colours is hanging on the wall.
+- 小鸟在树上跳来跳去。|The little birds are hopping about in the tree.
+! 单元小结：先后和理由 · Review: order and reasons|61|V₁ 再 V₂ / 该……了 / 为了 / 再说 / 一 V，…… / 好不容易才|These patterns from Lessons 6 to 8 say what comes next, why you do something, or what happened in the end.
+- 为了照相片，他好不容易才爬到山上。|He struggled up the mountain to take photos.
+- 天黑了，该回家了，明天再来吧。|It’s dark. It’s time to go home. Let’s come back tomorrow.
+? t1|他们中午在哪儿吃饭？|农民家里*|敬老院|幼儿园|“中午在农民家里吃饭。”
+? t1|那座山有多高？|八百多米*|一百多米|八千米|“有八百多米。”
+? t1|许安后悔什么？|没跟大家一起去*|没照相片|没爬上去|“我真后悔那天没去。”
+? t2|安娜的相片是在哪儿照的？|长城*|农村|公园|“是去年秋天在长城照的。”
+? t2|长城看起来像什么？|一条巨龙*|一幅画儿|一条河流|“像一条巨龙，雄伟极了。”
+? w|春天到了，＿＿绿了，花也开了。|草*|云|鸟|草 = grass.
+? w|我没听妈妈的话，现在很＿＿。|后悔*|开心|灿烂|后悔 = regret.
+? w|学校＿＿有一家很大的超市。|附近*|后来|上面|附近 = nearby.
+? w|这是一＿＿有名的小学。|所*|幅|行|所 is the measure word for schools.
+? w|长城非常＿＿。|雄伟*|开心|低|雄伟 = grand, imposing.
+? g|山太高了，我爬＿＿上去。|不*|得|没|V 不 + direction = can’t.
+? g|＿＿看日出，我们四点就起床了。|为了*|再说|后来|为了 gives the purpose.
+? g|不早了，咱们＿＿回去＿＿。|该……了*|是……的|像……一样|该……了 = it’s time to.
+? g|教室的墙上＿＿一幅画儿。|挂着*|挂来|挂上去|place + V + 着 + thing.

@@ -21,7 +21,7 @@ for ln in open(f'{book}-words.txt'):
     if ln.startswith('#'): n=int(ln[1:]); WORDS[n]=[]
     elif ln: p=ln.split('|'); assert len(p)==4,ln; WORDS[n].append(p)
 W={n:[w[0] for w in v] for n,v in WORDS.items()}
-NAME={'林然':'Lín Rán','许安':'Xǔ Ān','许宁':'Xǔ Níng','马克':'Mǎkè','安娜':'Ānnà','何静':'Hé Jìng','高明':'Gāo Míng','方华':'Fāng Huá','乐乐':'Lèle','天天':'Tiāntiān','小天':'Xiǎo Tiān','服务员':'Fúwùyuán','司机':'Sījī','陈老师':'Chén lǎoshī','同学':'Tóngxué','老张':'Lǎo Zhāng','赵阳':'Zhào Yáng','李梅':'Lǐ Méi','饲养员':'Sìyǎngyuán','妈妈':'Māma','许爸爸':'Xǔ bàba','许妈妈':'Xǔ māma','大家':'Dàjiā','小王':'Xiǎo Wáng','短文':'Duǎnwén','警察':'Jǐngchá','工作人员':'Gōngzuò rényuán','老师':'Lǎoshī','房东':'Fángdōng','路人':'Lùrén','李阿姨':'Lǐ āyí','经理':'Jīnglǐ','护士':'Hùshi','售货员':'Shòuhuòyuán','广播员':'Guǎngbōyuán'}
+NAME={'林然':'Lín Rán','许安':'Xǔ Ān','许宁':'Xǔ Níng','马克':'Mǎkè','安娜':'Ānnà','何静':'Hé Jìng','高明':'Gāo Míng','方华':'Fāng Huá','乐乐':'Lèle','天天':'Tiāntiān','小天':'Xiǎo Tiān','服务员':'Fúwùyuán','司机':'Sījī','陈老师':'Chén lǎoshī','同学':'Tóngxué','老张':'Lǎo Zhāng','赵阳':'Zhào Yáng','李梅':'Lǐ Méi','饲养员':'Sìyǎngyuán','妈妈':'Māma','许爸爸':'Xǔ bàba','许妈妈':'Xǔ māma','大家':'Dàjiā','小王':'Xiǎo Wáng','短文':'Duǎnwén','警察':'Jǐngchá','工作人员':'Gōngzuò rényuán','工人':'Gōngrén','画家':'Huàjiā','老师':'Lǎoshī','房东':'Fángdōng','路人':'Lùrén','李阿姨':'Lǐ āyí','经理':'Jīnglǐ','护士':'Hùshi','售货员':'Shòuhuòyuán','广播员':'Guǎngbōyuán'}
 PY={}
 for l in (1,2,3,4):
     for w in hs[l]:
@@ -89,7 +89,8 @@ def py(s):
     r=re.sub(r'\s+([,.?!:;”)])',r'\1',r); r=re.sub(r'\s+',' ',r).strip()
     r=re.sub(r'《\s*(.)',lambda m:'《'+m[1].upper(),r); r=re.sub(r'\s+》','》',r); r=re.sub(r'\b([AB]: )(.)',lambda m:m[1]+m[2].upper(),r)
     r=re.sub(r'\bdì (yī|èr|sān|sì|wǔ|liù|qī|bā|jiǔ|shí)\b',r'dì-\1',r)
-    r=re.sub(r'(^|[.?!…] |: “|^“)([a-zāáǎàēéěèīíǐìōóǒò])',lambda m:m[1]+m[2].upper(),r)
+    r=re.sub(r'(^|[.?!…] |: “|^“|[.?!…]”? “)([a-zāáǎàēéěèīíǐìōóǒòǹ])',lambda m:m[1]+m[2].upper(),r)
+    r=re.sub(r'\s*‘\s*',' ‘',r); r=re.sub(r'\s*’(\s+|(?=[,.!?”]))',r'’\1',r)
     r=r.replace(' · ','·')
     return r
 clean=lambda s:re.sub(r'\{[^}]*\}','',s)

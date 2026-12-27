@@ -1,0 +1,219 @@
+# 11|西红柿炒鸡蛋|Scrambled eggs with tomatoes|64
+@ 学做菜|Learning to cook
+马克|林然，我在食堂常吃西红柿炒鸡蛋，可是自己不会做。你教我好吗？|Lin Ran, I often have scrambled eggs with tomatoes at the canteen, but I can’t make them myself. Will you teach me?
+林然|没问题，这是最简单的家常菜。|No problem. It’s the simplest home-style dish.
+马克|家常菜？是不是饭馆里没有的菜？|Home-style? Do you mean dishes that restaurants don’t have?
+林然|不是，家常菜就是普通人在家里常做的菜，又便宜又好吃。|No, a home-style dish is something ordinary families often cook. It’s both cheap and tasty.
+马克|好，那我先做什么？|OK, what do I do first?
+林然|先把西红柿洗干净，切成小块儿。我来打鸡蛋，用筷子搅拌均匀。|Wash the tomatoes first and cut them into small pieces. I’ll beat the eggs and mix them well with chopsticks.
+马克|切好了！下面是不是该把火点着了？|Done! Is it time to light the stove now?
+林然|对。把锅放在火上，倒点儿油，先炒鸡蛋，再炒西红柿。|Yes. Put the wok on the heat and pour in some oil. Fry the eggs first, then the tomatoes.
+马克|西红柿炒熟了，要不要加白糖？|The tomatoes are cooked. Should I add sugar?
+林然|加一点儿，把鸡蛋也放进去，最后放盐。好了，你尝尝！|Add a little, put the eggs back in as well, and add the salt last. There, have a taste!
+马克|嗯{ǹg}，闻起来真香，吃起来也不错！就是颜色没有食堂的好看。|Mm, it smells great and tastes good too! It just doesn’t look as nice as the canteen’s.
+林然|中国菜的特点就是这样，看起来简单，做起来不简单。多做几次就好了。|That’s how Chinese cooking is. It looks simple, but it isn’t simple to do. You’ll get better with practice.
+@ 一张菜谱|A recipe
+短文|西红柿炒鸡蛋（两个人吃）|Scrambled eggs with tomatoes (serves two)
+短文|原料：西红柿三百克，鸡蛋三个，油三十克，白糖十克，盐四克，淀粉五克，水一点儿。|Ingredients: 300 g tomatoes, 3 eggs, 30 g oil, 10 g sugar, 4 g salt, 5 g starch, a little water.
+短文|做法：第一，把西红柿洗干净切成块儿，把鸡蛋打到碗里搅拌均匀。|Method: First, wash the tomatoes and cut them into pieces. Break the eggs into a bowl and beat them well.
+短文|第二，把油倒进锅里，油热以后把鸡蛋炒熟，拿出来。|Second, pour the oil into the wok. When it is hot, cook the eggs and take them out.
+短文|第三，把西红柿放进锅里炒，开锅以后放鸡蛋、白糖和盐，再迅速加进水和淀粉，搅拌几下就可以了。|Third, fry the tomatoes in the wok. When they bubble, add the eggs, sugar and salt, quickly add the water and starch, and give it a few stirs.
+短文|特点：有点儿甜，有点儿咸，可口又有营养，颜色也很丰富。|Features: a little sweet, a little salty, tasty and nutritious, and full of colour.
+! 就是 · That is; it’s just that|67|A 就是 B；…，就是 + small problem|就是 can explain what something is. After praise, it can also bring in one small problem in a mild way.
+- 我说的那个人就是他。|He is the person I was talking about.
+- 这件衣服很漂亮，就是贵了点儿。|This jacket is lovely. It’s just a bit expensive.
+! 又……又…… · Both … and|68|又 + adj. / V + 又 + adj. / V|Two qualities or actions are true at the same time. The two usually are both good or both bad.
+- 这个房间又大又干净。|This room is both big and clean.
+- 孩子们又唱又跳，非常开心。|The children sang and danced and had a great time.
+! “把”字句（1） · 把 sentences (1)|68|S + 把 + O + V + 在 / 到 / 进 / 给 / 成 + …；S + 把 + O + V + result|Use 把 to say what happens to a thing: where it goes, or how it changes. The verb can’t stand alone. Something must follow it.
+- 请把书放在桌子上。|Please put the book on the table.
+- 我把衣服洗干净了。|I’ve washed the clothes clean.
+! V起来 · When you look at it, eat it …|68|V + 起来 + adj.|This gives an opinion based on doing something, such as 看起来, 听起来, 吃起来 or 说起来.
+- 这个手机用起来很方便。|This phone is easy to use.
+- 汉字写起来有点儿难。|Chinese characters are a bit hard to write.
+? t1|“家常菜”是什么意思？|家里常做的菜*|饭馆的名菜|没吃过的菜|“家常菜就是普通人在家里常做的菜。”
+? t1|林然教马克先炒什么？|鸡蛋*|西红柿|白糖|“先炒鸡蛋，再炒西红柿。”
+? t1|马克觉得哪儿不好？|颜色不太好看*|不好吃|太咸了|“就是颜色没有食堂的好看。”
+? t2|做这个菜要几个鸡蛋？|三个*|五个|十个|“鸡蛋三个。”
+? t2|什么时候放盐？|开锅以后*|切西红柿的时候|油热以前|“开锅以后放鸡蛋、白糖和盐。”
+? w|这个汤太＿＿了，你放了多少盐？|咸*|香|熟|咸 = salty.
+? w|牛奶很有＿＿，孩子应该多喝。|营养*|原料|做法|营养 = nutrition.
+? w|我不会用＿＿，请给我一个勺子。|筷子*|锅|油|筷子 = chopsticks.
+? w|你＿＿一＿＿，这花真香！|闻……闻*|切……切|加……加|闻 = smell.
+? w|鱼还没＿＿，再等五分钟。|熟*|咸|香|熟 = cooked.
+? g|哪个句子是对的？|我把书放在桌子上了。*|我把书放。|我放把书在桌子上了。|After 把 + object + verb there must be a place or a result.
+? g|这双鞋穿＿＿很舒服。|起来*|出来|过来|V 起来 + adjective gives an opinion.
+? g|这家餐厅不错，＿＿有点儿远。|就是*|又|把|就是 brings in one small problem.
+? g|他的女朋友＿＿聪明＿＿漂亮。|又……又……*|就……就……|把……把……|又 … 又 … = both … and ….
+# 12|搬家|Moving house|72
+@ 搬家公司来了|The movers are here
+安娜|师傅，劳驾，请把这些纸箱子搬到那个房间里。|Excuse me, sir, could you move these cardboard boxes into that room?
+工人|好。箱子上写着号码，要按顺序放吗？|Sure. There are numbers on the boxes. Should I put them in order?
+安娜|对，请不要把顺序弄乱了，我好找东西。|Yes, please don’t mix up the order, so that I can find things easily.
+工人|这张桌子放在哪儿？|Where does this table go?
+安娜|放在窗户旁边吧。小心点儿，桌子很重，别把墙碰坏了。|By the window, please. Be careful. It’s heavy, so don’t damage the wall.
+工人|没事儿，我们天天搬。您看，都搬完了。|Don’t worry, we do this every day. Look, everything’s in.
+安娜|太快了！你们辛苦了，喝杯水再走吧。|That was quick! Thanks for your hard work. Have some water before you go.
+@ 给保洁公司打电话|Calling the cleaning company
+工作人员|您好，这里是保洁公司，很高兴为您服务。|Hello, this is the cleaning company. How may I help you?
+安娜|你好，我今天刚搬家，地上又脏又乱，想请人来打扫。|Hello. I moved in today, and the floor is dirty and messy. I’d like someone to come and clean.
+工作人员|没问题。请问您贵姓？|No problem. May I have your surname?
+安娜|免贵，我是外国人，就叫安娜。|Please, no need to be so formal. I’m a foreigner. Just call me Anna.
+工作人员|安娜女士，请把您的姓名、地址和电话号码发给我们。|Ms Anna, please send us your full name, address and phone number.
+安娜|好的，我住在南山小区五号楼一单元八零二。你们上午九点能来吗？|OK. I live in Nanshan Community, Building 5, Unit 1, Room 802. Can you come at nine in the morning?
+工作人员|可以，明天上午九点见！|Yes. See you at nine tomorrow morning!
+@ 安娜的新家|Anna’s new home
+短文|为了找房子，安娜看了十几个地方，最后看中了南山小区的一套公寓。|To find a place, Anna looked at more than ten flats. In the end she settled on an apartment in Nanshan Community.
+短文|小区里的居民大部分是中国人，大家都很热情。|Most of the residents are Chinese, and everyone is friendly.
+短文|小区南边有一个公园，早上有人跑步，下午有老人下棋。|South of the community is a park. People run there in the morning, and old people play chess in the afternoon.
+短文|北边是地铁站，坐两站就到学校；东边还有一家大超市。|To the north is an underground station, two stops from school, and to the east there is a big supermarket.
+短文|虽然房子在八层，但是有电梯，从窗户往外看，能看到很远的山。|Although the flat is on the eighth floor, there is a lift, and from the window you can see mountains far away.
+短文|安娜对这儿的条件非常满意。她认为，虽然房租比宿舍贵，但是每天都能说汉语，花这些钱很值得。|Anna is very satisfied with the conditions here. She thinks that although the rent is higher than the dorm, being able to speak Chinese every day makes it worth the money.
+! “把”字句（2） · 把 sentences (2)|75|不要 / 别 / 没 / 想 / 应该 + 把 + O + V + …|Words like 不要, 别, 没, 想, 应该 and 能 go before 把, not before the verb.
+- 我还没把作业写完。|I haven’t finished my homework yet.
+- 你应该把这件事告诉妈妈。|You should tell Mum about this.
+! 虽然……但是…… · Although|75|虽然 …，但是 …|Chinese uses both words together, while English uses only one of “although” and “but”. The main point comes after 但是.
+- 虽然下雨了，但是他还是去跑步了。|Although it was raining, he still went for a run.
+- 他虽然很忙，但是每天都给家里打电话。|Although he is busy, he calls home every day.
+? t1|箱子应该怎么放？|按号码的顺序放*|放在桌子上|放在窗户旁边|“对，请不要把顺序弄乱了。”
+? t1|安娜为什么说“小心点儿”？|桌子很重*|箱子坏了|地上有水|“桌子很重，别把墙碰坏了。”
+? t2|安娜为什么给保洁公司打电话？|想请人打扫*|想搬家|想租房子|“想请人来打扫。”
+? t2|保洁公司什么时候来？|明天上午*|今天下午|明天下午|“明天上午九点见！”
+? t3|小区的南边有什么？|公园*|地铁站|超市|“小区南边有一个公园。”
+? t3|安娜为什么觉得花钱值得？|每天能说汉语*|房租很便宜|房子很大|“每天都能说汉语，花这些钱很值得。”
+? w|这个箱子太＿＿了，我一个人搬不动。|重*|乱|满意|重 = heavy.
+? w|请写上您的＿＿，我们好把东西送过去。|地址*|顺序|条件|地址 = address.
+? w|孩子的房间很＿＿，衣服都在地上。|乱*|辛苦|小心|乱 = messy.
+? w|A：您＿＿？B：免贵，姓王。|贵姓*|姓名|服务|贵姓 is the polite way to ask a surname.
+? w|过马路的时候要＿＿。|小心*|满意|服务|小心 = be careful.
+? g|哪个句子是对的？|别把杯子弄坏了。*|把杯子别弄坏了。|把别杯子弄坏了。|别 goes before 把.
+? g|＿＿这个菜看起来不好看，＿＿很好吃。|虽然……但是……*|因为……所以……|又……又……|虽然 … 但是 … = although ….
+? g|他＿＿把药吃了，所以病还没好。|没*|别|不要|没 goes before 把 for something that did not happen.
+# 13|一封信|A letter|78
+@ 安娜给陈老师的信|Anna’s letter to her teacher
+短文|陈老师：您好！|Dear Ms Chen, hello!
+短文|您上个月写的那封信我收到了，非常高兴。我搬家、考试，太忙了，今天才给您回信，请您原谅。您和同学们一切都好吧？|I received the letter you wrote last month, and it made me very happy. With moving house and exams, I’ve been so busy that I’m only replying today. Please forgive me. I hope all is well with you and my classmates.
+短文|转眼我来北京已经八个月了。去年刚到的时候，我只会说“你好”和“谢谢”，去商店买东西都听不懂，晚上常常一个人难过。|In the blink of an eye, I’ve been in Beijing for eight months. When I first arrived last year, I could only say “hello” and “thank you”. I couldn’t even understand people in the shops, and I was often sad and alone at night.
+短文|以前我没学过简化字，上课的时候，老师写的字我三分之二都不认识。|I had never studied simplified characters, so I couldn’t read two-thirds of what the teacher wrote in class.
+短文|现在好多了。我每天坚持跟中国同学进行半个小时的会话，听力有了一定程度的提高，老师说的话，我能听懂百分之八十。|Things are much better now. Every day I have half an hour of conversation with Chinese classmates. My listening has improved to a certain degree, and I can understand eighty per cent of what the teacher says.
+短文|我还交了很多朋友，不但有中国人，而且有来自世界各地的留学生。我们互相帮助，像一家人一样。|I’ve also made many friends, not only Chinese but also international students from all over the world. We help each other like a family.
+@ 生活和打算|Life and plans
+短文|我也基本习惯了这儿的生活。以前我看不懂菜单，每次都点一样的菜；现在我越来越喜欢吃中餐，还学会了做几个地道的中国菜。|I’ve basically got used to life here too. I used to be unable to read the menu and ordered the same dish every time. Now I like Chinese food more and more, and I’ve learned to cook a few authentic Chinese dishes.
+短文|等我回国，一定做给您尝尝。|When I’m back home, I’ll make them for you to try.
+短文|我来中国以前，打算今年七月就回去。可是我发现，中国文化太丰富了，我了解得还太少。|Before I came to China, I planned to go back in July this year. But I’ve found that Chinese culture is so rich, and I know too little about it.
+短文|所以我决定把学习的时间延长一年，明年夏天再回国。|So I’ve decided to extend my studies by a year and go home next summer.
+短文|我想，将来我要找一份能用汉语的工作，当老师或者在中国公司上班都可以。|In the future I’d like to find a job where I can use Chinese. I could be a teacher or work for a Chinese company.
+短文|北京的春天越来越暖和了，有机会您也来看看吧！祝您身体健康，工作顺利！|Spring in Beijing is getting warmer and warmer. Do come and visit if you get the chance! I wish you good health and success in your work!
+短文|您的学生：安娜，三月二十日|Your student, Anna, March 20
+! 不但……而且…… · Not only … but also|81|S + 不但 …，而且 / 也 / 还 …；不但 A …，而且 B 也 …|When both parts have the same subject, the subject goes before 不但. When the subjects differ, 不但 goes before the first one.
+- 她不但会说汉语，而且说得很流利。|She not only speaks Chinese but speaks it fluently.
+- 不但孩子喜欢这个动画片，大人也喜欢。|Not only children but adults like this cartoon too.
+! 越来越 · More and more|81|S + 越来越 + adj. / V (+ 了)|The degree changes as time goes by. Don’t use 很 or 非常 after 越来越.
+- 天气越来越冷了。|It’s getting colder and colder.
+- 我越来越喜欢北京。|I like Beijing more and more.
+! 小数、分数和百分数 · Decimals, fractions and percentages|81|0.5 零点五；¾ 四分之三；60% 百分之六十|Say the bottom number first in a fraction: 四分之三 is “three of four parts”. For percentages, start with 百分之.
+- 我们班三分之一的同学是女生。|One-third of our class are girls.
+- 这本书我看了百分之五十。|I’ve read fifty per cent of this book.
+! V过 · Have done before|82|V + 过 (+ O)；没 (有) + V + 过 (+ O)|过 talks about experience: you have done something at least once. In the negative, use 没 and keep 过.
+- 你吃过北京烤鸭吗？|Have you ever eaten Peking duck?
+- 我没坐过飞机。|I’ve never been on a plane.
+? t1|安娜为什么今天才回信？|最近太忙了*|没收到信|不会写汉字|“我搬家、考试，太忙了。”
+? t1|安娜刚来的时候怎么样？|常常难过*|有很多朋友|什么都听得懂|“晚上常常一个人难过。”
+? t1|现在老师说的话，安娜能听懂多少？|百分之八十*|三分之二|一半|“我能听懂百分之八十。”
+? t2|安娜打算什么时候回国？|明年夏天*|今年七月|三月二十日|“明年夏天再回国。”
+? t2|安娜为什么延长学习时间？|想多了解中国文化*|考试没考好|不想回家|“中国文化太丰富了，我了解得还太少。”
+? w|我昨天＿＿了一封朋友的信。|收到*|原谅|延长|收到 = receive.
+? w|同学们应该＿＿帮助。|互相*|一切|将来|互相 = each other.
+? w|对不起，我来晚了，请＿＿！|原谅*|了解|进行|原谅 = forgive.
+? w|我想多＿＿一点儿中国历史。|了解*|收到|提高|了解 = find out about, understand.
+? w|这家饭馆的四川菜很＿＿。|地道*|健康|难过|地道 = authentic.
+? g|他＿＿会唱歌，＿＿会跳舞。|不但……而且……*|虽然……但是……|因为……所以……|不但 … 而且 … = not only … but also ….
+? g|我没去＿＿上海，很想去看看。|过*|了|着|没 + V + 过: never done before.
+? g|哪个句子是对的？|他的汉语越来越好了。*|他的汉语越来越很好。|他的汉语很越来越好。|很 cannot go with 越来越.
+? g|“四分之一”是多少？|25%*|40%|14%|四分之一 = one part out of four.
+# 14|成功需要多长时间|How long does success take?|85
+@ 采访一位画家|Talking to a painter
+许安|老师，祝贺您在这次美术比赛中得{dé}了大奖，现在您是有名的画家了！|Congratulations on winning the top prize in this art competition! You’re a famous painter now!
+画家|谢谢！我自己也没想到。|Thank you! I didn’t expect it myself.
+许安|很多人以为，成功是一件特别难的事情。您觉得呢？|Many people think success is a terribly hard thing. What do you think?
+画家|其实不是。只要每天坚持做一点儿，理想就能实现。|Actually, it isn’t. As long as you keep doing a little every day, your dream can come true.
+许安|您是什么时候对画画儿产生兴趣的？|When did you become interested in painting?
+画家|小时候。有一次我生病了，不能出去玩儿，妈妈给我买了一支画笔。|When I was little. Once I was ill and couldn’t go out to play, and my mum bought me a paintbrush.
+许安|从那时候开始，您就天天画吗？|Did you paint every day from then on?
+画家|差不多，每天一个小时。不过高中三年级要考大学，我暂时停止了一年。|More or less, an hour a day. But in the third year of senior high I had to prepare for the university entrance exam, so I stopped for a year.
+许安|大学毕业以后，您做什么工作？|What did you do after university?
+画家|我当了五年中学老师，后来把工作辞去了，专门画画儿。|I was a secondary school teacher for five years. Later I gave up the job to paint full time.
+许安|辞去工作？您家里人是什么看法？|You gave up your job? What did your family think?
+画家|开始他们都不同意，说我没想清楚。只有我女儿说：“爸爸，你画吧！”|At first they were all against it and said I hadn’t thought it through. Only my daughter said, “Paint, Dad!”
+@ 算一算|Let’s do the sums
+许安|您觉得，成功到底需要多长时间？|So how long do you think success really takes?
+画家|我们来算一下吧。一天一个小时，一年正好是三百六十五个小时。|Let’s work it out. An hour a day makes exactly 365 hours a year.
+许安|十年就是三千六百五十个小时。|Ten years is 3,650 hours.
+画家|对。再加上辞去工作以后的三千个小时，等于六千六百五十个小时。|Right. Plus the 3,000 hours after I left my job, that equals 6,650 hours.
+许安|一天二十四个小时，那还不到三百天！|With twenty-four hours in a day, that’s not even three hundred days!
+画家|是啊！其他的时间，我都在上课、做饭、陪孩子、游览各地，做的都是与画画儿无关的事情。|Yes! The rest of the time I was teaching, cooking, being with my child and seeing different places, all things that have nothing to do with painting.
+许安|这么说，成功不需要那么多时间，可是需要天天做。|So success doesn’t take that much time, but you have to work at it every day.
+画家|你说得对！一天画二十四个小时不难，难的是从零开始，每天都不停下来。|Exactly! It isn’t hard to paint for twenty-four hours on one day. What’s hard is starting from zero and never stopping.
+! 只要……就…… · As long as|88|只要 + condition，(S) + 就 + result|One condition is enough for the result. The subject of the second part goes before 就.
+- 只要你努力，就一定能学好。|As long as you work hard, you’ll learn it well.
+- 只要明天不下雨，我们就去爬山。|As long as it doesn’t rain tomorrow, we’ll go hiking.
+! V去 · Away, gone|89|V + 去 + O|After some verbs, 去 means that something is used up, removed or given up, such as 辞去, 花去 and 擦去.
+- 买书花去了我一百多块钱。|Buying books cost me over a hundred yuan.
+- 她擦去脸上的水，又开始跑。|She wiped the water off her face and started running again.
+! 结果补语小结（2） · Common results after verbs|89|V + 完 / 见 / 到 / 着 / 懂 / 走 / 成|The second word tells the result: 完 finished, 见 noticed, 到 or 着 (zháo) got it, 懂 understood, 走 away, 成 turned into.
+- 那本词典我终于买到了。|I finally managed to buy that dictionary.
+- 她把苹果切成了小块儿。|She cut the apple into small pieces.
+? t1|画家为什么开始画画儿？|生病时妈妈买了画笔*|老师让他画|他想得奖|“妈妈给我买了一支画笔。”
+? t1|高中三年级的时候，他为什么停止画画儿？|要考大学*|生病了|当老师太忙|“高中三年级要考大学，我暂时停止了一年。”
+? t1|谁同意他辞去工作？|女儿*|妈妈|许安|“只有我女儿说：‘爸爸，你画吧！’”
+? t2|一天一个小时，一年是多少小时？|三百六十五个*|三千六百五十个|三百个|“一年正好是三百六十五个小时。”
+? t2|画家认为什么最难？|每天都不停下来*|一天画二十四个小时|买画笔|“难的是从零开始，每天都不停下来。”
+? w|我＿＿他是老师，其实他是学生。|以为*|坚持|祝贺|以为 = think (wrongly).
+? w|听说你考上大学了，＿＿你！|祝贺*|暂时|停止|祝贺 = congratulate.
+? w|他每天早上＿＿跑步，跑了十年。|坚持*|实现|产生|坚持 = keep on.
+? w|对这个问题，你有什么＿＿？|看法*|理想|事情|看法 = opinion.
+? w|他毕业以后＿＿了医生。|当*|得|画|当 = work as.
+? g|＿＿坐地铁，半个小时＿＿能到。|只要……就……*|虽然……但是……|不但……而且……|只要 … 就 … = as long as ….
+? g|这次旅行花＿＿了他两个月的工资。|去*|来|起|花去 = used up.
+? g|我找了一天，终于找＿＿钥匙了。|到*|完|走|找到 = look for and find.
+? g|老师说得很清楚，我听＿＿了。|懂*|成|走|听懂 = hear and understand.
+# 15|请稍等|One moment, please|93
+@ 路边的饭店|The restaurant by the road
+短文|老张利用周末去郊区玩儿，回来以后，给大家讲了一件有意思的事儿。|Lao Zhang made use of the weekend for a trip to the suburbs. When he came back, he told everyone a funny story.
+短文|那天他走了一上午，又累又饿，想找个地方吃午饭。|That day he had walked all morning. He was tired and hungry and wanted to find somewhere for lunch.
+短文|路边正好有一家小饭店，门口立着一块牌子，上面写着：“经济实惠，服务周到，什么菜都有！”|There happened to be a little restaurant by the road with a sign at the door: “Good value, thoughtful service, every dish you can think of!”
+短文|他走进去一看，里边很安静，桌子上点着蜡烛，一个客人也没有。|He went in and looked. It was quiet inside, candles were lit on the tables, and there wasn’t a single customer.
+短文|他把外衣脱下来，挂在墙上，找了一个窗户边的座位坐下来。|He took off his coat, hung it on the wall and sat down at a seat by the window.
+短文|服务员笑着走过来：“欢迎光临！您想吃点儿什么？”|A waiter came over with a smile. “Welcome! What would you like?”
+@ 服务员去哪儿了|Where did the waiter go?
+短文|“先来一杯扎啤。”“好的，请稍等！”服务员说完就跑出去了。|“A draught beer to start with.” “Certainly. One moment, please!” said the waiter, and he ran out.
+短文|五分钟以后，他拿着扎啤跑回来，头上都是汗。|Five minutes later he ran back with the beer, his face covered in sweat.
+短文|老张心里觉得奇怪，又说：“再上一个肉丝汤。”“请稍等！”服务员说完又跑出去了。|Lao Zhang found this strange. “And a shredded pork soup,” he said. “One moment, please!” said the waiter, and out he ran again.
+短文|等了十几分钟，汤才来。老张看人家那么辛苦，也不好意思生气。|It took more than ten minutes for the soup to come. Seeing how hard the man was working, Lao Zhang didn’t like to get angry.
+短文|“你们有炸牛排吗？羊排、猪排也行。”“都有，都有！请稍等！”|“Do you have fried steak? Lamb chops or pork chops would do too.” “We have them all! One moment, please!”
+短文|这次，老张忍不住了。他走到窗户边往外一看，也笑了。|This time Lao Zhang couldn’t hold back. He went to the window, looked out, and had to smile.
+短文|原来，那个服务员跑进了隔壁的一家大饭店，正在那儿给他买牛排呢！|The waiter had run into a big restaurant next door and was buying him a steak!
+短文|“你们自己的菜呢？”老张问他。服务员不好意思地说：“我们的厨师昨天辞职了，可是牌子上写着‘什么都有’啊！”|“What about your own food?” Lao Zhang asked. The waiter said, embarrassed, “Our chef quit yesterday. But the sign does say we have everything!”
+! 单元小结：把字句 · Review: 把 sentences|96|S + (没 / 别 / 应该) + 把 + O + V + place / result|Lessons 11 and 12: 把 tells what happens to a thing. Put 没, 别 or 应该 before 把, and add a place or a result after the verb.
+- 他把外衣挂在墙上了。|He hung his coat on the wall.
+- 别把汤弄到衣服上。|Don’t get soup on your clothes.
+! 单元小结：两件事的关系 · Review: linking two ideas|96|虽然……但是…… / 不但……而且…… / 只要……就…… / 又……又……|Lessons 11 to 14: “although”, “not only … but also”, “as long as” and “both … and”.
+- 那家饭店虽然小，但是很安静。|That restaurant is small, but it’s quiet.
+- 只要菜好吃，我就常来。|As long as the food is good, I’ll come often.
+! 单元小结：看法和变化 · Review: opinions, change and experience|96|V 起来 / 就是 / 越来越 / V 过 / V 去 / 百分之……|Lessons 11 to 14: how something seems, what small problem it has, how it is changing, and whether you have done it before.
+- 羊排我吃过，闻起来很香，就是有点儿贵。|I’ve had lamb chops. They smell great, but they’re a bit expensive.
+- 来这儿吃饭的人越来越多了。|More and more people come here to eat.
+? t1|老张为什么走进那家饭店？|想吃午饭*|想休息|找朋友|“又累又饿，想找个地方吃午饭。”
+? t1|饭店里边怎么样？|很安静，没有客人*|人很多，很热闹|又脏又乱|“里边很安静……一个客人也没有。”
+? t2|服务员为什么每次都跑出去？|去隔壁买菜*|去找厨师|去打电话|“那个服务员跑进了隔壁的一家大饭店。”
+? t2|这家饭店的厨师呢？|昨天辞职了*|在休息|在做牛排|“我们的厨师昨天辞职了。”
+? t2|老张等汤的时候为什么没生气？|看服务员很辛苦*|汤很好喝|他不饿|“老张看人家那么辛苦，也不好意思生气。”
+? w|图书馆里很＿＿，大家都在看书。|安静*|周到|实惠|安静 = quiet.
+? w|他听了这个笑话，＿＿笑了起来。|忍不住*|稍等|光临|忍不住 = can’t help doing.
+? w|火车上我的＿＿在窗户边。|座位*|牌子|蜡烛|座位 = seat.
+? w|外面冷，你把＿＿穿上吧。|外衣*|牌子|汤|外衣 = coat.
+? w|他＿＿假期去农村住了一个月。|利用*|讲|忍|利用 = make use of.
+? g|我＿＿把钱包带来，钱包在家里呢。|没*|别|不要|没 goes before 把 for something that did not happen. 别 and 不要 tell someone not to do it.
+? g|＿＿你说“请”，人家＿＿会帮你。|只要……就……*|虽然……但是……|又……又……|只要 … 就 … = as long as ….
+? g|这个歌听＿＿很舒服。|起来*|过来|出来|听起来 = sounds.
+? g|我来中国以后还没吃＿＿牛排呢。|过*|了|着|没 + V + 过.
