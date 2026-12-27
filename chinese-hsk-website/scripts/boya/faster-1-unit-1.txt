@@ -1,0 +1,114 @@
+# 1|三封E-mail|Three emails|2
+@ 马克给许安的E-mail|Mark’s email to Xu An
+短文|许安：你好！|Hi, Xu An!
+短文|真不好意思，前几天才看见你的E-mail，现在才给你回复。|I’m so sorry, I saw your email only a few days ago and am only replying now.
+短文|我到上海已经三个星期了，住在一套小公寓里，离学校很近。|I’ve been in Shanghai for three weeks now, and I’m living in a small apartment close to school.
+短文|这儿的生活我差不多都习惯了，就是夏天太热。|I’m more or less used to life here, except that the summer is too hot.
+短文|你记得吗？在英国的时候，我最怕去中国饭馆，因为我吃素，不知道点什么。|Do you remember how, in the UK, I dreaded Chinese restaurants because I’m a vegetarian and never knew what to order?
+短文|到了中国才发现，这儿不仅素菜多，而且做法也多。|Only when I got to China did I find that there are not only many vegetable dishes here but also many ways of cooking them.
+短文|我最喜欢的是红烧茄子，一连吃了八天，昨天服务员一看见我就笑了：“茄子，对吧？”|My favourite is braised aubergine. I had it eight days in a row, and yesterday the waiter smiled as soon as he saw me: “Aubergine, right?”
+短文|不过，再好吃的东西也不能天天吃，明天我打算换豆腐。|Still, you can’t eat even the tastiest thing every day, so tomorrow I’m switching to tofu.
+短文|周末没事的时候，我喜欢去商场，不买东西，就听人们聊天儿。|When I’m free at weekends, I like going to the shopping centre, not to buy anything, just to listen to people chatting.
+短文|你有空儿就来上海玩儿吧，我请你吃素菜！|Come to Shanghai when you have time, and I’ll treat you to a vegetarian meal!
+@ 妈妈给安娜的E-mail|Mum’s email to Anna
+短文|安娜：最近学习忙不忙？|Dear Anna, have you been busy with your studies lately?
+短文|家里都挺好的，你别担心。|All is well at home, so don’t worry.
+短文|你爸爸的腿恢复得不错，已经能去公园散步了。|Your dad’s leg is recovering well, and he can already go for walks in the park.
+短文|我的血压还是有点儿高，不过每天都按时吃药。|My blood pressure is still a bit high, but I take my medicine on time every day.
+短文|告诉你一个好消息：你哥哥明年春天要结婚了！|Here’s some good news: your brother is getting married next spring!
+短文|上个月他跟公司的老板吵了一架，生了好几天气，后来换了一份工作，还是做电脑设计。|Last month he had a quarrel with his boss and was angry for days. Then he changed jobs, and he’s still doing computer design.
+短文|新公司的人都很热情，他不吵架，也不生气了，每天下班都高高兴兴的。|People at the new company are very friendly. He doesn’t quarrel or get angry any more, and he comes home happy every day.
+短文|你放寒假的时候能回来吗？|Can you come back for the winter holiday?
+短文|能不能回来，早点儿告诉我们，我好准备你爱吃的菜。|Let us know early whether you can, so that I can get your favourite dishes ready.
+短文|爱你的妈妈|Love, Mum
+@ “瘦猴子”给“大鼻子”的E-mail|“Skinny Monkey” writes to “Big Nose”
+短文|大鼻子：收到你的E-mail，我真高兴！|Dear Big Nose, I was so happy to get your email!
+短文|你肯定猜不到，上个星期我在西安遇到了谁！|You’ll never guess who I ran into in Xi’an last week!
+短文|是高明！大学毕业以后，我们都五年没见过他了。|It was Gao Ming! None of us had seen him for five years, not since we graduated.
+短文|你还记得吧，那时候他一上历史课就睡觉。|You remember, back then he used to fall asleep in every history class.
+短文|没想到，他现在在西安当导游，每天给客人讲历史，讲得特别有意思！|To my surprise, he’s now a tour guide in Xi’an. He tells visitors about history every day, and he makes it really interesting!
+短文|他比以前胖了一些，说我还是那么瘦，还叫我“瘦猴子”。|He’s put on some weight, says I’m as thin as ever, and still calls me “Skinny Monkey”.
+短文|我们一起吃了一顿晚饭，聊了四个小时。|We had dinner together and talked for four hours.
+短文|他说，他一直记得你帮他写历史作业的事，要请你吃饭。|He says he’s never forgotten how you helped him with his history homework, and he wants to buy you dinner.
+短文|给你发几张照片，左边那个戴帽子的就是他。|I’m sending you a few photos. He’s the one on the left in the hat.
+短文|有空儿多联系！|Keep in touch!
+! 离合词 · Verbs that come apart|9|V + 了 / 过 / time + O|Some two-character verbs are really a verb plus its object: 生气, 结婚, 吵架, 毕业, 洗澡, 考试. 了, 过 or a length of time goes in the middle, and they can’t take another object. Say 跟她结婚, not 结婚她.
+- 他们吵过两次架。|They have quarrelled twice.
+- 她跟一个画家结了婚。|She married a painter.
+! 不仅……而且…… · Not only … but also|10|不仅 …，而且 (还 / 也) …|This means the same as 不但……而且…… and is more common in writing.
+- 这家公司不仅大，而且很有名。|This company is not only big but also well known.
+- 他不仅会设计房子，而且会设计衣服。|He can design not only houses but also clothes.
+! 不过 · But, though|11|…，不过 …|不过 is lighter than 但是 and 可是. It adds to or corrects what was just said.
+- 这个房间不大，不过很干净。|This room isn’t big, but it’s clean.
+- 我听说过他，不过没见过。|I’ve heard of him, though I’ve never met him.
+! 时段表达法 · Saying how long|11|V (+ 了) + time (+ 的) + O；V + O + time + 了|A length of time goes after the verb. If there is an object, it can follow the length of time.
+- 我昨天看了三个小时的书。|I read for three hours yesterday.
+- 我的电脑坏了两天了。|My computer has been broken for two days.
+? t1|马克为什么以前怕去中国饭馆？|他吃素，不知道点什么*|中国菜太贵|他不会用筷子|“因为我吃素，不知道点什么。”
+? t1|服务员看见马克为什么笑了？|他天天点茄子*|他说错了话|他没带钱|“一连吃了八天。”
+? t2|安娜的哥哥为什么换工作？|跟老板吵架了*|公司太远|要结婚了|“上个月他跟公司的老板吵了一架。”
+? t2|妈妈为什么问安娜寒假回不回来？|想准备她爱吃的菜*|想去看她|要给她买票|“我好准备你爱吃的菜。”
+? t3|高明现在做什么工作？|导游*|历史老师|设计|“他现在在西安当导游。”
+? w|别＿＿，我一个人去没问题。|担心*|回复|吵架|担心 = worry.
+? w|爷爷出院以后，身体＿＿得很快。|恢复*|回复|毕业|恢复 = recover. 回复 = reply.
+? w|他＿＿三天没睡好觉，累极了。|一连*|不仅|肯定|一连 = in a row.
+? w|明天下午你有＿＿吗？我们去打球吧。|空儿*|份|发|空儿 = free time.
+? w|他找到了一＿＿新工作。|份*|家|条|份 is the measure word for jobs.
+? g|哪个句子是对的？|他们去年结了婚。*|他们去年结婚了她。|他去年结婚小王了。|结婚 is verb + object, so 了 can go in the middle and no other object follows.
+? g|我＿＿。|学了两年汉语*|两年学了汉语|学汉语了两年|The length of time goes after the verb.
+? g|茄子＿＿好吃，＿＿便宜。|不仅……而且……*|虽然……但是……|只有……才……|不仅 … 而且 … = not only … but also ….
+? g|这件衣服很漂亮，＿＿有点儿贵。|不过*|而且|所以|不过 = but, though.
+# 2|一篇日记|A diary entry|13
+@ 头两个星期|The first two weeks
+短文|三月八日，星期日，多云。|Sunday, March 8. Cloudy.
+短文|时间过得真快，我来北京已经两个星期了。|Time flies. I’ve been in Beijing for two weeks already.
+短文|头三天最忙，要办入学手续，还要参加考试。|The first three days were the busiest, with enrolment paperwork to do and a test to take.
+短文|考试的结果一出来，我就开始上课了。|As soon as the test results came out, I started classes.
+短文|每天早上八点上课，对我这个爱睡懒觉的人来说，真是太痛苦了！|Classes start at eight every morning, which is really painful for someone like me who loves a lie-in!
+短文|下午没课的时候，我去操场锻炼；晚上先复习，再预习，十一点才能上床。|When I have no class in the afternoon, I exercise on the sports ground. In the evening I review first and then prepare the next lesson, and I can’t go to bed until eleven.
+短文|虽然很累，但是我的收获也不小。|I’m tired, but I’ve gained a lot.
+@ 我的收获|What I’ve gained
+短文|首先，我对自己的汉语水平有了更准确的了解。|First of all, I have a more accurate idea of my Chinese level.
+短文|来以前，我以为自己学得不错，因为老师说的话我都明白。|Before I came, I thought I was doing well, because I understood everything my teacher said.
+短文|可是在这儿，我跟出租车司机说了三遍地址，他一句也没听懂。|But here I told a taxi driver the address three times, and he didn’t understand a word.
+短文|考试的时候，不少题我都不会，尤其是填汉字，十个只写对了两个。|In the test there were quite a few questions I couldn’t do, especially filling in characters, where I got only two out of ten right.
+短文|阅读的时候，我也老是要查词典。|When I read, too, I always have to look things up in the dictionary.
+短文|所以这个学期，我要多听多说，同时还要好好儿练习写字。|So this term I’ll listen and speak more, and at the same time I’ll practise writing properly.
+短文|第二个收获是，我熟悉了周围的环境。|My second gain is that I’ve got to know my surroundings.
+短文|宿舍比我想象的大，上网很快，食堂的饭菜又便宜又好吃。|The dorm is bigger than I imagined, the internet is fast, and the canteen food is cheap and tasty.
+短文|就是校园里自行车太多，交通有点儿乱，过马路的时候我老是紧张。|It’s just that there are too many bikes on campus and the traffic is a bit chaotic, so I’m always nervous crossing the road.
+@ 两个新朋友|Two new friends
+短文|第三个收获是认识了林然和许安。|My third gain is getting to know Lin Ran and Xu An.
+短文|昨天他们带我去逛市场，教了我很多课本里没有的话，例如怎么砍价。|Yesterday they took me round the market and taught me many things that aren’t in the textbook, such as how to bargain.
+短文|我一个人买一件衬衫，老板要一百五；林然说了几句，老板就卖八十了！|When I tried to buy a shirt by myself, the seller wanted 150. Lin Ran said a few words, and he sold it for 80!
+短文|他们还告诉我，用手机打国际电话不用花钱。|They also told me that I can make international calls on my phone for free.
+短文|我觉得，很有必要多跟中国人交流。|I feel it’s really necessary to talk with Chinese people more.
+短文|这样不仅能练习汉语，还能了解他们的生活和想法。|That way I can not only practise Chinese but also learn about their lives and ideas.
+短文|现在，我基本适应了这儿的生活。|By now I’ve more or less got used to life here.
+短文|这两个星期只是开始，一年以后，我也要做一个“中国通”！|These two weeks are only the beginning. A year from now, I’ll be an “old China hand” too!
+! 尤其 · Especially|19|…，尤其 (是) …|After a general statement, 尤其 picks out the one thing that stands out most. It is often followed by 是.
+- 我喜欢运动，尤其是游泳。|I like sports, especially swimming.
+- 这儿的水果很便宜，尤其是夏天。|Fruit is cheap here, especially in summer.
+! 一……也不 / 没…… · Not a single|20|一 + mw. (+ n.) + 也 / 都 + 不 / 没 + V|This makes a negative stronger and sometimes exaggerates.
+- 他一口饭也没吃就走了。|He left without eating a single mouthful.
+- 我累得一步也不想走了。|I’m so tired that I don’t want to take another step.
+! 老（是） · Always, all the time|20|老 (是) + V|老是 means that something keeps happening, usually something the speaker doesn’t like.
+- 这个电脑老是坏。|This computer keeps breaking down.
+- 你别老坐着，出去走走吧。|Don’t sit there all the time. Go out for a walk.
+! 好好儿 · Properly, all out|21|好好儿 (hǎohāor) + V|Before a verb, 好好儿 means to do something seriously or to enjoy it fully.
+- 明天有考试，今天我要好好儿复习。|There’s a test tomorrow, so I’m going to review properly today.
+- 周末你应该好好儿休息休息。|You should have a really good rest at the weekend.
+? t1|头三天，他做了什么？|办手续、考试*|上课、锻炼|逛市场|“要办入学手续，还要参加考试。”
+? t1|让他觉得很痛苦的是什么？|早上八点上课*|晚上没有事做|食堂的饭菜|“每天早上八点上课……真是太痛苦了！”
+? t2|出租车司机怎么了？|没听懂他的话*|走错了路|不会说普通话|“我跟出租车司机说了三遍地址，他一句也没听懂。”
+? t2|考试的时候，他最不会做什么题？|填汉字*|听力|阅读|“尤其是填汉字，十个只写对了两个。”
+? t3|那件衬衫最后多少钱？|八十*|一百五|不要钱|“老板就卖八十了！”
+? w|刚来的时候，我不太＿＿这儿的天气。|适应*|填|逛|适应 = get used to.
+? w|上课以前最好先＿＿一下课文。|预习*|锻炼|砍价|预习 = prepare in advance.
+? w|请在这张表上＿＿上你的名字和地址。|填*|逛|题|填 = fill in.
+? w|这次旅行，我的＿＿很大。|收获*|交通|手续|收获 = what you get out of it.
+? w|北京上下班的时候，＿＿很乱。|交通*|国际|环境|交通 = traffic.
+? g|我喜欢吃中国菜，＿＿是饺子。|尤其*|例如|首先|尤其 = especially.
+? g|他＿＿迟到，老师很生气。|老是*|好好儿|首先|老是 = always, for things people dislike.
+? g|钱包丢了，我现在＿＿。|一块钱也没有*|没有一块钱也|也没有一块钱的|一 + measure word + noun + 也没有.
+? g|好容易放假了，咱们＿＿玩儿几天吧！|好好儿*|尤其|老是|好好儿 + V = do it fully.

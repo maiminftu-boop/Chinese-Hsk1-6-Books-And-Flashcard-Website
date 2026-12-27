@@ -1,0 +1,96 @@
+# 9|孙中山|Sun Yat-sen|104
+@ 从医生到革命者|From doctor to revolutionary
+短文|1866年，孙中山出生在广东香山县的一个小村子里。|In 1866 Sun Yat-sen was born in a small village in Xiangshan County, Guangdong.
+短文|他家里很穷，十二三岁的时候，他坐船去国外找哥哥，在那里上了学。|His family was poor. When he was twelve or thirteen, he went abroad by ship to join his elder brother, and went to school there.
+短文|他很聪明，看见的事情多了，想的也多了。|He was clever, and the more he saw, the more he thought.
+短文|回到村子以后，他告诉大家不要信庙里的神，还把神像弄坏了，结果不得不离开家。|Back in the village, he told people not to believe in the gods in the temple, and even damaged a statue. As a result, he had to leave home.
+短文|后来他学习医学，在澳门和广州当过医生。|Later he studied medicine and worked as a doctor in Macao and Guangzhou.
+短文|平时，他话不多，最大的爱好就是读书。|He didn’t usually talk much, and his greatest pleasure was reading.
+短文|历史、经济、哲学方面的书他都看，还喜欢研究地图，不过不太爱看小说。|He read books on history, economics and philosophy and loved to study maps, but he didn’t care much for novels.
+短文|在吃的方面，据说他喜欢蔬菜，不吃辣的，水果里最爱吃菠萝。|As for food, it’s said that he liked vegetables, didn’t eat spicy food, and loved pineapple best of all fruit.
+短文|当医生能治病，可是他觉得，当时的中国病得更厉害。|A doctor can treat illness, but he felt that China at that time was even more seriously ill.
+短文|1894年，他写了一封长信，希望清朝政府改革，可是没有人理他。|In 1894 he wrote a long letter hoping that the Qing government would reform, but nobody paid any attention.
+短文|就在那一年，他成立了一个革命组织，从此走上了革命的路。|That same year he founded a revolutionary organisation, and from then on he took the road of revolution.
+@ 临时大总统|Provisional president
+短文|他的愿望是让中国成为一个独立、平等、富强的国家。|His wish was for China to become an independent, equal, rich and strong country.
+短文|革命失败了很多次，他从来没有放弃。|The revolution failed many times, but he never gave up.
+短文|1911年，革命终于成功了，清朝皇帝的统治很快就结束了。|In 1911 the revolution finally succeeded, and the rule of the Qing emperors soon came to an end.
+短文|1912年1月1日，孙中山在南京当上了临时大总统。|On January 1, 1912, Sun Yat-sen became provisional president in Nanjing.
+短文|他当总统的时间只有三个月左右，可是制定了不少法律和规定。|He was president for only about three months, but he drew up a good many laws and regulations.
+短文|例如，禁止买卖人口，要求男人把长辫子剪掉。|For example, buying and selling people was banned, and men were told to cut off their long pigtails.
+短文|1925年，孙中山在北京去世。|In 1925 Sun Yat-sen died in Beijing.
+短文|为了纪念他，香山县改名叫中山县，就是今天的中山市。|To commemorate him, Xiangshan County was renamed Zhongshan County, which is the city of Zhongshan today.
+短文|他当年在广州办的大学，现在叫中山大学。|The university he set up in Guangzhou in those years is now called Sun Yat-sen University.
+短文|今天，中国很多城市都有中山路和中山公园。|Today many Chinese cities have a Zhongshan Road and a Zhongshan Park.
+! ……方面 · As for, in terms of|109|(在) … 方面|方面 means one side or area of something. It’s often used with 在 to say which area you are talking about.
+- 在学习方面，他很努力。|As far as study goes, he works hard.
+- 他看了很多教育方面的书。|He has read many books on education.
+! 当时、当年 · At that time; in those years|110|当时 / 当年 (+ 的 n.)，…|Both refer to the past time being talked about. 当年 is usually a longer time ago and covers a longer period.
+- 我十岁来北京，当时一句汉语也不会说。|I came to Beijing at ten. At the time I couldn’t speak a word of Chinese.
+- 这是爷爷当年用过的字典。|This is the dictionary Grandpa used in those years.
+! 动词 + 上 · Start to; manage to|111|V + 上 (+ 了) + O|上 can show that something begins and goes on (爱上, 喜欢上), or that a goal that isn’t easy has been reached (考上, 当上).
+- 他喜欢上了中国音乐。|He has come to like Chinese music.
+- 妹妹考上大学了。|My younger sister has got into university.
+? t1|孙中山为什么离开村子？|弄坏了神像*|要去当医生|哥哥叫他去|“还把神像弄坏了，结果不得不离开家。”
+? t1|孙中山平时最喜欢做什么？|读书*|看小说|聊天儿|“最大的爱好就是读书。”
+? t1|1894年他写信希望什么？|政府改革*|当总统|去国外读书|“希望清朝政府改革。”
+? t2|孙中山当了多长时间的临时大总统？|三个月左右*|三年|十三年|“只有三个月左右。”
+? t2|他要求男人做什么？|剪掉辫子*|学习医学|改名字|“要求男人把长辫子剪掉。”
+? w|医院里＿＿吸烟。|禁止*|成立|纪念|禁止 = forbid.
+? w|这家公司是1998年＿＿的。|成立*|治|成为|成立 = be founded.
+? w|我的新年＿＿是学好汉语。|愿望*|规定|法律|愿望 = wish.
+? w|第一次来这个城市，我得买一张＿＿。|地图*|小说|菠萝|地图 = map.
+? w|他＿＿不喝酒，过年的时候才喝一点儿。|平时*|从此|当年|平时 = usually.
+? g|这本书是介绍中国历史＿＿的。|方面*|地方|左右|… 方面 = in the area of ….
+? g|去年他当＿＿了老师。|上*|下|来|当上 = manage to become.
+? g|我三年前来中国，＿＿我只会说“你好”。|当时*|从此|平时|当时 = at that time.
+# 10|武则天|Wu Zetian|113
+@ 唯一的女皇帝|The only woman emperor
+短文|在中国的历史上出现过许多皇帝，可是女皇帝仅有一位，她就是武则天。|Many emperors have appeared in Chinese history, but only one was a woman: Wu Zetian.
+短文|公元637年，十四岁的武则天成了唐太宗的妻子之一。|In AD 637, at the age of fourteen, Wu Zetian became one of the wives of Emperor Taizong of Tang.
+短文|有一个故事说，太宗有一匹马，谁也骑不了。|There is a story that Taizong had a horse that nobody could ride.
+短文|武则天说：“给我三样东西，我就能让它听话。它不听话，我就打它；再不听，我就除掉它。”|“Give me three things and I’ll make it obey,” said Wu Zetian. “If it doesn’t obey, I’ll hit it. If it still won’t, I’ll get rid of it.”
+短文|这个故事让人看到，她的性格非常坚强，有时候也很残酷。|The story shows that she had a very strong character, and could sometimes be cruel too.
+短文|太宗老了以后，据说武则天和他的儿子，就是后来的高宗，成了情人。|When Taizong grew old, it’s said, Wu Zetian and his son, the later Emperor Gaozong, became lovers.
+短文|太宗去世了，根据当时的规定，她要到庙里去，在那儿过一辈子。|When Taizong died, by the rules of the time, she had to go to a temple and spend the rest of her life there.
+短文|可是高宗当上皇帝以后，又把她接了回来。|But after Gaozong became emperor, he brought her back.
+短文|公元655年，武则天当上了皇后。|In AD 655 Wu Zetian became empress.
+短文|高宗身体不好，性格也比较软弱，所以实际上，整个国家的大事常常是武则天决定的。|Gaozong was in poor health and rather weak in character, so in fact it was often Wu Zetian who decided the great affairs of the whole country.
+短文|高宗去世以后，作为皇帝的母亲，她的权力更大了。|After Gaozong’s death, as the emperor’s mother, she had even more power.
+短文|公元690年，她自己当上了皇帝，那时候她已经六十多岁了。|In AD 690 she became emperor herself. By then she was already in her sixties.
+@ 后来的人怎么说|What people said later
+短文|按照旧传统，妇女不能参加政治活动，所以过去的历史书常常批评她。|By the old tradition women could not take part in politics, so history books of the past often criticised her.
+短文|有的书说，为了当皇后，她弄死了自己刚出生的女儿，故意让高宗以为是王皇后做的。|Some books say that to become empress she killed her own newborn daughter and deliberately let Gaozong think Empress Wang had done it.
+短文|还有的书说，她让人砍掉王皇后的手和脚，把她放进酒坛子里，真是残酷无情。|Others say she had Empress Wang’s hands and feet cut off and put her in a wine jar, which was truly cruel and ruthless.
+短文|这些故事是不是真的，现在的专家也不能确定。|Whether these stories are true, even today’s experts can’t be sure.
+短文|不过大家都承认，她是一个很有能力的人。|But everyone admits that she was a very able person.
+短文|她重视考试，让很多普通人家的孩子也有机会当官。|She valued the examinations, which gave many children of ordinary families a chance to become officials too.
+短文|公元705年，她病了，她的儿子重新当上了皇帝；同一年，她去世了。|In AD 705 she fell ill and her son became emperor again. She died the same year.
+短文|她的墓前有一块很大的石头，上面当年一个字也没写。|In front of her tomb stands a huge stone. At the time, not a single character was written on it.
+短文|有人说，她的意思是：我做得好不好，让后来的人说吧。|Some say she meant: whether I did well or badly, let those who come later decide.
+! 根据 · According to|118|根据 + n.，…|根据 gives the basis for what follows: a rule, a report, a study, a situation.
+- 根据天气预报，明天有雨。|According to the weather forecast, it will rain tomorrow.
+- 根据学校的规定，上课不能用手机。|By the school rules, you can’t use your phone in class.
+! 作为 · As, being|120|作为 + n.，…|作为 names somebody’s role, and what follows fits that role. It never takes 了, 着 or 过 and has no negative.
+- 作为父母，应该多跟孩子交流。|As parents, we should talk with our children more.
+- 作为老师，我希望每个学生都有进步。|As a teacher, I hope every student will make progress.
+! 故意 · On purpose|121|故意 + V；(不) 是故意的|故意 says that somebody means to do something, usually something that isn’t welcome.
+- 他故意说错，想让大家笑。|He got it wrong on purpose to make everyone laugh.
+- 对不起，我不是故意的。|Sorry, I didn’t do it on purpose.
+! 弄 · Do, make, handle|122|弄 + result (+ O)；把 + O + 弄 + result|弄 is a spoken word that stands in for a more exact verb. It is usually followed by a result: 弄坏, 弄丢, 弄脏, 弄明白.
+- 谁把我的电脑弄坏了？|Who broke my computer?
+- 这个问题我还没弄明白。|I still haven’t figured this question out.
+? t1|故事里，武则天想怎么让马听话？|不听话就打*|给它好吃的|慢慢教它|“它不听话，我就打它。”
+? t1|高宗的时候，国家的大事为什么常常是武则天决定的？|高宗身体不好，性格软弱*|法律这样规定|高宗不在国内|“高宗身体不好，性格也比较软弱。”
+? t1|武则天当上皇帝的时候多大？|六十多岁*|十四岁|三十多岁|“那时候她已经六十多岁了。”
+? t2|过去的历史书为什么常常批评她？|她是女的，却参加政治活动*|她没有能力|她不重视考试|“按照旧传统，妇女不能参加政治活动。”
+? t2|她墓前的石头有什么特别？|当年没有写字*|写满了字|非常小|“上面当年一个字也没写。”
+? w|这个字写错了，请＿＿写一遍。|重新*|整个|仅|重新 = again, anew.
+? w|他看起来很年轻，＿＿已经五十岁了。|实际上*|根据|作为|实际上 = in fact.
+? w|过年吃饺子是北方的＿＿。|传统*|权力|能力|传统 = tradition.
+? w|他的工作＿＿很强，老板很满意。|能力*|权力|传统|能力 = ability; 权力 = power.
+? w|山上有一座很老的＿＿。|庙*|坛子|皇后|庙 = temple.
+? g|＿＿他的介绍，那个地方很安静。|根据*|作为|故意|根据 = according to.
+? g|＿＿班长，你应该帮助大家。|作为*|根据|仅|作为 + role.
+? g|他知道我在睡觉，还＿＿大声唱歌。|故意*|重新|实际上|故意 = on purpose.
+? g|孩子把衣服＿＿脏了。|弄*|作|除|弄脏 = make dirty.

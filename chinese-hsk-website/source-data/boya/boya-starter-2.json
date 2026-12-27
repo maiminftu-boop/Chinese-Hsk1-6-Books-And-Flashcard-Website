@@ -9245,7 +9245,7 @@
      "examples": [
       {
        "hanzi": "我家离地铁站很近。",
-       "pinyin": "Wǒ jiā lí dìtiě zhàn hěn jìn.",
+       "pinyin": "Wǒ jiā lí dìtiězhàn hěn jìn.",
        "en": "My home is close to the underground station."
       },
       {
@@ -9666,7 +9666,7 @@
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
      "hanzi": "包不大，上面画着一只小猫。",
-     "pinyin": "Bāo bú dà, shàngmian huàzhe yì zhǐ xiǎo māo.",
+     "pinyin": "Bāo bú dà, shàngmian huàzhe yì zhī xiǎomāo.",
      "translation": {
       "en": "The bag isn’t big, and it has a kitten on it."
      },
@@ -12064,7 +12064,7 @@
      "examples": [
       {
        "hanzi": "小猫从树上跳下来了。",
-       "pinyin": "Xiǎo māo cóng shù shang tiào xiàlai le.",
+       "pinyin": "Xiǎomāo cóng shù shang tiào xiàlai le.",
        "en": "The kitten jumped down from the tree."
       },
       {
@@ -12472,7 +12472,7 @@
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
      "hanzi": "他走过去一看，哪儿有钉子啊，是一只苍蝇！",
-     "pinyin": "Tā zǒu guòqu yí kàn, nǎr yǒu dīngzi a, shì yì zhǐ cāngying!",
+     "pinyin": "Tā zǒu guòqu yí kàn, nǎr yǒu dīngzi a, shì yì zhī cāngying!",
      "translation": {
       "en": "He walked over to look. There was no nail. It was a fly!"
      },
@@ -12494,7 +12494,7 @@
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
      "hanzi": "睡觉以后，一只蚊子在他耳朵旁边飞来飞去，他怎么也睡不着。",
-     "pinyin": "Shuìjiào yǐhòu, yì zhǐ wénzi zài tā ěrduo pángbiān fēi lái fēi qù, tā zěnme yě shuì bu zháo.",
+     "pinyin": "Shuìjiào yǐhòu, yì zhī wénzi zài tā ěrduo pángbiān fēi lái fēi qù, tā zěnme yě shuì bu zháo.",
      "translation": {
       "en": "After he went to bed, a mosquito kept flying round his ears, and he just couldn’t get to sleep."
      },
@@ -12505,7 +12505,7 @@
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
      "hanzi": "过了一会儿，他看见蚊子落在墙上不动了，就轻轻地爬起来。",
-     "pinyin": "Guole yíhuìr, tā kànjiàn wénzi luò zài qiáng shang bú dòng le, jiù qīngqīng de pá qǐlai.",
+     "pinyin": "Guòle yíhuìr, tā kànjiàn wénzi luò zài qiáng shang bú dòng le, jiù qīngqīng de pá qǐlai.",
      "translation": {
       "en": "After a while he saw the mosquito land on the wall and stay still, so he got up very quietly."
      },
@@ -13962,7 +13962,7 @@
      "sceneId": "3",
      "role": "短文 (Duǎnwén)",
      "hanzi": "北边是地铁站，坐两站就到学校；东边还有一家大超市。",
-     "pinyin": "Běibian shì dìtiě zhàn, zuò liǎng zhàn jiù dào xuéxiào; dōngbian hái yǒu yì jiā dà chāoshì.",
+     "pinyin": "Běibian shì dìtiězhàn, zuò liǎng zhàn jiù dào xuéxiào; dōngbian hái yǒu yì jiā dà chāoshì.",
      "translation": {
       "en": "To the north is an underground station, two stops from school, and to the east there is a big supermarket."
      },
@@ -15383,7 +15383,7 @@
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
      "hanzi": "老张心里觉得奇怪，又说：“再上一个肉丝汤。”",
-     "pinyin": "Lǎo Zhāng xīnlǐ juéde qíguài, yòu shuō: “Zài shàng yí ge ròusī tāng.”",
+     "pinyin": "Lǎo Zhāng xīnli juéde qíguài, yòu shuō: “Zài shàng yí ge ròusī tāng.”",
      "translation": {
       "en": "Lao Zhang found this strange. “And a shredded pork soup,” he said."
      },
@@ -17788,7 +17788,7 @@
      "sceneId": "1",
      "role": "短文 (Duǎnwén)",
      "hanzi": "他们没有目的地，跟着一只小猫穿过了两条小路，走着走着就迷路了。",
-     "pinyin": "Tāmen méiyǒu mùdìdì, gēnzhe yì zhǐ xiǎo māo chuānguòle liǎng tiáo xiǎo lù, zǒuzhe zǒuzhe jiù mílù le.",
+     "pinyin": "Tāmen méiyǒu mùdìdì, gēnzhe yì zhī xiǎomāo chuānguòle liǎng tiáo xiǎo lù, zǒuzhe zǒuzhe jiù mílù le.",
      "translation": {
       "en": "They had no destination. They followed a kitten through two lanes, and before they knew it they were lost."
      },
@@ -18779,7 +18779,7 @@
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
      "hanzi": "过了一会儿，她说：“不是，我是想告诉您，今天有一道很难的题，全班只有他做出来了。”",
-     "pinyin": "Guole yíhuìr, tā shuō: “Bú shì, wǒ shì xiǎng gàosu nín, jīntiān yǒu yí dào hěn nán de tí, quán bān zhǐyǒu tā zuò chūlai le.”",
+     "pinyin": "Guòle yíhuìr, tā shuō: “Bú shì, wǒ shì xiǎng gàosu nín, jīntiān yǒu yí dào hěn nán de tí, quán bān zhǐyǒu tā zuò chūlai le.”",
      "translation": {
       "en": "After a while she said, “No. I wanted to tell you that there was a very hard problem today, and he was the only one in the class who solved it.”"
      },
@@ -18900,7 +18900,7 @@
      "sceneId": "3",
      "role": "短文 (Duǎnwén)",
      "hanzi": "我看着他，心里非常骄傲。",
-     "pinyin": "Wǒ kànzhe tā, xīnlǐ fēicháng jiāo’ào.",
+     "pinyin": "Wǒ kànzhe tā, xīnli fēicháng jiāo’ào.",
      "translation": {
       "en": "I looked at him, and my heart was full of pride."
      },
@@ -19311,7 +19311,7 @@
      "sceneId": "1",
      "role": "短文 (Duǎnwén)",
      "hanzi": "这时候，班主任小声说：“猪肉也不行……我姓朱。”",
-     "pinyin": "Zhè shíhou, bānzhǔrèn xiǎoshēng shuō: “Zhūròu yě bùxíng… Wǒ xìng Zhū.”",
+     "pinyin": "Zhè shíhou, bānzhǔrèn xiǎoshēng shuō: “Zhūròu yě bùxíng… wǒ xìng Zhū.”",
      "translation": {
       "en": "At this the teacher said in a low voice, “Not pork either … My surname is Zhu.”"
      },

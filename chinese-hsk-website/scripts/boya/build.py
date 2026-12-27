@@ -12,21 +12,27 @@ from collections import Counter
 from pypinyin import pinyin
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
 R='../../'
-BOOKS={'starter-2':dict(id='boya-starter-2',name='博雅汉语 初级起步篇 II')}
+# In the order of the series: words of earlier books count as known.
+BOOKS={'starter-2':dict(id='boya-starter-2',name='博雅汉语 初级起步篇 II'),
+       'faster-1':dict(id='boya-faster-1',name='博雅汉语 准中级加速篇 I')}
 book=sys.argv[1]
 hs={l:json.load(open(R+f'source-data/hsk/hsk-{l}.json')) for l in (1,2,3,4)}
-WORDS={};n=0
-for ln in open(f'{book}-words.txt'):
-    ln=ln.strip()
-    if ln.startswith('#'): n=int(ln[1:]); WORDS[n]=[]
-    elif ln: p=ln.split('|'); assert len(p)==4,ln; WORDS[n].append(p)
+def read_words(name):
+    out={};n=0
+    for ln in open(f'{name}-words.txt'):
+        ln=ln.strip()
+        if ln.startswith('#'): n=int(ln[1:]); out[n]=[]
+        elif ln: p=ln.split('|'); assert len(p)==4,ln; out[n].append(p)
+    return out
+WORDS=read_words(book)
+EARLIER=[w for b in list(BOOKS)[:list(BOOKS).index(book)] for ws in read_words(b).values() for w in ws]
 W={n:[w[0] for w in v] for n,v in WORDS.items()}
 NAME={'林然':'Lín Rán','许安':'Xǔ Ān','许宁':'Xǔ Níng','马克':'Mǎkè','安娜':'Ānnà','何静':'Hé Jìng','高明':'Gāo Míng','方华':'Fāng Huá','乐乐':'Lèle','天天':'Tiāntiān','小天':'Xiǎo Tiān','服务员':'Fúwùyuán','司机':'Sījī','陈老师':'Chén lǎoshī','同学':'Tóngxué','老张':'Lǎo Zhāng','赵阳':'Zhào Yáng','李梅':'Lǐ Méi','饲养员':'Sìyǎngyuán','妈妈':'Māma','许爸爸':'Xǔ bàba','许妈妈':'Xǔ māma','大家':'Dàjiā','小王':'Xiǎo Wáng','短文':'Duǎnwén','警察':'Jǐngchá','工作人员':'Gōngzuò rényuán','工人':'Gōngrén','画家':'Huàjiā','老师':'Lǎoshī','房东':'Fángdōng','路人':'Lùrén','李阿姨':'Lǐ āyí','经理':'Jīnglǐ','护士':'Hùshi','售货员':'Shòuhuòyuán','广播员':'Guǎngbōyuán'}
 PY={}
 for l in (1,2,3,4):
     for w in hs[l]:
         if len(w['hanzi'])>1 and re.fullmatch('[\u4e00-\u9fff]+',w['hanzi']): PY.setdefault(w['hanzi'],w['pinyin'])
-for v in WORDS.values():
+for v in [EARLIER,*WORDS.values()]:
     for h,p,_,_ in v:
         if len(h)>1: PY[h]=p
 OV=dict(x.split('=') for x in open('ov.txt').read().split('\n') if '=' in x)
@@ -91,6 +97,7 @@ def py(s):
     r=re.sub(r'\bdì (yī|èr|sān|sì|wǔ|liù|qī|bā|jiǔ|shí)\b',r'dì-\1',r)
     r=re.sub(r'(^|[.?!…] |: “|^“|[.?!…]”? “)([a-zāáǎàēéěèīíǐìōóǒòǹ])',lambda m:m[1]+m[2].upper(),r)
     r=re.sub(r'\s*‘\s*',' ‘',r); r=re.sub(r'\s*’(\s+|(?=[,.!?”]))',r'’\1',r)
+    r=re.sub(r'(?<=\w)… (Zài|Wǒ) ',lambda m:'… '+m[1].lower()+' ',r)
     # A new sentence after a quotation starts with a capital, a tag such as “… he said” does not.
     r=re.sub(r'([.?!…]” )(\w)(?!\w* ?(?:\w+ )?(?:shuō wán|wèn))',lambda m:m[1]+m[2].upper(),r)
     r=re.sub(r'(: ‘)(\w)',lambda m:m[1]+m[2].upper(),r).replace('“shíyī”','“Shí-Yī”')
@@ -165,16 +172,22 @@ def plain(g): return {x for x in re.findall('[a-z]+',g.lower()) if x not in ('to
 if __name__=='__main__':
     show='-p' in sys.argv; write='-w' in sys.argv
     ok=set(open('ok.txt').read().split()) if os.path.exists('ok.txt') else set()
-    lv={x['hanzi'] for l in (1,2,3) for x in hs[l]}|set(NAME)|ok
+    lv={x['hanzi'] for l in ((1,2,3,4) if EARLIER else (1,2,3)) for x in hs[l]}|{w[0] for w in EARLIER}|set(NAME)|ok
     # Words that HSK teaches with the same reading and meaning keep their HSK
     # identity, so a word learned in one book also counts in the other.
-    first_id={};count=Counter();words=[];lessons=[]
+    count=Counter();words=[];lessons=[];seen=[]
+    norm=lambda t:re.sub(r"[\s’'·-]",'',t.lower())
+    def identify(h,p,en):
+        twin=next((x for l in hs for x in hs[l] if x['hanzi']==h and norm(p) in [norm(y) for y in re.split('[/;,]',x['pinyin'])] and plain(en)&plain(x['meaning']['en'])),None)
+        return dict(id=twin['id'],level=twin.get('hskLevel') or twin['level']) if twin else None
+    # Earlier Boya books: the same word in the same meaning is the same card.
+    for h,p,pos,en in EARLIER:
+        count[h]+=1; seen.append((h,norm(p),plain(en),dict(id=h if count[h]==1 else f'{h}-{count[h]}',level='boya')))
     for n,ws in WORDS.items():
         for h,p,pos,en in ws:
-            norm=lambda t:re.sub(r"[\s’'·-]",'',t.lower())
-            twin=next((x for l in hs for x in hs[l] if x['hanzi']==h and norm(p) in [norm(y) for y in re.split('[/;,]',x['pinyin'])] and plain(en)&plain(x['meaning']['en'])),None)
-            count[h]+=1; wid=h if count[h]==1 else f'{h}-{count[h]}'
-            w=dict(id=twin['id'],level=twin.get('hskLevel') or twin['level']) if twin else dict(id=wid,level='boya')
+            old=next((x[3] for x in seen if x[0]==h and x[1]==norm(p) and x[2]&plain(en)),None)
+            if not old: count[h]+=1
+            w=identify(h,p,en) or old or dict(id=h if count[h]==1 else f'{h}-{count[h]}',level='boya')
             words.append(dict(**w,lesson=n,hanzi=h,pinyin=p,partOfSpeech=pos,meaning=dict(en=en)))
     print('words',len(words),'shared with HSK',sum(w['level']!='boya' for w in words))
     if show: print('  own:',' '.join(w['hanzi'] for w in words if w['level']=='boya'))

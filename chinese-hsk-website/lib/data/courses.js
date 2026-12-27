@@ -23,10 +23,10 @@ const standardHsk = [1, 2, 3, 4, 5, 6].map((level) => ({
 }));
 
 // Books whose lessons are in source-data/boya.
-const BOYA_READY = ["boya-starter-2"];
+const BOYA_READY = ["boya-starter-2", "boya-faster-1"];
 
 // How many lessons the printed book has, shown while the rest are being written.
-const BOYA_LESSONS = { "boya-starter-2": 25 };
+const BOYA_LESSONS = { "boya-starter-2": 25, "boya-faster-1": 16 };
 
 const boya = [
   ["starter", "初级起步篇", 2],

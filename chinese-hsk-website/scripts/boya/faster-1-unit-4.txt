@@ -1,0 +1,111 @@
+# 7|唱片|The record|78
+@ 两个不一样的朋友|Two different friends
+短文|我和王强是大学同学，我们俩几乎没有共同的地方，可是关系特别好。|Wang Qiang and I were classmates at university. The two of us have almost nothing in common, but we’re very close.
+短文|王强的手很巧，业余时间最喜欢做手工、修东西。|Wang Qiang is good with his hands, and in his spare time he loves making things and fixing things.
+短文|自行车、手表、电脑，别人要扔的，他拿回家修理修理，几天之后就又能用了。|Bikes, watches, computers: when others want to throw them away, he takes them home and tinkers with them, and a few days later they work again.
+短文|我的爱好是听古典音乐，脑子里装的都是交响乐和那些伟大的名字。|My hobby is classical music, and my head is full of symphonies and great names.
+短文|有时候我兴奋地给他讲贝多芬，讲了半天，他却盯着我的灯说：“这个灯坏了吧？”|Sometimes I excitedly tell him about Beethoven, and after I’ve gone on for ages he stares at my lamp and says, “Is this lamp broken?”
+短文|原来他根本没听我说话！|It turns out he hasn’t been listening to me at all!
+@ 爷爷的唱片|Grandpa’s record
+短文|爷爷去世之前，给我留下了一个老唱机和一张唱片。|Before he died, Grandpa left me an old record player and a record.
+短文|唱机相当旧，早就没有声音了，可是我舍不得扔。|The player was quite old and had long gone silent, but I couldn’t bear to throw it away.
+短文|王强看见了，眼睛发亮：“交给我吧！”|When Wang Qiang saw it, his eyes lit up. “Leave it to me!”
+短文|他一连修了三个晚上，忙得连煮面都忘了关火，把锅都烧黑了。|He worked on it three nights in a row. He was so busy that he forgot to turn off the stove while cooking noodles, and burned the pot black.
+短文|第四天，唱机终于响了！|On the fourth day, the player finally made a sound!
+短文|可是我太激动了，一不小心，唱片掉在地上，碎了。|But I was so excited that I accidentally dropped the record, and it broke into pieces.
+短文|王强急忙帮我收拾，一边收拾一边说：“别难过，会有办法的。”|Wang Qiang hurried to help me clear up. “Don’t be sad,” he said as he did so. “We’ll find a way.”
+短文|难道碎了的唱片也能修吗？我只好苦笑。|Surely even he couldn’t fix a broken record? All I could do was smile bitterly.
+@ 方方的盒子|A square box
+短文|两个月之后，我过生日，王强送给我一个方方的盒子。|Two months later it was my birthday, and Wang Qiang gave me a square box.
+短文|看盒子的形状，我猜是一本书。|From the shape of the box, I guessed it was a book.
+短文|打开一看，是一张唱片，跟爷爷那张一模一样！|I opened it, and there was a record, exactly the same as Grandpa’s!
+短文|“你是怎么‘克隆’出来的？”我大声问。|“How did you ‘clone’ it?” I cried.
+短文|他不好意思地笑了：“我哪儿有那么大的本事！这两个月，每个周末我都去旧货市场，走了十一个，才找到这一张。”|He smiled shyly. “I’m not that clever! For two months I went to flea markets every weekend. I tried eleven before I found this one.”
+短文|我们坐下来听唱片，不一会儿，我发现他闭着眼睛，一动也不动。|We sat down to listen to the record, and before long I noticed that he had closed his eyes and wasn’t moving at all.
+短文|难道他也喜欢上古典音乐了？我高兴极了。|Could he have come to love classical music too? I was overjoyed.
+短文|走近一看，他睡着{zháo}了。|I went closer. He was fast asleep.
+短文|好朋友之间，不一定要有一样的爱好。|Good friends don’t have to share the same hobbies.
+短文|他不懂贝多芬，可是他懂我。|He doesn’t understand Beethoven, but he understands me.
+! 相当 · Quite, rather|83|相当 + adj.|相当 shows a high degree, more than 比较 and a little less than 非常.
+- 他的英语说得相当好。|He speaks English quite well.
+- 这次考试相当难。|This exam was rather difficult.
+! 根本 · Not at all|84|根本 + 不 / 没 (有) + V|根本 makes a negative complete. It often denies what the other person has taken for granted.
+- 我根本不认识他。|I don’t know him at all.
+- 他根本没去过北京，怎么会见过你？|He has never even been to Beijing, so how could he have met you?
+! 不一会儿 · Before long|85|不一会儿，(S) + 就 + V|不一会儿 means a very short time. It goes before the verb. You can’t say 看了不一会儿书.
+- 天黑了，不一会儿就下起雨来了。|It got dark, and before long it started to rain.
+- 他太累了，不一会儿就睡着{zháo}了。|He was so tired that he soon fell asleep.
+! 难道 · Surely not …?|86|难道 + S + …… + (吗)？；S + 难道 + …… (吗)？|The speaker finds something hard to believe. 难道 can go before or after the subject.
+- 难道你忘了今天有考试吗？|Don’t tell me you’ve forgotten we have an exam today!
+- 你难道不知道吗？|Surely you know?
+! 之后、之前、之间 · After, before, between|87|time / V + 之后 / 之前；A 和 B + 之间|These are the more formal forms of 以后, 以前 and 中间. 之间 always needs something in front of it.
+- 吃饭之前要洗手。|You should wash your hands before eating.
+- 我们俩之间没有秘密。|There are no secrets between the two of us.
+? t1|王强业余时间喜欢做什么？|修东西*|听音乐|看书|“业余时间最喜欢做手工、修东西。”
+? t2|爷爷的唱片怎么了？|掉在地上碎了*|被扔了|没有声音了|“唱片掉在地上，碎了。”
+? t2|王强的锅为什么黑了？|修唱机的时候忘了关火*|他不会做饭|锅太旧了|“忙得连煮面都忘了关火。”
+? t3|新唱片是从哪儿来的？|旧货市场*|王强自己做的|爷爷留下的|“每个周末我都去旧货市场。”
+? t3|听唱片的时候，王强在做什么？|睡觉*|唱歌|修灯|“走近一看，他睡着了。”
+? w|奶奶的手很＿＿，会做漂亮的衣服。|巧*|碎|伟大|巧 = skilful.
+? w|他的＿＿是画画儿。|爱好*|形状|手工|爱好 = hobby.
+? w|这对双胞胎长得＿＿。|一模一样*|共同|相当|一模一样 = exactly the same.
+? w|别老＿＿着手机，对眼睛不好。|盯*|修|烧|盯 = stare at.
+? w|这双鞋太旧了，＿＿了吧。|扔*|煮|发亮|扔 = throw away.
+? g|他说见过我，可是我＿＿不认识他。|根本*|相当|难道|根本不 = not at all.
+? g|他坐下看书，＿＿就看完了一半。|不一会儿*|之前|从来|不一会儿 = before long.
+? g|都这么晚了，＿＿你还要出去吗？|难道*|根本|终于|难道 … 吗?
+? g|两座楼＿＿有一个小花园。|之间*|之后|之前|A 和 B 之间 = between.
+# 8|音乐和邻居女孩儿|Music and the girl next door|88
+@ 音乐迷|A music fan
+短文|我是一个音乐迷，大学毕业以后，在城里租了一间小房子。|I’m a music fan. After graduating from university, I rented a small room in the city.
+短文|房子又小又旧，可是我很满意，因为我终于自由了，想什么时候听音乐，就什么时候听。|The room was small and old, but I was happy with it, because I was free at last and could listen to music whenever I wanted.
+短文|每天下班一进门，我便打开爸爸留下来的旧录音机，放一段优美的音乐。|Every day, as soon as I got in from work, I would switch on my dad’s old cassette player and play some beautiful music.
+短文|即使加班到半夜，我也要先听一首歌再睡觉。|Even if I worked until midnight, I had to listen to a song before going to sleep.
+短文|搬来不久，我发现我的邻居是一个美丽的女孩儿。|Soon after moving in, I discovered that my neighbour was a beautiful girl.
+短文|我们偶尔在楼梯上遇到，她总是对我微微一笑。|We met on the stairs now and then, and she always gave me a little smile.
+短文|从那以后，我放音乐的时候，常常把门开着，心里想：她一定也热爱音乐，说不定正羡慕我呢！|After that, I often left my door open when I played music, thinking: she must love music too, and maybe she envies me!
+@ 有人敲门|A knock at the door
+短文|一个星期六的下午，有人敲门。我打开门，十分惊喜：是她！|One Saturday afternoon there was a knock at the door. I opened it and was thrilled: it was her!
+短文|这不是做梦吧？我连忙请她进来，又是倒茶，又是拿水果。|Surely I wasn’t dreaming? I quickly invited her in, poured tea and brought out fruit.
+短文|她坐在那儿，好久没说话，脸红红的。|She sat there for a long time without speaking, her face red.
+短文|“我……我有一句话，想说很久了，可是一直不好意思说。”|“I … there’s something I’ve wanted to say for a long time, but I’ve been too embarrassed.”
+短文|我的心跳得厉害：多么浪漫啊！|My heart was pounding. How romantic!
+短文|“没关系，你尽管说！”我鼓励她。|“It’s all right, just say it!” I encouraged her.
+短文|她终于大胆地看着我：“你每天放的音乐……”|At last she looked at me boldly. “The music you play every day …”
+短文|完了，我想，她一定是嫌我太吵了。|That’s it, I thought. She must find me too noisy.
+短文|我连忙说：“真不好意思，我以后一定小声一点儿！”|“I’m so sorry,” I said at once. “I’ll be sure to keep it down from now on!”
+@ 噪音和音乐|Noise and music
+短文|“不，不，你别小声！”她急忙站起来。|“No, no, don’t turn it down!” She jumped up.
+短文|“你不知道吧，我的窗户外边正在修地铁，从早到晚都是噪音，吵得我快疯了。”|“You may not know, but they’re building an underground line outside my window. There’s noise from morning till night, and it’s driving me crazy.”
+短文|“只有你放音乐的时候，我才听不见那些声音，才能安静地看一会儿书。”|“Only when you play music can I not hear it, and read in peace for a while.”
+短文|“所以我想问问你，能不能……再大声一点儿？”|“So I wanted to ask you, could you … turn it up a bit?”
+短文|我愣了一下，然后大笑起来，她也笑了。|I was stunned for a second and then burst out laughing, and so did she.
+短文|从那天起，每天晚上七点，我都把声音开得大大的，她搬一把椅子，坐在我的门口看书。|From that day on, at seven every evening, I turned the sound right up, and she brought a chair and sat reading at my door.
+短文|后来我懂得了一个道理：是音乐还是噪音，有时候要看听的人是谁。|Later I came to understand something: whether it’s music or noise sometimes depends on who is listening.
+短文|地铁修好了，她还是每天来。|The underground line is finished now, and she still comes every day.
+! 即使……也…… · Even if|93|即使 + A，(S) + 也 + B|A may be unlikely or extreme, but B still holds. Compare 尽管, which is about facts.
+- 即使明天下雨，我们也去。|Even if it rains tomorrow, we’ll go.
+- 即使你不说，我也知道。|Even if you don’t say it, I know.
+! 连忙 · At once|94|A，(S) + 连忙 + B|The second action follows quickly after the first. It’s used for telling what happened, not for telling someone what to do. For that, use 快 or 赶快.
+- 看见老师进来，同学们连忙站起来。|Seeing the teacher come in, the students quickly stood up.
+- 孩子哭了，妈妈连忙跑过去。|The child cried, and Mum hurried over.
+! 不好意思 · Embarrassed; sorry|95|(觉得) 不好意思；不好意思 + V；不好意思，…|It means feeling shy, or being too shy to do something. It’s also a light way of saying “sorry”.
+- 他不好意思跟女孩儿说话。|He’s too shy to talk to girls.
+- 不好意思，我来晚了。|Sorry I’m late.
+! 尽管（2） · Feel free to|96|尽管 + V (+ 吧)|As an adverb, 尽管 tells someone to go ahead without worrying. The verb that follows is not negative.
+- 有问题尽管问我。|If you have any questions, feel free to ask me.
+- 你尽管放心，我们会照顾他的。|You can set your mind at rest. We’ll look after him.
+? t1|“我”为什么对小房子很满意？|能自由地听音乐*|房子很大|房租便宜|“我终于自由了，想什么时候听音乐，就什么时候听。”
+? t1|“我”放音乐的时候为什么开着门？|想让女孩儿听见*|房间太热|门坏了|“她一定也热爱音乐，说不定正羡慕我呢！”
+? t2|女孩儿为什么好久没说话？|不好意思*|生气了|身体不舒服|“可是一直不好意思说。”
+? t3|女孩儿想请“我”做什么？|把音乐放得大声一点儿*|别再放音乐|借给她录音机|“能不能……再大声一点儿？”
+? t3|噪音是从哪儿来的？|窗户外边修地铁*|“我”的录音机|楼上的邻居|“我的窗户外边正在修地铁。”
+? w|他是个足球＿＿，每场比赛都看。|迷*|梦|吵|迷 = fan.
+? w|外面太＿＿了，关上窗户吧。|吵*|优美|浪漫|吵 = noisy.
+? w|老师常常＿＿我们多说汉语。|鼓励*|羡慕|懂得|鼓励 = encourage.
+? w|我在学校外面＿＿了一套房子。|租*|放|疯|租 = rent.
+? w|＿＿不见，你还好吗？|好久*|便|大胆|好久不见 = long time no see.
+? g|＿＿很忙，他＿＿每天锻炼。|即使……也……*|只有……才……|不仅……而且……|即使 … 也 … = even if ….
+? g|电话响了，他＿＿跑过去接。|连忙*|尽管|即使|连忙 = at once.
+? g|到了我家，想吃什么＿＿吃！|尽管*|连忙|即使|尽管 + V = feel free to.
+? g|哪个句子里的“不好意思”是“对不起”的意思？|不好意思，让您久等了。*|他不好意思唱歌。|她觉得很不好意思。|As an opener, 不好意思 is a light apology.
