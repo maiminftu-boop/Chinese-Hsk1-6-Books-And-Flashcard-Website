@@ -21,7 +21,9 @@ const LABELS = {
     "Japanese will follow the JLPT levels, N5 to N1. No lessons have been added yet.",
     "Tiếng Nhật sẽ chia theo cấp JLPT, từ N5 đến N1. Hiện chưa có bài học nào.",
   ],
-  levels: ["Levels", "Các cấp độ"],
+  zhLearn: ["Learn Chinese", "Học tiếng Trung"],
+  frLearn: ["Learn French", "Học tiếng Pháp"],
+  jaLearn: ["Learn Japanese", "Học tiếng Nhật"],
 };
 
 export function useStudyLabels() {

@@ -6,6 +6,7 @@ import { LanguageProvider } from "@/components/language/language-provider";
 import SiteFooter from "@/components/layout/site-footer";
 import SiteHeader from "@/components/layout/site-header";
 import ServiceWorkerRegister from "@/components/pwa/service-worker-register";
+import { StudyLanguageProvider } from "@/components/study/study-language-provider";
 
 export const viewport = {
   themeColor: "#ff9fb2",
@@ -36,18 +37,20 @@ export default function RootLayout({ children }) {
       </head>
       <body className="min-h-full text-slate-900 antialiased">
         <LanguageProvider>
-          <AuthProvider>
-            <div className="min-h-screen overflow-x-clip">
-              <SiteHeader />
-              <SiteAnalytics />
-              <main className="mx-auto w-full max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
-                {children}
-              </main>
-              <SiteFooter />
-            </div>
-            <LoginPromptModal />
-            <ServiceWorkerRegister />
-          </AuthProvider>
+          <StudyLanguageProvider>
+            <AuthProvider>
+              <div className="min-h-screen overflow-x-clip">
+                <SiteHeader />
+                <SiteAnalytics />
+                <main className="mx-auto w-full max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
+                  {children}
+                </main>
+                <SiteFooter />
+              </div>
+              <LoginPromptModal />
+              <ServiceWorkerRegister />
+            </AuthProvider>
+          </StudyLanguageProvider>
         </LanguageProvider>
       </body>
     </html>

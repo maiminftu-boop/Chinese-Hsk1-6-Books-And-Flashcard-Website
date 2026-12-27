@@ -42,6 +42,17 @@ const nextConfig = {
   reactCompiler: true,
   compress: true,
   poweredByHeader: false,
+  // The home page is about Chinese, so other learners start on their dashboard.
+  async redirects() {
+    return [
+      {
+        source: "/",
+        has: [{ type: "cookie", key: "study-language", value: "(?:fr|ja)" }],
+        destination: "/dashboard",
+        permanent: false,
+      },
+    ];
+  },
   async headers() {
     return [
       {

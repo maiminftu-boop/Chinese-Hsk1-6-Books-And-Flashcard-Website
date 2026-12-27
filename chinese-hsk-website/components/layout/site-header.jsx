@@ -11,122 +11,24 @@ import {
   useLanguage,
 } from "@/components/language/language-provider";
 import LanguageSwitcher from "@/components/language/language-switcher";
+import { useStudyLanguage } from "@/components/study/study-language-provider";
+import { studyModes } from "@/components/study/study-modes";
 import { languages } from "@/lib/i18n/dictionaries";
-
-const studyModes = [
-  {
-    href: "/courses",
-    labelKey: "courses",
-    descKey: "coursesDesc",
-    matchPrefix: "/courses",
-    icon: (
-      <svg
-        aria-hidden="true"
-        className="h-5 w-5 shrink-0"
-        fill="none"
-        viewBox="0 0 24 24"
-        stroke="currentColor"
-        strokeWidth={2}
-      >
-        <path
-          strokeLinecap="round"
-          strokeLinejoin="round"
-          d="M5 4h4v16H5zM9 4h4v16H9zM14 5l4-1 3 15-4 1z"
-        />
-      </svg>
-    ),
-  },
-  {
-    href: "/hsk/1",
-    labelKey: "vocabulary",
-    descKey: "vocabularyDesc",
-    matchPrefix: "/hsk",
-    icon: (
-      <svg
-        className="h-5 w-5 shrink-0"
-        fill="none"
-        viewBox="0 0 24 24"
-        stroke="currentColor"
-        strokeWidth={2}
-      >
-        <path
-          strokeLinecap="round"
-          strokeLinejoin="round"
-          d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"
-        />
-      </svg>
-    ),
-  },
-  {
-    href: "/flashcards",
-    labelKey: "flashcards",
-    descKey: "flashcardsDesc",
-    matchPrefix: "/flashcards",
-    icon: (
-      <svg
-        className="h-5 w-5 shrink-0"
-        fill="none"
-        viewBox="0 0 24 24"
-        stroke="currentColor"
-        strokeWidth={2}
-      >
-        <path
-          strokeLinecap="round"
-          strokeLinejoin="round"
-          d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"
-        />
-      </svg>
-    ),
-  },
-  {
-    href: "/conversations",
-    labelKey: "conversations",
-    descKey: "conversationsDesc",
-    matchPrefix: "/conversations",
-    icon: (
-      <svg
-        className="h-5 w-5 shrink-0"
-        fill="none"
-        viewBox="0 0 24 24"
-        stroke="currentColor"
-        strokeWidth={2}
-      >
-        <path
-          strokeLinecap="round"
-          strokeLinejoin="round"
-          d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"
-        />
-      </svg>
-    ),
-  },
-  {
-    href: "/grammar",
-    labelKey: "grammar",
-    descKey: "grammarDesc",
-    matchPrefix: "/grammar",
-    icon: (
-      <svg
-        className="h-5 w-5 shrink-0"
-        fill="none"
-        viewBox="0 0 24 24"
-        stroke="currentColor"
-        strokeWidth={2}
-      >
-        <path
-          strokeLinecap="round"
-          strokeLinejoin="round"
-          d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"
-        />
-      </svg>
-    ),
-  },
-];
+import { useStudyLabels } from "@/lib/i18n/study-labels";
 
 export default function SiteHeader() {
   const pathname = usePathname();
   const { tr, lang, setLang } = useLanguage();
   const isArabic = lang === "ar";
   const { user, logout } = useAuth();
+  const { language: study } = useStudyLanguage();
+  const studyLabel = useStudyLabels();
+  const isChinese = study?.id === "zh";
+  const homeHref = study && !isChinese ? "/dashboard" : "/";
+  const learnLabel = study ? studyLabel(`${study.id}Learn`) : "";
+  const isModeActive = (href) =>
+    Boolean(href) &&
+    pathname?.startsWith(href.startsWith("/hsk") ? "/hsk" : href);
   const [drawerOpen, setDrawerOpen] = useState(false);
   const [learnDropdownOpen, setLearnDropdownOpen] = useState(false);
   const learnMenuRef = useRef(null);
@@ -215,7 +117,7 @@ export default function SiteHeader() {
 
           {/* Logo & Brand Title (links to Home /) */}
           <Link
-            href="/"
+            href={homeHref}
             className="group flex min-w-0 items-center gap-1.5 rounded-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-700 focus-visible:ring-offset-2 sm:gap-3"
           >
             <Image
@@ -230,9 +132,11 @@ export default function SiteHeader() {
               <span className="block text-xs sm:text-base font-black text-slate-950 leading-tight truncate max-w-[122px] sm:max-w-none">
                 <Localized k="appName" />
               </span>
-              <span className="hidden sm:block text-[10px] sm:text-xs font-semibold text-slate-500 leading-tight mt-0.5">
-                <Localized k="brandSubtitle" />
-              </span>
+              {study && !isChinese ? null : (
+                <span className="hidden sm:block text-[10px] sm:text-xs font-semibold text-slate-500 leading-tight mt-0.5">
+                  <Localized k="brandSubtitle" />
+                </span>
+              )}
             </div>
           </Link>
         </div>
@@ -255,92 +159,114 @@ export default function SiteHeader() {
           </Link>
 
           {/* 2. Learn Dropdown Pill */}
-          <div ref={learnMenuRef} className="relative">
-            <button
-              type="button"
-              onClick={() => setLearnDropdownOpen((prev) => !prev)}
-              aria-expanded={learnDropdownOpen}
-              aria-haspopup="menu"
-              className={`inline-flex min-h-11 items-center gap-1.5 rounded-full px-4 py-1.5 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-700 focus-visible:ring-offset-2 ${
-                isLearnActive
+          {study ? (
+            <div ref={learnMenuRef} className="relative">
+              <button
+                type="button"
+                onClick={() => setLearnDropdownOpen((prev) => !prev)}
+                aria-expanded={learnDropdownOpen}
+                aria-haspopup="menu"
+                className={`inline-flex min-h-11 items-center gap-1.5 rounded-full px-4 py-1.5 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-700 focus-visible:ring-offset-2 ${
+                  isLearnActive
+                    ? "bg-teal-700 text-white shadow-2xs"
+                    : "text-slate-700 hover:text-teal-700"
+                }`}
+              >
+                <span>{learnLabel}</span>
+                <svg
+                  className={`h-3.5 w-3.5 transition-transform duration-200 ${
+                    learnDropdownOpen ? "rotate-180" : ""
+                  } ${isLearnActive ? "text-teal-200" : "text-slate-400"}`}
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                  strokeWidth={2.5}
+                >
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    d="M19 9l-7 7-7-7"
+                  />
+                </svg>
+              </button>
+
+              {/* Learn Dropdown Card */}
+              {learnDropdownOpen && (
+                <div
+                  role="menu"
+                  aria-label={learnLabel}
+                  className="absolute start-0 top-full mt-2 w-72 rounded-2xl border border-slate-200 bg-white p-2 shadow-xl z-50 transition-all duration-150"
+                >
+                  {studyModes.map((mode) => {
+                    const href = study.sections[mode.labelKey];
+                    const active = isModeActive(href);
+                    const body = (
+                      <>
+                        <div
+                          className={`mt-0.5 grid h-8 w-8 place-items-center rounded-lg ${
+                            active
+                              ? "bg-teal-700 text-white"
+                              : "bg-slate-100 text-slate-600"
+                          }`}
+                        >
+                          {mode.icon}
+                        </div>
+                        <div className="min-w-0 flex-1">
+                          <p className="text-sm font-black ">
+                            {tr(mode.labelKey)}
+                          </p>
+                          <p className="mt-0.5 text-xs font-semibold text-slate-500 leading-snug">
+                            {href ? tr(mode.descKey) : studyLabel("noLessons")}
+                          </p>
+                        </div>
+                      </>
+                    );
+                    if (!href)
+                      return (
+                        <div
+                          key={mode.labelKey}
+                          role="menuitem"
+                          aria-disabled="true"
+                          tabIndex={-1}
+                          className="flex items-start gap-3 rounded-xl p-2.5 text-slate-600"
+                        >
+                          {body}
+                        </div>
+                      );
+                    return (
+                      <Link
+                        key={mode.labelKey}
+                        href={href}
+                        onClick={() => setLearnDropdownOpen(false)}
+                        role="menuitem"
+                        className={`flex items-start gap-3 rounded-xl p-2.5 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-700 focus-visible:ring-offset-1 ${
+                          active
+                            ? "bg-teal-50/80 text-teal-900"
+                            : "text-slate-700 hover:bg-slate-50 hover:text-slate-950"
+                        }`}
+                      >
+                        {body}
+                      </Link>
+                    );
+                  })}
+                </div>
+              )}
+            </div>
+          ) : null}
+
+          {/* 3. Books Pill */}
+          {isChinese ? (
+            <Link
+              href="/books"
+              className={`inline-flex min-h-11 items-center rounded-full px-4 py-1.5 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-700 focus-visible:ring-offset-2 ${
+                isBooksActive
                   ? "bg-teal-700 text-white shadow-2xs"
                   : "text-slate-700 hover:text-teal-700"
               }`}
             >
-              <span>{tr("navLearn")}</span>
-              <svg
-                className={`h-3.5 w-3.5 transition-transform duration-200 ${
-                  learnDropdownOpen ? "rotate-180" : ""
-                } ${isLearnActive ? "text-teal-200" : "text-slate-400"}`}
-                fill="none"
-                viewBox="0 0 24 24"
-                stroke="currentColor"
-                strokeWidth={2.5}
-              >
-                <path
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  d="M19 9l-7 7-7-7"
-                />
-              </svg>
-            </button>
-
-            {/* Learn Dropdown Card */}
-            {learnDropdownOpen && (
-              <div
-                role="menu"
-                aria-label={tr("navLearn")}
-                className="absolute start-0 top-full mt-2 w-72 rounded-2xl border border-slate-200 bg-white p-2 shadow-xl z-50 transition-all duration-150"
-              >
-                {studyModes.map((mode) => {
-                  const active = pathname?.startsWith(mode.matchPrefix);
-                  return (
-                    <Link
-                      key={mode.href}
-                      href={mode.href}
-                      onClick={() => setLearnDropdownOpen(false)}
-                      role="menuitem"
-                      className={`flex items-start gap-3 rounded-xl p-2.5 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-700 focus-visible:ring-offset-1 ${
-                        active
-                          ? "bg-teal-50/80 text-teal-900"
-                          : "text-slate-700 hover:bg-slate-50 hover:text-slate-950"
-                      }`}
-                    >
-                      <div
-                        className={`mt-0.5 grid h-8 w-8 place-items-center rounded-lg ${
-                          active
-                            ? "bg-teal-700 text-white"
-                            : "bg-slate-100 text-slate-600"
-                        }`}
-                      >
-                        {mode.icon}
-                      </div>
-                      <div className="min-w-0 flex-1">
-                        <p className="text-sm font-black ">
-                          {tr(mode.labelKey)}
-                        </p>
-                        <p className="mt-0.5 text-xs font-semibold text-slate-500 leading-snug">
-                          {tr(mode.descKey)}
-                        </p>
-                      </div>
-                    </Link>
-                  );
-                })}
-              </div>
-            )}
-          </div>
-
-          {/* 3. Books Pill */}
-          <Link
-            href="/books"
-            className={`inline-flex min-h-11 items-center rounded-full px-4 py-1.5 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-700 focus-visible:ring-offset-2 ${
-              isBooksActive
-                ? "bg-teal-700 text-white shadow-2xs"
-                : "text-slate-700 hover:text-teal-700"
-            }`}
-          >
-            <span>{tr("navBooks")}</span>
-          </Link>
+              <span>{tr("navBooks")}</span>
+            </Link>
+          ) : null}
 
           {/* 4. Contact Pill */}
           <Link
@@ -387,7 +313,7 @@ export default function SiteHeader() {
             {/* Drawer Header */}
             <div className="flex items-center justify-between border-b border-slate-100 pb-4 shrink-0">
               <Link
-                href="/"
+                href={homeHref}
                 onClick={() => setDrawerOpen(false)}
                 className="flex items-center gap-2.5 rounded-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-700 focus-visible:ring-offset-2"
               >
@@ -448,40 +374,42 @@ export default function SiteHeader() {
               </Link>
 
               {/* Books & Materials Link */}
-              <Link
-                href="/books"
-                onClick={() => setDrawerOpen(false)}
-                className={`flex min-h-11 items-center justify-between rounded-xl px-4 py-3 text-sm font-black transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-700 focus-visible:ring-offset-2 ${
-                  isBooksActive
-                    ? "bg-teal-700 text-white shadow-xs"
-                    : "text-slate-700 hover:bg-slate-100 hover:text-slate-950"
-                }`}
-              >
-                <div className="flex items-center gap-2.5">
-                  <svg
-                    className={`h-5 w-5 ${isBooksActive ? "text-white" : "text-slate-500"}`}
-                    fill="none"
-                    viewBox="0 0 24 24"
-                    stroke="currentColor"
-                    strokeWidth={2}
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"
-                    />
-                  </svg>
-                  <span>{tr("navBooks")}</span>
-                </div>
-                <span
-                  className={`text-xs ${isArabic ? "rotate-180" : ""} ${
-                    isBooksActive ? "text-teal-200" : "text-slate-400"
+              {isChinese ? (
+                <Link
+                  href="/books"
+                  onClick={() => setDrawerOpen(false)}
+                  className={`flex min-h-11 items-center justify-between rounded-xl px-4 py-3 text-sm font-black transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-700 focus-visible:ring-offset-2 ${
+                    isBooksActive
+                      ? "bg-teal-700 text-white shadow-xs"
+                      : "text-slate-700 hover:bg-slate-100 hover:text-slate-950"
                   }`}
-                  aria-hidden="true"
                 >
-                  →
-                </span>
-              </Link>
+                  <div className="flex items-center gap-2.5">
+                    <svg
+                      className={`h-5 w-5 ${isBooksActive ? "text-white" : "text-slate-500"}`}
+                      fill="none"
+                      viewBox="0 0 24 24"
+                      stroke="currentColor"
+                      strokeWidth={2}
+                    >
+                      <path
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"
+                      />
+                    </svg>
+                    <span>{tr("navBooks")}</span>
+                  </div>
+                  <span
+                    className={`text-xs ${isArabic ? "rotate-180" : ""} ${
+                      isBooksActive ? "text-teal-200" : "text-slate-400"
+                    }`}
+                    aria-hidden="true"
+                  >
+                    →
+                  </span>
+                </Link>
+              ) : null}
 
               {/* Contact Link */}
               <Link
@@ -520,26 +448,18 @@ export default function SiteHeader() {
               </Link>
 
               {/* Study Modes Group */}
-              <div>
-                <span className="block px-2 text-[11px] font-black text-slate-400">
-                  {tr("navLearn")}
-                </span>
-                <div className="mt-2 space-y-1">
-                  {studyModes.map((mode) => {
-                    const active = pathname?.startsWith(mode.matchPrefix);
-                    return (
-                      <Link
-                        key={mode.href}
-                        href={mode.href}
-                        onClick={() => setDrawerOpen(false)}
-                        className={`flex min-h-11 items-center gap-3 rounded-xl px-3 py-2.5 text-sm font-black transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-700 focus-visible:ring-offset-2 ${
-                          active
-                            ? "bg-teal-50 text-teal-800"
-                            : "text-slate-700 hover:bg-slate-50"
-                        }`}
-                      >
+              {study ? (
+                <div>
+                  <span className="block px-2 text-[11px] font-black text-slate-400">
+                    {learnLabel}
+                  </span>
+                  <div className="mt-2 space-y-1">
+                    {studyModes.map((mode) => {
+                      const href = study.sections[mode.labelKey];
+                      const active = isModeActive(href);
+                      const icon = (
                         <div
-                          className={`grid h-7 w-7 place-items-center rounded-lg ${
+                          className={`grid h-7 w-7 shrink-0 place-items-center rounded-lg ${
                             active
                               ? "bg-teal-700 text-white"
                               : "bg-slate-100 text-slate-600"
@@ -547,35 +467,64 @@ export default function SiteHeader() {
                         >
                           {mode.icon}
                         </div>
-                        <span>{tr(mode.labelKey)}</span>
-                      </Link>
-                    );
-                  })}
+                      );
+                      if (!href)
+                        return (
+                          <div
+                            key={mode.labelKey}
+                            className="flex min-h-11 items-center gap-3 rounded-xl px-3 py-2.5 text-sm font-black text-slate-600"
+                          >
+                            {icon}
+                            <span>{tr(mode.labelKey)}</span>
+                            <span className="ms-auto text-xs font-semibold text-slate-500">
+                              {studyLabel("noLessons")}
+                            </span>
+                          </div>
+                        );
+                      return (
+                        <Link
+                          key={mode.labelKey}
+                          href={href}
+                          onClick={() => setDrawerOpen(false)}
+                          className={`flex min-h-11 items-center gap-3 rounded-xl px-3 py-2.5 text-sm font-black transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-700 focus-visible:ring-offset-2 ${
+                            active
+                              ? "bg-teal-50 text-teal-800"
+                              : "text-slate-700 hover:bg-slate-50"
+                          }`}
+                        >
+                          {icon}
+                          <span>{tr(mode.labelKey)}</span>
+                        </Link>
+                      );
+                    })}
+                  </div>
                 </div>
-              </div>
+              ) : null}
 
               {/* Quick HSK Levels Navigation */}
-              <div className="border-t border-slate-100 pt-4">
-                <span className="block px-2 text-[11px] font-black text-slate-400">
-                  {tr("chooseYourLevel")}
-                </span>
-                <div className="mt-2.5 grid grid-cols-3 gap-2">
-                  {[1, 2, 3, 4, 5, 6].map((lvl) => (
-                    <Link
-                      key={lvl}
-                      href={`/hsk/${lvl}`}
-                      onClick={() => setDrawerOpen(false)}
-                      className={`min-h-11 rounded-xl border py-2 text-center text-xs font-black transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-700 focus-visible:ring-offset-2 ${
-                        pathname === `/hsk/${lvl}`
-                          ? "border-teal-700 bg-teal-50 text-teal-800"
-                          : "border-slate-200 bg-slate-50 text-slate-700 hover:border-slate-300 hover:bg-white"
-                      }`}
-                    >
-                      HSK {lvl}
-                    </Link>
-                  ))}
+              {isChinese ? (
+                <div className="border-t border-slate-100 pt-4">
+                  <span className="block px-2 text-[11px] font-black text-slate-400">
+                    {tr("chooseYourLevel")}
+                  </span>
+                  <div className="mt-2.5 grid grid-cols-3 gap-2">
+                    {[1, 2, 3, 4, 5, 6].map((lvl) => (
+                      <Link
+                        key={lvl}
+                        href={`/hsk/${lvl}`}
+                        onClick={() => setDrawerOpen(false)}
+                        className={`min-h-11 rounded-xl border py-2 text-center text-xs font-black transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-700 focus-visible:ring-offset-2 ${
+                          pathname === `/hsk/${lvl}`
+                            ? "border-teal-700 bg-teal-50 text-teal-800"
+                            : "border-slate-200 bg-slate-50 text-slate-700 hover:border-slate-300 hover:bg-white"
+                        }`}
+                      >
+                        HSK {lvl}
+                      </Link>
+                    ))}
+                  </div>
                 </div>
-              </div>
+              ) : null}
 
               {/* Language selection in drawer */}
               <div className="border-t border-slate-100 pt-4">

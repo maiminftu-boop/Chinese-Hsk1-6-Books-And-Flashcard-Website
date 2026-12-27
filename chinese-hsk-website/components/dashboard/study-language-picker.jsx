@@ -1,20 +1,22 @@
 "use client";
 
 import Link from "next/link";
+import { useEffect } from "react";
+import { useStudyLanguage } from "@/components/study/study-language-provider";
 import { Mascot } from "@/components/ui/mascot";
-import { STUDY_COOKIE, STUDY_LANGUAGES } from "@/lib/data/study-languages";
+import { STUDY_LANGUAGES } from "@/lib/data/study-languages";
 import { useStudyLabels } from "@/lib/i18n/study-labels";
-
-const ONE_YEAR = 60 * 60 * 24 * 365;
-
-function rememberLanguage(id) {
-  // biome-ignore lint/suspicious/noDocumentCookie: the Cookie Store API is not available in every browser.
-  document.cookie = `${STUDY_COOKIE}=${id}; path=/; max-age=${ONE_YEAR}; samesite=lax`;
-}
 
 // Large cards until a language is chosen, then a compact row for switching.
 export default function StudyLanguagePicker({ selected = null }) {
   const label = useStudyLabels();
+  const { setStudy } = useStudyLanguage();
+
+  // Opening a language here switches the header and footer to it as well.
+  useEffect(() => {
+    if (selected) setStudy(selected);
+  }, [selected, setStudy]);
+
   const Heading = selected ? "h2" : "h1";
 
   return (
@@ -45,7 +47,6 @@ export default function StudyLanguagePicker({ selected = null }) {
               <Link
                 href={`/dashboard?study=${language.id}`}
                 aria-current={active ? "page" : undefined}
-                onClick={() => rememberLanguage(language.id)}
                 className={`group flex w-full items-center border-4 transition focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-teal-700 ${
                   active
                     ? "border-slate-900"

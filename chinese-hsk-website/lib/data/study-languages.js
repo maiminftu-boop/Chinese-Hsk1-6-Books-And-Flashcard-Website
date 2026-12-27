@@ -1,5 +1,6 @@
-// The languages a learner can pick on the dashboard. A language with `ready`
-// false has no lessons yet: its levels are listed, and none of them opens.
+// The languages a learner can pick on the dashboard. `sections` holds the pages
+// that belong to that language only. A section without a page is shown as
+// "no lessons yet" and cannot be opened.
 export const STUDY_COOKIE = "study-language";
 
 export const STUDY_LANGUAGES = [
@@ -10,7 +11,13 @@ export const STUDY_LANGUAGES = [
     mascot: 1,
     tint: "#ffe3ea",
     ready: true,
-    levels: ["HSK 1", "HSK 2", "HSK 3", "HSK 4", "HSK 5", "HSK 6"],
+    sections: {
+      courses: "/courses",
+      vocabulary: "/hsk/1",
+      flashcards: "/flashcards",
+      conversations: "/conversations",
+      grammar: "/grammar",
+    },
   },
   {
     id: "fr",
@@ -19,7 +26,7 @@ export const STUDY_LANGUAGES = [
     mascot: "croissant",
     tint: "#fff0c4",
     ready: false,
-    levels: ["A1", "A2", "B1", "B2", "C1", "C2"],
+    sections: {},
   },
   {
     id: "ja",
@@ -28,9 +35,26 @@ export const STUDY_LANGUAGES = [
     mascot: "onigiri",
     tint: "#e8dffc",
     ready: false,
-    levels: ["N5", "N4", "N3", "N2", "N1"],
+    sections: {},
   },
 ];
 
 export const getStudyLanguage = (id) =>
   STUDY_LANGUAGES.find((language) => language.id === id) || null;
+
+// Pages written for Chinese only, whatever language was picked before.
+const CHINESE_PATHS = [
+  "/courses",
+  "/hsk",
+  "/flashcards",
+  "/conversations",
+  "/grammar",
+  "/books",
+  "/dashboard/words",
+];
+
+export const isChinesePath = (pathname = "") =>
+  pathname === "/" ||
+  CHINESE_PATHS.some(
+    (path) => pathname === path || pathname.startsWith(`${path}/`),
+  );

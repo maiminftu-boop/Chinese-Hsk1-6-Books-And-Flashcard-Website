@@ -2,9 +2,12 @@
 
 import Link from "next/link";
 import { useLanguage } from "@/components/language/language-provider";
+import { useStudyLanguage } from "@/components/study/study-language-provider";
 
 export default function SiteFooter() {
   const { tr } = useLanguage();
+  // These links and the intro describe the Chinese course only.
+  const isChinese = useStudyLanguage().language?.id === "zh";
 
   return (
     <footer className="mt-20 border-t border-slate-200 bg-white text-slate-700">
@@ -13,34 +16,41 @@ export default function SiteFooter() {
           <div className="text-3xl font-black text-slate-950">
             {tr("appName")}
           </div>
-          <p className="mt-4 max-w-md text-sm font-semibold leading-7 text-slate-600">
-            {tr("footerIntro")}
-          </p>
+          {isChinese ? (
+            <p className="mt-4 max-w-md text-sm font-semibold leading-7 text-slate-600">
+              {tr("footerIntro")}
+            </p>
+          ) : null}
         </div>
 
-        <div>
-          <h3 className="font-black text-teal-700">{tr("study")}</h3>
-          <div className="mt-4 grid gap-3 text-sm font-bold text-slate-600">
-            <Link href="/courses" className="transition hover:text-teal-700">
-              {tr("courses")}
-            </Link>
-            <Link href="/hsk/1" className="transition hover:text-teal-700">
-              HSK 1
-            </Link>
-            <Link href="/flashcards" className="transition hover:text-teal-700">
-              {tr("flashcards")}
-            </Link>
-            <Link
-              href="/conversations"
-              className="transition hover:text-teal-700"
-            >
-              {tr("conversations")}
-            </Link>
-            <Link href="/grammar" className="transition hover:text-teal-700">
-              {tr("grammar")}
-            </Link>
+        {isChinese ? (
+          <div>
+            <h3 className="font-black text-teal-700">{tr("study")}</h3>
+            <div className="mt-4 grid gap-3 text-sm font-bold text-slate-600">
+              <Link href="/courses" className="transition hover:text-teal-700">
+                {tr("courses")}
+              </Link>
+              <Link href="/hsk/1" className="transition hover:text-teal-700">
+                HSK 1
+              </Link>
+              <Link
+                href="/flashcards"
+                className="transition hover:text-teal-700"
+              >
+                {tr("flashcards")}
+              </Link>
+              <Link
+                href="/conversations"
+                className="transition hover:text-teal-700"
+              >
+                {tr("conversations")}
+              </Link>
+              <Link href="/grammar" className="transition hover:text-teal-700">
+                {tr("grammar")}
+              </Link>
+            </div>
           </div>
-        </div>
+        ) : null}
 
         <div>
           <h3 className="font-black text-teal-700">{tr("progress")}</h3>
@@ -48,9 +58,11 @@ export default function SiteFooter() {
             <Link href="/dashboard" className="transition hover:text-teal-700">
               {tr("dashboard")}
             </Link>
-            <Link href="/books" className="transition hover:text-teal-700">
-              {tr("navBooks")}
-            </Link>
+            {isChinese ? (
+              <Link href="/books" className="transition hover:text-teal-700">
+                {tr("navBooks")}
+              </Link>
+            ) : null}
             <Link href="/contact" className="transition hover:text-teal-700">
               {tr("contactNav")}
             </Link>

@@ -2,6 +2,7 @@ import { cookies } from "next/headers";
 import DashboardClient from "@/components/dashboard/dashboard-client";
 import StudyLanguagePicker from "@/components/dashboard/study-language-picker";
 import UpcomingLanguage from "@/components/dashboard/upcoming-language";
+import StudySections from "@/components/study/study-sections";
 import {
   getManagedHskSummary,
   getManagedHskWords,
@@ -19,6 +20,7 @@ export default async function DashboardPage({ searchParams }) {
   return (
     <div className="space-y-8">
       <StudyLanguagePicker selected={language.id} />
+      <StudySections id={language.id} />
       {language.ready
         ? <ChineseDashboard />
         : <UpcomingLanguage id={language.id} />}
