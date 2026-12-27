@@ -270,6 +270,22 @@ export const vi = {
   creatingAccount: "Đang tạo tài khoản...",
   accountServiceUnavailable:
     "Dịch vụ tài khoản tạm thời chưa dùng được. Hãy thử lại sau hoặc học với tư cách khách.",
+  forgotPassword: "Quên mật khẩu?",
+  forgotPasswordTitle: "Quên mật khẩu",
+  forgotPasswordSubtitle:
+    "Nhập email đã đăng ký, web sẽ gửi link để bạn đặt mật khẩu mới.",
+  sendResetLink: "Gửi link",
+  resetLinkSent:
+    "Nếu email này có tài khoản, link sẽ tới trong vài phút. Hãy xem cả mục Spam.",
+  resetUnavailable: "Chưa gửi được email lúc này. Hãy thử lại sau.",
+  backToLogin: "Quay lại đăng nhập",
+  resetPasswordTitle: "Đặt mật khẩu mới",
+  resetPasswordSubtitle:
+    "Đổi xong, các thiết bị đang đăng nhập sẽ bị đăng xuất.",
+  saveNewPassword: "Lưu mật khẩu mới",
+  resetPasswordDone: "Đã đổi mật khẩu. Bạn đăng nhập lại nhé.",
+  resetLinkInvalid: "Link đã hết hạn hoặc đã được dùng.",
+  requestNewLink: "Gửi link mới",
   tooManyAttempts: "Bạn thử quá nhiều lần. Hãy đợi vài phút rồi thử lại.",
   emailAlreadyRegistered: "Email này đã được đăng ký.",
   invalidCredentials: "Email hoặc mật khẩu không đúng.",

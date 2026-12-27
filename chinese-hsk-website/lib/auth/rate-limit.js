@@ -13,6 +13,9 @@ const LIMITS = {
   adminAccount: { max: 50, seconds: HOUR },
   registerIp: { max: 20, seconds: HOUR },
   passwordUser: { max: 10, seconds: 15 * MINUTE },
+  forgotIp: { max: 10, seconds: HOUR },
+  forgotAccount: { max: 3, seconds: HOUR },
+  resetIp: { max: 20, seconds: HOUR },
   contactIp: { max: 5, seconds: HOUR },
   analyticsIp: { max: 120, seconds: MINUTE },
 };

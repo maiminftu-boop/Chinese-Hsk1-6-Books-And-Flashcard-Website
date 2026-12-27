@@ -1237,6 +1237,67 @@ export const dictionary = {
     zh: "账户服务暂时不可用。请稍后重试，或以访客身份继续学习。",
     ar: "خدمة الحساب غير متوفرة مؤقتاً. يرجى المحاولة مرة أخرى قريباً أو المتابعة كزائر.",
   },
+  forgotPassword: {
+    en: "Forgot password?",
+    zh: "忘记密码？",
+    ar: "نسيت كلمة المرور؟",
+  },
+  forgotPasswordTitle: {
+    en: "Forgot your password",
+    zh: "忘记密码",
+    ar: "نسيت كلمة المرور",
+  },
+  forgotPasswordSubtitle: {
+    en: "Enter your account email and we will send a link to set a new password.",
+    zh: "输入注册邮箱，我们会发送设置新密码的链接。",
+    ar: "أدخل بريد حسابك وسنرسل رابطاً لتعيين كلمة مرور جديدة.",
+  },
+  sendResetLink: { en: "Send link", zh: "发送链接", ar: "إرسال الرابط" },
+  resetLinkSent: {
+    en: "If this email has an account, the link will arrive in a few minutes. Check your spam folder too.",
+    zh: "如果该邮箱已注册，几分钟内会收到链接。也请查看垃圾邮件。",
+    ar: "إذا كان لهذا البريد حساب فسيصل الرابط خلال دقائق. تحقق أيضاً من البريد غير المرغوب.",
+  },
+  resetUnavailable: {
+    en: "We cannot send the email right now. Please try again later.",
+    zh: "目前无法发送邮件，请稍后再试。",
+    ar: "لا يمكن إرسال البريد الآن. يرجى المحاولة لاحقاً.",
+  },
+  backToLogin: {
+    en: "Back to log in",
+    zh: "返回登录",
+    ar: "العودة إلى تسجيل الدخول",
+  },
+  resetPasswordTitle: {
+    en: "Set a new password",
+    zh: "设置新密码",
+    ar: "تعيين كلمة مرور جديدة",
+  },
+  resetPasswordSubtitle: {
+    en: "This signs you out on every device.",
+    zh: "完成后，所有设备都会退出登录。",
+    ar: "سيؤدي هذا إلى تسجيل خروجك من كل الأجهزة.",
+  },
+  saveNewPassword: {
+    en: "Save new password",
+    zh: "保存新密码",
+    ar: "حفظ كلمة المرور الجديدة",
+  },
+  resetPasswordDone: {
+    en: "Your password has been changed. Please log in again.",
+    zh: "密码已更改，请重新登录。",
+    ar: "تم تغيير كلمة المرور. يرجى تسجيل الدخول مجدداً.",
+  },
+  resetLinkInvalid: {
+    en: "This link has expired or was already used.",
+    zh: "链接已过期或已使用。",
+    ar: "انتهت صلاحية الرابط أو تم استخدامه.",
+  },
+  requestNewLink: {
+    en: "Request a new link",
+    zh: "重新获取链接",
+    ar: "طلب رابط جديد",
+  },
   tooManyAttempts: {
     en: "Too many attempts. Please wait a few minutes and try again.",
     zh: "尝试次数过多，请等几分钟后再试。",

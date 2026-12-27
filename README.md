@@ -98,6 +98,11 @@ SUPABASE_SERVICE_ROLE_KEY="your-service-role-key"
 # Auth Session Encryption Secret (e.g. generated via `openssl rand -hex 32`)
 AUTH_SECRET="your-long-random-auth-secret"
 
+# Password reset emails (a Gmail address and its app password)
+SMTP_USER="you@gmail.com"
+SMTP_PASS="your-gmail-app-password"
+# Optional: SMTP_HOST, SMTP_PORT, MAIL_FROM, and SITE_URL for a custom domain
+
 # Optional: Azure Speech (for audio synthesis)
 AZURE_SPEECH_KEY=""
 AZURE_SPEECH_REGION=""

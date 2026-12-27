@@ -246,3 +246,17 @@ revoke all on function public.hit_rate_limit(text, integer, integer)
   from public, anon, authenticated;
 grant execute on function public.hit_rate_limit(text, integer, integer)
   to service_role;
+
+-- 17. Password reset links
+create table if not exists public.password_resets (
+  token_hash text primary key,
+  user_id uuid not null references public.users(id) on delete cascade,
+  expires_at timestamptz not null,
+  created_at timestamptz not null default now()
+);
+create index if not exists idx_password_resets_user_id on public.password_resets(user_id);
+
+-- Only the website's server key may use this table.
+alter table public.password_resets enable row level security;
+revoke all on public.password_resets from anon, authenticated;
+grant select, insert, update, delete on public.password_resets to service_role;

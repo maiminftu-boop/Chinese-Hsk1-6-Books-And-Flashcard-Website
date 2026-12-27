@@ -1,6 +1,13 @@
 const CACHE_NAME = "mandarin-flow-v3";
 // Pages with personal data are never kept on the device.
-const PRIVATE_PATHS = ["/account", "/adminbase", "/login", "/signup"];
+const PRIVATE_PATHS = [
+  "/account",
+  "/adminbase",
+  "/login",
+  "/signup",
+  "/forgot-password",
+  "/reset-password",
+];
 const STATIC_PRECACHE = ["/", "/flashcards"];
 
 self.addEventListener("install", (event) => {

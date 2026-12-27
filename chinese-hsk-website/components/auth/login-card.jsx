@@ -129,6 +129,12 @@ export default function LoginCard({ initialError = "" }) {
             placeholder={tr("passwordPlaceholder")}
             className="rounded-2xl border border-slate-300 px-4 py-3 text-base sm:text-sm text-slate-950 placeholder:text-slate-400 outline-none transition focus:border-teal-600 focus:ring-2 focus:ring-teal-100 disabled:opacity-60"
           />
+          <Link
+            href="/forgot-password"
+            className="justify-self-end py-1 text-xs font-bold text-teal-700 underline underline-offset-4 hover:text-teal-800"
+          >
+            {tr("forgotPassword")}
+          </Link>
         </div>
 
         <button

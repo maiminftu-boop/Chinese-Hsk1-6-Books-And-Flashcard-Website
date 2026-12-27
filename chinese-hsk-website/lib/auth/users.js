@@ -1,3 +1,4 @@
+import { deleteResets } from "@/lib/auth/password-reset";
 import { hashPassword, verifyPassword } from "@/lib/auth/passwords";
 import { getSupabaseAdmin } from "@/lib/db/supabase";
 
@@ -109,6 +110,7 @@ export async function changeUserPassword({
   if (error) {
     throw new Error(error.message || "Could not update password.");
   }
+  await deleteResets(userId);
 
   return true;
 }
