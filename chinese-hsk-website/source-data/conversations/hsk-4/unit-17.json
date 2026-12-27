@@ -221,15 +221,26 @@
       "id": "17-3-1",
       "sceneId": "3",
       "role": "短文 (Duǎnwén)",
-      "hanzi": "最近，健身火了起来。很多年轻人都喜欢去健身房，小王就是其中之一。",
-      "pinyin": "Zuìjìn, jiànshēn huǒle qǐlai. Hěn duō niánqīngrén dōu xǐhuan qù jiànshēnfáng, Xiǎo Wáng jiùshì qízhōng zhī yī.",
+      "hanzi": "最近，健身火了起来。",
+      "pinyin": "Zuìjìn, jiànshēn huǒle qǐlai.",
       "translation": {
-        "en": "Working out has become popular lately. Many young people like going to the gym, and Xiao Wang is one of them."
+        "en": "Working out has become popular lately."
       },
       "audio": null
     },
     {
       "id": "17-3-2",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "很多年轻人都喜欢去健身房，小王就是其中之一。",
+      "pinyin": "Hěn duō niánqīngrén dōu xǐhuan qù jiànshēnfáng, Xiǎo Wáng jiùshì qízhōng zhī yī.",
+      "translation": {
+        "en": "Many young people like going to the gym, and Xiao Wang is one of them."
+      },
+      "audio": null
+    },
+    {
+      "id": "17-3-3",
       "sceneId": "3",
       "role": "短文 (Duǎnwén)",
       "hanzi": "有人问他：“在操场上跑步不要钱，为什么要去健身房？”",
@@ -240,7 +251,7 @@
       "audio": null
     },
     {
-      "id": "17-3-3",
+      "id": "17-3-4",
       "sceneId": "3",
       "role": "短文 (Duǎnwén)",
       "hanzi": "小王说，健身房有不少好处：下雨天也能练，设备多，能锻炼全身。",
@@ -251,7 +262,7 @@
       "audio": null
     },
     {
-      "id": "17-3-4",
+      "id": "17-3-5",
       "sceneId": "3",
       "role": "短文 (Duǎnwén)",
       "hanzi": "还有，教练在旁边看着，动作会做得更准确。",
@@ -262,7 +273,7 @@
       "audio": null
     },
     {
-      "id": "17-3-5",
+      "id": "17-3-6",
       "sceneId": "3",
       "role": "短文 (Duǎnwén)",
       "hanzi": "高明以前不爱运动，可是仅仅练了两个月，体重就下降了五公斤。",
@@ -273,7 +284,7 @@
       "audio": null
     },
     {
-      "id": "17-3-6",
+      "id": "17-3-7",
       "sceneId": "3",
       "role": "短文 (Duǎnwén)",
       "hanzi": "教练表扬他进步很快，还鼓励他参加跑步比赛。",
@@ -284,13 +295,24 @@
       "audio": null
     },
     {
-      "id": "17-3-7",
+      "id": "17-3-8",
       "sceneId": "3",
       "role": "短文 (Duǎnwén)",
-      "hanzi": "何静也说：“你最近帅多了！”高明听了，马上又去了一趟健身房。",
-      "pinyin": "Hé Jìng yě shuō: “Nǐ zuìjìn shuài duō le!” Gāo Míng tīng le, mǎshàng yòu qùle yí tàng jiànshēnfáng.",
+      "hanzi": "何静也说：“你最近帅多了！”",
+      "pinyin": "Hé Jìng yě shuō: “Nǐ zuìjìn shuài duō le!”",
       "translation": {
-        "en": "He Jing said, “You’re looking much more handsome lately!” On hearing that, Gao Ming went straight back to the gym."
+        "en": "He Jing said, “You’re looking much more handsome lately!”"
+      },
+      "audio": null
+    },
+    {
+      "id": "17-3-9",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "高明听了，马上又去了一趟健身房。",
+      "pinyin": "Gāo Míng tīng le, mǎshàng yòu qùle yí tàng jiànshēnfáng.",
+      "translation": {
+        "en": "On hearing that, Gao Ming went straight back to the gym."
       },
       "audio": null
     },

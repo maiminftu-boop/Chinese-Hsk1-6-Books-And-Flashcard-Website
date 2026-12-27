@@ -234,15 +234,26 @@
       "id": "12-3-1",
       "sceneId": "3",
       "role": "短文 (Duǎnwén)",
-      "hanzi": "小王的老家在南京。自大学毕业以后，他就一直在北京工作。",
-      "pinyin": "Xiǎo Wáng de lǎojiā zài Nánjīng. Zì dàxué bìyè yǐhòu, tā jiù yìzhí zài Běijīng gōngzuò.",
+      "hanzi": "小王的老家在南京。",
+      "pinyin": "Xiǎo Wáng de lǎojiā zài Nánjīng.",
       "translation": {
-        "en": "Xiao Wang’s hometown is Nanjing. He’s been working in Beijing ever since he graduated."
+        "en": "Xiao Wang’s hometown is Nanjing."
       },
       "audio": null
     },
     {
       "id": "12-3-2",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "自大学毕业以后，他就一直在北京工作。",
+      "pinyin": "Zì dàxué bìyè yǐhòu, tā jiù yìzhí zài Běijīng gōngzuò.",
+      "translation": {
+        "en": "He’s been working in Beijing ever since he graduated."
+      },
+      "audio": null
+    },
+    {
+      "id": "12-3-3",
       "sceneId": "3",
       "role": "短文 (Duǎnwén)",
       "hanzi": "虽然离得远，但是他们父子、母子之间的感情很深。",
@@ -253,7 +264,7 @@
       "audio": null
     },
     {
-      "id": "12-3-3",
+      "id": "12-3-4",
       "sceneId": "3",
       "role": "短文 (Duǎnwén)",
       "hanzi": "无论多忙，他每个星期天都要跟父母视频聊天儿。",
@@ -264,7 +275,7 @@
       "audio": null
     },
     {
-      "id": "12-3-4",
+      "id": "12-3-5",
       "sceneId": "3",
       "role": "短文 (Duǎnwén)",
       "hanzi": "条件允许的时候，他就坐高铁回去，待两三天。",
@@ -275,7 +286,7 @@
       "audio": null
     },
     {
-      "id": "12-3-5",
+      "id": "12-3-6",
       "sceneId": "3",
       "role": "短文 (Duǎnwén)",
       "hanzi": "在家里，他帮母亲打扫卫生、做饭，另外，还陪父亲去散步。",
@@ -286,7 +297,7 @@
       "audio": null
     },
     {
-      "id": "12-3-6",
+      "id": "12-3-7",
       "sceneId": "3",
       "role": "短文 (Duǎnwén)",
       "hanzi": "今年，父亲的身体不太好，小王就把他们接到了北京。",
@@ -297,7 +308,7 @@
       "audio": null
     },
     {
-      "id": "12-3-7",
+      "id": "12-3-8",
       "sceneId": "3",
       "role": "短文 (Duǎnwén)",
       "hanzi": "母亲说：“孩子在哪儿，家就在哪儿。”",
@@ -377,10 +388,21 @@
       "id": "12-4-7",
       "sceneId": "4",
       "role": "短文 (Duǎnwén)",
-      "hanzi": "母亲在信里说：“遇到困难，要勇敢一点儿。别忘了，你还有我们呢！”",
-      "pinyin": "Mǔqīn zài xìn li shuō: “Yùdào kùnnan, yào yǒnggǎn yìdiǎnr. Bié wàng le, nǐ hái yǒu wǒmen ne!”",
+      "hanzi": "母亲在信里说：“遇到困难，要勇敢一点儿。”",
+      "pinyin": "Mǔqīn zài xìn li shuō: “Yùdào kùnnan, yào yǒnggǎn yìdiǎnr.”",
       "translation": {
-        "en": "In the letter her mother said, “When things get hard, be brave. Don’t forget, you have us!”"
+        "en": "In the letter her mother said, “When things get hard, be brave.”"
+      },
+      "audio": null
+    },
+    {
+      "id": "12-4-8",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "“别忘了，你还有我们呢！”",
+      "pinyin": "“Bié wàng le, nǐ hái yǒu wǒmen ne!”",
+      "translation": {
+        "en": "“Don’t forget, you have us!”"
       },
       "audio": null
     }

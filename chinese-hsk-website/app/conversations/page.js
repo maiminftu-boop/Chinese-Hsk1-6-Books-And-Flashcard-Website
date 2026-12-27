@@ -1,21 +1,19 @@
 import ConversationsView from "@/components/conversations/conversations-view";
-import { getManagedHskSummary } from "@/lib/admin/course-words";
+import { getReadyLessonCounts } from "@/lib/admin/course-lessons";
 import { getBoyaSummaries } from "@/lib/data/boya";
+import { HSK_LEVELS } from "@/lib/data/schema";
 
 export const revalidate = 300;
 
 export default async function ConversationsPage() {
-  const summaries = await getManagedHskSummary();
-  const lessonCount = summaries.reduce(
-    (sum, summary) => sum + summary.conversationCount,
-    0,
-  );
-
+  const counts = await getReadyLessonCounts();
   return (
     <ConversationsView
       boyaBooks={getBoyaSummaries()}
-      summaries={summaries}
-      lessonCount={lessonCount}
+      levels={HSK_LEVELS.map((level) => ({
+        level,
+        lessonCount: counts[level],
+      }))}
     />
   );
 }

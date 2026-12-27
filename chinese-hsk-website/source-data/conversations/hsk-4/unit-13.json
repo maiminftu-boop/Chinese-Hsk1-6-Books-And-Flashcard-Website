@@ -319,10 +319,21 @@
       "id": "13-3-7",
       "sceneId": "3",
       "role": "短文 (Duǎnwén)",
-      "hanzi": "桌子上有烤鱼、饺子，还有她最爱吃的西红柿鸡蛋面。她笑着笑着，就哭了。",
-      "pinyin": "Zhuōzi shang yǒu kǎo yú, jiǎozi, hái yǒu tā zuì ài chī de xīhóngshì jīdàn miàn. Tā xiàozhe xiàozhe, jiù kū le.",
+      "hanzi": "桌子上有烤鱼、饺子，还有她最爱吃的西红柿鸡蛋面。",
+      "pinyin": "Zhuōzi shang yǒu kǎo yú, jiǎozi, hái yǒu tā zuì ài chī de xīhóngshì jīdàn miàn.",
       "translation": {
-        "en": "On the table were grilled fish, jiaozi and her favorite, noodles with tomato and egg. She laughed and laughed, and then she cried."
+        "en": "On the table were grilled fish, jiaozi and her favorite, noodles with tomato and egg."
+      },
+      "audio": null
+    },
+    {
+      "id": "13-3-8",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "她笑着笑着，就哭了。",
+      "pinyin": "Tā xiàozhe xiàozhe, jiù kū le.",
+      "translation": {
+        "en": "She laughed and laughed, and then she cried."
       },
       "audio": null
     },

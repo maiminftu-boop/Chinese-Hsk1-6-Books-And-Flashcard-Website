@@ -3,7 +3,6 @@ import ConversationLevelHero from "@/components/conversations/conversation-level
 import { Card, Pill } from "@/components/ui/card";
 import { getManagedConversationsForLevel } from "@/lib/admin/course-conversations";
 import { getManagedHskWords } from "@/lib/admin/course-words";
-import { levelThemes } from "@/lib/data/design";
 import { HSK_LEVELS } from "@/lib/data/schema";
 
 export const revalidate = 300;

@@ -279,15 +279,26 @@
       "id": "5-3-5",
       "sceneId": "3",
       "role": "短文 (Duǎnwén)",
-      "hanzi": "吃完以后，四个人都想请客。最后，他们决定各付各的。",
-      "pinyin": "Chī wán yǐhòu, sì ge rén dōu xiǎng qǐngkè. Zuìhòu, tāmen juédìng gè fù gè de.",
+      "hanzi": "吃完以后，四个人都想请客。",
+      "pinyin": "Chī wán yǐhòu, sì ge rén dōu xiǎng qǐngkè.",
       "translation": {
-        "en": "After the meal, all four wanted to pay. In the end, they decided to split the bill."
+        "en": "After the meal, all four wanted to pay."
       },
       "audio": null
     },
     {
       "id": "5-3-6",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "最后，他们决定各付各的。",
+      "pinyin": "Zuìhòu, tāmen juédìng gè fù gè de.",
+      "translation": {
+        "en": "In the end, they decided to split the bill."
+      },
+      "audio": null
+    },
+    {
+      "id": "5-3-7",
       "sceneId": "3",
       "role": "短文 (Duǎnwén)",
       "hanzi": "安娜说：“下次聚餐，每个人做一道菜吧！”",

@@ -294,15 +294,26 @@
       "id": "2-4-2",
       "sceneId": "4",
       "role": "短文 (Duǎnwén)",
-      "hanzi": "怎样才能租到理想的房子呢？这里有几个建议。",
-      "pinyin": "Zěnyàng cái néng zū dào lǐxiǎng de fángzi ne? Zhèlǐ yǒu jǐ ge jiànyì.",
+      "hanzi": "怎样才能租到理想的房子呢？",
+      "pinyin": "Zěnyàng cái néng zū dào lǐxiǎng de fángzi ne?",
       "translation": {
-        "en": "How can you find the ideal place? Here are some suggestions."
+        "en": "How can you find the ideal place?"
       },
       "audio": null
     },
     {
       "id": "2-4-3",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "这里有几个建议。",
+      "pinyin": "Zhèlǐ yǒu jǐ ge jiànyì.",
+      "translation": {
+        "en": "Here are some suggestions."
+      },
+      "audio": null
+    },
+    {
+      "id": "2-4-4",
       "sceneId": "4",
       "role": "短文 (Duǎnwén)",
       "hanzi": "第一，先在网上查找信息，了解那里的价格。",
@@ -313,7 +324,7 @@
       "audio": null
     },
     {
-      "id": "2-4-4",
+      "id": "2-4-5",
       "sceneId": "4",
       "role": "短文 (Duǎnwén)",
       "hanzi": "接着，一定要自己去看房子，查看水、电有没有问题。",
@@ -324,7 +335,7 @@
       "audio": null
     },
     {
-      "id": "2-4-5",
+      "id": "2-4-6",
       "sceneId": "4",
       "role": "短文 (Duǎnwén)",
       "hanzi": "看房子的同时，也要看看位置好不好，坐车方便不方便。",
@@ -335,7 +346,7 @@
       "audio": null
     },
     {
-      "id": "2-4-6",
+      "id": "2-4-7",
       "sceneId": "4",
       "role": "短文 (Duǎnwén)",
       "hanzi": "最后，把所有问题都跟房东说清楚，再决定租不租。",
@@ -346,7 +357,7 @@
       "audio": null
     },
     {
-      "id": "2-4-7",
+      "id": "2-4-8",
       "sceneId": "4",
       "role": "短文 (Duǎnwén)",
       "hanzi": "房子虽然是租的，但是住得舒服、放心，就会有家的安全感。",

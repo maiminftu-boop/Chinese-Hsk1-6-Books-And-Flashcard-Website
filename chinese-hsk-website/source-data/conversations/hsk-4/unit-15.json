@@ -272,15 +272,26 @@
       "id": "15-3-4",
       "sceneId": "3",
       "role": "短文 (Duǎnwén)",
-      "hanzi": "理发的人说：“别动！还没理完呢！”",
-      "pinyin": "Lǐfà de rén shuō: “Bié dòng! Hái méi lǐ wán ne!”",
+      "hanzi": "理发的人说：“别动！”",
+      "pinyin": "Lǐfà de rén shuō: “Bié dòng!”",
       "translation": {
-        "en": "The barber said, “Don’t move! I’m not finished yet!”"
+        "en": "The barber said, “Don’t move!”"
       },
       "audio": null
     },
     {
       "id": "15-3-5",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "“还没理完呢！”",
+      "pinyin": "“Hái méi lǐ wán ne!”",
+      "translation": {
+        "en": "“I’m not finished yet!”"
+      },
+      "audio": null
+    },
+    {
+      "id": "15-3-6",
       "sceneId": "3",
       "role": "短文 (Duǎnwén)",
       "hanzi": "回到家，他先把房间收拾了收拾，又对着镜子练习自我介绍。",
@@ -291,7 +302,7 @@
       "audio": null
     },
     {
-      "id": "15-3-6",
+      "id": "15-3-7",
       "sceneId": "3",
       "role": "短文 (Duǎnwén)",
       "hanzi": "奶奶问：“你在跟谁说话呢？”他说：“跟星期一的我！”",
@@ -302,7 +313,7 @@
       "audio": null
     },
     {
-      "id": "15-3-7",
+      "id": "15-3-8",
       "sceneId": "3",
       "role": "短文 (Duǎnwén)",
       "hanzi": "他希望自己能够运用学过的知识，把工作做好。",
@@ -327,15 +338,26 @@
       "id": "15-4-2",
       "sceneId": "4",
       "role": "短文 (Duǎnwén)",
-      "hanzi": "有人觉得，去实习不如多看几本书。这个想法不完全对。",
-      "pinyin": "Yǒu rén juéde, qù shíxí bùrú duō kàn jǐ běn shū. Zhège xiǎngfǎ bù wánquán duì.",
+      "hanzi": "有人觉得，去实习不如多看几本书。",
+      "pinyin": "Yǒu rén juéde, qù shíxí bùrú duō kàn jǐ běn shū.",
       "translation": {
-        "en": "Some think an internship isn’t as useful as reading a few more books. That isn’t entirely right."
+        "en": "Some think an internship isn’t as useful as reading a few more books."
       },
       "audio": null
     },
     {
       "id": "15-4-3",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "这个想法不完全对。",
+      "pinyin": "Zhège xiǎngfǎ bù wánquán duì.",
+      "translation": {
+        "en": "That isn’t entirely right."
+      },
+      "audio": null
+    },
+    {
+      "id": "15-4-4",
       "sceneId": "4",
       "role": "短文 (Duǎnwén)",
       "hanzi": "在课堂上，老师会告诉你答案；工作以后，答案要自己去找。",
@@ -346,7 +368,7 @@
       "audio": null
     },
     {
-      "id": "15-4-4",
+      "id": "15-4-5",
       "sceneId": "4",
       "role": "短文 (Duǎnwén)",
       "hanzi": "例如，给客户写一封邮件，看起来很简单，其实有很多细节要注意。",
@@ -357,7 +379,7 @@
       "audio": null
     },
     {
-      "id": "15-4-5",
+      "id": "15-4-6",
       "sceneId": "4",
       "role": "短文 (Duǎnwén)",
       "hanzi": "另外，每个单位都有自己的规定，也需要时间去熟悉。",
@@ -368,7 +390,7 @@
       "audio": null
     },
     {
-      "id": "15-4-6",
+      "id": "15-4-7",
       "sceneId": "4",
       "role": "短文 (Duǎnwén)",
       "hanzi": "还有的学生实习以后，发现自己并不喜欢这个职业。",
@@ -379,7 +401,7 @@
       "audio": null
     },
     {
-      "id": "15-4-7",
+      "id": "15-4-8",
       "sceneId": "4",
       "role": "短文 (Duǎnwén)",
       "hanzi": "这也是好事：早一点儿知道，就能早一点儿重新选择。",

@@ -263,15 +263,26 @@
       "id": "20-3-1",
       "sceneId": "3",
       "role": "短文 (Duǎnwén)",
-      "hanzi": "安娜喜欢旅行，每次都能从中学到新东西。她把自己的经验总结了一下，放到了网上。",
-      "pinyin": "Ānnà xǐhuan lǚxíng, měi cì dōu néng cóngzhōng xué dào xīn dōngxi. Tā bǎ zìjǐ de jīngyàn zǒngjiéle yíxià, fàng dàole wǎngshang.",
+      "hanzi": "安娜喜欢旅行，每次都能从中学到新东西。",
+      "pinyin": "Ānnà xǐhuan lǚxíng, měi cì dōu néng cóngzhōng xué dào xīn dōngxi.",
       "translation": {
-        "en": "Anna loves travelling and learns something new every time. She summed up her experience and put it online."
+        "en": "Anna loves travelling and learns something new every time."
       },
       "audio": null
     },
     {
       "id": "20-3-2",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "她把自己的经验总结了一下，放到了网上。",
+      "pinyin": "Tā bǎ zìjǐ de jīngyàn zǒngjiéle yíxià, fàng dàole wǎngshang.",
+      "translation": {
+        "en": "She summed up her experience and put it online."
+      },
+      "audio": null
+    },
+    {
+      "id": "20-3-3",
       "sceneId": "3",
       "role": "短文 (Duǎnwén)",
       "hanzi": "第一，计划要做得细一点儿，天气、道路情况和景点的特点，都要提前了解。",
@@ -282,7 +293,7 @@
       "audio": null
     },
     {
-      "id": "20-3-3",
+      "id": "20-3-4",
       "sceneId": "3",
       "role": "短文 (Duǎnwén)",
       "hanzi": "第二，出发以前，先听听所有人的意见，路上的烦恼就会少很多。",
@@ -293,18 +304,29 @@
       "audio": null
     },
     {
-      "id": "20-3-4",
+      "id": "20-3-5",
       "sceneId": "3",
       "role": "短文 (Duǎnwén)",
-      "hanzi": "第三，早点儿订票。这次他们提前一个月买机票，节省了百分之三十的钱。",
-      "pinyin": "Dì-sān, zǎo diǎnr dìng piào. Zhè cì tāmen tíqián yí ge yuè mǎi jīpiào, jiéshěngle bǎi fēn zhī sānshí de qián.",
+      "hanzi": "第三，早点儿订票。",
+      "pinyin": "Dì-sān, zǎo diǎnr dìng piào.",
       "translation": {
-        "en": "Third, book early. This time they bought their plane tickets a month ahead and saved thirty percent."
+        "en": "Third, book early."
       },
       "audio": null
     },
     {
-      "id": "20-3-5",
+      "id": "20-3-6",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "这次他们提前一个月买机票，节省了百分之三十的钱。",
+      "pinyin": "Zhè cì tāmen tíqián yí ge yuè mǎi jīpiào, jiéshěngle bǎi fēn zhī sānshí de qián.",
+      "translation": {
+        "en": "This time they bought their plane tickets a month ahead and saved thirty percent."
+      },
+      "audio": null
+    },
+    {
+      "id": "20-3-7",
       "sceneId": "3",
       "role": "短文 (Duǎnwén)",
       "hanzi": "安娜说，省下来的钱，就当是给自己的红包！",
@@ -315,18 +337,29 @@
       "audio": null
     },
     {
-      "id": "20-3-6",
+      "id": "20-3-8",
       "sceneId": "3",
       "role": "短文 (Duǎnwén)",
-      "hanzi": "第四，别怕走错路。有一次，他们在苏州走错了路，却找到了一家特别好吃的小店。",
-      "pinyin": "Dì-sì, bié pà zǒu cuò lù. Yǒu yí cì, tāmen zài Sūzhōu zǒu cuòle lù, què zhǎo dàole yì jiā tèbié hǎochī de xiǎo diàn.",
+      "hanzi": "第四，别怕走错路。",
+      "pinyin": "Dì-sì, bié pà zǒu cuò lù.",
       "translation": {
-        "en": "Fourth, don’t be afraid of taking a wrong turn. Once they got lost in Suzhou and found a little place with really delicious food."
+        "en": "Fourth, don’t be afraid of taking a wrong turn."
       },
       "audio": null
     },
     {
-      "id": "20-3-7",
+      "id": "20-3-9",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "有一次，他们在苏州走错了路，却找到了一家特别好吃的小店。",
+      "pinyin": "Yǒu yí cì, tāmen zài Sūzhōu zǒu cuòle lù, què zhǎo dàole yì jiā tèbié hǎochī de xiǎo diàn.",
+      "translation": {
+        "en": "Once they got lost in Suzhou and found a little place with really delicious food."
+      },
+      "audio": null
+    },
+    {
+      "id": "20-3-10",
       "sceneId": "3",
       "role": "短文 (Duǎnwén)",
       "hanzi": "赵阳看了以后，写了一句：“累就累点儿吧，开心最重要！”",
@@ -362,15 +395,26 @@
       "id": "20-4-3",
       "sceneId": "4",
       "role": "短文 (Duǎnwén)",
-      "hanzi": "许安怕水，不想下车。导游笑着说：“要是想玩儿得开心，就下来吧，否则你会后悔的！”",
-      "pinyin": "Xǔ Ān pà shuǐ, bù xiǎng xià chē. Dǎoyóu xiàozhe shuō: “Yàoshi xiǎng wánr de kāixīn, jiù xiàlai ba, fǒuzé nǐ huì hòuhuǐ de!”",
+      "hanzi": "许安怕水，不想下车。",
+      "pinyin": "Xǔ Ān pà shuǐ, bù xiǎng xià chē.",
       "translation": {
-        "en": "Xu An was afraid of the water and didn’t want to get off. The guide laughed and said, “If you want to have fun, come down, or you’ll regret it!”"
+        "en": "Xu An was afraid of the water and didn’t want to get off."
       },
       "audio": null
     },
     {
       "id": "20-4-4",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "导游笑着说：“要是想玩儿得开心，就下来吧，否则你会后悔的！”",
+      "pinyin": "Dǎoyóu xiàozhe shuō: “Yàoshi xiǎng wánr de kāixīn, jiù xiàlai ba, fǒuzé nǐ huì hòuhuǐ de!”",
+      "translation": {
+        "en": "The guide laughed and said, “If you want to have fun, come down, or you’ll regret it!”"
+      },
+      "audio": null
+    },
+    {
+      "id": "20-4-5",
       "sceneId": "4",
       "role": "短文 (Duǎnwén)",
       "hanzi": "许安刚下车，就被泼了一身水，大家都笑了。",
@@ -381,7 +425,7 @@
       "audio": null
     },
     {
-      "id": "20-4-5",
+      "id": "20-4-6",
       "sceneId": "4",
       "role": "短文 (Duǎnwén)",
       "hanzi": "在西安，马克穿上唐装，流利地读了一首唐诗，游客们都为他鼓掌。",
@@ -392,7 +436,7 @@
       "audio": null
     },
     {
-      "id": "20-4-6",
+      "id": "20-4-7",
       "sceneId": "4",
       "role": "短文 (Duǎnwén)",
       "hanzi": "安娜想起刚来中国的时候，她连问路都不敢。",
@@ -403,13 +447,24 @@
       "audio": null
     },
     {
-      "id": "20-4-7",
+      "id": "20-4-8",
       "sceneId": "4",
       "role": "短文 (Duǎnwén)",
-      "hanzi": "现在，她想去的地方越来越多，想读的书也越来越多。这条路，才刚刚开始。",
-      "pinyin": "Xiànzài, tā xiǎng qù de dìfang yuè lái yuè duō, xiǎng dú de shū yě yuè lái yuè duō. Zhè tiáo lù, cái gānggāng kāishǐ.",
+      "hanzi": "现在，她想去的地方越来越多，想读的书也越来越多。",
+      "pinyin": "Xiànzài, tā xiǎng qù de dìfang yuè lái yuè duō, xiǎng dú de shū yě yuè lái yuè duō.",
       "translation": {
-        "en": "Now there are more and more places she wants to go and more and more books she wants to read. This road has only just begun."
+        "en": "Now there are more and more places she wants to go and more and more books she wants to read."
+      },
+      "audio": null
+    },
+    {
+      "id": "20-4-9",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "这条路，才刚刚开始。",
+      "pinyin": "Zhè tiáo lù, cái gānggāng kāishǐ.",
+      "translation": {
+        "en": "This road has only just begun."
       },
       "audio": null
     }

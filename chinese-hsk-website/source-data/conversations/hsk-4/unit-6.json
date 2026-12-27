@@ -307,15 +307,26 @@
       "id": "6-4-1",
       "sceneId": "4",
       "role": "短文 (Duǎnwén)",
-      "hanzi": "第一次在国外看病，很多人都会担心：语言不通怎么办？看病的过程一样吗？",
-      "pinyin": "Dì-yī cì zài guó wài kànbìng, hěn duō rén dōu huì dānxīn: yǔyán bù tōng zěnmebàn? Kànbìng de guòchéng yíyàng ma?",
+      "hanzi": "第一次在国外看病，很多人都会担心：语言不通怎么办？",
+      "pinyin": "Dì-yī cì zài guó wài kànbìng, hěn duō rén dōu huì dānxīn: yǔyán bù tōng zěnmebàn?",
       "translation": {
-        "en": "Seeing a doctor abroad for the first time, many people worry: what if I can’t communicate? Is the process the same?"
+        "en": "Seeing a doctor abroad for the first time, many people worry: what if I can’t communicate?"
       },
       "audio": null
     },
     {
       "id": "6-4-2",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "看病的过程一样吗？",
+      "pinyin": "Kànbìng de guòchéng yíyàng ma?",
+      "translation": {
+        "en": "Is the process the same?"
+      },
+      "audio": null
+    },
+    {
+      "id": "6-4-3",
       "sceneId": "4",
       "role": "短文 (Duǎnwén)",
       "hanzi": "在中国的大城市里，有些医院有国际部，那里的医生和护士会说英语。",
@@ -326,7 +337,7 @@
       "audio": null
     },
     {
-      "id": "6-4-3",
+      "id": "6-4-4",
       "sceneId": "4",
       "role": "短文 (Duǎnwén)",
       "hanzi": "不过，国际部收费往往比较高，普通部要便宜一些。",
@@ -337,7 +348,7 @@
       "audio": null
     },
     {
-      "id": "6-4-4",
+      "id": "6-4-5",
       "sceneId": "4",
       "role": "短文 (Duǎnwén)",
       "hanzi": "去医院以前，可以先把自己的情况写下来，好让医生快点儿了解。",
@@ -348,7 +359,7 @@
       "audio": null
     },
     {
-      "id": "6-4-5",
+      "id": "6-4-6",
       "sceneId": "4",
       "role": "短文 (Duǎnwén)",
       "hanzi": "比如，哪儿不舒服，已经几天了，吃过什么药。",
@@ -359,18 +370,29 @@
       "audio": null
     },
     {
-      "id": "6-4-6",
+      "id": "6-4-7",
       "sceneId": "4",
       "role": "短文 (Duǎnwén)",
-      "hanzi": "到了医院，先挂号，再去见医生。听不懂的地方，一定要问清楚。",
-      "pinyin": "Dàole yīyuàn, xiān guàhào, zài qù jiàn yīshēng. Tīng bu dǒng de dìfang, yídìng yào wèn qīngchu.",
+      "hanzi": "到了医院，先挂号，再去见医生。",
+      "pinyin": "Dàole yīyuàn, xiān guàhào, zài qù jiàn yīshēng.",
       "translation": {
-        "en": "At the hospital, register first and then see the doctor. If you don’t understand something, be sure to ask."
+        "en": "At the hospital, register first and then see the doctor."
       },
       "audio": null
     },
     {
-      "id": "6-4-7",
+      "id": "6-4-8",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "听不懂的地方，一定要问清楚。",
+      "pinyin": "Tīng bu dǒng de dìfang, yídìng yào wèn qīngchu.",
+      "translation": {
+        "en": "If you don’t understand something, be sure to ask."
+      },
+      "audio": null
+    },
+    {
+      "id": "6-4-9",
       "sceneId": "4",
       "role": "短文 (Duǎnwén)",
       "hanzi": "最后，按照医生说的治疗方法，一步一步来，就可以了。",

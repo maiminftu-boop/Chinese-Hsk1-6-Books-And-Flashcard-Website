@@ -58,6 +58,7 @@ const LABELS = {
   studyAgain: ["Start over", "Học lại từ đầu"],
   nextLesson: ["Next", "Tiếp theo"],
   openLesson: ["Read the lesson", "Đọc bài khóa"],
+  passage: ["Text, sentence by sentence", "Bài đọc, từng câu một"],
   lesson: ["Lesson", "Bài"],
   extra: ["More words", "Từ bổ sung"],
   extraText: [

@@ -230,15 +230,26 @@
       "id": "18-3-1",
       "sceneId": "3",
       "role": "短文 (Duǎnwén)",
-      "hanzi": "星期天，赵阳和许安去了科技馆。那里的新产品丰富多样，他们看了一个下午。",
-      "pinyin": "Xīngqītiān, Zhào Yáng hé Xǔ Ān qùle kējìguǎn. Nàlǐ de xīn chǎnpǐn fēngfù duōyàng, tāmen kànle yí ge xiàwǔ.",
+      "hanzi": "星期天，赵阳和许安去了科技馆。",
+      "pinyin": "Xīngqītiān, Zhào Yáng hé Xǔ Ān qùle kējìguǎn.",
       "translation": {
-        "en": "On Sunday, Zhao Yang and Xu An went to the science museum. There was a great variety of new products, and they spent the whole afternoon there."
+        "en": "On Sunday, Zhao Yang and Xu An went to the science museum."
       },
       "audio": null
     },
     {
       "id": "18-3-2",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "那里的新产品丰富多样，他们看了一个下午。",
+      "pinyin": "Nàlǐ de xīn chǎnpǐn fēngfù duōyàng, tāmen kànle yí ge xiàwǔ.",
+      "translation": {
+        "en": "There was a great variety of new products, and they spent the whole afternoon there."
+      },
+      "audio": null
+    },
+    {
+      "id": "18-3-3",
       "sceneId": "3",
       "role": "短文 (Duǎnwén)",
       "hanzi": "赵阳最喜欢AI眼镜：戴上它看外国的菜单，马上就能看到中文。",
@@ -249,7 +260,7 @@
       "audio": null
     },
     {
-      "id": "18-3-3",
+      "id": "18-3-4",
       "sceneId": "3",
       "role": "短文 (Duǎnwén)",
       "hanzi": "许安更喜欢3D打印机，它仅用了二十分钟，就做出了一个小杯子。",
@@ -260,7 +271,7 @@
       "audio": null
     },
     {
-      "id": "18-3-4",
+      "id": "18-3-5",
       "sceneId": "3",
       "role": "短文 (Duǎnwén)",
       "hanzi": "工作人员说，明年他们还要推出一种能上门送快递的小车。",
@@ -271,7 +282,7 @@
       "audio": null
     },
     {
-      "id": "18-3-5",
+      "id": "18-3-6",
       "sceneId": "3",
       "role": "短文 (Duǎnwén)",
       "hanzi": "许安问：“科技发展得这么快，以后人到底还要做什么呢？”",
@@ -282,13 +293,24 @@
       "audio": null
     },
     {
-      "id": "18-3-6",
+      "id": "18-3-7",
       "sceneId": "3",
       "role": "短文 (Duǎnwén)",
-      "hanzi": "赵阳想了想，说：“吃饭啊！走吧，我饿了。”",
-      "pinyin": "Zhào Yáng xiǎngle xiǎng, shuō: “Chī fàn a! Zǒu ba, wǒ è le.”",
+      "hanzi": "赵阳想了想，说：“吃饭啊！”",
+      "pinyin": "Zhào Yáng xiǎngle xiǎng, shuō: “Chī fàn a!”",
       "translation": {
-        "en": "Zhao Yang thought about it and said, “Eating! Come on, I’m hungry.”"
+        "en": "Zhao Yang thought about it and said, “Eating!”"
+      },
+      "audio": null
+    },
+    {
+      "id": "18-3-8",
+      "sceneId": "3",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "“走吧，我饿了。”",
+      "pinyin": "“Zǒu ba, wǒ è le.”",
+      "translation": {
+        "en": "“Come on, I’m hungry.”"
       },
       "audio": null
     },

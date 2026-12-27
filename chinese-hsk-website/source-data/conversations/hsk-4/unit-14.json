@@ -298,10 +298,10 @@
       "id": "14-4-2",
       "sceneId": "4",
       "role": "短文 (Duǎnwén)",
-      "hanzi": "赵阳以前就是喜欢就买的人。有一次商场打折，他一下买了二十双袜子，到现在还没穿完。",
-      "pinyin": "Zhào Yáng yǐqián jiùshì xǐhuan jiù mǎi de rén. Yǒu yí cì shāngchǎng dǎzhé, tā yíxià mǎile èrshí shuāng wàzi, dào xiànzài hái méi chuān wán.",
+      "hanzi": "赵阳以前就是喜欢就买的人。",
+      "pinyin": "Zhào Yáng yǐqián jiùshì xǐhuan jiù mǎi de rén.",
       "translation": {
-        "en": "Zhao Yang used to be the second kind. Once, when a mall had a sale, he bought twenty pairs of socks at once, and he still hasn’t worn them all."
+        "en": "Zhao Yang used to be the second kind."
       },
       "audio": null
     },
@@ -309,15 +309,37 @@
       "id": "14-4-3",
       "sceneId": "4",
       "role": "短文 (Duǎnwén)",
-      "hanzi": "安娜不一样。对于想买的东西，她不光看价钱，还会仔细看质量。",
-      "pinyin": "Ānnà bù yíyàng. Duìyú xiǎng mǎi de dōngxi, tā bùguāng kàn jiàqian, hái huì zǐxì kàn zhìliàng.",
+      "hanzi": "有一次商场打折，他一下买了二十双袜子，到现在还没穿完。",
+      "pinyin": "Yǒu yí cì shāngchǎng dǎzhé, tā yíxià mǎile èrshí shuāng wàzi, dào xiànzài hái méi chuān wán.",
       "translation": {
-        "en": "Anna is different. When she wants to buy something, she looks not only at the price but also carefully at the quality."
+        "en": "Once, when a mall had a sale, he bought twenty pairs of socks at once, and he still hasn’t worn them all."
       },
       "audio": null
     },
     {
       "id": "14-4-4",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "安娜不一样。",
+      "pinyin": "Ānnà bù yíyàng.",
+      "translation": {
+        "en": "Anna is different."
+      },
+      "audio": null
+    },
+    {
+      "id": "14-4-5",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "对于想买的东西，她不光看价钱，还会仔细看质量。",
+      "pinyin": "Duìyú xiǎng mǎi de dōngxi, tā bùguāng kàn jiàqian, hái huì zǐxì kàn zhìliàng.",
+      "translation": {
+        "en": "When she wants to buy something, she looks not only at the price but also carefully at the quality."
+      },
+      "audio": null
+    },
+    {
+      "id": "14-4-6",
       "sceneId": "4",
       "role": "短文 (Duǎnwén)",
       "hanzi": "上个月，她想买一件外套，去了三家店，都觉得不合适，就没买。",
@@ -328,7 +350,7 @@
       "audio": null
     },
     {
-      "id": "14-4-5",
+      "id": "14-4-7",
       "sceneId": "4",
       "role": "短文 (Duǎnwén)",
       "hanzi": "赵阳问她：“走了这么久，什么都没买，你不觉得累吗？”",
@@ -339,7 +361,7 @@
       "audio": null
     },
     {
-      "id": "14-4-6",
+      "id": "14-4-8",
       "sceneId": "4",
       "role": "短文 (Duǎnwén)",
       "hanzi": "安娜说：“累是累，不过，买回家不用，才是真正的浪费。”",
@@ -350,7 +372,7 @@
       "audio": null
     },
     {
-      "id": "14-4-7",
+      "id": "14-4-9",
       "sceneId": "4",
       "role": "短文 (Duǎnwén)",
       "hanzi": "贵的不一定好，便宜的也不一定值得买，合适才最重要。",

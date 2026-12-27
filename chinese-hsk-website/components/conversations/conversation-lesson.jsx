@@ -33,6 +33,61 @@ function sceneTitle(conversation, sceneId) {
   return title ? ` · ${title.zh}` : "";
 }
 
+const isPassageLine = (line) => Boolean(line.role?.startsWith("短文"));
+
+// A story, letter or notice, read one sentence at a time.
+function Passage({
+  lines,
+  isArabic,
+  playbackRate,
+  showPinyin,
+  showTranslation,
+}) {
+  return (
+    <ol className="divide-y-2 divide-slate-100 rounded-3xl border-2 border-slate-200 bg-slate-50 px-4 sm:px-6">
+      {lines.map((line) => {
+        const translation = isArabic
+          ? line.translation?.ar || ""
+          : line.translation?.en || "";
+        return (
+          <li key={line.id} className="flex items-start gap-3 py-4">
+            <div className="min-w-0 flex-1">
+              <p
+                lang="zh-Hans"
+                className="hanzi-display text-xl leading-relaxed text-slate-950 sm:text-2xl"
+              >
+                {line.hanzi}
+              </p>
+              {showPinyin && line.pinyin ? (
+                <p className="mt-1 text-sm font-semibold leading-6 text-teal-800">
+                  {line.pinyin}
+                </p>
+              ) : null}
+              {showTranslation && translation ? (
+                <p
+                  lang={isArabic ? "ar" : "en"}
+                  dir={isArabic ? "rtl" : "ltr"}
+                  className="mt-1 text-sm leading-6 text-slate-700"
+                >
+                  {translation}
+                </p>
+              ) : null}
+            </div>
+            {/* On a phone the button shows only its icon, to leave room for the text. */}
+            <div className="shrink-0 [&_button_span]:max-sm:sr-only">
+              <AudioButton
+                src={line.audio}
+                text={line.hanzi}
+                playbackRate={playbackRate}
+              />
+            </div>
+          </li>
+        );
+      })}
+    </ol>
+  );
+}
+
 export default function ConversationLesson({
   conversation,
   words = [],
@@ -50,7 +105,14 @@ export default function ConversationLesson({
     : [];
   const scenes = useMemo(() => groupDialogueByScene(dialogue), [dialogue]);
   const speakers = useMemo(
-    () => [...new Set(dialogue.map((line) => line.role).filter(Boolean))],
+    () => [
+      ...new Set(
+        dialogue
+          .filter((line) => !isPassageLine(line))
+          .map((line) => line.role)
+          .filter(Boolean),
+      ),
+    ],
     [dialogue],
   );
   const targetWords =
@@ -180,7 +242,7 @@ export default function ConversationLesson({
         <section aria-label={tr("dialogueTranscript")} className="space-y-4">
           <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-200 pb-3">
             <h3 className="text-sm font-black text-slate-700">
-              {tr("dialogueTranscript")}
+              {speakers.length ? tr("dialogueTranscript") : label("passage")}
             </h3>
             <div className="flex flex-wrap items-center gap-2">
               {textOnly ? speedButton : null}
@@ -241,73 +303,83 @@ export default function ConversationLesson({
                     <span className="h-px flex-1 bg-slate-200" />
                   </div>
                 ) : null}
-                <div className="space-y-3">
-                  {scene.lines.map((line) => {
-                    const lineTranslation = isArabic
-                      ? line.translation?.ar || ""
-                      : line.translation?.en || "";
-                    const speakerIndex = Math.max(
-                      0,
-                      speakers.indexOf(line.role),
-                    );
-                    const alignRight = speakerIndex % 2 === 1;
-                    const isPassage = line.role?.startsWith("短文");
+                {scene.lines.every(isPassageLine) ? (
+                  <Passage
+                    lines={scene.lines}
+                    isArabic={isArabic}
+                    playbackRate={playbackRate}
+                    showPinyin={showPinyin}
+                    showTranslation={showTranslation}
+                  />
+                ) : (
+                  <div className="space-y-3">
+                    {scene.lines.map((line) => {
+                      const lineTranslation = isArabic
+                        ? line.translation?.ar || ""
+                        : line.translation?.en || "";
+                      const speakerIndex = Math.max(
+                        0,
+                        speakers.indexOf(line.role),
+                      );
+                      const alignRight = speakerIndex % 2 === 1;
+                      const isPassage = isPassageLine(line);
 
-                    return (
-                      <div
-                        key={`${line.id || "line"}-${line.displayIndex}`}
-                        className={`flex items-end gap-1.5 sm:gap-2.5 ${
-                          alignRight ? "flex-row-reverse" : ""
-                        }`}
-                      >
-                        {isPassage ? null : (
-                          <Mascot
-                            level={speakerSnack(line.role)}
-                            className="size-10 sm:size-14"
-                          />
-                        )}
-                        <article
-                          className={`min-w-0 max-w-[42rem] flex-1 rounded-3xl border-2 px-4 py-3 ${
-                            alignRight
-                              ? "rounded-ee-md border-teal-200 bg-teal-50"
-                              : "rounded-es-md border-slate-200 bg-slate-50"
+                      return (
+                        <div
+                          key={`${line.id || "line"}-${line.displayIndex}`}
+                          className={`flex items-end gap-1.5 sm:gap-2.5 ${
+                            alignRight ? "flex-row-reverse" : ""
                           }`}
                         >
-                          <div className="flex items-center justify-between gap-3">
-                            <strong className="min-w-0 truncate text-xs font-bold text-slate-600">
-                              {line.role}
-                            </strong>
-                            <AudioButton
-                              src={line.audio}
-                              text={line.hanzi}
-                              playbackRate={playbackRate}
+                          {isPassage ? null : (
+                            <Mascot
+                              level={speakerSnack(line.role)}
+                              className="size-10 sm:size-14"
                             />
-                          </div>
-                          <p
-                            lang="zh-Hans"
-                            className="hanzi-display mt-2 text-xl font-bold leading-relaxed text-slate-950 sm:text-2xl"
+                          )}
+                          <article
+                            className={`min-w-0 max-w-[42rem] flex-1 rounded-3xl border-2 px-4 py-3 ${
+                              alignRight
+                                ? "rounded-ee-md border-teal-200 bg-teal-50"
+                                : "rounded-es-md border-slate-200 bg-slate-50"
+                            }`}
                           >
-                            {line.hanzi}
-                          </p>
-                          {showPinyin && line.pinyin ? (
-                            <p className="mt-1 text-sm font-semibold leading-6 text-teal-800">
-                              {line.pinyin}
-                            </p>
-                          ) : null}
-                          {showTranslation && lineTranslation ? (
+                            <div className="flex items-center justify-between gap-3">
+                              <strong className="min-w-0 truncate text-xs font-bold text-slate-600">
+                                {line.role}
+                              </strong>
+                              <AudioButton
+                                src={line.audio}
+                                text={line.hanzi}
+                                playbackRate={playbackRate}
+                              />
+                            </div>
                             <p
-                              lang={isArabic ? "ar" : "en"}
-                              dir={isArabic ? "rtl" : "ltr"}
-                              className="mt-1 text-sm leading-6 text-slate-700"
+                              lang="zh-Hans"
+                              className="hanzi-display mt-2 text-xl font-bold leading-relaxed text-slate-950 sm:text-2xl"
                             >
-                              {lineTranslation}
+                              {line.hanzi}
                             </p>
-                          ) : null}
-                        </article>
-                      </div>
-                    );
-                  })}
-                </div>
+                            {showPinyin && line.pinyin ? (
+                              <p className="mt-1 text-sm font-semibold leading-6 text-teal-800">
+                                {line.pinyin}
+                              </p>
+                            ) : null}
+                            {showTranslation && lineTranslation ? (
+                              <p
+                                lang={isArabic ? "ar" : "en"}
+                                dir={isArabic ? "rtl" : "ltr"}
+                                className="mt-1 text-sm leading-6 text-slate-700"
+                              >
+                                {lineTranslation}
+                              </p>
+                            ) : null}
+                          </article>
+                        </div>
+                      );
+                    })}
+                  </div>
+                )}
               </div>
             ))}
           </div>

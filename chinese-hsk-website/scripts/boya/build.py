@@ -111,6 +111,56 @@ def parse(f):
             assert len(b)==6,(len(b),ln); L['q'].append(b)
         else: assert len(b)==3 and b[0] in NAME,ln; L['sc'][-1]['lines'].append(b)
 
+def sentences(text,ends):
+    """Cuts a paragraph into sentences. A quotation that holds several
+    sentences is closed and opened again, so no piece has a loose quote."""
+    out=[];cur='';inq=False;nested=False;i=0
+    while i<len(text):
+        c=text[i];cur+=c;i+=1
+        if c=='“': inq=True
+        elif c=='”':
+            inq=False
+        elif c=='‘': nested=True
+        elif c=='’' and not (i<len(text) and text[i].isascii() and text[i].isalpha() and i>1 and text[i-2].isalpha()): nested=False
+        if nested: continue
+        rest=text[i:]
+        if c in ends and rest and rest[0] not in ends+'”’…':
+            if c=='.' and rest[0].isdigit(): continue
+            out.append(cur+('”\u2060' if inq else '')); cur='\u2060“' if inq else ''
+            i+=len(rest)-len(rest.lstrip())
+        elif c=='”' and len(cur)>1 and cur[-2] in ends and rest:
+            out.append(cur); cur=''
+            i+=len(rest)-len(rest.lstrip())
+    if cur.strip(): out.append(cur)
+    return [x.strip() for x in out]
+# Paragraphs where a Chinese and an English sentence do not match one to one:
+# how many pieces of each language belong together.
+GROUPS={}
+for ln in open('sentence-groups.txt'):
+    if ln.strip() and ln[0]!='#':
+        k,a,b=ln.strip().split('|'); GROUPS[k]=[[int(x) for x in g.split()] for g in (a,b)]
+def join(parts,sep):
+    return re.sub('”\u2060 ?\u2060“',sep,sep.join(parts))
+def group(parts,sizes,sep):
+    assert sum(sizes)==len(parts),(parts,sizes)
+    out=[]
+    for n in sizes: out.append(join(parts[:n],sep)); parts=parts[n:]
+    return out
+def split_line(line):
+    who,zh,en=line; bad=None
+    a=sentences(zh,'。？！');b=sentences(en,'.?!')
+    if len(a)==1: return [line],None
+    key=next((k for k in GROUPS if zh.startswith(k)),None)
+    if key: a=group(a,GROUPS[key][0],''); b=group(b,GROUPS[key][1],' ')
+    if len(a)!=len(b): return [line],(a,b)
+    # Very short pieces such as “咦！” stay with the sentence next to them.
+    i=0
+    while i<len(a) and len(a)>1:
+        if len(re.findall('[\u4e00-\u9fff]',clean(a[i])))<4:
+            k=i if i+1<len(a) else i-1
+            a[k:k+2]=[join(a[k:k+2],'')]; b[k:k+2]=[join(b[k:k+2],' ')]; i=k
+        else: i+=1
+    return [[who,z.replace('\u2060',''),e.replace('\u2060','')] for z,e in zip(a,b)],None
 def plain(g): return {x for x in re.findall('[a-z]+',g.lower()) if x not in ('to','a','the','of','be','for','and','word','measure','someone','something','s')}
 if __name__=='__main__':
     show='-p' in sys.argv; write='-w' in sys.argv
@@ -130,7 +180,15 @@ if __name__=='__main__':
     if show: print('  own:',' '.join(w['hanzi'] for w in words if w['level']=='boya'))
     for f in sorted(glob.glob(f'{book}-unit-*.txt'),key=lambda f:int(re.findall(r'\d+',f)[-1])):
         for L in list(parse(f)):
-            n=L['n'];T='\n'.join(clean(x[1]) for s in L['sc'] for x in s['lines'])
+            n=L['n']
+            for sc in L['sc']:
+                new=[]
+                for line in sc['lines']:
+                    if line[0]!='短文': new.append(line); continue
+                    parts,bad=split_line(line); new+=parts
+                    if bad: print('  split by hand',n,bad)
+                sc['lines']=new
+            T='\n'.join(clean(x[1]) for s in L['sc'] for x in s['lines'])
             miss=[w for w in W[n] if w not in T]
             known=lv|{w for l in W if l<=n for w in W[l]}
             Tq='\n'.join([b[1]+' '+' '.join(b[2:5]) for b in L['q']]+[e['hanzi'] for g in L['g'] for e in g['examples']])

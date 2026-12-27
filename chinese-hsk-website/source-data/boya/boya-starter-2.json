@@ -8749,15 +8749,26 @@
      "id": "1-2-5",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "四点多，飞机到了。林然一看见父亲和母亲，就高兴地跑了过去。",
-     "pinyin": "Sì diǎn duō, fēijī dào le. Lín Rán yí kànjiàn fùqin hé mǔqin, jiù gāoxìng de pǎole guòqu.",
+     "hanzi": "四点多，飞机到了。",
+     "pinyin": "Sì diǎn duō, fēijī dào le.",
      "translation": {
-      "en": "The plane arrived after four. As soon as Lin Ran saw her father and mother, she ran over happily."
+      "en": "The plane arrived after four."
      },
      "audio": null
     },
     {
      "id": "1-2-6",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "林然一看见父亲和母亲，就高兴地跑了过去。",
+     "pinyin": "Lín Rán yí kànjiàn fùqin hé mǔqin, jiù gāoxìng de pǎole guòqu.",
+     "translation": {
+      "en": "As soon as Lin Ran saw her father and mother, she ran over happily."
+     },
+     "audio": null
+    },
+    {
+     "id": "1-2-7",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
      "hanzi": "我都两年没回国了，看着他们一家人，我也很想家。",
@@ -8768,7 +8779,7 @@
      "audio": null
     },
     {
-     "id": "1-2-7",
+     "id": "1-2-8",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
      "hanzi": "今年放假的时候，我一定要找机会回去看看我父母。",
@@ -8779,7 +8790,7 @@
      "audio": null
     },
     {
-     "id": "1-2-8",
+     "id": "1-2-9",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
      "hanzi": "晚上到家以后，我把今天的事儿都写在了日记里。",
@@ -9206,10 +9217,21 @@
      "id": "2-2-6",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "安娜听了，也想搬家。她打算租一套小公寓，最好有厨房，离学校也不要太远。",
-     "pinyin": "Ānnà tīng le, yě xiǎng bānjiā. Tā dǎsuàn zū yí tào xiǎo gōngyù, zuìhǎo yǒu chúfáng, lí xuéxiào yě búyào tài yuǎn.",
+     "hanzi": "安娜听了，也想搬家。",
+     "pinyin": "Ānnà tīng le, yě xiǎng bānjiā.",
      "translation": {
-      "en": "When Anna heard this, she wanted to move too. She plans to rent a small apartment, ideally with a kitchen and not too far from school."
+      "en": "When Anna heard this, she wanted to move too."
+     },
+     "audio": null
+    },
+    {
+     "id": "2-2-7",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "她打算租一套小公寓，最好有厨房，离学校也不要太远。",
+     "pinyin": "Tā dǎsuàn zū yí tào xiǎo gōngyù, zuìhǎo yǒu chúfáng, lí xuéxiào yě búyào tài yuǎn.",
+     "translation": {
+      "en": "She plans to rent a small apartment, ideally with a kitchen and not too far from school."
      },
      "audio": null
     }
@@ -9676,15 +9698,26 @@
      "id": "3-2-6",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "请拾到者跟我联系。您可以打电话，或者把包送到三号楼一层。",
-     "pinyin": "Qǐng shí dào zhě gēn wǒ liánxì. Nín kěyǐ dǎ diànhuà, huòzhě bǎ bāo sòng dào sān hào lóu yì céng.",
+     "hanzi": "请拾到者跟我联系。",
+     "pinyin": "Qǐng shí dào zhě gēn wǒ liánxì.",
      "translation": {
-      "en": "If you find it, please contact me. You can call, or bring the bag to the first floor of Building 3."
+      "en": "If you find it, please contact me."
      },
      "audio": null
     },
     {
      "id": "3-2-7",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "您可以打电话，或者把包送到三号楼一层。",
+     "pinyin": "Nín kěyǐ dǎ diànhuà, huòzhě bǎ bāo sòng dào sān hào lóu yì céng.",
+     "translation": {
+      "en": "You can call, or bring the bag to the first floor of Building 3."
+     },
+     "audio": null
+    },
+    {
+     "id": "3-2-8",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
      "hanzi": "非常感谢！",
@@ -9695,7 +9728,7 @@
      "audio": null
     },
     {
-     "id": "3-2-8",
+     "id": "3-2-9",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
      "hanzi": "马克，十月九日",
@@ -11493,10 +11526,21 @@
      "id": "7-2-6",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "你们猜出来了吗？没错，就是大熊猫！",
-     "pinyin": "Nǐmen cāi chūlai le ma? Méi cuò, jiùshì dàxióngmāo!",
+     "hanzi": "你们猜出来了吗？",
+     "pinyin": "Nǐmen cāi chūlai le ma?",
      "translation": {
-      "en": "Have you guessed? That’s right, it’s the giant panda!"
+      "en": "Have you guessed?"
+     },
+     "audio": null
+    },
+    {
+     "id": "7-2-7",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "没错，就是大熊猫！",
+     "pinyin": "Méi cuò, jiùshì dàxióngmāo!",
+     "translation": {
+      "en": "That’s right, it’s the giant panda!"
      },
      "audio": null
     }
@@ -11948,15 +11992,26 @@
      "id": "8-2-4",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "推出自行车一看，车没气了。我只好扔下它，跑到公共汽车站。",
-     "pinyin": "Tuīchū zìxíngchē yí kàn, chē méi qì le. Wǒ zhǐhǎo rēng xià tā, pǎo dào gōnggòng qìchē zhàn.",
+     "hanzi": "推出自行车一看，车没气了。",
+     "pinyin": "Tuīchū zìxíngchē yí kàn, chē méi qì le.",
      "translation": {
-      "en": "I pushed my bike out and saw that the tyres were flat. I had to leave it and run to the bus stop."
+      "en": "I pushed my bike out and saw that the tyres were flat."
      },
      "audio": null
     },
     {
      "id": "8-2-5",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "我只好扔下它，跑到公共汽车站。",
+     "pinyin": "Wǒ zhǐhǎo rēng xià tā, pǎo dào gōnggòng qìchē zhàn.",
+     "translation": {
+      "en": "I had to leave it and run to the bus stop."
+     },
+     "audio": null
+    },
+    {
+     "id": "8-2-6",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
      "hanzi": "车上人特别多，我好不容易才挤上去，可是走了一站，前面就堵车了。",
@@ -11967,18 +12022,29 @@
      "audio": null
     },
     {
-     "id": "8-2-6",
+     "id": "8-2-7",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "我又急忙下来，叫了一辆出租车。没想到，出租车慢得像乌龟一样！",
-     "pinyin": "Wǒ yòu jímáng xiàlai, jiàole yí liàng chūzūchē. Méi xiǎng dào, chūzūchē màn de xiàng wūguī yíyàng!",
+     "hanzi": "我又急忙下来，叫了一辆出租车。",
+     "pinyin": "Wǒ yòu jímáng xiàlai, jiàole yí liàng chūzūchē.",
      "translation": {
-      "en": "I hurried off again and called a taxi. To my surprise, the taxi was as slow as a tortoise!"
+      "en": "I hurried off again and called a taxi."
      },
      "audio": null
     },
     {
-     "id": "8-2-7",
+     "id": "8-2-8",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "没想到，出租车慢得像乌龟一样！",
+     "pinyin": "Méi xiǎng dào, chūzūchē màn de xiàng wūguī yíyàng!",
+     "translation": {
+      "en": "To my surprise, the taxi was as slow as a tortoise!"
+     },
+     "audio": null
+    },
+    {
+     "id": "8-2-9",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
      "hanzi": "我跑进教室的时候，老师笑着说：“你来得真早，考试是明天。”",
@@ -12405,15 +12471,26 @@
      "id": "9-2-3",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "他走过去一看，哪儿有钉子啊，是一只苍蝇！苍蝇立刻飞走了。",
-     "pinyin": "Tā zǒu guòqu yí kàn, nǎr yǒu dīngzi a, shì yì zhǐ cāngying! Cāngying lìkè fēi zǒu le.",
+     "hanzi": "他走过去一看，哪儿有钉子啊，是一只苍蝇！",
+     "pinyin": "Tā zǒu guòqu yí kàn, nǎr yǒu dīngzi a, shì yì zhǐ cāngying!",
      "translation": {
-      "en": "He walked over to look. There was no nail. It was a fly! It flew away at once."
+      "en": "He walked over to look. There was no nail. It was a fly!"
      },
      "audio": null
     },
     {
      "id": "9-2-4",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "苍蝇立刻飞走了。",
+     "pinyin": "Cāngying lìkè fēi zǒu le.",
+     "translation": {
+      "en": "It flew away at once."
+     },
+     "audio": null
+    },
+    {
+     "id": "9-2-5",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
      "hanzi": "睡觉以后，一只蚊子在他耳朵旁边飞来飞去，他怎么也睡不着。",
@@ -12424,7 +12501,7 @@
      "audio": null
     },
     {
-     "id": "9-2-5",
+     "id": "9-2-6",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
      "hanzi": "过了一会儿，他看见蚊子落在墙上不动了，就轻轻地爬起来。",
@@ -12435,7 +12512,7 @@
      "audio": null
     },
     {
-     "id": "9-2-6",
+     "id": "9-2-7",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
      "hanzi": "他一巴掌打下去，突然感到手很疼。",
@@ -12446,7 +12523,7 @@
      "audio": null
     },
     {
-     "id": "9-2-7",
+     "id": "9-2-8",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
      "hanzi": "开灯一看，这次不是蚊子，真的是一个钉子！",
@@ -13906,10 +13983,21 @@
      "id": "12-3-6",
      "sceneId": "3",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "安娜对这儿的条件非常满意。她认为，虽然房租比宿舍贵，但是每天都能说汉语，花这些钱很值得。",
-     "pinyin": "Ānnà duì zhèr de tiáojiàn fēicháng mǎnyì. Tā rènwéi, suīrán fángzū bǐ sùshè guì, dànshì měi tiān dōu néng shuō Hànyǔ, huā zhèxiē qián hěn zhídé.",
+     "hanzi": "安娜对这儿的条件非常满意。",
+     "pinyin": "Ānnà duì zhèr de tiáojiàn fēicháng mǎnyì.",
      "translation": {
-      "en": "Anna is very satisfied with the conditions here. She thinks that although the rent is higher than the dorm, being able to speak Chinese every day makes it worth the money."
+      "en": "Anna is very satisfied with the conditions here."
+     },
+     "audio": null
+    },
+    {
+     "id": "12-3-7",
+     "sceneId": "3",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "她认为，虽然房租比宿舍贵，但是每天都能说汉语，花这些钱很值得。",
+     "pinyin": "Tā rènwéi, suīrán fángzū bǐ sùshè guì, dànshì měi tiān dōu néng shuō Hànyǔ, huā zhèxiē qián hěn zhídé.",
+     "translation": {
+      "en": "She thinks that although the rent is higher than the dorm, being able to speak Chinese every day makes it worth the money."
      },
      "audio": null
     }
@@ -14182,10 +14270,10 @@
      "id": "13-1-2",
      "sceneId": "1",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "您上个月写的那封信我收到了，非常高兴。我搬家、考试，太忙了，今天才给您回信，请您原谅。您和同学们一切都好吧？",
-     "pinyin": "Nín shàng ge yuè xiě de nà fēng xìn wǒ shōudào le, fēicháng gāoxìng. Wǒ bānjiā, kǎoshì, tài máng le, jīntiān cái gěi nín huíxìn, qǐng nín yuánliàng. Nín hé tóngxuémen yíqiè dōu hǎo ba?",
+     "hanzi": "您上个月写的那封信我收到了，非常高兴。",
+     "pinyin": "Nín shàng ge yuè xiě de nà fēng xìn wǒ shōudào le, fēicháng gāoxìng.",
      "translation": {
-      "en": "I received the letter you wrote last month, and it made me very happy. With moving house and exams, I’ve been so busy that I’m only replying today. Please forgive me. I hope all is well with you and my classmates."
+      "en": "I received the letter you wrote last month, and it made me very happy."
      },
      "audio": null
     },
@@ -14193,15 +14281,48 @@
      "id": "13-1-3",
      "sceneId": "1",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "转眼我来北京已经八个月了。去年刚到的时候，我只会说“你好”和“谢谢”，去商店买东西都听不懂，晚上常常一个人难过。",
-     "pinyin": "Zhuǎnyǎn wǒ lái Běijīng yǐjīng bā ge yuè le. Qùnián gāng dào de shíhou, wǒ zhǐ huì shuō “nǐ hǎo” hé “xièxie”, qù shāngdiàn mǎi dōngxi dōu tīng bu dǒng, wǎnshang chángcháng yí ge rén nánguò.",
+     "hanzi": "我搬家、考试，太忙了，今天才给您回信，请您原谅。",
+     "pinyin": "Wǒ bānjiā, kǎoshì, tài máng le, jīntiān cái gěi nín huíxìn, qǐng nín yuánliàng.",
      "translation": {
-      "en": "In the blink of an eye, I’ve been in Beijing for eight months. When I first arrived last year, I could only say “hello” and “thank you”. I couldn’t even understand people in the shops, and I was often sad and alone at night."
+      "en": "With moving house and exams, I’ve been so busy that I’m only replying today. Please forgive me."
      },
      "audio": null
     },
     {
      "id": "13-1-4",
+     "sceneId": "1",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "您和同学们一切都好吧？",
+     "pinyin": "Nín hé tóngxuémen yíqiè dōu hǎo ba?",
+     "translation": {
+      "en": "I hope all is well with you and my classmates."
+     },
+     "audio": null
+    },
+    {
+     "id": "13-1-5",
+     "sceneId": "1",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "转眼我来北京已经八个月了。",
+     "pinyin": "Zhuǎnyǎn wǒ lái Běijīng yǐjīng bā ge yuè le.",
+     "translation": {
+      "en": "In the blink of an eye, I’ve been in Beijing for eight months."
+     },
+     "audio": null
+    },
+    {
+     "id": "13-1-6",
+     "sceneId": "1",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "去年刚到的时候，我只会说“你好”和“谢谢”，去商店买东西都听不懂，晚上常常一个人难过。",
+     "pinyin": "Qùnián gāng dào de shíhou, wǒ zhǐ huì shuō “nǐ hǎo” hé “xièxie”, qù shāngdiàn mǎi dōngxi dōu tīng bu dǒng, wǎnshang chángcháng yí ge rén nánguò.",
+     "translation": {
+      "en": "When I first arrived last year, I could only say “hello” and “thank you”. I couldn’t even understand people in the shops, and I was often sad and alone at night."
+     },
+     "audio": null
+    },
+    {
+     "id": "13-1-7",
      "sceneId": "1",
      "role": "短文 (Duǎnwén)",
      "hanzi": "以前我没学过简化字，上课的时候，老师写的字我三分之二都不认识。",
@@ -14212,24 +14333,46 @@
      "audio": null
     },
     {
-     "id": "13-1-5",
+     "id": "13-1-8",
      "sceneId": "1",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "现在好多了。我每天坚持跟中国同学进行半个小时的会话，听力有了一定程度的提高，老师说的话，我能听懂百分之八十。",
-     "pinyin": "Xiànzài hǎo duō le. Wǒ měi tiān jiānchí gēn Zhōngguó tóngxué jìnxíng bàn ge xiǎoshí de huìhuà, tīnglì yǒule yídìng chéngdù de tígāo, lǎoshī shuō de huà, wǒ néng tīng dǒng bǎi fēnzhī bāshí.",
+     "hanzi": "现在好多了。",
+     "pinyin": "Xiànzài hǎo duō le.",
      "translation": {
-      "en": "Things are much better now. Every day I have half an hour of conversation with Chinese classmates. My listening has improved to a certain degree, and I can understand eighty per cent of what the teacher says."
+      "en": "Things are much better now."
      },
      "audio": null
     },
     {
-     "id": "13-1-6",
+     "id": "13-1-9",
      "sceneId": "1",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "我还交了很多朋友，不但有中国人，而且有来自世界各地的留学生。我们互相帮助，像一家人一样。",
-     "pinyin": "Wǒ hái jiāole hěn duō péngyou, búdàn yǒu Zhōngguó rén, érqiě yǒu láizì shìjiè gèdì de liúxuéshēng. Wǒmen hùxiāng bāngzhù, xiàng yì jiārén yíyàng.",
+     "hanzi": "我每天坚持跟中国同学进行半个小时的会话，听力有了一定程度的提高，老师说的话，我能听懂百分之八十。",
+     "pinyin": "Wǒ měi tiān jiānchí gēn Zhōngguó tóngxué jìnxíng bàn ge xiǎoshí de huìhuà, tīnglì yǒule yídìng chéngdù de tígāo, lǎoshī shuō de huà, wǒ néng tīng dǒng bǎi fēnzhī bāshí.",
      "translation": {
-      "en": "I’ve also made many friends, not only Chinese but also international students from all over the world. We help each other like a family."
+      "en": "Every day I have half an hour of conversation with Chinese classmates. My listening has improved to a certain degree, and I can understand eighty per cent of what the teacher says."
+     },
+     "audio": null
+    },
+    {
+     "id": "13-1-10",
+     "sceneId": "1",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "我还交了很多朋友，不但有中国人，而且有来自世界各地的留学生。",
+     "pinyin": "Wǒ hái jiāole hěn duō péngyou, búdàn yǒu Zhōngguó rén, érqiě yǒu láizì shìjiè gèdì de liúxuéshēng.",
+     "translation": {
+      "en": "I’ve also made many friends, not only Chinese but also international students from all over the world."
+     },
+     "audio": null
+    },
+    {
+     "id": "13-1-11",
+     "sceneId": "1",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "我们互相帮助，像一家人一样。",
+     "pinyin": "Wǒmen hùxiāng bāngzhù, xiàng yì jiārén yíyàng.",
+     "translation": {
+      "en": "We help each other like a family."
      },
      "audio": null
     },
@@ -14237,15 +14380,26 @@
      "id": "13-2-1",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "我也基本习惯了这儿的生活。以前我看不懂菜单，每次都点一样的菜；现在我越来越喜欢吃中餐，还学会了做几个地道的中国菜。",
-     "pinyin": "Wǒ yě jīběn xíguànle zhèr de shēnghuó. Yǐqián wǒ kàn bu dǒng càidān, měi cì dōu diǎn yíyàng de cài; xiànzài wǒ yuè lái yuè xǐhuan chī zhōngcān, hái xuéhuìle zuò jǐ ge dìdao de Zhōngguó cài.",
+     "hanzi": "我也基本习惯了这儿的生活。",
+     "pinyin": "Wǒ yě jīběn xíguànle zhèr de shēnghuó.",
      "translation": {
-      "en": "I’ve basically got used to life here too. I used to be unable to read the menu and ordered the same dish every time. Now I like Chinese food more and more, and I’ve learned to cook a few authentic Chinese dishes."
+      "en": "I’ve basically got used to life here too."
      },
      "audio": null
     },
     {
      "id": "13-2-2",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "以前我看不懂菜单，每次都点一样的菜；现在我越来越喜欢吃中餐，还学会了做几个地道的中国菜。",
+     "pinyin": "Yǐqián wǒ kàn bu dǒng càidān, měi cì dōu diǎn yíyàng de cài; xiànzài wǒ yuè lái yuè xǐhuan chī zhōngcān, hái xuéhuìle zuò jǐ ge dìdao de Zhōngguó cài.",
+     "translation": {
+      "en": "I used to be unable to read the menu and ordered the same dish every time. Now I like Chinese food more and more, and I’ve learned to cook a few authentic Chinese dishes."
+     },
+     "audio": null
+    },
+    {
+     "id": "13-2-3",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
      "hanzi": "等我回国，一定做给您尝尝。",
@@ -14256,18 +14410,29 @@
      "audio": null
     },
     {
-     "id": "13-2-3",
+     "id": "13-2-4",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "我来中国以前，打算今年七月就回去。可是我发现，中国文化太丰富了，我了解得还太少。",
-     "pinyin": "Wǒ lái Zhōngguó yǐqián, dǎsuàn jīnnián qī yuè jiù huíqu. Kěshì wǒ fāxiàn, Zhōngguó wénhuà tài fēngfù le, wǒ liǎojiě de hái tài shǎo.",
+     "hanzi": "我来中国以前，打算今年七月就回去。",
+     "pinyin": "Wǒ lái Zhōngguó yǐqián, dǎsuàn jīnnián qī yuè jiù huíqu.",
      "translation": {
-      "en": "Before I came to China, I planned to go back in July this year. But I’ve found that Chinese culture is so rich, and I know too little about it."
+      "en": "Before I came to China, I planned to go back in July this year."
      },
      "audio": null
     },
     {
-     "id": "13-2-4",
+     "id": "13-2-5",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "可是我发现，中国文化太丰富了，我了解得还太少。",
+     "pinyin": "Kěshì wǒ fāxiàn, Zhōngguó wénhuà tài fēngfù le, wǒ liǎojiě de hái tài shǎo.",
+     "translation": {
+      "en": "But I’ve found that Chinese culture is so rich, and I know too little about it."
+     },
+     "audio": null
+    },
+    {
+     "id": "13-2-6",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
      "hanzi": "所以我决定把学习的时间延长一年，明年夏天再回国。",
@@ -14278,7 +14443,7 @@
      "audio": null
     },
     {
-     "id": "13-2-5",
+     "id": "13-2-7",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
      "hanzi": "我想，将来我要找一份能用汉语的工作，当老师或者在中国公司上班都可以。",
@@ -14289,18 +14454,29 @@
      "audio": null
     },
     {
-     "id": "13-2-6",
+     "id": "13-2-8",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "北京的春天越来越暖和了，有机会您也来看看吧！祝您身体健康，工作顺利！",
-     "pinyin": "Běijīng de chūntiān yuè lái yuè nuǎnhuo le, yǒu jīhuì nín yě lái kànkan ba! Zhù nín shēntǐ jiànkāng, gōngzuò shùnlì!",
+     "hanzi": "北京的春天越来越暖和了，有机会您也来看看吧！",
+     "pinyin": "Běijīng de chūntiān yuè lái yuè nuǎnhuo le, yǒu jīhuì nín yě lái kànkan ba!",
      "translation": {
-      "en": "Spring in Beijing is getting warmer and warmer. Do come and visit if you get the chance! I wish you good health and success in your work!"
+      "en": "Spring in Beijing is getting warmer and warmer. Do come and visit if you get the chance!"
      },
      "audio": null
     },
     {
-     "id": "13-2-7",
+     "id": "13-2-9",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "祝您身体健康，工作顺利！",
+     "pinyin": "Zhù nín shēntǐ jiànkāng, gōngzuò shùnlì!",
+     "translation": {
+      "en": "I wish you good health and success in your work!"
+     },
+     "audio": null
+    },
+    {
+     "id": "13-2-10",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
      "hanzi": "您的学生：安娜，三月二十日",
@@ -15151,10 +15327,21 @@
      "id": "15-1-6",
      "sceneId": "1",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "服务员笑着走过来：“欢迎光临！您想吃点儿什么？”",
-     "pinyin": "Fúwùyuán xiàozhe zǒu guòlai: “Huānyíng guānglín! Nín xiǎng chī diǎnr shénme?”",
+     "hanzi": "服务员笑着走过来：“欢迎光临！”",
+     "pinyin": "Fúwùyuán xiàozhe zǒu guòlai: “Huānyíng guānglín!”",
      "translation": {
-      "en": "A waiter came over with a smile. “Welcome! What would you like?”"
+      "en": "A waiter came over with a smile. “Welcome!”"
+     },
+     "audio": null
+    },
+    {
+     "id": "15-1-7",
+     "sceneId": "1",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "“您想吃点儿什么？”",
+     "pinyin": "“Nín xiǎng chī diǎnr shénme?”",
+     "translation": {
+      "en": "“What would you like?”"
      },
      "audio": null
     },
@@ -15162,15 +15349,26 @@
      "id": "15-2-1",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "“先来一杯扎啤。”“好的，请稍等！”服务员说完就跑出去了。",
-     "pinyin": "“Xiān lái yì bēi zhāpí.” “Hǎo de, qǐng shāoděng!” fúwùyuán shuō wán jiù pǎo chūqu le.",
+     "hanzi": "“先来一杯扎啤。”",
+     "pinyin": "“Xiān lái yì bēi zhāpí.”",
      "translation": {
-      "en": "“A draught beer to start with.” “Certainly. One moment, please!” said the waiter, and he ran out."
+      "en": "“A draught beer to start with.”"
      },
      "audio": null
     },
     {
      "id": "15-2-2",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "“好的，请稍等！”服务员说完就跑出去了。",
+     "pinyin": "“Hǎo de, qǐng shāoděng!” fúwùyuán shuō wán jiù pǎo chūqu le.",
+     "translation": {
+      "en": "“Certainly. One moment, please!” said the waiter, and he ran out."
+     },
+     "audio": null
+    },
+    {
+     "id": "15-2-3",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
      "hanzi": "五分钟以后，他拿着扎啤跑回来，头上都是汗。",
@@ -15181,24 +15379,13 @@
      "audio": null
     },
     {
-     "id": "15-2-3",
-     "sceneId": "2",
-     "role": "短文 (Duǎnwén)",
-     "hanzi": "老张心里觉得奇怪，又说：“再上一个肉丝汤。”“请稍等！”服务员说完又跑出去了。",
-     "pinyin": "Lǎo Zhāng xīnlǐ juéde qíguài, yòu shuō: “Zài shàng yí ge ròusī tāng.” “Qǐng shāoděng!” fúwùyuán shuō wán yòu pǎo chūqu le.",
-     "translation": {
-      "en": "Lao Zhang found this strange. “And a shredded pork soup,” he said. “One moment, please!” said the waiter, and out he ran again."
-     },
-     "audio": null
-    },
-    {
      "id": "15-2-4",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "等了十几分钟，汤才来。老张看人家那么辛苦，也不好意思生气。",
-     "pinyin": "Děngle shí jǐ fēnzhōng, tāng cái lái. Lǎo Zhāng kàn rénjia nàme xīnkǔ, yě bùhǎoyìsi shēngqì.",
+     "hanzi": "老张心里觉得奇怪，又说：“再上一个肉丝汤。”",
+     "pinyin": "Lǎo Zhāng xīnlǐ juéde qíguài, yòu shuō: “Zài shàng yí ge ròusī tāng.”",
      "translation": {
-      "en": "It took more than ten minutes for the soup to come. Seeing how hard the man was working, Lao Zhang didn’t like to get angry."
+      "en": "Lao Zhang found this strange. “And a shredded pork soup,” he said."
      },
      "audio": null
     },
@@ -15206,10 +15393,10 @@
      "id": "15-2-5",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "“你们有炸牛排吗？羊排、猪排也行。”“都有，都有！请稍等！”",
-     "pinyin": "“Nǐmen yǒu zhá niúpái ma? Yángpái, zhūpái yě xíng.” “Dōu yǒu, dōu yǒu! Qǐng shāoděng!”",
+     "hanzi": "“请稍等！”服务员说完又跑出去了。",
+     "pinyin": "“Qǐng shāoděng!” fúwùyuán shuō wán yòu pǎo chūqu le.",
      "translation": {
-      "en": "“Do you have fried steak? Lamb chops or pork chops would do too.” “We have them all! One moment, please!”"
+      "en": "“One moment, please!” said the waiter, and out he ran again."
      },
      "audio": null
     },
@@ -15217,15 +15404,81 @@
      "id": "15-2-6",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "这次，老张忍不住了。他走到窗户边往外一看，也笑了。",
-     "pinyin": "Zhè cì, Lǎo Zhāng rěn bu zhù le. Tā zǒu dào chuānghu biān wǎng wài yí kàn, yě xiào le.",
+     "hanzi": "等了十几分钟，汤才来。",
+     "pinyin": "Děngle shí jǐ fēnzhōng, tāng cái lái.",
      "translation": {
-      "en": "This time Lao Zhang couldn’t hold back. He went to the window, looked out, and had to smile."
+      "en": "It took more than ten minutes for the soup to come."
      },
      "audio": null
     },
     {
      "id": "15-2-7",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "老张看人家那么辛苦，也不好意思生气。",
+     "pinyin": "Lǎo Zhāng kàn rénjia nàme xīnkǔ, yě bùhǎoyìsi shēngqì.",
+     "translation": {
+      "en": "Seeing how hard the man was working, Lao Zhang didn’t like to get angry."
+     },
+     "audio": null
+    },
+    {
+     "id": "15-2-8",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "“你们有炸牛排吗？”",
+     "pinyin": "“Nǐmen yǒu zhá niúpái ma?”",
+     "translation": {
+      "en": "“Do you have fried steak?”"
+     },
+     "audio": null
+    },
+    {
+     "id": "15-2-9",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "“羊排、猪排也行。”",
+     "pinyin": "“Yángpái, zhūpái yě xíng.”",
+     "translation": {
+      "en": "“Lamb chops or pork chops would do too.”"
+     },
+     "audio": null
+    },
+    {
+     "id": "15-2-10",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "“都有，都有！请稍等！”",
+     "pinyin": "“Dōu yǒu, dōu yǒu! Qǐng shāoděng!”",
+     "translation": {
+      "en": "“We have them all! One moment, please!”"
+     },
+     "audio": null
+    },
+    {
+     "id": "15-2-11",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "这次，老张忍不住了。",
+     "pinyin": "Zhè cì, Lǎo Zhāng rěn bu zhù le.",
+     "translation": {
+      "en": "This time Lao Zhang couldn’t hold back."
+     },
+     "audio": null
+    },
+    {
+     "id": "15-2-12",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "他走到窗户边往外一看，也笑了。",
+     "pinyin": "Tā zǒu dào chuānghu biān wǎng wài yí kàn, yě xiào le.",
+     "translation": {
+      "en": "He went to the window, looked out, and had to smile."
+     },
+     "audio": null
+    },
+    {
+     "id": "15-2-13",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
      "hanzi": "原来，那个服务员跑进了隔壁的一家大饭店，正在那儿给他买牛排呢！",
@@ -15236,13 +15489,24 @@
      "audio": null
     },
     {
-     "id": "15-2-8",
+     "id": "15-2-14",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "“你们自己的菜呢？”老张问他。服务员不好意思地说：“我们的厨师昨天辞职了，可是牌子上写着‘什么都有’啊！”",
-     "pinyin": "“Nǐmen zìjǐ de cài ne?” Lǎo Zhāng wèn tā. Fúwùyuán bùhǎoyìsi de shuō: “Wǒmen de chúshī zuótiān cízhí le, kěshì páizi shang xiězhe ‘shénme dōu yǒu’ a!”",
+     "hanzi": "“你们自己的菜呢？”老张问他。",
+     "pinyin": "“Nǐmen zìjǐ de cài ne?” Lǎo Zhāng wèn tā.",
      "translation": {
-      "en": "“What about your own food?” Lao Zhang asked. The waiter said, embarrassed, “Our chef quit yesterday. But the sign does say we have everything!”"
+      "en": "“What about your own food?” Lao Zhang asked."
+     },
+     "audio": null
+    },
+    {
+     "id": "15-2-15",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "服务员不好意思地说：“我们的厨师昨天辞职了，可是牌子上写着‘什么都有’啊！”",
+     "pinyin": "Fúwùyuán bùhǎoyìsi de shuō: “Wǒmen de chúshī zuótiān cízhí le, kěshì páizi shang xiězhe ‘shénme dōu yǒu’ a!”",
+     "translation": {
+      "en": "The waiter said, embarrassed, “Our chef quit yesterday. But the sign does say we have everything!”"
      },
      "audio": null
     }
@@ -15522,10 +15786,10 @@
      "id": "16-1-1",
      "sceneId": "1",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "有一次，我和同屋一起吃香蕉。我从细的那头儿开始剥，他从尾巴那头儿开始剥。",
-     "pinyin": "Yǒu yí cì, wǒ hé tóngwū yìqǐ chī xiāngjiāo. Wǒ cóng xì de nà tóur kāishǐ bāo, tā cóng wěiba nà tóur kāishǐ bāo.",
+     "hanzi": "有一次，我和同屋一起吃香蕉。",
+     "pinyin": "Yǒu yí cì, wǒ hé tóngwū yìqǐ chī xiāngjiāo.",
      "translation": {
-      "en": "Once my roommate and I were eating bananas. I started peeling from the thin end, and he started from the tail."
+      "en": "Once my roommate and I were eating bananas."
      },
      "audio": null
     },
@@ -15533,15 +15797,48 @@
      "id": "16-1-2",
      "sceneId": "1",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "我笑他：“你怎么从尾巴吃？”他也笑我：“是你吃错了吧！我们家三代人总是这么剥。”",
-     "pinyin": "Wǒ xiào tā: “Nǐ zěnme cóng wěiba chī?” Tā yě xiào wǒ: “Shì nǐ chī cuò le ba! Wǒmen jiā sān dài rén zǒngshì zhème bāo.”",
+     "hanzi": "我从细的那头儿开始剥，他从尾巴那头儿开始剥。",
+     "pinyin": "Wǒ cóng xì de nà tóur kāishǐ bāo, tā cóng wěiba nà tóur kāishǐ bāo.",
      "translation": {
-      "en": "I laughed at him: “Why are you eating it from the tail?” He laughed back: “You’re the one who’s got it wrong! Three generations of my family have always peeled them like this.”"
+      "en": "I started peeling from the thin end, and he started from the tail."
      },
      "audio": null
     },
     {
      "id": "16-1-3",
+     "sceneId": "1",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "我笑他：“你怎么从尾巴吃？”",
+     "pinyin": "Wǒ xiào tā: “Nǐ zěnme cóng wěiba chī?”",
+     "translation": {
+      "en": "I laughed at him: “Why are you eating it from the tail?”"
+     },
+     "audio": null
+    },
+    {
+     "id": "16-1-4",
+     "sceneId": "1",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "他也笑我：“是你吃错了吧！”",
+     "pinyin": "Tā yě xiào wǒ: “Shì nǐ chī cuò le ba!”",
+     "translation": {
+      "en": "He laughed back: “You’re the one who’s got it wrong!”"
+     },
+     "audio": null
+    },
+    {
+     "id": "16-1-5",
+     "sceneId": "1",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "“我们家三代人总是这么剥。”",
+     "pinyin": "“Wǒmen jiā sān dài rén zǒngshì zhème bāo.”",
+     "translation": {
+      "en": "“Three generations of my family have always peeled them like this.”"
+     },
+     "audio": null
+    },
+    {
+     "id": "16-1-6",
      "sceneId": "1",
      "role": "短文 (Duǎnwén)",
      "hanzi": "我试了试他的方式，结果剥得又快又干净。",
@@ -15552,18 +15849,29 @@
      "audio": null
     },
     {
-     "id": "16-1-4",
+     "id": "16-1-7",
      "sceneId": "1",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "其实差别很小，香蕉还是那根香蕉。可是二十年来，我从来没想过可以换一头儿。",
-     "pinyin": "Qíshí chābié hěn xiǎo, xiāngjiāo háishi nà gēn xiāngjiāo. Kěshì èrshí nián lái, wǒ cónglái méi xiǎngguo kěyǐ huàn yì tóur.",
+     "hanzi": "其实差别很小，香蕉还是那根香蕉。",
+     "pinyin": "Qíshí chābié hěn xiǎo, xiāngjiāo háishi nà gēn xiāngjiāo.",
      "translation": {
-      "en": "In fact, the difference is small. A banana is still a banana. But in twenty years it had never occurred to me to try the other end."
+      "en": "In fact, the difference is small. A banana is still a banana."
      },
      "audio": null
     },
     {
-     "id": "16-1-5",
+     "id": "16-1-8",
+     "sceneId": "1",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "可是二十年来，我从来没想过可以换一头儿。",
+     "pinyin": "Kěshì èrshí nián lái, wǒ cónglái méi xiǎngguo kěyǐ huàn yì tóur.",
+     "translation": {
+      "en": "But in twenty years it had never occurred to me to try the other end."
+     },
+     "audio": null
+    },
+    {
+     "id": "16-1-9",
      "sceneId": "1",
      "role": "短文 (Duǎnwén)",
      "hanzi": "他说了一句话，给我留下了很深刻的印象：“习惯不是道理。”",
@@ -15577,10 +15885,10 @@
      "id": "16-2-1",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "这句话也启发了我舅舅。他抽了三十年烟，戒烟失败了五次。",
-     "pinyin": "Zhè jù huà yě qǐfāle wǒ jiùjiu. Tā chōule sānshí nián yān, jièyān shībàile wǔ cì.",
+     "hanzi": "这句话也启发了我舅舅。",
+     "pinyin": "Zhè jù huà yě qǐfāle wǒ jiùjiu.",
      "translation": {
-      "en": "Those words made my uncle think too. He had smoked for thirty years and had failed to quit five times."
+      "en": "Those words made my uncle think too."
      },
      "audio": null
     },
@@ -15588,10 +15896,10 @@
      "id": "16-2-2",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "每次才戒了两三天，他就难受极了，说：“人活着就要开心，这不是受罪吗？算了，不戒了！”",
-     "pinyin": "Měi cì cái jièle liǎng-sān tiān, tā jiù nánshòu jí le, shuō: “Rén huózhe jiù yào kāixīn, zhè bú shì shòuzuì ma? Suànle, bú jiè le!”",
+     "hanzi": "他抽了三十年烟，戒烟失败了五次。",
+     "pinyin": "Tā chōule sānshí nián yān, jièyān shībàile wǔ cì.",
      "translation": {
-      "en": "Each time, after only two or three days, he felt miserable and said, “We live to be happy. Isn’t this just suffering? Forget it, I’m not quitting!”"
+      "en": "He had smoked for thirty years and had failed to quit five times."
      },
      "audio": null
     },
@@ -15599,15 +15907,48 @@
      "id": "16-2-3",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "我对他说：“您换个角度想一想吧。别想少抽了多少烟，算算能多花多少钱。”",
-     "pinyin": "Wǒ duì tā shuō: “Nín huàn ge jiǎodù xiǎng yi xiǎng ba. Bié xiǎng shǎo chōule duōshao yān, suànsuan néng duō huā duōshao qián.”",
+     "hanzi": "每次才戒了两三天，他就难受极了，说：“人活着就要开心，这不是受罪吗？”",
+     "pinyin": "Měi cì cái jièle liǎng-sān tiān, tā jiù nánshòu jí le, shuō: “Rén huózhe jiù yào kāixīn, zhè bú shì shòuzuì ma?”",
      "translation": {
-      "en": "I said to him, “Try looking at it from another angle. Don’t think about how many cigarettes you’re missing. Work out how much more money you’ll have to spend.”"
+      "en": "Each time, after only two or three days, he felt miserable and said, “We live to be happy. Isn’t this just suffering?”"
      },
      "audio": null
     },
     {
      "id": "16-2-4",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "“算了，不戒了！”",
+     "pinyin": "“Suànle, bú jiè le!”",
+     "translation": {
+      "en": "“Forget it, I’m not quitting!”"
+     },
+     "audio": null
+    },
+    {
+     "id": "16-2-5",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "我对他说：“您换个角度想一想吧。”",
+     "pinyin": "Wǒ duì tā shuō: “Nín huàn ge jiǎodù xiǎng yi xiǎng ba.”",
+     "translation": {
+      "en": "I said to him, “Try looking at it from another angle.”"
+     },
+     "audio": null
+    },
+    {
+     "id": "16-2-6",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "“别想少抽了多少烟，算算能多花多少钱。”",
+     "pinyin": "“Bié xiǎng shǎo chōule duōshao yān, suànsuan néng duō huā duōshao qián.”",
+     "translation": {
+      "en": "“Don’t think about how many cigarettes you’re missing. Work out how much more money you’ll have to spend.”"
+     },
+     "audio": null
+    },
+    {
+     "id": "16-2-7",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
      "hanzi": "他拿出笔来一算：一天二十块，一个月六百，一年七千三，十年就是七万三千块！",
@@ -15618,18 +15959,29 @@
      "audio": null
     },
     {
-     "id": "16-2-5",
+     "id": "16-2-8",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "想法一改变，事情就容易了。他每天往一个盒子里放二十块钱，看着钱越来越多，就坚持下去了。",
-     "pinyin": "Xiǎngfǎ yì gǎibiàn, shìqing jiù róngyì le. Tā měi tiān wǎng yí ge hézi li fàng èrshí kuài qián, kànzhe qián yuè lái yuè duō, jiù jiānchí xiàqu le.",
+     "hanzi": "想法一改变，事情就容易了。",
+     "pinyin": "Xiǎngfǎ yì gǎibiàn, shìqing jiù róngyì le.",
      "translation": {
-      "en": "Once his thinking changed, things got easier. Every day he put twenty yuan in a box, and as he watched the money grow, he kept going."
+      "en": "Once his thinking changed, things got easier."
      },
      "audio": null
     },
     {
-     "id": "16-2-6",
+     "id": "16-2-9",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "他每天往一个盒子里放二十块钱，看着钱越来越多，就坚持下去了。",
+     "pinyin": "Tā měi tiān wǎng yí ge hézi li fàng èrshí kuài qián, kànzhe qián yuè lái yuè duō, jiù jiānchí xiàqu le.",
+     "translation": {
+      "en": "Every day he put twenty yuan in a box, and as he watched the money grow, he kept going."
+     },
+     "audio": null
+    },
+    {
+     "id": "16-2-10",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
      "hanzi": "现在，舅舅戒烟已经一年多了，还用那些钱带舅妈去了一次海南。",
@@ -15640,13 +15992,24 @@
      "audio": null
     },
     {
-     "id": "16-2-7",
+     "id": "16-2-11",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "遇到任何难事，都不是必须用一种办法。换一头儿试试，也许就成功了！",
-     "pinyin": "Yùdào rènhé nán shì, dōu bú shì bìxū yòng yì zhǒng bànfǎ. Huàn yì tóur shìshi, yěxǔ jiù chénggōng le!",
+     "hanzi": "遇到任何难事，都不是必须用一种办法。",
+     "pinyin": "Yùdào rènhé nán shì, dōu bú shì bìxū yòng yì zhǒng bànfǎ.",
      "translation": {
-      "en": "With any difficulty, there isn’t just one way you must follow. Try the other end, and maybe you’ll succeed!"
+      "en": "With any difficulty, there isn’t just one way you must follow."
+     },
+     "audio": null
+    },
+    {
+     "id": "16-2-12",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "换一头儿试试，也许就成功了！",
+     "pinyin": "Huàn yì tóur shìshi, yěxǔ jiù chénggōng le!",
+     "translation": {
+      "en": "Try the other end, and maybe you’ll succeed!"
      },
      "audio": null
     }
@@ -15924,15 +16287,26 @@
      "id": "17-1-2",
      "sceneId": "1",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "三年前的暑假，我们高中毕业了。离开学校的那天，大家约好，三年以后一定要回母校聚一聚。",
-     "pinyin": "Sān nián qián de shǔjià, wǒmen gāozhōng bìyè le. Líkāi xuéxiào de nà tiān, dàjiā yuē hǎo, sān nián yǐhòu yídìng yào huí mǔxiào jù yi jù.",
+     "hanzi": "三年前的暑假，我们高中毕业了。",
+     "pinyin": "Sān nián qián de shǔjià, wǒmen gāozhōng bìyè le.",
      "translation": {
-      "en": "In the summer three years ago, we finished senior high school. On the day we left, we all agreed to get together at our old school three years later."
+      "en": "In the summer three years ago, we finished senior high school."
      },
      "audio": null
     },
     {
      "id": "17-1-3",
+     "sceneId": "1",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "离开学校的那天，大家约好，三年以后一定要回母校聚一聚。",
+     "pinyin": "Líkāi xuéxiào de nà tiān, dàjiā yuē hǎo, sān nián yǐhòu yídìng yào huí mǔxiào jù yi jù.",
+     "translation": {
+      "en": "On the day we left, we all agreed to get together at our old school three years later."
+     },
+     "audio": null
+    },
+    {
+     "id": "17-1-4",
      "sceneId": "1",
      "role": "短文 (Duǎnwén)",
      "hanzi": "这三年，除了过春节的时候发发信息，我们从来没聚过。",
@@ -15943,24 +16317,46 @@
      "audio": null
     },
     {
-     "id": "17-1-4",
+     "id": "17-1-5",
      "sceneId": "1",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "上个月，大家开始在网上讨论：哪天去？都请谁？最后，我们把日子定在了八月五号。",
-     "pinyin": "Shàng ge yuè, dàjiā kāishǐ zài wǎngshang tǎolùn: nǎ tiān qù? Dōu qǐng shéi? Zuìhòu, wǒmen bǎ rìzi dìng zàile bā yuè wǔ hào.",
+     "hanzi": "上个月，大家开始在网上讨论：哪天去？",
+     "pinyin": "Shàng ge yuè, dàjiā kāishǐ zài wǎngshang tǎolùn: nǎ tiān qù?",
      "translation": {
-      "en": "Last month we started discussing it online. Which day? Who should we invite? In the end we settled on August 5."
+      "en": "Last month we started discussing it online. Which day?"
      },
      "audio": null
     },
     {
-     "id": "17-1-5",
+     "id": "17-1-6",
      "sceneId": "1",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "说实话，我有点儿担心。三年的变化那么大，见了面，还能找到共同的话题吗？",
-     "pinyin": "Shuō shíhuà, wǒ yǒudiǎnr dānxīn. Sān nián de biànhuà nàme dà, jiànle miàn, hái néng zhǎo dào gòngtóng de huàtí ma?",
+     "hanzi": "都请谁？最后，我们把日子定在了八月五号。",
+     "pinyin": "Dōu qǐng shéi? Zuìhòu, wǒmen bǎ rìzi dìng zàile bā yuè wǔ hào.",
      "translation": {
-      "en": "To tell the truth, I was a little worried. So much changes in three years. When we met, would we still find something in common to talk about?"
+      "en": "Who should we invite? In the end we settled on August 5."
+     },
+     "audio": null
+    },
+    {
+     "id": "17-1-7",
+     "sceneId": "1",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "说实话，我有点儿担心。",
+     "pinyin": "Shuō shíhuà, wǒ yǒudiǎnr dānxīn.",
+     "translation": {
+      "en": "To tell the truth, I was a little worried."
+     },
+     "audio": null
+    },
+    {
+     "id": "17-1-8",
+     "sceneId": "1",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "三年的变化那么大，见了面，还能找到共同的话题吗？",
+     "pinyin": "Sān nián de biànhuà nàme dà, jiànle miàn, hái néng zhǎo dào gòngtóng de huàtí ma?",
+     "translation": {
+      "en": "So much changes in three years. When we met, would we still find something in common to talk about?"
      },
      "audio": null
     },
@@ -15968,15 +16364,26 @@
      "id": "17-2-1",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "没想到，一见面，谁也不觉得陌生。大家握手、问好，似乎比以前还亲热。",
-     "pinyin": "Méi xiǎng dào, yí jiànmiàn, shéi yě bù juéde mòshēng. Dàjiā wòshǒu, wènhǎo, sìhū bǐ yǐqián hái qīnrè.",
+     "hanzi": "没想到，一见面，谁也不觉得陌生。",
+     "pinyin": "Méi xiǎng dào, yí jiànmiàn, shéi yě bù juéde mòshēng.",
      "translation": {
-      "en": "To my surprise, no one felt like a stranger when we met. We shook hands, said hello, and seemed even closer than before."
+      "en": "To my surprise, no one felt like a stranger when we met."
      },
      "audio": null
     },
     {
      "id": "17-2-2",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "大家握手、问好，似乎比以前还亲热。",
+     "pinyin": "Dàjiā wòshǒu, wènhǎo, sìhū bǐ yǐqián hái qīnrè.",
+     "translation": {
+      "en": "We shook hands, said hello, and seemed even closer than before."
+     },
+     "audio": null
+    },
+    {
+     "id": "17-2-3",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
      "hanzi": "除了老同学以外，我们的数学老师也来了，头发都白了，可是还能够叫出每个人的名字。",
@@ -15987,7 +16394,7 @@
      "audio": null
     },
     {
-     "id": "17-2-3",
+     "id": "17-2-4",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
      "hanzi": "吃饭的时候，我们一边喝酒，一边回忆曾经做过的傻事和坏事。",
@@ -15998,18 +16405,29 @@
      "audio": null
     },
     {
-     "id": "17-2-4",
+     "id": "17-2-5",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "原来，那年是小王把老师的眼镜放进冰箱的！老师听了，笑得比谁都痛快。",
-     "pinyin": "Yuánlái, nà nián shì Xiǎo Wáng bǎ lǎoshī de yǎnjìng fàng jìn bīngxiāng de! Lǎoshī tīng le, xiào de bǐ shéi dōu tòngkuai.",
+     "hanzi": "原来，那年是小王把老师的眼镜放进冰箱的！",
+     "pinyin": "Yuánlái, nà nián shì Xiǎo Wáng bǎ lǎoshī de yǎnjìng fàng jìn bīngxiāng de!",
      "translation": {
-      "en": "It turned out that it was Xiao Wang who had put the teacher’s glasses in the fridge that year! When he heard this, the teacher laughed harder than anyone."
+      "en": "It turned out that it was Xiao Wang who had put the teacher’s glasses in the fridge that year!"
      },
      "audio": null
     },
     {
-     "id": "17-2-5",
+     "id": "17-2-6",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "老师听了，笑得比谁都痛快。",
+     "pinyin": "Lǎoshī tīng le, xiào de bǐ shéi dōu tòngkuai.",
+     "translation": {
+      "en": "When he heard this, the teacher laughed harder than anyone."
+     },
+     "audio": null
+    },
+    {
+     "id": "17-2-7",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
      "hanzi": "我们聊了一晚上，聊到天亮，谁都不想睡觉。",
@@ -16020,7 +16438,7 @@
      "audio": null
     },
     {
-     "id": "17-2-6",
+     "id": "17-2-8",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
      "hanzi": "今天上午，我们又去看了教室、操场和体育馆，一边走一边照相，最后在校门口合影留念。",
@@ -16031,13 +16449,24 @@
      "audio": null
     },
     {
-     "id": "17-2-7",
+     "id": "17-2-9",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "作为礼物，老师给我们每人送了一本书。这真是一次愉快的聚会！",
-     "pinyin": "Zuòwéi lǐwù, lǎoshī gěi wǒmen měi rén sòngle yì běn shū. Zhè zhēn shì yí cì yúkuài de jùhuì!",
+     "hanzi": "作为礼物，老师给我们每人送了一本书。",
+     "pinyin": "Zuòwéi lǐwù, lǎoshī gěi wǒmen měi rén sòngle yì běn shū.",
      "translation": {
-      "en": "As a present, our teacher gave each of us a book. What a happy reunion!"
+      "en": "As a present, our teacher gave each of us a book."
+     },
+     "audio": null
+    },
+    {
+     "id": "17-2-10",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "这真是一次愉快的聚会！",
+     "pinyin": "Zhè zhēn shì yí cì yúkuài de jùhuì!",
+     "translation": {
+      "en": "What a happy reunion!"
      },
      "audio": null
     }
@@ -16342,15 +16771,26 @@
      "id": "18-1-1",
      "sceneId": "1",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "上个周末，许安的爷爷请我去看了一场京剧。这是我第一次看京剧。",
-     "pinyin": "Shàng ge zhōumò, Xǔ Ān de yéye qǐng wǒ qù kànle yì chǎng jīngjù. Zhè shì wǒ dì-yī cì kàn jīngjù.",
+     "hanzi": "上个周末，许安的爷爷请我去看了一场京剧。",
+     "pinyin": "Shàng ge zhōumò, Xǔ Ān de yéye qǐng wǒ qù kànle yì chǎng jīngjù.",
      "translation": {
-      "en": "Last weekend Xu An’s grandfather invited me to see a Peking opera. It was my first time."
+      "en": "Last weekend Xu An’s grandfather invited me to see a Peking opera."
      },
      "audio": null
     },
     {
      "id": "18-1-2",
+     "sceneId": "1",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "这是我第一次看京剧。",
+     "pinyin": "Zhè shì wǒ dì-yī cì kàn jīngjù.",
+     "translation": {
+      "en": "It was my first time."
+     },
+     "audio": null
+    },
+    {
+     "id": "18-1-3",
      "sceneId": "1",
      "role": "短文 (Duǎnwén)",
      "hanzi": "演员的衣服漂亮极了，他们一边唱一边跳，演出非常精彩。",
@@ -16361,7 +16801,7 @@
      "audio": null
     },
     {
-     "id": "18-1-3",
+     "id": "18-1-4",
      "sceneId": "1",
      "role": "短文 (Duǎnwén)",
      "hanzi": "可是台词我一句也没听懂，内容是什么，我完全不知道。",
@@ -16372,7 +16812,7 @@
      "audio": null
     },
     {
-     "id": "18-1-4",
+     "id": "18-1-5",
      "sceneId": "1",
      "role": "短文 (Duǎnwén)",
      "hanzi": "旁边的爷爷一会儿笑，一会儿点头，我却只能跟着别人一起拍手。",
@@ -16419,10 +16859,21 @@
      "id": "18-2-4",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "为什么还是什么都听不懂呢？难道我的汉语还是那么差吗？",
-     "pinyin": "Wèishénme háishi shénme dōu tīng bu dǒng ne? Nándào wǒ de Hànyǔ háishi nàme chà ma?",
+     "hanzi": "为什么还是什么都听不懂呢？",
+     "pinyin": "Wèishénme háishi shénme dōu tīng bu dǒng ne?",
      "translation": {
-      "en": "So why did I still understand nothing? Was my Chinese really still that bad?"
+      "en": "So why did I still understand nothing?"
+     },
+     "audio": null
+    },
+    {
+     "id": "18-2-5",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "难道我的汉语还是那么差吗？",
+     "pinyin": "Nándào wǒ de Hànyǔ háishi nàme chà ma?",
+     "translation": {
+      "en": "Was my Chinese really still that bad?"
      },
      "audio": null
     },
@@ -16768,15 +17219,26 @@
      "id": "19-1-1",
      "sceneId": "1",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "星期天，林然跟姥姥视频聊天儿。聊着聊着，姥姥就睡着了。",
-     "pinyin": "Xīngqītiān, Lín Rán gēn lǎolao shìpín liáotiānr. Liáozhe liáozhe, lǎolao jiù shuì zháo le.",
+     "hanzi": "星期天，林然跟姥姥视频聊天儿。",
+     "pinyin": "Xīngqītiān, Lín Rán gēn lǎolao shìpín liáotiānr.",
      "translation": {
-      "en": "On Sunday Lin Ran was video-chatting with her grandmother. In the middle of the chat, Grandma fell asleep."
+      "en": "On Sunday Lin Ran was video-chatting with her grandmother."
      },
      "audio": null
     },
     {
      "id": "19-1-2",
+     "sceneId": "1",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "聊着聊着，姥姥就睡着了。",
+     "pinyin": "Liáozhe liáozhe, lǎolao jiù shuì zháo le.",
+     "translation": {
+      "en": "In the middle of the chat, Grandma fell asleep."
+     },
+     "audio": null
+    },
+    {
+     "id": "19-1-3",
      "sceneId": "1",
      "role": "短文 (Duǎnwén)",
      "hanzi": "妈妈小声说：“姥姥八十三岁了，不再像以前那样爱说话了。”",
@@ -16787,7 +17249,7 @@
      "audio": null
     },
     {
-     "id": "19-1-3",
+     "id": "19-1-4",
      "sceneId": "1",
      "role": "短文 (Duǎnwén)",
      "hanzi": "林然想起小时候，姥姥一边做饭一边给她讲故事，每天从早到晚都很忙碌。",
@@ -16798,7 +17260,7 @@
      "audio": null
     },
     {
-     "id": "19-1-4",
+     "id": "19-1-5",
      "sceneId": "1",
      "role": "短文 (Duǎnwén)",
      "hanzi": "那时候姥姥走路特别快，林然跑着才跟得上。",
@@ -16809,13 +17271,24 @@
      "audio": null
     },
     {
-     "id": "19-1-5",
+     "id": "19-1-6",
      "sceneId": "1",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "现在，姥姥反应慢了，爬不了楼，也看不了书了。脆的苹果咬不动，只能喝点儿稀饭。",
-     "pinyin": "Xiànzài, lǎolao fǎnyìng màn le, pá bu liǎo lóu, yě kàn bu liǎo shū le. Cuì de píngguǒ yǎo bu dòng, zhǐnéng hē diǎnr xīfàn.",
+     "hanzi": "现在，姥姥反应慢了，爬不了楼，也看不了书了。",
+     "pinyin": "Xiànzài, lǎolao fǎnyìng màn le, pá bu liǎo lóu, yě kàn bu liǎo shū le.",
      "translation": {
-      "en": "Now Grandma reacts slowly, can’t climb stairs and can’t read any more. She can’t bite a crisp apple and can only have a little porridge."
+      "en": "Now Grandma reacts slowly, can’t climb stairs and can’t read any more."
+     },
+     "audio": null
+    },
+    {
+     "id": "19-1-7",
+     "sceneId": "1",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "脆的苹果咬不动，只能喝点儿稀饭。",
+     "pinyin": "Cuì de píngguǒ yǎo bu dòng, zhǐnéng hē diǎnr xīfàn.",
+     "translation": {
+      "en": "She can’t bite a crisp apple and can only have a little porridge."
      },
      "audio": null
     },
@@ -16834,10 +17307,10 @@
      "id": "19-2-2",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "弟弟说：“好臭啊！”妈妈马上对他说：“千万别嫌姥姥。她鼻子不好，自己闻不到。”",
-     "pinyin": "Dìdi shuō: “Hǎo chòu a!” Māma mǎshàng duì tā shuō: “Qiānwàn bié xián lǎolao. Tā bízi bù hǎo, zìjǐ wén bu dào.”",
+     "hanzi": "弟弟说：“好臭啊！”",
+     "pinyin": "Dìdi shuō: “Hǎo chòu a!”",
      "translation": {
-      "en": "Her little brother said, “It stinks!” Mum said to him at once, “Never look down on Grandma. Her nose isn’t good, and she can’t smell it herself.”"
+      "en": "Her little brother said, “It stinks!”"
      },
      "audio": null
     },
@@ -16845,15 +17318,48 @@
      "id": "19-2-3",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "“你们出生以后，是谁照顾你们的？你妈妈读书、工作的时候，是谁抽空儿接你们放学的？”",
-     "pinyin": "“Nǐmen chūshēng yǐhòu, shì shéi zhàogù nǐmen de? Nǐ māma dúshū, gōngzuò de shíhou, shì shéi chōukòngr jiē nǐmen fàngxué de?”",
+     "hanzi": "妈妈马上对他说：“千万别嫌姥姥。”",
+     "pinyin": "Māma mǎshàng duì tā shuō: “Qiānwàn bié xián lǎolao.”",
      "translation": {
-      "en": "“Who looked after you after you were born? When I was studying and working, who found the time to pick you up from school?”"
+      "en": "Mum said to him at once, “Never look down on Grandma.”"
      },
      "audio": null
     },
     {
      "id": "19-2-4",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "“她鼻子不好，自己闻不到。”",
+     "pinyin": "“Tā bízi bù hǎo, zìjǐ wén bu dào.”",
+     "translation": {
+      "en": "“Her nose isn’t good, and she can’t smell it herself.”"
+     },
+     "audio": null
+    },
+    {
+     "id": "19-2-5",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "“你们出生以后，是谁照顾你们的？”",
+     "pinyin": "“Nǐmen chūshēng yǐhòu, shì shéi zhàogù nǐmen de?”",
+     "translation": {
+      "en": "“Who looked after you after you were born?”"
+     },
+     "audio": null
+    },
+    {
+     "id": "19-2-6",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "“你妈妈读书、工作的时候，是谁抽空儿接你们放学的？”",
+     "pinyin": "“Nǐ māma dúshū, gōngzuò de shíhou, shì shéi chōukòngr jiē nǐmen fàngxué de?”",
+     "translation": {
+      "en": "“When I was studying and working, who found the time to pick you up from school?”"
+     },
+     "audio": null
+    },
+    {
+     "id": "19-2-7",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
      "hanzi": "弟弟脸红了，走过去帮姥姥洗碗。",
@@ -16864,7 +17370,7 @@
      "audio": null
     },
     {
-     "id": "19-2-5",
+     "id": "19-2-8",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
      "hanzi": "妈妈说，姥姥给我们的不只是饭菜，她还教会了我们生活的能力，把人生的经验都告诉了我们。",
@@ -16878,15 +17384,26 @@
      "id": "19-3-1",
      "sceneId": "3",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "每个人都会老。今天的姥姥，就是未来的我们。",
-     "pinyin": "Měi ge rén dōu huì lǎo. Jīntiān de lǎolao, jiùshì wèilái de wǒmen.",
+     "hanzi": "每个人都会老。",
+     "pinyin": "Měi ge rén dōu huì lǎo.",
      "translation": {
-      "en": "Everyone grows old. Grandma today is us in the future."
+      "en": "Everyone grows old."
      },
      "audio": null
     },
     {
      "id": "19-3-2",
+     "sceneId": "3",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "今天的姥姥，就是未来的我们。",
+     "pinyin": "Jīntiān de lǎolao, jiùshì wèilái de wǒmen.",
+     "translation": {
+      "en": "Grandma today is us in the future."
+     },
+     "audio": null
+    },
+    {
+     "id": "19-3-3",
      "sceneId": "3",
      "role": "短文 (Duǎnwén)",
      "hanzi": "老人的牙齿坏了，我们可以把菜做得软一点儿；他们走不动了，我们可以慢慢地陪他们走。",
@@ -16897,7 +17414,7 @@
      "audio": null
     },
     {
-     "id": "19-3-3",
+     "id": "19-3-4",
      "sceneId": "3",
      "role": "短文 (Duǎnwén)",
      "hanzi": "他们需要的不是钱，是别人的关心，是跟家里人一起享受一顿晚饭的时间。",
@@ -16908,7 +17425,7 @@
      "audio": null
     },
     {
-     "id": "19-3-4",
+     "id": "19-3-5",
      "sceneId": "3",
      "role": "短文 (Duǎnwén)",
      "hanzi": "如果有一天，姥姥连我们的名字都忘了，请一定告诉她：“没关系，我们记得您。”",
@@ -17248,15 +17765,26 @@
      "id": "20-1-2",
      "sceneId": "1",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "一天清晨，他们经过一个美丽的小城。街道是用石块儿拼成的，踏在上面，会发出好听的声音。",
-     "pinyin": "Yì tiān qīngchén, tāmen jīngguò yí ge měilì de xiǎo chéng. Jiēdào shì yòng shíkuàir pīnchéng de, tà zài shàngmian, huì fāchū hǎotīng de shēngyīn.",
+     "hanzi": "一天清晨，他们经过一个美丽的小城。",
+     "pinyin": "Yì tiān qīngchén, tāmen jīngguò yí ge měilì de xiǎo chéng.",
      "translation": {
-      "en": "Early one morning they passed through a beautiful little town. The streets were made of stones pieced together, and they made a lovely sound underfoot."
+      "en": "Early one morning they passed through a beautiful little town."
      },
      "audio": null
     },
     {
      "id": "20-1-3",
+     "sceneId": "1",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "街道是用石块儿拼成的，踏在上面，会发出好听的声音。",
+     "pinyin": "Jiēdào shì yòng shíkuàir pīnchéng de, tà zài shàngmian, huì fāchū hǎotīng de shēngyīn.",
+     "translation": {
+      "en": "The streets were made of stones pieced together, and they made a lovely sound underfoot."
+     },
+     "audio": null
+    },
+    {
+     "id": "20-1-4",
      "sceneId": "1",
      "role": "短文 (Duǎnwén)",
      "hanzi": "他们没有目的地，跟着一只小猫穿过了两条小路，走着走着就迷路了。",
@@ -17267,13 +17795,24 @@
      "audio": null
     },
     {
-     "id": "20-1-4",
+     "id": "20-1-5",
      "sceneId": "1",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "忽然，一阵风吹过来，飘来了咖啡的香味儿。两个人一起笑了：“目的地找到了！”",
-     "pinyin": "Hūrán, yí zhèn fēng chuī guòlai, piāo láile kāfēi de xiāngwèir. Liǎng ge rén yìqǐ xiào le: “Mùdìdì zhǎo dào le!”",
+     "hanzi": "忽然，一阵风吹过来，飘来了咖啡的香味儿。",
+     "pinyin": "Hūrán, yí zhèn fēng chuī guòlai, piāo láile kāfēi de xiāngwèir.",
      "translation": {
-      "en": "Suddenly a breeze came by, carrying the smell of coffee. They both laughed. “We’ve found our destination!”"
+      "en": "Suddenly a breeze came by, carrying the smell of coffee."
+     },
+     "audio": null
+    },
+    {
+     "id": "20-1-6",
+     "sceneId": "1",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "两个人一起笑了：“目的地找到了！”",
+     "pinyin": "Liǎng ge rén yìqǐ xiào le: “Mùdìdì zhǎo dào le!”",
+     "translation": {
+      "en": "They both laughed. “We’ve found our destination!”"
      },
      "audio": null
     },
@@ -17292,15 +17831,26 @@
      "id": "20-2-2",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "老板是一位白头发的老奶奶。她先用热水洗杯子，洗得非常认真、仔细，然后才开始煮咖啡。",
-     "pinyin": "Lǎobǎn shì yí wèi bái tóufa de lǎo nǎinai. Tā xiān yòng rè shuǐ xǐ bēizi, xǐ de fēicháng rènzhēn, zǐxì, ránhòu cái kāishǐ zhǔ kāfēi.",
+     "hanzi": "老板是一位白头发的老奶奶。",
+     "pinyin": "Lǎobǎn shì yí wèi bái tóufa de lǎo nǎinai.",
      "translation": {
-      "en": "The owner was an old lady with white hair. First she rinsed the cups with hot water, very seriously and carefully, and only then did she start to make the coffee."
+      "en": "The owner was an old lady with white hair."
      },
      "audio": null
     },
     {
      "id": "20-2-3",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "她先用热水洗杯子，洗得非常认真、仔细，然后才开始煮咖啡。",
+     "pinyin": "Tā xiān yòng rè shuǐ xǐ bēizi, xǐ de fēicháng rènzhēn, zǐxì, ránhòu cái kāishǐ zhǔ kāfēi.",
+     "translation": {
+      "en": "First she rinsed the cups with hot water, very seriously and carefully, and only then did she start to make the coffee."
+     },
+     "audio": null
+    },
+    {
+     "id": "20-2-4",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
      "hanzi": "方华捧起那个又厚又洁白的瓷杯，惊讶地说：“咦，杯子是热的！”",
@@ -17311,24 +17861,57 @@
      "audio": null
     },
     {
-     "id": "20-2-4",
+     "id": "20-2-5",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "老奶奶端着牛奶，转身笑了笑：“当然！好咖啡总是放在热杯子里的。杯子要是凉的，咖啡一会儿就凉了，味道也淡了。”",
-     "pinyin": "Lǎo nǎinai duānzhe niúnǎi, zhuǎnshēn xiàole xiào: “Dāngrán! Hǎo kāfēi zǒngshì fàng zài rè bēizi li de. Bēizi yàoshi liáng de, kāfēi yíhuìr jiù liáng le, wèidao yě dàn le.”",
+     "hanzi": "老奶奶端着牛奶，转身笑了笑：“当然！”",
+     "pinyin": "Lǎo nǎinai duānzhe niúnǎi, zhuǎnshēn xiàole xiào: “Dāngrán!”",
      "translation": {
-      "en": "Carrying the milk, the old lady turned round and smiled. “Of course! Good coffee always comes in a hot cup. If the cup is cold, the coffee soon gets cold and loses its taste.”"
+      "en": "Carrying the milk, the old lady turned round and smiled. “Of course!”"
      },
      "audio": null
     },
     {
-     "id": "20-2-5",
+     "id": "20-2-6",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "“可是洗杯子要花很多时间啊，难道客人不着急吗？”“喝得出来的人，就等得了。”",
-     "pinyin": "“Kěshì xǐ bēizi yào huā hěn duō shíjiān a, nándào kèrén bù zháojí ma?” “Hē de chūlai de rén, jiù děng de liǎo.”",
+     "hanzi": "“好咖啡总是放在热杯子里的。”",
+     "pinyin": "“Hǎo kāfēi zǒngshì fàng zài rè bēizi li de.”",
      "translation": {
-      "en": "“But rinsing the cups takes so long. Don’t the customers get impatient?” “Those who can taste the difference can wait.”"
+      "en": "“Good coffee always comes in a hot cup.”"
+     },
+     "audio": null
+    },
+    {
+     "id": "20-2-7",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "“杯子要是凉的，咖啡一会儿就凉了，味道也淡了。”",
+     "pinyin": "“Bēizi yàoshi liáng de, kāfēi yíhuìr jiù liáng le, wèidao yě dàn le.”",
+     "translation": {
+      "en": "“If the cup is cold, the coffee soon gets cold and loses its taste.”"
+     },
+     "audio": null
+    },
+    {
+     "id": "20-2-8",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "“可是洗杯子要花很多时间啊，难道客人不着急吗？”",
+     "pinyin": "“Kěshì xǐ bēizi yào huā hěn duō shíjiān a, nándào kèrén bù zháojí ma?”",
+     "translation": {
+      "en": "“But rinsing the cups takes so long. Don’t the customers get impatient?”"
+     },
+     "audio": null
+    },
+    {
+     "id": "20-2-9",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "“喝得出来的人，就等得了。”",
+     "pinyin": "“Hē de chūlai de rén, jiù děng de liǎo.”",
+     "translation": {
+      "en": "“Those who can taste the difference can wait.”"
      },
      "audio": null
     },
@@ -17740,15 +18323,26 @@
      "id": "21-2-4",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "第一次，他带全家去了海边。大家晒太阳、吃海鲜，痛痛快快地玩儿了一周。",
-     "pinyin": "Dì-yī cì, tā dài quán jiā qùle hǎibiān. Dàjiā shài tàiyáng, chī hǎixiān, tòngtòngkuàikuài de wánrle yì zhōu.",
+     "hanzi": "第一次，他带全家去了海边。",
+     "pinyin": "Dì-yī cì, tā dài quán jiā qùle hǎibiān.",
      "translation": {
-      "en": "The first time, he took the whole family to the seaside. They lay in the sun, ate seafood, and had a wonderful week."
+      "en": "The first time, he took the whole family to the seaside."
      },
      "audio": null
     },
     {
      "id": "21-2-5",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "大家晒太阳、吃海鲜，痛痛快快地玩儿了一周。",
+     "pinyin": "Dàjiā shài tàiyáng, chī hǎixiān, tòngtòngkuàikuài de wánrle yì zhōu.",
+     "translation": {
+      "en": "They lay in the sun, ate seafood, and had a wonderful week."
+     },
+     "audio": null
+    },
+    {
+     "id": "21-2-6",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
      "hanzi": "第二年，他们去了草原，高明第一次骑马，高兴得不想下来。",
@@ -17759,24 +18353,46 @@
      "audio": null
     },
     {
-     "id": "21-2-6",
+     "id": "21-2-7",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "后来，他们一个省一个省地走，一座山一座山地爬。二十多年过去了，全国几乎都走遍了。",
-     "pinyin": "Hòulái, tāmen yí ge shěng yí ge shěng de zǒu, yí zuò shān yí zuò shān de pá. Èrshí duō nián guòqu le, quán guó jīhū dōu zǒu biàn le.",
+     "hanzi": "后来，他们一个省一个省地走，一座山一座山地爬。",
+     "pinyin": "Hòulái, tāmen yí ge shěng yí ge shěng de zǒu, yí zuò shān yí zuò shān de pá.",
      "translation": {
-      "en": "After that they travelled province by province and climbed mountain after mountain. More than twenty years have passed, and they’ve been almost everywhere in the country."
+      "en": "After that they travelled province by province and climbed mountain after mountain."
      },
      "audio": null
     },
     {
-     "id": "21-2-7",
+     "id": "21-2-8",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "现在，高老师退休了，每天都是“黄金周”。他的新愿望是：去外国看看！",
-     "pinyin": "Xiànzài, Gāo lǎoshī tuìxiū le, měi tiān dōu shì “huángjīnzhōu”. Tā de xīn yuànwàng shì: qù wàiguó kànkan!",
+     "hanzi": "二十多年过去了，全国几乎都走遍了。",
+     "pinyin": "Èrshí duō nián guòqu le, quán guó jīhū dōu zǒu biàn le.",
      "translation": {
-      "en": "Now Mr Gao has retired, and every day is a Golden Week. His new wish is to see other countries!"
+      "en": "More than twenty years have passed, and they’ve been almost everywhere in the country."
+     },
+     "audio": null
+    },
+    {
+     "id": "21-2-9",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "现在，高老师退休了，每天都是“黄金周”。",
+     "pinyin": "Xiànzài, Gāo lǎoshī tuìxiū le, měi tiān dōu shì “huángjīnzhōu”.",
+     "translation": {
+      "en": "Now Mr Gao has retired, and every day is a Golden Week."
+     },
+     "audio": null
+    },
+    {
+     "id": "21-2-10",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "他的新愿望是：去外国看看！",
+     "pinyin": "Tā de xīn yuànwàng shì: qù wàiguó kànkan!",
+     "translation": {
+      "en": "His new wish is to see other countries!"
      },
      "audio": null
     }
@@ -18129,10 +18745,10 @@
      "id": "22-2-2",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "我的心一下子紧了：“老师，对不起，他是不是又缺课了？都是我不好……”说着说着，我就哭了。",
-     "pinyin": "Wǒ de xīn yíxiàzi jǐn le: “Lǎoshī, duìbuqǐ, tā shì bu shì yòu quēkè le? Dōu shì wǒ bù hǎo…” Shuōzhe shuōzhe, wǒ jiù kū le.",
+     "hanzi": "我的心一下子紧了：“老师，对不起，他是不是又缺课了？”",
+     "pinyin": "Wǒ de xīn yíxiàzi jǐn le: “Lǎoshī, duìbuqǐ, tā shì bu shì yòu quēkè le?”",
      "translation": {
-      "en": "My heart tightened at once. “I’m sorry, teacher. Did he miss class again? It’s all my fault …” As I spoke, I began to cry."
+      "en": "My heart tightened at once. “I’m sorry, teacher. Did he miss class again?”"
      },
      "audio": null
     },
@@ -18140,10 +18756,10 @@
      "id": "22-2-3",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "方老师没有马上回答。过了一会儿，她说：“不是，我是想告诉您，今天有一道很难的题，全班只有他做出来了。您的孩子很聪明。”",
-     "pinyin": "Fāng lǎoshī méiyǒu mǎshàng huídá. Guole yíhuìr, tā shuō: “Bú shì, wǒ shì xiǎng gàosu nín, jīntiān yǒu yí dào hěn nán de tí, quán bān zhǐyǒu tā zuò chūlai le. Nín de háizi hěn cōngmíng.”",
+     "hanzi": "“都是我不好……”说着说着，我就哭了。",
+     "pinyin": "“Dōu shì wǒ bù hǎo…” Shuōzhe shuōzhe, wǒ jiù kū le.",
      "translation": {
-      "en": "Ms Fang didn’t answer right away. After a while she said, “No. I wanted to tell you that there was a very hard problem today, and he was the only one in the class who solved it. Your child is very bright.”"
+      "en": "“It’s all my fault …” As I spoke, I began to cry."
      },
      "audio": null
     },
@@ -18151,10 +18767,54 @@
      "id": "22-2-4",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "挂上电话，我把老师的话告诉了儿子。他没说话，可是那天晚上，他屋子里的灯亮到十一点。",
-     "pinyin": "Guà shàng diànhuà, wǒ bǎ lǎoshī de huà gàosule érzi. Tā méi shuōhuà, kěshì nà tiān wǎnshang, tā wūzi li de dēng liàng dào shíyī diǎn.",
+     "hanzi": "方老师没有马上回答。",
+     "pinyin": "Fāng lǎoshī méiyǒu mǎshàng huídá.",
      "translation": {
-      "en": "After hanging up, I told my son what the teacher had said. He said nothing, but that night the light in his room stayed on until eleven."
+      "en": "Ms Fang didn’t answer right away."
+     },
+     "audio": null
+    },
+    {
+     "id": "22-2-5",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "过了一会儿，她说：“不是，我是想告诉您，今天有一道很难的题，全班只有他做出来了。”",
+     "pinyin": "Guole yíhuìr, tā shuō: “Bú shì, wǒ shì xiǎng gàosu nín, jīntiān yǒu yí dào hěn nán de tí, quán bān zhǐyǒu tā zuò chūlai le.”",
+     "translation": {
+      "en": "After a while she said, “No. I wanted to tell you that there was a very hard problem today, and he was the only one in the class who solved it.”"
+     },
+     "audio": null
+    },
+    {
+     "id": "22-2-6",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "“您的孩子很聪明。”",
+     "pinyin": "“Nín de háizi hěn cōngmíng.”",
+     "translation": {
+      "en": "“Your child is very bright.”"
+     },
+     "audio": null
+    },
+    {
+     "id": "22-2-7",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "挂上电话，我把老师的话告诉了儿子。",
+     "pinyin": "Guà shàng diànhuà, wǒ bǎ lǎoshī de huà gàosule érzi.",
+     "translation": {
+      "en": "After hanging up, I told my son what the teacher had said."
+     },
+     "audio": null
+    },
+    {
+     "id": "22-2-8",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "他没说话，可是那天晚上，他屋子里的灯亮到十一点。",
+     "pinyin": "Tā méi shuōhuà, kěshì nà tiān wǎnshang, tā wūzi li de dēng liàng dào shíyī diǎn.",
+     "translation": {
+      "en": "He said nothing, but that night the light in his room stayed on until eleven."
      },
      "audio": null
     },
@@ -18184,10 +18844,10 @@
      "id": "22-3-3",
      "sceneId": "3",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "她点点头，笑着说：“记得。那天，我本来是想告诉您，他又缺课了。”",
-     "pinyin": "Tā diǎndian tóu, xiàozhe shuō: “Jìde. Nà tiān, wǒ běnlái shì xiǎng gàosu nín, tā yòu quēkè le.”",
+     "hanzi": "她点点头，笑着说：“记得。”",
+     "pinyin": "Tā diǎndian tóu, xiàozhe shuō: “Jìde.”",
      "translation": {
-      "en": "She nodded and smiled. “I do. That day I was actually going to tell you that he had missed class again.”"
+      "en": "She nodded and smiled. “I do.”"
      },
      "audio": null
     },
@@ -18195,15 +18855,37 @@
      "id": "22-3-4",
      "sceneId": "3",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "“可是听见您哭，我就想，不能再说坏消息了。还好，那道题真的是他做的，我没跟您开玩笑。”",
-     "pinyin": "“Kěshì tīngjiàn nín kū, wǒ jiù xiǎng, bù néng zài shuō huài xiāoxi le. Hái hǎo, nà dào tí zhēn de shì tā zuò de, wǒ méi gēn nín kāiwánxiào.”",
+     "hanzi": "“那天，我本来是想告诉您，他又缺课了。”",
+     "pinyin": "“Nà tiān, wǒ běnlái shì xiǎng gàosu nín, tā yòu quēkè le.”",
      "translation": {
-      "en": "“But when I heard you crying, I thought, I can’t give her any more bad news. Luckily, he really had solved that problem. I wasn’t joking.”"
+      "en": "“That day I was actually going to tell you that he had missed class again.”"
      },
      "audio": null
     },
     {
      "id": "22-3-5",
+     "sceneId": "3",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "“可是听见您哭，我就想，不能再说坏消息了。”",
+     "pinyin": "“Kěshì tīngjiàn nín kū, wǒ jiù xiǎng, bù néng zài shuō huài xiāoxi le.”",
+     "translation": {
+      "en": "“But when I heard you crying, I thought, I can’t give her any more bad news.”"
+     },
+     "audio": null
+    },
+    {
+     "id": "22-3-6",
+     "sceneId": "3",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "“还好，那道题真的是他做的，我没跟您开玩笑。”",
+     "pinyin": "“Hái hǎo, nà dào tí zhēn de shì tā zuò de, wǒ méi gēn nín kāiwánxiào.”",
+     "translation": {
+      "en": "“Luckily, he really had solved that problem. I wasn’t joking.”"
+     },
+     "audio": null
+    },
+    {
+     "id": "22-3-7",
      "sceneId": "3",
      "role": "短文 (Duǎnwén)",
      "hanzi": "回家的路上，儿子对我说：“妈，我已经下了决心，将来也要成为一个物理老师。”",
@@ -18214,7 +18896,7 @@
      "audio": null
     },
     {
-     "id": "22-3-6",
+     "id": "22-3-8",
      "sceneId": "3",
      "role": "短文 (Duǎnwén)",
      "hanzi": "我看着他，心里非常骄傲。",
@@ -18529,10 +19211,10 @@
      "id": "23-1-2",
      "sceneId": "1",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "晚上，班主任叫大家一起聚餐。这既是一次班会，也是一个互相认识、互相沟通的机会。",
-     "pinyin": "Wǎnshang, bānzhǔrèn jiào dàjiā yìqǐ jùcān. Zhè jì shì yí cì bānhuì, yě shì yí ge hùxiāng rènshi, hùxiāng gōutōng de jīhuì.",
+     "hanzi": "晚上，班主任叫大家一起聚餐。",
+     "pinyin": "Wǎnshang, bānzhǔrèn jiào dàjiā yìqǐ jùcān.",
      "translation": {
-      "en": "In the evening the class teacher asked everyone to have dinner together. It was both a class meeting and a chance to get to know each other."
+      "en": "In the evening the class teacher asked everyone to have dinner together."
      },
      "audio": null
     },
@@ -18540,10 +19222,10 @@
      "id": "23-1-3",
      "sceneId": "1",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "点菜以前，大家先介绍自己。紧挨着班主任的男同学站起来说：“我姓牛，牛奶的牛。”",
-     "pinyin": "Diǎn cài yǐqián, dàjiā xiān jièshào zìjǐ. Jǐn āizhe bānzhǔrèn de nán tóngxué zhàn qǐlai shuō: “Wǒ xìng Niú, niúnǎi de niú.”",
+     "hanzi": "这既是一次班会，也是一个互相认识、互相沟通的机会。",
+     "pinyin": "Zhè jì shì yí cì bānhuì, yě shì yí ge hùxiāng rènshi, hùxiāng gōutōng de jīhuì.",
      "translation": {
-      "en": "Before ordering, they introduced themselves. The boy right next to the teacher stood up and said, “My surname is Niu, as in 牛奶, milk.”"
+      "en": "It was both a class meeting and a chance to get to know each other."
      },
      "audio": null
     },
@@ -18551,10 +19233,10 @@
      "id": "23-1-4",
      "sceneId": "1",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "接着，一个女同学说：“我姓杨，不过不是‘牛羊’的‘羊’。”大家都笑了。",
-     "pinyin": "Jiēzhe, yí ge nǚ tóngxué shuō: “Wǒ xìng Yáng, búguò bú shì ‘niú yáng’ de ‘yáng’.” Dàjiā dōu xiào le.",
+     "hanzi": "点菜以前，大家先介绍自己。",
+     "pinyin": "Diǎn cài yǐqián, dàjiā xiān jièshào zìjǐ.",
      "translation": {
-      "en": "Then a girl said, “My surname is Yang, but not the 羊 that means sheep.” Everyone laughed."
+      "en": "Before ordering, they introduced themselves."
      },
      "audio": null
     },
@@ -18562,10 +19244,10 @@
      "id": "23-1-5",
      "sceneId": "1",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "服务员走过来问：“今天的牛肉和羊肉都很好，各来一盘吧？”大家一起说：“不行！不行！”",
-     "pinyin": "Fúwùyuán zǒu guòlai wèn: “Jīntiān de niúròu hé yángròu dōu hěn hǎo, gè lái yì pán ba?” Dàjiā yìqǐ shuō: “Bùxíng! Bùxíng!”",
+     "hanzi": "紧挨着班主任的男同学站起来说：“我姓牛，牛奶的牛。”",
+     "pinyin": "Jǐn āizhe bānzhǔrèn de nán tóngxué zhàn qǐlai shuō: “Wǒ xìng Niú, niúnǎi de niú.”",
      "translation": {
-      "en": "A waitress came over and asked, “The beef and the lamb are very good today. A plate of each?” “No! No!” everyone said together."
+      "en": "The boy right next to the teacher stood up and said, “My surname is Niu, as in 牛奶, milk.”"
      },
      "audio": null
     },
@@ -18573,15 +19255,70 @@
      "id": "23-1-6",
      "sceneId": "1",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "“那就吃猪肉？”这时候，班主任小声说：“猪肉也不行……我姓朱。”",
-     "pinyin": "“Nà jiù chī zhūròu?” Zhè shíhou, bānzhǔrèn xiǎoshēng shuō: “Zhūròu yě bùxíng… Wǒ xìng Zhū.”",
+     "hanzi": "接着，一个女同学说：“我姓杨，不过不是‘牛羊’的‘羊’。”",
+     "pinyin": "Jiēzhe, yí ge nǚ tóngxué shuō: “Wǒ xìng Yáng, búguò bú shì ‘niú yáng’ de ‘yáng’.”",
      "translation": {
-      "en": "“Pork, then?” At this the teacher said in a low voice, “Not pork either … My surname is Zhu.”"
+      "en": "Then a girl said, “My surname is Yang, but not the 羊 that means sheep.”"
      },
      "audio": null
     },
     {
      "id": "23-1-7",
+     "sceneId": "1",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "大家都笑了。",
+     "pinyin": "Dàjiā dōu xiào le.",
+     "translation": {
+      "en": "Everyone laughed."
+     },
+     "audio": null
+    },
+    {
+     "id": "23-1-8",
+     "sceneId": "1",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "服务员走过来问：“今天的牛肉和羊肉都很好，各来一盘吧？”",
+     "pinyin": "Fúwùyuán zǒu guòlai wèn: “Jīntiān de niúròu hé yángròu dōu hěn hǎo, gè lái yì pán ba?”",
+     "translation": {
+      "en": "A waitress came over and asked, “The beef and the lamb are very good today. A plate of each?”"
+     },
+     "audio": null
+    },
+    {
+     "id": "23-1-9",
+     "sceneId": "1",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "大家一起说：“不行！不行！”",
+     "pinyin": "Dàjiā yìqǐ shuō: “Bùxíng! Bùxíng!”",
+     "translation": {
+      "en": "“No! No!” everyone said together."
+     },
+     "audio": null
+    },
+    {
+     "id": "23-1-10",
+     "sceneId": "1",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "“那就吃猪肉？”",
+     "pinyin": "“Nà jiù chī zhūròu?”",
+     "translation": {
+      "en": "“Pork, then?”"
+     },
+     "audio": null
+    },
+    {
+     "id": "23-1-11",
+     "sceneId": "1",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "这时候，班主任小声说：“猪肉也不行……我姓朱。”",
+     "pinyin": "Zhè shíhou, bānzhǔrèn xiǎoshēng shuō: “Zhūròu yě bùxíng… Wǒ xìng Zhū.”",
+     "translation": {
+      "en": "At this the teacher said in a low voice, “Not pork either … My surname is Zhu.”"
+     },
+     "audio": null
+    },
+    {
+     "id": "23-1-12",
      "sceneId": "1",
      "role": "短文 (Duǎnwén)",
      "hanzi": "哈哈哈！于是，那顿饭，大家吃的都是鱼。",
@@ -18606,10 +19343,10 @@
      "id": "23-2-2",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "一天，有人请他去参加宴会。他老婆说：“你可别再犯老毛病了！再把吃的往家里拿的话，我非生气不可！”“不敢了，不敢了！”",
-     "pinyin": "Yì tiān, yǒu rén qǐng tā qù cānjiā yànhuì. Tā lǎopo shuō: “Nǐ kě bié zài fàn lǎo máobing le! Zài bǎ chī de wǎng jiā li ná dehuà, wǒ fēi shēngqì bù kě!” “Bù gǎn le, bù gǎn le!”",
+     "hanzi": "一天，有人请他去参加宴会。",
+     "pinyin": "Yì tiān, yǒu rén qǐng tā qù cānjiā yànhuì.",
      "translation": {
-      "en": "One day he was invited to a banquet. His wife said, “Don’t slip back into your old habit! If you bring food home again, I’ll be really angry!” “I wouldn’t dare!”"
+      "en": "One day he was invited to a banquet."
      },
      "audio": null
     },
@@ -18617,15 +19354,59 @@
      "id": "23-2-3",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "宴会上，烙饼、面包、馒头，什么都有。馋老王吃了一个又一个，走的时候还舍不得。",
-     "pinyin": "Yànhuì shàng, làobǐng, miànbāo, mántou, shénme dōu yǒu. Chán Lǎo Wáng chīle yí ge yòu yí ge, zǒu de shíhou hái shěbude.",
+     "hanzi": "他老婆说：“你可别再犯老毛病了！”",
+     "pinyin": "Tā lǎopo shuō: “Nǐ kě bié zài fàn lǎo máobing le!”",
      "translation": {
-      "en": "At the banquet there was flatbread, bread, steamed buns, everything. Greedy Lao Wang ate one after another and still couldn’t bear to leave."
+      "en": "His wife said, “Don’t slip back into your old habit!”"
      },
      "audio": null
     },
     {
      "id": "23-2-4",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "“再把吃的往家里拿的话，我非生气不可！”",
+     "pinyin": "“Zài bǎ chī de wǎng jiā li ná dehuà, wǒ fēi shēngqì bù kě!”",
+     "translation": {
+      "en": "“If you bring food home again, I’ll be really angry!”"
+     },
+     "audio": null
+    },
+    {
+     "id": "23-2-5",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "“不敢了，不敢了！”",
+     "pinyin": "“Bù gǎn le, bù gǎn le!”",
+     "translation": {
+      "en": "“I wouldn’t dare!”"
+     },
+     "audio": null
+    },
+    {
+     "id": "23-2-6",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "宴会上，烙饼、面包、馒头，什么都有。",
+     "pinyin": "Yànhuì shàng, làobǐng, miànbāo, mántou, shénme dōu yǒu.",
+     "translation": {
+      "en": "At the banquet there was flatbread, bread, steamed buns, everything."
+     },
+     "audio": null
+    },
+    {
+     "id": "23-2-7",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "馋老王吃了一个又一个，走的时候还舍不得。",
+     "pinyin": "Chán Lǎo Wáng chīle yí ge yòu yí ge, zǒu de shíhou hái shěbude.",
+     "translation": {
+      "en": "Greedy Lao Wang ate one after another and still couldn’t bear to leave."
+     },
+     "audio": null
+    },
+    {
+     "id": "23-2-8",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
      "hanzi": "他回到家，进了屋子，一句话也不说，一边的脸又圆又大，像馒头似的。",
@@ -18636,7 +19417,7 @@
      "audio": null
     },
     {
-     "id": "23-2-5",
+     "id": "23-2-9",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
      "hanzi": "老婆吓了一跳：“谁这么狠心，把你打成这样？”",
@@ -18647,29 +19428,51 @@
      "audio": null
     },
     {
-     "id": "23-2-6",
+     "id": "23-2-10",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "女儿以为爸爸挨打了，抱着他哭了起来。老王替她擦眼泪，可是还是不出声音。",
-     "pinyin": "Nǚ’ér yǐwéi bàba áidǎ le, bàozhe tā kūle qǐlai. Lǎo Wáng tì tā cā yǎnlèi, kěshì háishi bù chū shēngyīn.",
+     "hanzi": "女儿以为爸爸挨打了，抱着他哭了起来。",
+     "pinyin": "Nǚ’ér yǐwéi bàba áidǎ le, bàozhe tā kūle qǐlai.",
      "translation": {
-      "en": "His daughter thought he had been hit. She hugged him and burst into tears. Lao Wang wiped away her tears but still didn’t make a sound."
+      "en": "His daughter thought he had been hit. She hugged him and burst into tears."
      },
      "audio": null
     },
     {
-     "id": "23-2-7",
+     "id": "23-2-11",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "老婆摸了摸他的脸，奇怪，怎么软软的？她让老王张开嘴一看，里边真有一个大馒头！",
-     "pinyin": "Lǎopo mōle mō tā de liǎn, qíguài, zěnme ruǎnruǎn de? Tā ràng Lǎo Wáng zhāngkāi zuǐ yí kàn, lǐbian zhēn yǒu yí ge dà mántou!",
+     "hanzi": "老王替她擦眼泪，可是还是不出声音。",
+     "pinyin": "Lǎo Wáng tì tā cā yǎnlèi, kěshì háishi bù chū shēngyīn.",
      "translation": {
-      "en": "His wife felt his face. Strange, why was it so soft? She told him to open his mouth, and there really was a big steamed bun inside!"
+      "en": "Lao Wang wiped away her tears but still didn’t make a sound."
      },
      "audio": null
     },
     {
-     "id": "23-2-8",
+     "id": "23-2-12",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "老婆摸了摸他的脸，奇怪，怎么软软的？",
+     "pinyin": "Lǎopo mōle mō tā de liǎn, qíguài, zěnme ruǎnruǎn de?",
+     "translation": {
+      "en": "His wife felt his face. Strange, why was it so soft?"
+     },
+     "audio": null
+    },
+    {
+     "id": "23-2-13",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "她让老王张开嘴一看，里边真有一个大馒头！",
+     "pinyin": "Tā ràng Lǎo Wáng zhāngkāi zuǐ yí kàn, lǐbian zhēn yǒu yí ge dà mántou!",
+     "translation": {
+      "en": "She told him to open his mouth, and there really was a big steamed bun inside!"
+     },
+     "audio": null
+    },
+    {
+     "id": "23-2-14",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
      "hanzi": "馋老王红着脸说：“我再也不敢了……可是，这个馒头真的太好吃了！”",
@@ -19029,15 +19832,26 @@
      "id": "24-1-1",
      "sceneId": "1",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "李文在大学里研究哲学。他遇到什么事情，都要想很长时间。",
-     "pinyin": "Lǐ Wén zài dàxué li yánjiū zhéxué. Tā yùdào shénme shìqing, dōu yào xiǎng hěn cháng shíjiān.",
+     "hanzi": "李文在大学里研究哲学。",
+     "pinyin": "Lǐ Wén zài dàxué li yánjiū zhéxué.",
      "translation": {
-      "en": "Li Wen studies philosophy at university. Whatever happens, he has to think about it for a long time."
+      "en": "Li Wen studies philosophy at university."
      },
      "audio": null
     },
     {
      "id": "24-1-2",
+     "sceneId": "1",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "他遇到什么事情，都要想很长时间。",
+     "pinyin": "Tā yùdào shénme shìqing, dōu yào xiǎng hěn cháng shíjiān.",
+     "translation": {
+      "en": "Whatever happens, he has to think about it for a long time."
+     },
+     "audio": null
+    },
+    {
+     "id": "24-1-3",
      "sceneId": "1",
      "role": "短文 (Duǎnwén)",
      "hanzi": "毕业那年，他面前有两个选择：去外国的公司工作，或者留下来，娶他喜欢的姑娘小雨。",
@@ -19048,7 +19862,7 @@
      "audio": null
     },
     {
-     "id": "24-1-3",
+     "id": "24-1-4",
      "sceneId": "1",
      "role": "短文 (Duǎnwén)",
      "hanzi": "他拿出两张纸，把两个选择的好处和坏处分别列了出来。",
@@ -19059,18 +19873,29 @@
      "audio": null
     },
     {
-     "id": "24-1-4",
+     "id": "24-1-5",
      "sceneId": "1",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "结果，好处一样多，坏处也一样多。问题越想越复杂，他犹豫了三个月，仍然没有结论。",
-     "pinyin": "Jiéguǒ, hǎochu yíyàng duō, huàichu yě yíyàng duō. Wèntí yuè xiǎng yuè fùzá, tā yóuyùle sān ge yuè, réngrán méiyǒu jiélùn.",
+     "hanzi": "结果，好处一样多，坏处也一样多。",
+     "pinyin": "Jiéguǒ, hǎochu yíyàng duō, huàichu yě yíyàng duō.",
      "translation": {
-      "en": "In the end there were as many good points as bad ones on each. The more he thought, the more complicated it got. He hesitated for three months and still had no conclusion."
+      "en": "In the end there were as many good points as bad ones on each."
      },
      "audio": null
     },
     {
-     "id": "24-1-5",
+     "id": "24-1-6",
+     "sceneId": "1",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "问题越想越复杂，他犹豫了三个月，仍然没有结论。",
+     "pinyin": "Wèntí yuè xiǎng yuè fùzá, tā yóuyùle sān ge yuè, réngrán méiyǒu jiélùn.",
+     "translation": {
+      "en": "The more he thought, the more complicated it got. He hesitated for three months and still had no conclusion."
+     },
+     "audio": null
+    },
+    {
+     "id": "24-1-7",
      "sceneId": "1",
      "role": "短文 (Duǎnwén)",
      "hanzi": "于是，他去敲一位老哲学家的门。这位老先生的课，迷倒过所有的学生。",
@@ -19095,10 +19920,10 @@
      "id": "24-2-2",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "“我还没写完，就有人敲门。门外站着一个姑娘，她说：‘我的火车一个小时以后开，你跟不跟我走？’”",
-     "pinyin": "“Wǒ hái méi xiě wán, jiù yǒu rén qiāo mén. Mén wài zhànzhe yí ge gūniang, tā shuō: ‘Wǒ de huǒchē yí ge xiǎoshí yǐhòu kāi, nǐ gēn bu gēn wǒ zǒu?’”",
+     "hanzi": "“我还没写完，就有人敲门。”",
+     "pinyin": "“Wǒ hái méi xiě wán, jiù yǒu rén qiāo mén.”",
      "translation": {
-      "en": "“Before I had finished, someone knocked. A girl was standing outside. She said, ‘My train leaves in an hour. Are you coming with me or not?’”"
+      "en": "“Before I had finished, someone knocked.”"
      },
      "audio": null
     },
@@ -19106,10 +19931,10 @@
      "id": "24-2-3",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "“您怎么说？”“那天刮大风，门一开，那张纸就被风吹走了。我想，不用写了，就跟她走了。”",
-     "pinyin": "“Nín zěnme shuō?” “Nà tiān guā dà fēng, mén yì kāi, nà zhāng zhǐ jiù bèi fēng chuī zǒu le. Wǒ xiǎng, búyòng xiě le, jiù gēn tā zǒu le.”",
+     "hanzi": "“门外站着一个姑娘，她说：‘我的火车一个小时以后开，你跟不跟我走？’”",
+     "pinyin": "“Mén wài zhànzhe yí ge gūniang, tā shuō: ‘Wǒ de huǒchē yí ge xiǎoshí yǐhòu kāi, nǐ gēn bu gēn wǒ zǒu?’”",
      "translation": {
-      "en": "“What did you say?” “It was windy that day. When the door opened, the paper was blown away. I thought, no need to write any more, and I went with her.”"
+      "en": "“A girl was standing outside. She said, ‘My train leaves in an hour. Are you coming with me or not?’”"
      },
      "audio": null
     },
@@ -19117,15 +19942,70 @@
      "id": "24-2-4",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "“她现在在哪儿？”“在厨房里给你倒茶呢。她就是我的妻子。”",
-     "pinyin": "“Tā xiànzài zài nǎr?” “Zài chúfáng li gěi nǐ dào chá ne. Tā jiùshì wǒ de qīzi.”",
+     "hanzi": "“您怎么说？”",
+     "pinyin": "“Nín zěnme shuō?”",
      "translation": {
-      "en": "“Where is she now?” “In the kitchen, pouring tea for you. She’s my wife.”"
+      "en": "“What did you say?”"
      },
      "audio": null
     },
     {
      "id": "24-2-5",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "“那天刮大风，门一开，那张纸就被风吹走了。”",
+     "pinyin": "“Nà tiān guā dà fēng, mén yì kāi, nà zhāng zhǐ jiù bèi fēng chuī zǒu le.”",
+     "translation": {
+      "en": "“It was windy that day. When the door opened, the paper was blown away.”"
+     },
+     "audio": null
+    },
+    {
+     "id": "24-2-6",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "“我想，不用写了，就跟她走了。”",
+     "pinyin": "“Wǒ xiǎng, búyòng xiě le, jiù gēn tā zǒu le.”",
+     "translation": {
+      "en": "“I thought, no need to write any more, and I went with her.”"
+     },
+     "audio": null
+    },
+    {
+     "id": "24-2-7",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "“她现在在哪儿？”",
+     "pinyin": "“Tā xiànzài zài nǎr?”",
+     "translation": {
+      "en": "“Where is she now?”"
+     },
+     "audio": null
+    },
+    {
+     "id": "24-2-8",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "“在厨房里给你倒茶呢。”",
+     "pinyin": "“Zài chúfáng li gěi nǐ dào chá ne.”",
+     "translation": {
+      "en": "“In the kitchen, pouring tea for you.”"
+     },
+     "audio": null
+    },
+    {
+     "id": "24-2-9",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "“她就是我的妻子。”",
+     "pinyin": "“Tā jiùshì wǒ de qīzi.”",
+     "translation": {
+      "en": "“She’s my wife.”"
+     },
+     "audio": null
+    },
+    {
+     "id": "24-2-10",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
      "hanzi": "李文几乎不相信自己的耳朵。",
@@ -19161,15 +20041,26 @@
      "id": "24-3-3",
      "sceneId": "3",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "“如果把人生分成两段，前一段要多经历，后一段才有东西可以回忆。怕的是，一直在门里边写，被那张纸挡住了路。”",
-     "pinyin": "“Rúguǒ bǎ rénshēng fēn chéng liǎng duàn, qián yí duàn yào duō jīnglì, hòu yí duàn cái yǒu dōngxi kěyǐ huíyì. Pà de shì, yìzhí zài mén lǐbian xiě, bèi nà zhāng zhǐ dǎng zhùle lù.”",
+     "hanzi": "“如果把人生分成两段，前一段要多经历，后一段才有东西可以回忆。”",
+     "pinyin": "“Rúguǒ bǎ rénshēng fēn chéng liǎng duàn, qián yí duàn yào duō jīnglì, hòu yí duàn cái yǒu dōngxi kěyǐ huíyì.”",
      "translation": {
-      "en": "“If you divide life into two stretches, you need to live fully in the first, so that you have something to look back on in the second. The danger is to keep writing indoors and let that sheet of paper block your way.”"
+      "en": "“If you divide life into two stretches, you need to live fully in the first, so that you have something to look back on in the second.”"
      },
      "audio": null
     },
     {
      "id": "24-3-4",
+     "sceneId": "3",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "“怕的是，一直在门里边写，被那张纸挡住了路。”",
+     "pinyin": "“Pà de shì, yìzhí zài mén lǐbian xiě, bèi nà zhāng zhǐ dǎng zhùle lù.”",
+     "translation": {
+      "en": "“The danger is to keep writing indoors and let that sheet of paper block your way.”"
+     },
+     "audio": null
+    },
+    {
+     "id": "24-3-5",
      "sceneId": "3",
      "role": "短文 (Duǎnwén)",
      "hanzi": "临走的时候，老人把两张纸还给他，李文摇摇头，笑着说：“不用了。”",
@@ -19180,24 +20071,46 @@
      "audio": null
     },
     {
-     "id": "24-3-5",
+     "id": "24-3-6",
      "sceneId": "3",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "走出门，他拿出手机，给小雨打了一个电话：“你现在在哪儿？别动，我马上就到！”",
-     "pinyin": "Zǒu chū mén, tā ná chū shǒujī, gěi Xiǎoyǔ dǎle yí ge diànhuà: “Nǐ xiànzài zài nǎr? Bié dòng, wǒ mǎshàng jiù dào!”",
+     "hanzi": "走出门，他拿出手机，给小雨打了一个电话：“你现在在哪儿？”",
+     "pinyin": "Zǒu chū mén, tā ná chū shǒujī, gěi Xiǎoyǔ dǎle yí ge diànhuà: “Nǐ xiànzài zài nǎr?”",
      "translation": {
-      "en": "Outside he took out his phone and called Xiaoyu. “Where are you now? Don’t move. I’ll be right there!”"
+      "en": "Outside he took out his phone and called Xiaoyu. “Where are you now?”"
      },
      "audio": null
     },
     {
-     "id": "24-3-6",
+     "id": "24-3-7",
      "sceneId": "3",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "用一辈子去想，不如用一辈子去做。这大概就是哲学的精神吧。",
-     "pinyin": "Yòng yíbèizi qù xiǎng, bùrú yòng yíbèizi qù zuò. Zhè dàgài jiùshì zhéxué de jīngshén ba.",
+     "hanzi": "“别动，我马上就到！”",
+     "pinyin": "“Bié dòng, wǒ mǎshàng jiù dào!”",
      "translation": {
-      "en": "Better to spend a lifetime doing than a lifetime thinking. Perhaps that is the true spirit of philosophy."
+      "en": "“Don’t move. I’ll be right there!”"
+     },
+     "audio": null
+    },
+    {
+     "id": "24-3-8",
+     "sceneId": "3",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "用一辈子去想，不如用一辈子去做。",
+     "pinyin": "Yòng yíbèizi qù xiǎng, bùrú yòng yíbèizi qù zuò.",
+     "translation": {
+      "en": "Better to spend a lifetime doing than a lifetime thinking."
+     },
+     "audio": null
+    },
+    {
+     "id": "24-3-9",
+     "sceneId": "3",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "这大概就是哲学的精神吧。",
+     "pinyin": "Zhè dàgài jiùshì zhéxué de jīngshén ba.",
+     "translation": {
+      "en": "Perhaps that is the true spirit of philosophy."
      },
      "audio": null
     }
@@ -19495,10 +20408,10 @@
      "id": "25-1-2",
      "sceneId": "1",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "店就在医院旁边，生意很好。每天她都早早地摆好椅子，耐心地等客人来。",
-     "pinyin": "Diàn jiù zài yīyuàn pángbiān, shēngyi hěn hǎo. Měi tiān tā dōu zǎozǎo de bǎi hǎo yǐzi, nàixīn de děng kèrén lái.",
+     "hanzi": "店就在医院旁边，生意很好。",
+     "pinyin": "Diàn jiù zài yīyuàn pángbiān, shēngyi hěn hǎo.",
      "translation": {
-      "en": "The shop was right next to a hospital, and business was good. Every day she set out the chairs early and waited patiently for customers."
+      "en": "The shop was right next to a hospital, and business was good."
      },
      "audio": null
     },
@@ -19506,15 +20419,37 @@
      "id": "25-1-3",
      "sceneId": "1",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "来的客人里，有一群护士，有深夜下班的司机，还有一对双胞胎姐妹。她们的妈妈是医生，放了学，两个人就在店里一边写作业一边等妈妈。",
-     "pinyin": "Lái de kèrén li, yǒu yì qún hùshi, yǒu shēnyè xiàbān de sījī, hái yǒu yí duì shuāngbāotāi jiěmèi. Tāmen de māma shì yīshēng, fàngle xué, liǎng ge rén jiù zài diàn li yìbiān xiě zuòyè yìbiān děng māma.",
+     "hanzi": "每天她都早早地摆好椅子，耐心地等客人来。",
+     "pinyin": "Měi tiān tā dōu zǎozǎo de bǎi hǎo yǐzi, nàixīn de děng kèrén lái.",
      "translation": {
-      "en": "Among the customers were a group of nurses, drivers who got off work late at night, and a pair of twin sisters. Their mother was a doctor, and after school the two did their homework in the shop while they waited for her."
+      "en": "Every day she set out the chairs early and waited patiently for customers."
      },
      "audio": null
     },
     {
      "id": "25-1-4",
+     "sceneId": "1",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "来的客人里，有一群护士，有深夜下班的司机，还有一对双胞胎姐妹。",
+     "pinyin": "Lái de kèrén li, yǒu yì qún hùshi, yǒu shēnyè xiàbān de sījī, hái yǒu yí duì shuāngbāotāi jiěmèi.",
+     "translation": {
+      "en": "Among the customers were a group of nurses, drivers who got off work late at night, and a pair of twin sisters."
+     },
+     "audio": null
+    },
+    {
+     "id": "25-1-5",
+     "sceneId": "1",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "她们的妈妈是医生，放了学，两个人就在店里一边写作业一边等妈妈。",
+     "pinyin": "Tāmen de māma shì yīshēng, fàngle xué, liǎng ge rén jiù zài diàn li yìbiān xiě zuòyè yìbiān děng māma.",
+     "translation": {
+      "en": "Their mother was a doctor, and after school the two did their homework in the shop while they waited for her."
+     },
+     "audio": null
+    },
+    {
+     "id": "25-1-6",
      "sceneId": "1",
      "role": "短文 (Duǎnwén)",
      "hanzi": "渐渐地，安娜跟大家都熟了，相处得像很亲密的朋友一样。",
@@ -19525,7 +20460,7 @@
      "audio": null
     },
     {
-     "id": "25-1-5",
+     "id": "25-1-7",
      "sceneId": "1",
      "role": "短文 (Duǎnwén)",
      "hanzi": "谁忘了带钱，她就替他先付上，第二天，那个人一定会把钱还给她。",
@@ -19539,15 +20474,26 @@
      "id": "25-2-1",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "有一位先生，每天下午四点来，总是买两块点心。他看起来很严肃，从来不说话，也不笑。",
-     "pinyin": "Yǒu yí wèi xiānsheng, měi tiān xiàwǔ sì diǎn lái, zǒngshì mǎi liǎng kuài diǎnxin. Tā kàn qǐlai hěn yánsù, cónglái bù shuōhuà, yě bú xiào.",
+     "hanzi": "有一位先生，每天下午四点来，总是买两块点心。",
+     "pinyin": "Yǒu yí wèi xiānsheng, měi tiān xiàwǔ sì diǎn lái, zǒngshì mǎi liǎng kuài diǎnxin.",
      "translation": {
-      "en": "There was a gentleman who came every afternoon at four and always bought two pastries. He looked very stern and never spoke or smiled."
+      "en": "There was a gentleman who came every afternoon at four and always bought two pastries."
      },
      "audio": null
     },
     {
      "id": "25-2-2",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "他看起来很严肃，从来不说话，也不笑。",
+     "pinyin": "Tā kàn qǐlai hěn yánsù, cónglái bù shuōhuà, yě bú xiào.",
+     "translation": {
+      "en": "He looked very stern and never spoke or smiled."
+     },
+     "audio": null
+    },
+    {
+     "id": "25-2-3",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
      "hanzi": "一天，双胞胎悄悄告诉安娜：“他的夫人住院了，不爱吃饭，只爱吃你们的点心。”",
@@ -19558,18 +20504,40 @@
      "audio": null
     },
     {
-     "id": "25-2-3",
+     "id": "25-2-4",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "从那天起，安娜每次都在点心盒子里放一张小纸条：“今天天气很好！”“春天来了，花都开了！”“祝您早点儿好！”",
-     "pinyin": "Cóng nà tiān qǐ, Ānnà měi cì dōu zài diǎnxin hézi li fàng yì zhāng xiǎo zhǐtiáo: “Jīntiān tiānqì hěn hǎo!” “Chūntiān lái le, huā dōu kāi le!” “Zhù nín zǎo diǎnr hǎo!”",
+     "hanzi": "从那天起，安娜每次都在点心盒子里放一张小纸条：“今天天气很好！”",
+     "pinyin": "Cóng nà tiān qǐ, Ānnà měi cì dōu zài diǎnxin hézi li fàng yì zhāng xiǎo zhǐtiáo: “Jīntiān tiānqì hěn hǎo!”",
      "translation": {
-      "en": "From that day on, Anna put a little note in the box each time: “It’s a lovely day today!” “Spring is here and the flowers are out!” “Get well soon!”"
+      "en": "From that day on, Anna put a little note in the box each time: “It’s a lovely day today!”"
      },
      "audio": null
     },
     {
-     "id": "25-2-4",
+     "id": "25-2-5",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "“春天来了，花都开了！”",
+     "pinyin": "“Chūntiān lái le, huā dōu kāi le!”",
+     "translation": {
+      "en": "“Spring is here and the flowers are out!”"
+     },
+     "audio": null
+    },
+    {
+     "id": "25-2-6",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "“祝您早点儿好！”",
+     "pinyin": "“Zhù nín zǎo diǎnr hǎo!”",
+     "translation": {
+      "en": "“Get well soon!”"
+     },
+     "audio": null
+    },
+    {
+     "id": "25-2-7",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
      "hanzi": "那位先生还是不说话，只是临走的时候，会轻轻点一下头。",
@@ -19580,13 +20548,24 @@
      "audio": null
     },
     {
-     "id": "25-2-5",
+     "id": "25-2-8",
      "sceneId": "2",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "后来，他忽然不来了。安娜很担心，可是又不敢问。",
-     "pinyin": "Hòulái, tā hūrán bù lái le. Ānnà hěn dānxīn, kěshì yòu bù gǎn wèn.",
+     "hanzi": "后来，他忽然不来了。",
+     "pinyin": "Hòulái, tā hūrán bù lái le.",
      "translation": {
-      "en": "Then, suddenly, he stopped coming. Anna was worried, but she didn’t dare to ask."
+      "en": "Then, suddenly, he stopped coming."
+     },
+     "audio": null
+    },
+    {
+     "id": "25-2-9",
+     "sceneId": "2",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "安娜很担心，可是又不敢问。",
+     "pinyin": "Ānnà hěn dānxīn, kěshì yòu bù gǎn wèn.",
+     "translation": {
+      "en": "Anna was worried, but she didn’t dare to ask."
      },
      "audio": null
     },
@@ -19605,10 +20584,10 @@
      "id": "25-3-2",
      "sceneId": "3",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "“您是找我吗？我叫安娜。”“对，就是你！我是在找你！”电话那头儿是一位夫人的声音，又温暖又高兴。",
-     "pinyin": "“Nín shì zhǎo wǒ ma? Wǒ jiào Ānnà.” “Duì, jiùshì nǐ! Wǒ shì zài zhǎo nǐ!” Diànhuà nà tóur shì yí wèi fūren de shēngyīn, yòu wēnnuǎn yòu gāoxìng.",
+     "hanzi": "“您是找我吗？”",
+     "pinyin": "“Nín shì zhǎo wǒ ma?”",
      "translation": {
-      "en": "“Do you mean me? My name is Anna.” “Yes, it’s you! I am looking for you!” It was a lady’s voice, warm and happy."
+      "en": "“Do you mean me?”"
      },
      "audio": null
     },
@@ -19616,10 +20595,10 @@
      "id": "25-3-3",
      "sceneId": "3",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "“我在医院的时候，每天都等着你的纸条。现在我好了，已经回家了，想对你表示感谢。”",
-     "pinyin": "“Wǒ zài yīyuàn de shíhou, měi tiān dōu děngzhe nǐ de zhǐtiáo. Xiànzài wǒ hǎo le, yǐjīng huí jiā le, xiǎng duì nǐ biǎoshì gǎnxiè.”",
+     "hanzi": "“我叫安娜。”",
+     "pinyin": "“Wǒ jiào Ānnà.”",
      "translation": {
-      "en": "“When I was in hospital, I waited for your notes every day. I’m well now and back home, and I’d like to thank you.”"
+      "en": "“My name is Anna.”"
      },
      "audio": null
     },
@@ -19627,15 +20606,81 @@
      "id": "25-3-4",
      "sceneId": "3",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "“我先生让我替他捎个话儿：你很了不起。他不会说好听的话，可是那些纸条，他一张也没扔，都放得好好儿的。”",
-     "pinyin": "“Wǒ xiānsheng ràng wǒ tì tā shāo ge huàr: nǐ hěn liǎobuqǐ. Tā bú huì shuō hǎotīng de huà, kěshì nàxiē zhǐtiáo, tā yì zhāng yě méi rēng, dōu fàng de hǎohāor de.”",
+     "hanzi": "“对，就是你！”",
+     "pinyin": "“Duì, jiùshì nǐ!”",
      "translation": {
-      "en": "“My husband asked me to pass on a message: you’re amazing. He isn’t good at saying nice things, but he hasn’t thrown away a single one of those notes. He keeps them all safe.”"
+      "en": "“Yes, it’s you!”"
      },
      "audio": null
     },
     {
      "id": "25-3-5",
+     "sceneId": "3",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "“我是在找你！”",
+     "pinyin": "“Wǒ shì zài zhǎo nǐ!”",
+     "translation": {
+      "en": "“I am looking for you!”"
+     },
+     "audio": null
+    },
+    {
+     "id": "25-3-6",
+     "sceneId": "3",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "电话那头儿是一位夫人的声音，又温暖又高兴。",
+     "pinyin": "Diànhuà nà tóur shì yí wèi fūren de shēngyīn, yòu wēnnuǎn yòu gāoxìng.",
+     "translation": {
+      "en": "It was a lady’s voice, warm and happy."
+     },
+     "audio": null
+    },
+    {
+     "id": "25-3-7",
+     "sceneId": "3",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "“我在医院的时候，每天都等着你的纸条。”",
+     "pinyin": "“Wǒ zài yīyuàn de shíhou, měi tiān dōu děngzhe nǐ de zhǐtiáo.”",
+     "translation": {
+      "en": "“When I was in hospital, I waited for your notes every day.”"
+     },
+     "audio": null
+    },
+    {
+     "id": "25-3-8",
+     "sceneId": "3",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "“现在我好了，已经回家了，想对你表示感谢。”",
+     "pinyin": "“Xiànzài wǒ hǎo le, yǐjīng huí jiā le, xiǎng duì nǐ biǎoshì gǎnxiè.”",
+     "translation": {
+      "en": "“I’m well now and back home, and I’d like to thank you.”"
+     },
+     "audio": null
+    },
+    {
+     "id": "25-3-9",
+     "sceneId": "3",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "“我先生让我替他捎个话儿：你很了不起。”",
+     "pinyin": "“Wǒ xiānsheng ràng wǒ tì tā shāo ge huàr: nǐ hěn liǎobuqǐ.”",
+     "translation": {
+      "en": "“My husband asked me to pass on a message: you’re amazing.”"
+     },
+     "audio": null
+    },
+    {
+     "id": "25-3-10",
+     "sceneId": "3",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "“他不会说好听的话，可是那些纸条，他一张也没扔，都放得好好儿的。”",
+     "pinyin": "“Tā bú huì shuō hǎotīng de huà, kěshì nàxiē zhǐtiáo, tā yì zhāng yě méi rēng, dōu fàng de hǎohāor de.”",
+     "translation": {
+      "en": "“He isn’t good at saying nice things, but he hasn’t thrown away a single one of those notes. He keeps them all safe.”"
+     },
+     "audio": null
+    },
+    {
+     "id": "25-3-11",
      "sceneId": "3",
      "role": "短文 (Duǎnwén)",
      "hanzi": "安娜的眼泪一下子就下来了。",
@@ -19646,18 +20691,29 @@
      "audio": null
     },
     {
-     "id": "25-3-6",
+     "id": "25-3-12",
      "sceneId": "3",
      "role": "短文 (Duǎnwén)",
-     "hanzi": "那天深夜下班的时候，下着大雨。一位常来喝咖啡的司机把车停在门口：“上来吧，我陪你回学校，这样安全。”",
-     "pinyin": "Nà tiān shēnyè xiàbān de shíhou, xiàzhe dà yǔ. Yí wèi cháng lái hē kāfēi de sījī bǎ chē tíng zài ménkǒu: “Shànglai ba, wǒ péi nǐ huí xuéxiào, zhèyàng ānquán.”",
+     "hanzi": "那天深夜下班的时候，下着大雨。",
+     "pinyin": "Nà tiān shēnyè xiàbān de shíhou, xiàzhe dà yǔ.",
      "translation": {
-      "en": "When she finished work late that night, it was pouring with rain. A driver who often came for coffee stopped at the door. “Get in. I’ll see you back to school. It’s safer.”"
+      "en": "When she finished work late that night, it was pouring with rain."
      },
      "audio": null
     },
     {
-     "id": "25-3-7",
+     "id": "25-3-13",
+     "sceneId": "3",
+     "role": "短文 (Duǎnwén)",
+     "hanzi": "一位常来喝咖啡的司机把车停在门口：“上来吧，我陪你回学校，这样安全。”",
+     "pinyin": "Yí wèi cháng lái hē kāfēi de sījī bǎ chē tíng zài ménkǒu: “Shànglai ba, wǒ péi nǐ huí xuéxiào, zhèyàng ānquán.”",
+     "translation": {
+      "en": "A driver who often came for coffee stopped at the door. “Get in. I’ll see you back to school. It’s safer.”"
+     },
+     "audio": null
+    },
+    {
+     "id": "25-3-14",
      "sceneId": "3",
      "role": "短文 (Duǎnwén)",
      "hanzi": "坐在车里，安娜想：原来，我也遇到了真正的“点心小姐”。",

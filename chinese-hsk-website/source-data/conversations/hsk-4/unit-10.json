@@ -322,10 +322,10 @@
       "id": "10-4-2",
       "sceneId": "4",
       "role": "短文 (Duǎnwén)",
-      "hanzi": "第一，节约资源。离开教室的时候，请关上灯和空调。",
-      "pinyin": "Dì-yī, jiéyuē zīyuán. Líkāi jiàoshì de shíhou, qǐng guān shàng dēng hé kōngtiáo.",
+      "hanzi": "第一，节约资源。",
+      "pinyin": "Dì-yī, jiéyuē zīyuán.",
       "translation": {
-        "en": "First, save resources. Please turn off the lights and air conditioning when you leave the classroom."
+        "en": "First, save resources."
       },
       "audio": null
     },
@@ -333,10 +333,10 @@
       "id": "10-4-3",
       "sceneId": "4",
       "role": "短文 (Duǎnwén)",
-      "hanzi": "第二，拒绝浪费。在食堂吃多少就买多少，把饭菜都吃光。",
-      "pinyin": "Dì-èr, jùjué làngfèi. Zài shítáng chī duōshao jiù mǎi duōshao, bǎ fàn cài dōu chī guāng.",
+      "hanzi": "离开教室的时候，请关上灯和空调。",
+      "pinyin": "Líkāi jiàoshì de shíhou, qǐng guān shàng dēng hé kōngtiáo.",
       "translation": {
-        "en": "Second, say no to waste. In the canteen, buy only as much as you’ll eat, and finish your food."
+        "en": "Please turn off the lights and air conditioning when you leave the classroom."
       },
       "audio": null
     },
@@ -344,15 +344,48 @@
       "id": "10-4-4",
       "sceneId": "4",
       "role": "短文 (Duǎnwén)",
-      "hanzi": "第三，做好垃圾分类。不清楚的时候，可以用手机查一下。",
-      "pinyin": "Dì-sān, zuò hǎo lājī fēnlèi. Bù qīngchu de shíhou, kěyǐ yòng shǒujī chá yíxià.",
+      "hanzi": "第二，拒绝浪费。",
+      "pinyin": "Dì-èr, jùjué làngfèi.",
       "translation": {
-        "en": "Third, sort your garbage. If you aren’t sure, look it up on your phone."
+        "en": "Second, say no to waste."
       },
       "audio": null
     },
     {
       "id": "10-4-5",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "在食堂吃多少就买多少，把饭菜都吃光。",
+      "pinyin": "Zài shítáng chī duōshao jiù mǎi duōshao, bǎ fàn cài dōu chī guāng.",
+      "translation": {
+        "en": "In the canteen, buy only as much as you’ll eat, and finish your food."
+      },
+      "audio": null
+    },
+    {
+      "id": "10-4-6",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "第三，做好垃圾分类。",
+      "pinyin": "Dì-sān, zuò hǎo lājī fēnlèi.",
+      "translation": {
+        "en": "Third, sort your garbage."
+      },
+      "audio": null
+    },
+    {
+      "id": "10-4-7",
+      "sceneId": "4",
+      "role": "短文 (Duǎnwén)",
+      "hanzi": "不清楚的时候，可以用手机查一下。",
+      "pinyin": "Bù qīngchu de shíhou, kěyǐ yòng shǒujī chá yíxià.",
+      "translation": {
+        "en": "If you aren’t sure, look it up on your phone."
+      },
+      "audio": null
+    },
+    {
+      "id": "10-4-8",
       "sceneId": "4",
       "role": "短文 (Duǎnwén)",
       "hanzi": "第四，少坐车，多走路，也可以骑自行车。",
@@ -363,7 +396,7 @@
       "audio": null
     },
     {
-      "id": "10-4-6",
+      "id": "10-4-9",
       "sceneId": "4",
       "role": "短文 (Duǎnwén)",
       "hanzi": "环保并不难，都是日常生活里的小事。让我们从今天开始吧！",

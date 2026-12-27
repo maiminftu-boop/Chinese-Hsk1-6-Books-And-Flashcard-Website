@@ -115,6 +115,18 @@ const summarize = ({ cards, ...lesson }) => ({
   preview: cards.slice(0, 6).map((card) => card.hanzi),
 });
 
+// Lessons with a text to read, for each HSK level.
+export async function getReadyLessonCounts() {
+  return Object.fromEntries(
+    await Promise.all(
+      HSK_LEVELS.map(async (level) => [
+        level,
+        (await readLessons(level)).length,
+      ]),
+    ),
+  );
+}
+
 export async function getLessonSummaries(level) {
   const { lessons } = await buildLevel(level);
   return lessons.map(summarize);
