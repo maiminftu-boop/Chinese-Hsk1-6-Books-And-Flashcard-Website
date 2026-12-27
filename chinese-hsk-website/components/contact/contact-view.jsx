@@ -87,7 +87,11 @@ function ContactFormInner() {
       const data = await res.json();
 
       if (!res.ok) {
-        throw new Error(data.error || tr("contactErrorMessage"));
+        throw new Error(
+          res.status === 429
+            ? tr("tooManyAttempts")
+            : data.error || tr("contactErrorMessage"),
+        );
       }
 
       setSubmitted(true);

@@ -1,3 +1,4 @@
+import { allowAttempt, TOO_MANY_ATTEMPTS } from "@/lib/auth/rate-limit";
 import { getSessionUserId } from "@/lib/auth/session";
 import { changeUserPassword } from "@/lib/auth/users";
 
@@ -10,6 +11,10 @@ export async function POST(request) {
       { error: "Log in again before changing your password." },
       { status: 401 },
     );
+  }
+
+  if (!(await allowAttempt([["passwordUser", userId]]))) {
+    return Response.json({ error: TOO_MANY_ATTEMPTS }, { status: 429 });
   }
 
   try {

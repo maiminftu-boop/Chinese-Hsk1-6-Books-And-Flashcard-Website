@@ -270,6 +270,7 @@ export const vi = {
   creatingAccount: "Đang tạo tài khoản...",
   accountServiceUnavailable:
     "Dịch vụ tài khoản tạm thời chưa dùng được. Hãy thử lại sau hoặc học với tư cách khách.",
+  tooManyAttempts: "Bạn thử quá nhiều lần. Hãy đợi vài phút rồi thử lại.",
   emailAlreadyRegistered: "Email này đã được đăng ký.",
   invalidCredentials: "Email hoặc mật khẩu không đúng.",
   registrationFailed: "Đăng ký không thành công. Hãy kiểm tra lại và thử tiếp.",

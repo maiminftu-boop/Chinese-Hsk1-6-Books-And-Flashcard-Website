@@ -1,4 +1,6 @@
-const CACHE_NAME = "mandarin-flow-v2";
+const CACHE_NAME = "mandarin-flow-v3";
+// Pages with personal data are never kept on the device.
+const PRIVATE_PATHS = ["/account", "/adminbase", "/login", "/signup"];
 const STATIC_PRECACHE = ["/", "/flashcards"];
 
 self.addEventListener("install", (event) => {
@@ -44,6 +46,9 @@ self.addEventListener("fetch", (event) => {
   if (
     url.pathname.startsWith("/_next/webpack-hmr") ||
     url.pathname.startsWith("/api/") ||
+    PRIVATE_PATHS.some(
+      (path) => url.pathname === path || url.pathname.startsWith(`${path}/`),
+    ) ||
     // Phones ask for audio in pieces, which the cache cannot hold.
     url.pathname.startsWith("/audio/")
   ) {

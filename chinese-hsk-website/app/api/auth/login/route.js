@@ -1,3 +1,8 @@
+import {
+  allowAttempt,
+  getClientIp,
+  TOO_MANY_ATTEMPTS,
+} from "@/lib/auth/rate-limit";
 import { getSafeRedirectPath } from "@/lib/auth/redirect";
 import { createSession } from "@/lib/auth/session";
 import { authenticateUser } from "@/lib/auth/users";
@@ -11,6 +16,19 @@ export async function POST(request) {
 
   try {
     const { body, wantsHtml } = await readAuthBody(request);
+    const ip = getClientIp(request);
+    const email = String(body?.email || "")
+      .trim()
+      .toLowerCase();
+    if (
+      !(await allowAttempt([
+        ["loginIp", ip],
+        ["loginAccountIp", `${email}|${ip}`],
+        ["loginAccount", email],
+      ]))
+    ) {
+      throw new Error(TOO_MANY_ATTEMPTS);
+    }
     const user = await authenticateUser(body);
     await createSession(user.id, user.tokenVersion || 1);
     if (wantsHtml) {
@@ -31,9 +49,12 @@ export async function POST(request) {
       lower.includes("key in .env") ||
       lower.includes("auth_secret");
 
-    const message = isInfra
-      ? "Account service is temporarily unavailable. Please try again shortly or continue learning as a guest."
-      : "Invalid email or password.";
+    const isLimited = raw === TOO_MANY_ATTEMPTS;
+    const message = isLimited
+      ? TOO_MANY_ATTEMPTS
+      : isInfra
+        ? "Account service is temporarily unavailable. Please try again shortly or continue learning as a guest."
+        : "Invalid email or password.";
 
     if (isFormPost(request)) {
       const loginUrl = new URL("/login", request.url);
@@ -43,7 +64,10 @@ export async function POST(request) {
       }
       return Response.redirect(loginUrl, 303);
     }
-    return Response.json({ error: message }, { status: isInfra ? 503 : 401 });
+    return Response.json(
+      { error: message },
+      { status: isLimited ? 429 : isInfra ? 503 : 401 },
+    );
   }
 }
 

@@ -1,11 +1,12 @@
 import { Card, Pill, Surface } from "@/components/ui/card";
 import { getAdminUser } from "@/lib/auth/admin";
+import { getPageError } from "@/lib/auth/messages";
 
 export const dynamic = "force-dynamic";
 
 export default async function AdminbaseLoginPage({ searchParams }) {
   const admin = await getAdminUser();
-  const params = await searchParams;
+  const error = getPageError((await searchParams)?.error);
   return (
     <div className="mx-auto max-w-xl pb-8">
       <Surface className="p-7 lg:p-10">
@@ -32,9 +33,9 @@ export default async function AdminbaseLoginPage({ searchParams }) {
               method="post"
               className="mt-8 grid gap-4"
             >
-              {params?.error
+              {error
                 ? <p className="rounded-2xl bg-rose-50 p-4 text-sm font-bold text-rose-800">
-                    {params.error}
+                    {error}
                   </p>
                 : null}
               <label className="grid gap-2 text-sm font-black text-slate-700">

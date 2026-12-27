@@ -1,3 +1,8 @@
+import {
+  allowAttempt,
+  getClientIp,
+  TOO_MANY_ATTEMPTS,
+} from "@/lib/auth/rate-limit";
 import { getSupabaseAdmin } from "@/lib/db/supabase";
 
 export const dynamic = "force-dynamic";
@@ -19,7 +24,11 @@ export async function POST(request) {
     // 2. Validate email
     const trimmedEmail = String(email || "").trim();
     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-    if (!trimmedEmail || !emailRegex.test(trimmedEmail)) {
+    if (
+      !trimmedEmail ||
+      trimmedEmail.length > 254 ||
+      !emailRegex.test(trimmedEmail)
+    ) {
       return Response.json(
         { error: "Please provide a valid email address." },
         { status: 400 },
@@ -39,6 +48,10 @@ export async function POST(request) {
         { error: "Message is too long (maximum 5,000 characters)." },
         { status: 400 },
       );
+    }
+
+    if (!(await allowAttempt([["contactIp", getClientIp(request)]]))) {
+      return Response.json({ error: TOO_MANY_ATTEMPTS }, { status: 429 });
     }
 
     const sanitizedName =

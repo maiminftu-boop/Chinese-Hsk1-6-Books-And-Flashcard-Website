@@ -22,6 +22,11 @@ export function getSafeRedirectPath(target, fallback = "/dashboard") {
     return fallback;
   }
 
+  // "/.//evil.com" can also be read as another site
+  if (clean.split(/[?#]/)[0].includes("//")) {
+    return fallback;
+  }
+
   // Reject paths containing scheme or control characters
   if (clean.includes(":") || clean.includes("\\")) {
     return fallback;

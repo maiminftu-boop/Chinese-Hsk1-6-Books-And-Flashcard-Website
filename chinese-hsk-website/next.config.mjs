@@ -51,6 +51,8 @@ const nextConfig = {
         destination: "/dashboard",
         permanent: false,
       },
+      // The old page only linked to copies of the books.
+      { source: "/books", destination: "/courses", permanent: false },
     ];
   },
   async headers() {

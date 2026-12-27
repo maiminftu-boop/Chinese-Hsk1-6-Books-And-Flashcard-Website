@@ -1,8 +1,12 @@
 import { recordAnalyticsEvent } from "@/lib/admin/analytics";
+import { allowInMemory, getClientIp } from "@/lib/auth/rate-limit";
 
 export const dynamic = "force-dynamic";
 
 export async function POST(request) {
+  if (!allowInMemory("analyticsIp", getClientIp(request))) {
+    return Response.json({ ok: false }, { status: 429 });
+  }
   try {
     const body = await request.json();
     const type = body.type === "performance" ? "performance" : "visit";
@@ -10,7 +14,7 @@ export async function POST(request) {
       type,
       path: String(body.path || "/").slice(0, 300),
       referrer: String(body.referrer || "").slice(0, 500),
-      userAgent: request.headers.get("user-agent") || "",
+      userAgent: (request.headers.get("user-agent") || "").slice(0, 400),
       metrics: sanitizeMetrics(body.metrics),
     });
   } catch {

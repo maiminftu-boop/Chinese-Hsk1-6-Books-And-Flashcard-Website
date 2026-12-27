@@ -1,3 +1,8 @@
+import {
+  allowAttempt,
+  getClientIp,
+  TOO_MANY_ATTEMPTS,
+} from "@/lib/auth/rate-limit";
 import { getSafeRedirectPath } from "@/lib/auth/redirect";
 import { createSession } from "@/lib/auth/session";
 import { createUser } from "@/lib/auth/users";
@@ -10,6 +15,8 @@ function sanitizeAuthErrorMessage(
 ) {
   const raw = error instanceof Error ? error.message : String(error || "");
   console.error("[AUTH_REGISTER_ERROR]", error);
+
+  if (raw === TOO_MANY_ATTEMPTS) return raw;
 
   const lower = raw.toLowerCase();
   if (
@@ -47,6 +54,9 @@ export async function POST(request) {
 
   try {
     const { body, wantsHtml } = await readAuthBody(request);
+    if (!(await allowAttempt([["registerIp", getClientIp(request)]]))) {
+      throw new Error(TOO_MANY_ATTEMPTS);
+    }
     const user = await createUser(body);
     await createSession(user.id, user.tokenVersion || 1);
     if (wantsHtml) {
@@ -63,7 +73,10 @@ export async function POST(request) {
       }
       return Response.redirect(signupUrl, 303);
     }
-    return Response.json({ error: message }, { status: 400 });
+    return Response.json(
+      { error: message },
+      { status: message === TOO_MANY_ATTEMPTS ? 429 : 400 },
+    );
   }
 }
 

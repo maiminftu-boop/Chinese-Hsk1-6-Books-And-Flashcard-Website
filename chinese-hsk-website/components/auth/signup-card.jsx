@@ -5,6 +5,7 @@ import { useRouter, useSearchParams } from "next/navigation";
 import { useState } from "react";
 import { useAuth } from "@/components/auth/auth-provider";
 import { useLanguage } from "@/components/language/language-provider";
+import { getSafeRedirectPath } from "@/lib/auth/redirect";
 
 export default function SignupCard({ initialError = "" }) {
   const { tr } = useLanguage();
@@ -57,8 +58,7 @@ export default function SignupCard({ initialError = "" }) {
 
       if (data.user) {
         login(data.user);
-        const redirectUrl = searchParams.get("redirect") || "/dashboard";
-        router.push(redirectUrl);
+        router.push(getSafeRedirectPath(searchParams.get("redirect")));
         router.refresh();
       }
     } catch (err) {
@@ -85,13 +85,16 @@ export default function SignupCard({ initialError = "" }) {
           className="mb-5 rounded-2xl border border-rose-200 bg-rose-50 p-4 text-xs font-bold text-rose-800 leading-normal"
         >
           {errorMessage ===
-          "Account service is temporarily unavailable. Please try again shortly or continue learning as a guest."
-            ? tr("accountServiceUnavailable")
-            : errorMessage === "This email is already registered."
-              ? tr("emailAlreadyRegistered")
-              : errorMessage === "Invalid email or password."
-                ? tr("invalidCredentials")
-                : errorMessage}
+          "Too many attempts. Please wait a few minutes and try again."
+            ? tr("tooManyAttempts")
+            : errorMessage ===
+                "Account service is temporarily unavailable. Please try again shortly or continue learning as a guest."
+              ? tr("accountServiceUnavailable")
+              : errorMessage === "This email is already registered."
+                ? tr("emailAlreadyRegistered")
+                : errorMessage === "Invalid email or password."
+                  ? tr("invalidCredentials")
+                  : errorMessage}
         </div>
       ) : null}
 

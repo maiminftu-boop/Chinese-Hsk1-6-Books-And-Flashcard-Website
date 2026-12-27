@@ -59,7 +59,6 @@ const CHINESE_PATHS = [
   "/flashcards",
   "/conversations",
   "/grammar",
-  "/books",
   "/dashboard/words",
 ];
 

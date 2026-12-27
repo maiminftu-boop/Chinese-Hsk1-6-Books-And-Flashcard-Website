@@ -1237,6 +1237,11 @@ export const dictionary = {
     zh: "账户服务暂时不可用。请稍后重试，或以访客身份继续学习。",
     ar: "خدمة الحساب غير متوفرة مؤقتاً. يرجى المحاولة مرة أخرى قريباً أو المتابعة كزائر.",
   },
+  tooManyAttempts: {
+    en: "Too many attempts. Please wait a few minutes and try again.",
+    zh: "尝试次数过多，请等几分钟后再试。",
+    ar: "محاولات كثيرة جداً. يرجى الانتظار بضع دقائق ثم المحاولة مرة أخرى.",
+  },
   emailAlreadyRegistered: {
     en: "This email is already registered.",
     zh: "该电子邮箱已被注册。",

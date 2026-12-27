@@ -38,6 +38,8 @@ export default function PasswordChangeForm() {
           "Current password is incorrect.": "currentPasswordIncorrect",
           "Log in again before changing your password.":
             "passwordSessionExpired",
+          "Too many attempts. Please wait a few minutes and try again.":
+            "tooManyAttempts",
           "New password must be at least 8 characters.": "passwordTooShort",
         }[data.error];
         setStatus("error");

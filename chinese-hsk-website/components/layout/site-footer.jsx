@@ -59,11 +59,6 @@ export default function SiteFooter() {
             <Link href="/dashboard" className="transition hover:text-teal-700">
               {tr("dashboard")}
             </Link>
-            {isChinese ? (
-              <Link href="/books" className="transition hover:text-teal-700">
-                {tr("navBooks")}
-              </Link>
-            ) : null}
             <Link href="/contact" className="transition hover:text-teal-700">
               {tr("contactNav")}
             </Link>
