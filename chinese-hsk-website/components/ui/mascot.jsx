@@ -172,7 +172,42 @@ function Tea() {
   );
 }
 
+// French and Japanese each have their own snack.
+function Croissant() {
+  return (
+    <>
+      <path
+        {...line}
+        fill="#f2b45c"
+        d="M8 88c0-40 24-64 52-64s52 24 52 64c0 12-14 14-20 3-6-10-17-14-32-14s-26 4-32 14c-6 11-20 9-20-3Z"
+      />
+      <path
+        {...line}
+        strokeWidth={3}
+        stroke="#c97a28"
+        fill="none"
+        d="M44 28c-4 5-6 9-7 14M76 28c4 5 6 9 7 14M22 50c1 12 5 22 11 30M98 50c-1 12-5 22-11 30"
+      />
+    </>
+  );
+}
+
+function Onigiri() {
+  return (
+    <>
+      <path
+        {...line}
+        fill="#fffdfa"
+        d="M46 24c7-11 21-11 28 0l34 58c7 13 0 26-14 26H26c-14 0-21-13-14-26Z"
+      />
+      <path {...line} fill="#3f6b52" d="M40 86h40v22H40Z" />
+    </>
+  );
+}
+
 const shapes = {
+  croissant: Croissant,
+  onigiri: Onigiri,
   tea: Tea,
   boya: Tea,
   1: Bao,
@@ -183,7 +218,18 @@ const shapes = {
   6: Tanghulu,
 };
 // Where the middle of the face sits on each snack.
-const faceY = { tea: 72, boya: 72, 1: 72, 2: 78, 3: 54, 4: 74, 5: 62, 6: 63 };
+const faceY = {
+  croissant: 56,
+  onigiri: 66,
+  tea: 72,
+  boya: 72,
+  1: 72,
+  2: 78,
+  3: 54,
+  4: 74,
+  5: 62,
+  6: 63,
+};
 
 function Face({ mood, y }) {
   const thin = { ...line, strokeWidth: 3.5, fill: "none" };
