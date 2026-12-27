@@ -29,6 +29,7 @@ const BOYA_READY = [
   "boya-faster-2",
   "boya-sprint-1",
   "boya-sprint-2",
+  "boya-flying-1",
 ];
 
 // How many lessons the printed book has, shown while the rest are being written.
@@ -38,6 +39,7 @@ const BOYA_LESSONS = {
   "boya-faster-2": 16,
   "boya-sprint-1": 12,
   "boya-sprint-2": 10,
+  "boya-flying-1": 10,
 };
 
 const boya = [

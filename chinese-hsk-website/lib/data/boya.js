@@ -1,5 +1,6 @@
 import faster1 from "@/source-data/boya/boya-faster-1.json";
 import faster2 from "@/source-data/boya/boya-faster-2.json";
+import flying1 from "@/source-data/boya/boya-flying-1.json";
 import sprint1 from "@/source-data/boya/boya-sprint-1.json";
 import sprint2 from "@/source-data/boya/boya-sprint-2.json";
 import starter2 from "@/source-data/boya/boya-starter-2.json";
@@ -14,6 +15,7 @@ const files = {
   "boya-faster-2": faster2,
   "boya-sprint-1": sprint1,
   "boya-sprint-2": sprint2,
+  "boya-flying-1": flying1,
 };
 
 export const BOYA_LEVEL = "boya";
