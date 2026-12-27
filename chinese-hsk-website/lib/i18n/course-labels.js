@@ -36,6 +36,17 @@ const LABELS = {
     "Lessons 1 to {n} are ready. The book has {m} lessons, and the rest are on their way.",
     "Đã có bài 1 đến {n}. Sách có {m} bài, các bài sau đang được soạn tiếp.",
   ],
+  boyaReadingText: [
+    "Open a book, then pick a lesson to read its dialogues and stories.",
+    "Mở một quyển rồi chọn bài để đọc hội thoại và truyện ngắn.",
+  ],
+  boyaCardsText: [
+    "Open a book, then pick a lesson to study its new words.",
+    "Mở một quyển rồi chọn bài để học thẻ từ mới.",
+  ],
+  lessonCount: ["{n} lessons", "{n} bài"],
+  cardCount: ["{n} cards", "{n} thẻ từ"],
+  openBook: ["Open", "Mở sách"],
   backToLesson: ["Back to the lesson", "Quay lại bài học"],
   done: ["Done", "Đã xong"],
   allBooks: ["All textbooks", "Các giáo trình"],

@@ -39,6 +39,13 @@ export default function CourseLessonView({
   const [step, setStep] = useState(steps[0]);
   const nextStep = steps[steps.indexOf(step) + 1];
 
+  // Links such as ?step=reading open the lesson at that part.
+  // biome-ignore lint/correctness/useExhaustiveDependencies: only on opening
+  useEffect(() => {
+    const asked = new URLSearchParams(window.location.search).get("step");
+    if (steps.includes(asked)) setStep(asked);
+  }, []);
+
   useEffect(() => {
     saveLastLesson({
       href: `/courses/${book.id}/${summary.number}`,

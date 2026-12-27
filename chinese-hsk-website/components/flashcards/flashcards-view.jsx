@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import BoyaShelf from "@/components/courses/boya-shelf";
 import { useLanguage } from "@/components/language/language-provider";
 import { SectionHeading } from "@/components/ui/card";
 import { LevelTile, PageHero } from "@/components/ui/level-hero";
@@ -9,7 +10,7 @@ import { useFlashcardLabels } from "@/lib/i18n/flashcard-labels";
 import { usePersistentProgress } from "@/lib/progress/use-progress";
 import { isDue } from "@/lib/progress/words";
 
-export default function FlashcardsView({ summaries = [] }) {
+export default function FlashcardsView({ summaries = [], boyaBooks = [] }) {
   const { tr } = useLanguage();
   const label = useFlashcardLabels();
   const { progress } = usePersistentProgress();
@@ -70,6 +71,8 @@ export default function FlashcardsView({ summaries = [] }) {
           {tr("openMixedDeckBuilder")} &rarr;
         </Link>
       </div>
+
+      <BoyaShelf books={boyaBooks} step="flashcards" />
 
       <section className="space-y-6">
         <SectionHeading

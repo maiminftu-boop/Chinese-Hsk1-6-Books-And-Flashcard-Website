@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { useEffect, useState } from "react";
 import { ProgressBar } from "@/components/ui/card";
 import { LevelHero } from "@/components/ui/level-hero";
 import { Mascot } from "@/components/ui/mascot";
@@ -10,6 +11,17 @@ import { usePersistentProgress } from "@/lib/progress/use-progress";
 export default function BookView({ book }) {
   const label = useCourseLabels();
   const { progress } = usePersistentProgress();
+  // Coming from the conversation or flashcard page, lessons open at that part.
+  const [step, setStep] = useState("");
+  useEffect(() => {
+    setStep(new URLSearchParams(window.location.search).get("step") || "");
+  }, []);
+  const lessonLink = (number) => {
+    const base = `/courses/${book.id}/${number}`;
+    if (step === "flashcards" && book.track === "boya")
+      return `${base}/flashcards`;
+    return step === "reading" ? `${base}?step=reading` : base;
+  };
   const doneIds = new Set(progress.completedConversations);
   const done = book.lessons.filter((lesson) => doneIds.has(lesson.id)).length;
   const nextId = book.lessons.find((lesson) => !doneIds.has(lesson.id))?.id;
@@ -68,7 +80,7 @@ export default function BookView({ book }) {
                 return (
                   <li key={lesson.id}>
                     <Link
-                      href={`/courses/${book.id}/${lesson.number}`}
+                      href={lessonLink(lesson.number)}
                       className={`group flex h-full items-center gap-4 rounded-3xl border-2 bg-white p-4 transition hover:border-teal-300 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-teal-700 ${
                         isNext ? "border-teal-700" : "border-slate-200"
                       }`}

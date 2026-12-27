@@ -1,11 +1,12 @@
 "use client";
 
 import Link from "next/link";
+import BoyaShelf from "@/components/courses/boya-shelf";
 import { useLanguage } from "@/components/language/language-provider";
 import { SectionHeading } from "@/components/ui/card";
 import { LevelTile, PageHero } from "@/components/ui/level-hero";
 
-export default function ConversationsView({ summaries = [] }) {
+export default function ConversationsView({ summaries = [], boyaBooks = [] }) {
   const { tr } = useLanguage();
 
   return (
@@ -15,6 +16,8 @@ export default function ConversationsView({ summaries = [] }) {
         text={tr("conversationsHeroDesc")}
         mascot={2}
       />
+      <BoyaShelf books={boyaBooks} step="reading" />
+
       <section className="space-y-6">
         <SectionHeading
           eyebrow={tr("conversationLibrary")}

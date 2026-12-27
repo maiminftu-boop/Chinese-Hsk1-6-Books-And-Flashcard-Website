@@ -1,5 +1,6 @@
 import ConversationsView from "@/components/conversations/conversations-view";
 import { getManagedHskSummary } from "@/lib/admin/course-words";
+import { getBoyaSummaries } from "@/lib/data/boya";
 
 export const revalidate = 300;
 
@@ -10,5 +11,11 @@ export default async function ConversationsPage() {
     0,
   );
 
-  return <ConversationsView summaries={summaries} lessonCount={lessonCount} />;
+  return (
+    <ConversationsView
+      boyaBooks={getBoyaSummaries()}
+      summaries={summaries}
+      lessonCount={lessonCount}
+    />
+  );
 }
