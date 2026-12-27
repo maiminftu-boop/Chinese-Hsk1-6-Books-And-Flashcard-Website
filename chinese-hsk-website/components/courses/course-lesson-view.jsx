@@ -11,7 +11,7 @@ import CompletionToggle from "@/components/progress/completion-toggle";
 import { Card } from "@/components/ui/card";
 import { Mascot } from "@/components/ui/mascot";
 import VocabularyList from "@/components/vocabulary/vocabulary-list";
-import { useCourseLabels } from "@/lib/i18n/course-labels";
+import { boyaName, useCourseLabels } from "@/lib/i18n/course-labels";
 import { saveLastLesson } from "@/lib/progress/last-lesson";
 
 const plainSection = "[&>section]:border-0 [&>section]:pt-0";
@@ -37,6 +37,7 @@ export default function CourseLessonView({
     questions.length ? "practice" : null,
   ].filter(Boolean);
   const [step, setStep] = useState(steps[0]);
+  const name = boyaName(label, book);
   const nextStep = steps[steps.indexOf(step) + 1];
 
   // Links such as ?step=reading open the lesson at that part.
@@ -71,8 +72,12 @@ export default function CourseLessonView({
             ← {label("allLessons")}
           </Link>
           <p className="mt-3 font-semibold text-slate-700">
-            <span lang="zh-Hans">{summary.volume || book.zh}</span>,{" "}
-            {label("lesson", { n: summary.number })}
+            {name ? (
+              `Boya ${name}`
+            ) : (
+              <span lang="zh-Hans">{summary.volume || book.zh}</span>
+            )}
+            , {label("lesson", { n: summary.number })}
           </p>
           <h1
             lang="zh-Hans"

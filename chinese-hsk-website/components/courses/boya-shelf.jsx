@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { Mascot, tea } from "@/components/ui/mascot";
-import { useCourseLabels } from "@/lib/i18n/course-labels";
+import { boyaName, useCourseLabels } from "@/lib/i18n/course-labels";
 
 // Boya books on the conversation and flashcard pages. `step` is the part of
 // each lesson that opens: "reading" or "flashcards".
@@ -33,11 +33,17 @@ export default function BoyaShelf({ books, step }) {
           >
             <Mascot level="tea" className="hop-on-hover size-20 sm:size-24" />
             <span className="min-w-0">
+              <span className="block text-2xl font-black leading-tight text-slate-950">
+                {boyaName(label, book)}
+              </span>
               <span
                 lang="zh-Hans"
-                className="hanzi-display block text-2xl leading-tight text-slate-950"
+                className="hanzi-display block text-base text-slate-800"
               >
                 {book.zh}
+              </span>
+              <span className="block text-sm text-slate-700">
+                {label(`${book.shelf}Level`)}
               </span>
               <span className="block font-semibold text-slate-700">
                 {cards

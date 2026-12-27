@@ -30,6 +30,9 @@ export function getBoyaLessonWords(bookId, number) {
 export function getBoyaSummaries() {
   return BOOKS.filter((book) => files[book.id]).map((book) => ({
     id: book.id,
+    track: book.track,
+    shelf: book.shelf,
+    volume: book.volume,
     zh: book.zh,
     lessonCount: files[book.id].lessons.length,
     wordCount: files[book.id].words.length,

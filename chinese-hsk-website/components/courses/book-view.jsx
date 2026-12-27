@@ -5,7 +5,7 @@ import { useEffect, useState } from "react";
 import { ProgressBar } from "@/components/ui/card";
 import { LevelHero } from "@/components/ui/level-hero";
 import { Mascot } from "@/components/ui/mascot";
-import { useCourseLabels } from "@/lib/i18n/course-labels";
+import { boyaName, useCourseLabels } from "@/lib/i18n/course-labels";
 import { usePersistentProgress } from "@/lib/progress/use-progress";
 
 export default function BookView({ book }) {
@@ -25,6 +25,7 @@ export default function BookView({ book }) {
   const doneIds = new Set(progress.completedConversations);
   const done = book.lessons.filter((lesson) => doneIds.has(lesson.id)).length;
   const nextId = book.lessons.find((lesson) => !doneIds.has(lesson.id))?.id;
+  const name = boyaName(label, book);
   const volumes = [...new Set(book.lessons.map((lesson) => lesson.volume))];
 
   return (
@@ -38,11 +39,26 @@ export default function BookView({ book }) {
       <LevelHero
         level={book.mascot}
         title={
-          <span lang="zh-Hans" className="hanzi-display font-normal">
-            {book.zh}
-          </span>
+          name ? (
+            `Boya ${name}`
+          ) : (
+            <span lang="zh-Hans" className="hanzi-display font-normal">
+              {book.zh}
+            </span>
+          )
         }
-        text={label(book.shelf)}
+        text={
+          name ? (
+            <>
+              <span lang="zh-Hans" className="hanzi-display block text-xl">
+                {book.zh}
+              </span>
+              {label(`${book.shelf}Level`)}
+            </>
+          ) : (
+            label(book.shelf)
+          )
+        }
       >
         <div className="mt-5 max-w-sm">
           <p className="mb-2 font-bold text-slate-900">

@@ -35,13 +35,12 @@ const boya = [
   ["flying", "高级飞翔篇", 3],
 ].flatMap(([shelf, zh, volumes]) =>
   Array.from({ length: volumes }, (_, index) => {
-    const volume = "I".repeat(index + 1);
     return {
       id: `boya-${shelf}-${index + 1}`,
       track: "boya",
       shelf,
-      zh: `${zh} ${volume}`,
-      label: volume,
+      zh: `${zh} ${"I".repeat(index + 1)}`,
+      volume: index + 1,
       mascot: "tea",
       plannedLessons: BOYA_LESSONS[`boya-${shelf}-${index + 1}`] || 0,
       source: BOYA_READY.includes(`boya-${shelf}-${index + 1}`)

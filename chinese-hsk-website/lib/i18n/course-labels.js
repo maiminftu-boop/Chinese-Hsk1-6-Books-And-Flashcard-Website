@@ -18,10 +18,16 @@ const LABELS = {
   ],
   new: ["New HSK Course (HSK 3.0)", "HSK bản mới (3.0)"],
   standard: ["HSK Standard Course", "HSK giáo trình chuẩn"],
-  starter: ["Elementary", "Sơ cấp: khởi động"],
-  faster: ["Lower intermediate", "Tiền trung cấp: tăng tốc"],
-  sprint: ["Intermediate", "Trung cấp: nước rút"],
-  flying: ["Advanced", "Cao cấp: bay cao"],
+  // Boya levels. The HSK range compares the vocabulary size printed in the
+  // books (1000, 3000, 5000, 10000 words) with the site's HSK word lists.
+  starter: ["Elementary", "Sơ cấp"],
+  faster: ["Lower intermediate", "Tiền trung cấp"],
+  sprint: ["Intermediate", "Trung cấp"],
+  flying: ["Advanced", "Cao cấp"],
+  starterLevel: ["About HSK 1 to 3", "Ngang khoảng HSK 1 đến 3"],
+  fasterLevel: ["About HSK 4 to 5", "Ngang khoảng HSK 4 đến 5"],
+  sprintLevel: ["About HSK 5 to 6", "Ngang khoảng HSK 5 đến 6"],
+  flyingLevel: ["Above HSK 6", "Trên HSK 6"],
   boyaPending: [
     "The Boya lessons are not written yet. They will appear on this shelf volume by volume.",
     "Bài Boya chưa soạn. Soạn xong quyển nào, quyển đó sẽ mở ở kệ này.",
@@ -64,6 +70,11 @@ const LABELS = {
   ],
   nextLesson: ["Next lesson: {name}", "Bài tiếp theo: {name}"],
 };
+
+// Boya volumes are named by level, such as "Sơ cấp 2". HSK books keep the
+// Chinese title, which already shows the level.
+export const boyaName = (label, book) =>
+  book.track === "boya" ? `${label(book.shelf)} ${book.volume}` : null;
 
 export function useCourseLabels() {
   const { lang } = useLanguage();

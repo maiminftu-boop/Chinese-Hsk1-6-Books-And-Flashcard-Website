@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { Mascot, snacks } from "@/components/ui/mascot";
 import { TRACKS } from "@/lib/data/courses";
-import { useCourseLabels } from "@/lib/i18n/course-labels";
+import { boyaName, useCourseLabels } from "@/lib/i18n/course-labels";
 import { readLastLesson } from "@/lib/progress/last-lesson";
 import { usePersistentProgress } from "@/lib/progress/use-progress";
 
@@ -31,6 +31,9 @@ export default function CoursesView({ books }) {
     window.history.replaceState(null, "", `?track=${id}`);
   };
   const shown = books.filter((book) => book.track === track);
+  const lastBook = books.find((book) =>
+    last?.href?.startsWith(`/courses/${book.id}/`),
+  );
   const shelves = [...new Set(shown.map((book) => book.shelf))];
 
   return (
@@ -95,8 +98,10 @@ export default function CoursesView({ books }) {
               {label("resume")}
             </span>
             <span className="block font-black text-slate-950">
-              <span lang="zh-Hans">{last.book}</span>,{" "}
-              {label("lesson", { n: last.number })}:{" "}
+              <span lang="zh-Hans">
+                {lastBook ? boyaName(label, lastBook) || last.book : last.book}
+              </span>
+              , {label("lesson", { n: last.number })}:{" "}
               <span lang="zh-Hans" className="font-normal">
                 {last.title}
               </span>
@@ -119,6 +124,11 @@ export default function CoursesView({ books }) {
           <h2 className="text-xl font-black text-slate-950 sm:text-2xl">
             {label(shelf)}
           </h2>
+          {track === "boya" ? (
+            <p className="mt-1 font-semibold text-slate-700">
+              {label(`${shelf}Level`)}
+            </p>
+          ) : null}
           <ul className="mt-4 grid grid-cols-2 gap-x-4 gap-y-6 border-b-[10px] border-[#dba968] px-1 sm:grid-cols-3 sm:px-4 lg:grid-cols-6">
             {shown
               .filter((book) => book.shelf === shelf)
@@ -160,7 +170,7 @@ function BookCover({ book, done }) {
         className={`size-20 ${total ? "" : "opacity-60"}`}
       />
       <span className="mt-2 text-lg font-black leading-tight text-slate-950">
-        {book.label}
+        {boyaName(label, book) || book.label}
       </span>
       <span lang="zh-Hans" className="text-sm leading-snug text-slate-700">
         {book.zh}
