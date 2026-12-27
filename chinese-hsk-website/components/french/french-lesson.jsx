@@ -11,9 +11,9 @@ import WorkbookLesson from "@/components/workbook/workbook-lesson";
 import { frenchAudio } from "@/lib/audio/french";
 import { useFrenchLabels } from "@/lib/i18n/french-labels";
 
-const STEPS = ["words", "dialogues", "phrases", "exercises"];
+const STEPS = ["words", "dialogues", "grammar", "phrases", "exercises"];
 
-export default function FrenchLesson({ lesson, lessonId, bookTitle, next }) {
+export default function FrenchLesson({ lesson, next }) {
   const { label, meaning } = useFrenchLabels();
   const topRef = useRef(null);
   const [step, setStep] = useState(STEPS[0]);
@@ -44,7 +44,10 @@ export default function FrenchLesson({ lesson, lessonId, bookTitle, next }) {
             ← {label("back")}
           </Link>
           <p className="mt-3 font-semibold text-slate-700">
-            {bookTitle}, {lesson.level}, {label("unit", { n: lesson.number })}
+            {lesson.bookTitle.includes(lesson.level)
+              ? lesson.bookTitle
+              : `${lesson.bookTitle}, ${lesson.level}`}
+            , {label("unit", { n: lesson.number })}
           </p>
           <h1
             lang="fr"
@@ -62,7 +65,7 @@ export default function FrenchLesson({ lesson, lessonId, bookTitle, next }) {
         aria-label={label("steps")}
         className="scroll-mt-28 rounded-[1.5rem] border-2 border-slate-200 bg-white p-1.5"
       >
-        <ol className="grid grid-cols-4 gap-1">
+        <ol className="grid grid-cols-3 gap-1 sm:grid-cols-5">
           {STEPS.map((name, index) => (
             <li key={name}>
               <button
@@ -143,6 +146,36 @@ export default function FrenchLesson({ lesson, lessonId, bookTitle, next }) {
         ))}
       </div>
 
+      <div hidden={step !== "grammar"} className="space-y-4">
+        {lesson.grammar.map((point) => (
+          <Card key={point.title.fr}>
+            <h2 lang="fr" className="text-2xl font-black text-slate-950">
+              {point.title.fr}
+            </h2>
+            {meaning(point.title) !== point.title.fr ? (
+              <p className="font-semibold text-teal-800">
+                {meaning(point.title)}
+              </p>
+            ) : null}
+            <ul className="mt-3 list-disc space-y-1 ps-5 leading-7 text-slate-800">
+              {meaning(point).map((line) => (
+                <li key={line}>{line}</li>
+              ))}
+            </ul>
+            <ul className="mt-4 space-y-3 border-t-2 border-slate-100 pt-4">
+              {point.examples.map((example) => (
+                <li key={example.fr}>
+                  <p lang="fr" className="text-lg font-bold text-slate-950">
+                    {example.fr}
+                  </p>
+                  <p className="text-slate-700">{meaning(example)}</p>
+                </li>
+              ))}
+            </ul>
+          </Card>
+        ))}
+      </div>
+
       <div hidden={step !== "phrases"}>
         <Card>
           <ul className="space-y-4">
@@ -171,7 +204,7 @@ export default function FrenchLesson({ lesson, lessonId, bookTitle, next }) {
       <div hidden={step !== "exercises"}>
         <Card>
           <WorkbookLesson
-            lessonId={lessonId}
+            lessonId={lesson.id}
             workbook={{ sections: lesson.exercises }}
             textLang="fr"
           />
@@ -190,7 +223,7 @@ export default function FrenchLesson({ lesson, lessonId, bookTitle, next }) {
         <div className="flex flex-col items-center gap-4 rounded-[2rem] border-2 border-slate-200 bg-white p-6 text-center">
           <Mascot level="croissant" mood="cheer" className="size-24" />
           <p className="font-semibold text-slate-800">{label("finish")}</p>
-          <CompletionToggle id={lessonId} type="conversation" />
+          <CompletionToggle id={lesson.id} type="conversation" />
           {next ? (
             <Link
               href={`/french/courses/${next.level.toLowerCase()}/${next.number}`}

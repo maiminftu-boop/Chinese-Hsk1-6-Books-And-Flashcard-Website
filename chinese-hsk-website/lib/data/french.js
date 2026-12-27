@@ -1,14 +1,30 @@
+import editoB1 from "@/source-data/french/edito-b1.json";
+import editoB2 from "@/source-data/french/edito-b2.json";
 import viteEtBien1 from "@/source-data/french/vite-et-bien-1.json";
 
 // Built by scripts/french/build.py. Learned words are saved as "fr:id".
 export const FRENCH_LEVEL = "fr";
 
-export const FRENCH_BOOK = { id: "vite-et-bien-1", title: "Vite et bien 1" };
+// In the order they are studied. `code` is part of the saved progress ids.
+const BOOKS = [
+  { code: "vb1", title: "Vite et bien 1", lessons: viteEtBien1 },
+  { code: "edito-b1", title: "Édito B1", lessons: editoB1 },
+  { code: "edito-b2", title: "Édito B2", lessons: editoB2 },
+];
 
-export const frenchLessonId = (number) => `fr-vb1-${number}`;
+const LESSONS = BOOKS.flatMap(({ code, title, lessons }) =>
+  lessons.map((lesson) => ({
+    ...lesson,
+    id: `fr-${code}-${lesson.number}`,
+    bookTitle: title,
+  })),
+);
 
 export const getFrenchLessons = (level) =>
-  viteEtBien1.filter((lesson) => lesson.level === level);
+  LESSONS.filter((lesson) => lesson.level === level);
+
+export const getNextFrenchLesson = (id) =>
+  LESSONS[LESSONS.findIndex((lesson) => lesson.id === id) + 1] || null;
 
 export const getFrenchLesson = (level, number) =>
   getFrenchLessons(level).find((lesson) => String(lesson.number) === number) ||
@@ -18,7 +34,8 @@ export const getFrenchWords = (lesson) =>
   lesson.wordGroups.flatMap((group) => group.words);
 
 export const summarizeFrenchLesson = (lesson) => ({
-  id: frenchLessonId(lesson.number),
+  id: lesson.id,
+  bookTitle: lesson.bookTitle,
   number: lesson.number,
   level: lesson.level,
   title: lesson.title,
@@ -30,4 +47,4 @@ export const summarizeFrenchLesson = (lesson) => ({
   ),
 });
 
-export const getFrenchSummaries = () => viteEtBien1.map(summarizeFrenchLesson);
+export const getFrenchSummaries = () => LESSONS.map(summarizeFrenchLesson);

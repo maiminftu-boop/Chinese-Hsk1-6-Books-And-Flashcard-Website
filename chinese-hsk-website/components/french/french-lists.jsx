@@ -28,7 +28,9 @@ export function FrenchUnits({ section, lessons, bookTitle }) {
   return (
     <section>
       <h2 className="text-2xl font-black text-slate-950">{bookTitle}</h2>
-      <p className="mt-1 font-medium text-slate-700">{label("book")}</p>
+      <p className="mt-1 font-medium text-slate-700">
+        {label("book", { title: bookTitle })}
+      </p>
       <ol className="mt-4 grid gap-3 sm:grid-cols-2">
         {lessons.map((lesson) => (
           <li key={lesson.number}>
@@ -147,7 +149,10 @@ export function FrenchDashboard({ lessons }) {
             href={unitPath("courses", upNext)}
             className="mt-5 inline-flex min-h-11 items-center rounded-full bg-teal-700 px-6 font-black text-white hover:bg-teal-800"
           >
-            {label("continueUnit", { n: upNext.number })}
+            {label("continueUnit", {
+              n: upNext.number,
+              level: upNext.level,
+            })}
           </Link>
         ) : null}
       </PageHero>

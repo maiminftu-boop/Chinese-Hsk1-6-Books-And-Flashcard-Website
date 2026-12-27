@@ -7,12 +7,11 @@ import {
 } from "@/components/french/french-lists";
 import LevelSection from "@/components/study/level-section";
 import {
-  FRENCH_BOOK,
-  frenchLessonId,
   getFrenchLesson,
   getFrenchLessons,
   getFrenchSummaries,
   getFrenchWords,
+  getNextFrenchLesson,
 } from "@/lib/data/french";
 import { getStudyLanguage } from "@/lib/data/study-languages";
 
@@ -59,13 +58,10 @@ export default async function FrenchSectionPage({ params }) {
         />
       );
     }
-    const summaries = getFrenchSummaries();
-    const next = summaries.find((item) => item.number === lesson.number + 1);
+    const next = getNextFrenchLesson(lesson.id);
     return (
       <FrenchLesson
         lesson={lesson}
-        lessonId={frenchLessonId(lesson.number)}
-        bookTitle={FRENCH_BOOK.title}
         next={
           next
             ? { number: next.number, level: next.level, title: next.title }
@@ -91,7 +87,7 @@ export default async function FrenchSectionPage({ params }) {
     content = (
       <FrenchUnits
         section={section}
-        bookTitle={FRENCH_BOOK.title}
+        bookTitle={lessons[0].bookTitle}
         lessons={getFrenchSummaries().filter((item) => item.level === level)}
       />
     );

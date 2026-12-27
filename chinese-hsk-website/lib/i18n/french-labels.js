@@ -2,8 +2,8 @@ import { useLanguage } from "@/components/language/language-provider";
 
 const LABELS = {
   book: [
-    "Follows the units of the textbook Vite et bien 1. The dialogues and exercises are new.",
-    "Theo từng bài của giáo trình Vite et bien 1. Hội thoại và bài tập được soạn mới.",
+    "Follows the units of the textbook {title}. The dialogues, grammar notes and exercises are new.",
+    "Theo từng bài của giáo trình {title}. Hội thoại, ngữ pháp và bài tập được soạn mới.",
   ],
   unit: ["Unit {n}", "Bài {n}"],
   counts: [
@@ -15,6 +15,7 @@ const LABELS = {
   steps: ["Lesson steps", "Các bước của bài"],
   words: ["Words", "Từ vựng"],
   dialogues: ["Dialogues", "Hội thoại"],
+  grammar: ["Grammar", "Ngữ pháp"],
   phrases: ["Phrases", "Mẫu câu"],
   exercises: ["Exercises", "Bài tập"],
   learned: ["{n}/{m} words learned", "Đã thuộc {n}/{m} từ"],
@@ -43,7 +44,10 @@ const LABELS = {
   deckDone: ["You went through the whole deck!", "Bạn đã học hết bộ thẻ!"],
   restart: ["Start again", "Học lại từ đầu"],
   toLesson: ["Back to the lesson", "Quay lại bài học"],
-  continueUnit: ["Continue with unit {n}", "Học tiếp bài {n}"],
+  continueUnit: [
+    "Continue with {level}, unit {n}",
+    "Học tiếp {level}, bài {n}",
+  ],
   unitsDone: ["{n}/{m} units done", "Xong {n}/{m} bài"],
 };
 

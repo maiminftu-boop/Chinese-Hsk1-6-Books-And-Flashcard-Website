@@ -52,6 +52,102 @@
     "audio": "1e1737059c0e"
    }
   ],
+  "grammar": [
+   {
+    "title": {
+     "fr": "Les articles",
+     "vi": "Mạo từ",
+     "en": "Articles"
+    },
+    "vi": [
+     "un, une, des: một, những (chưa xác định).",
+     "le, la, l', les: vật đã biết.",
+     "du, de la, de l', des: một lượng không đếm được.",
+     "Trong câu phủ định, un, une, des, du, de la đổi thành de hoặc d'."
+    ],
+    "en": [
+     "un, une, des: a, some.",
+     "le, la, l', les: the.",
+     "du, de la, de l', des: an amount you do not count.",
+     "In the negative, un, une, des, du, de la become de or d'."
+    ],
+    "examples": [
+     {
+      "fr": "Je voudrais une salade.",
+      "vi": "Tôi muốn một phần xa-lát.",
+      "en": "I'd like a salad."
+     },
+     {
+      "fr": "Je mange du pain.",
+      "vi": "Tôi ăn bánh mì.",
+      "en": "I'm eating bread."
+     },
+     {
+      "fr": "Il n'y a pas de frites.",
+      "vi": "Không có khoai tây chiên.",
+      "en": "There are no chips."
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Le verbe avoir et il y a",
+     "vi": "Động từ avoir và il y a",
+     "en": "The verb avoir and il y a"
+    },
+    "vi": [
+     "j'ai, tu as, il a, elle a, on a, nous avons, vous avez, ils ont, elles ont.",
+     "il y a (có) dùng cho cả số ít và số nhiều.",
+     "Tiếng Pháp nói avoir faim, avoir soif cho đói, khát."
+    ],
+    "en": [
+     "j'ai, tu as, il a, elle a, on a, nous avons, vous avez, ils ont, elles ont.",
+     "il y a means \"there is\" and \"there are\".",
+     "French uses avoir for being hungry or thirsty: avoir faim, avoir soif."
+    ],
+    "examples": [
+     {
+      "fr": "Nous avons une table.",
+      "vi": "Chúng tôi có một bàn.",
+      "en": "We have a table."
+     },
+     {
+      "fr": "Il y a deux clients.",
+      "vi": "Có hai người khách.",
+      "en": "There are two customers."
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "L'accord de l'adjectif",
+     "vi": "Hợp tính từ",
+     "en": "Adjective agreement"
+    },
+    "vi": [
+     "Tính từ theo giống và số của danh từ.",
+     "Giống cái thường thêm e, số nhiều thêm s: vert, verte, verts, vertes.",
+     "Đa số tính từ đứng sau danh từ."
+    ],
+    "en": [
+     "Adjectives agree with the noun.",
+     "Usually add e for the feminine and s for the plural: vert, verte, verts, vertes.",
+     "Most adjectives follow the noun."
+    ],
+    "examples": [
+     {
+      "fr": "Un thé froid, une bière froide.",
+      "vi": "Một ly trà lạnh, một ly bia lạnh.",
+      "en": "A cold tea, a cold beer."
+     },
+     {
+      "fr": "Des haricots verts.",
+      "vi": "Đậu que xanh.",
+      "en": "Green beans."
+     }
+    ]
+   }
+  ],
   "wordGroups": [
    {
     "title": {
@@ -1489,6 +1585,90 @@
     "audio": "61a51333f278"
    }
   ],
+  "grammar": [
+   {
+    "title": {
+     "fr": "Le verbe être",
+     "vi": "Động từ être",
+     "en": "The verb être"
+    },
+    "vi": [
+     "je suis, tu es, il est, elle est, on est, nous sommes, vous êtes, ils sont, elles sont.",
+     "Phủ định: ne... pas quanh động từ; ne thành n' trước nguyên âm."
+    ],
+    "en": [
+     "je suis, tu es, il est, elle est, on est, nous sommes, vous êtes, ils sont, elles sont.",
+     "Negative: put ne... pas around the verb; ne becomes n' before a vowel."
+    ],
+    "examples": [
+     {
+      "fr": "Je suis en réunion.",
+      "vi": "Tôi đang họp.",
+      "en": "I'm in a meeting."
+     },
+     {
+      "fr": "Il n'est pas là.",
+      "vi": "Anh ấy không có ở đây.",
+      "en": "He isn't here."
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "L'heure et les moments",
+     "vi": "Giờ và thời điểm",
+     "en": "Telling the time"
+    },
+    "vi": [
+     "Il est + số + heure(s).",
+     "et quart: hơn 15 phút, et demie: rưỡi, moins le quart: kém 15.",
+     "à: lúc mấy giờ.",
+     "de... à: từ... đến.",
+     "jusqu'à: cho đến."
+    ],
+    "en": [
+     "Il est + number + heure(s).",
+     "et quart: quarter past, et demie: half past, moins le quart: quarter to.",
+     "à: at.",
+     "de... à: from... to.",
+     "jusqu'à: until."
+    ],
+    "examples": [
+     {
+      "fr": "Il est trois heures et demie.",
+      "vi": "Bây giờ là ba rưỡi.",
+      "en": "It's half past three."
+     },
+     {
+      "fr": "Je travaille de neuf heures à midi.",
+      "vi": "Tôi làm việc từ chín giờ đến trưa.",
+      "en": "I work from nine to noon."
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Je voudrais + infinitif",
+     "vi": "Je voudrais + nguyên mẫu",
+     "en": "Je voudrais + infinitive"
+    },
+    "vi": [
+     "je voudrais là cách nói lịch sự.",
+     "Theo sau là danh từ hoặc động từ nguyên mẫu."
+    ],
+    "en": [
+     "je voudrais is the polite way to ask.",
+     "It is followed by a noun or an infinitive."
+    ],
+    "examples": [
+     {
+      "fr": "Je voudrais réserver une chambre.",
+      "vi": "Tôi muốn đặt một phòng.",
+      "en": "I'd like to book a room."
+     }
+    ]
+   }
+  ],
   "wordGroups": [
    {
     "title": {
@@ -2689,6 +2869,95 @@
     "vi": "Trân trọng (cuối thư)",
     "en": "Kind regards",
     "audio": "a8e06e6c9c4b"
+   }
+  ],
+  "grammar": [
+   {
+    "title": {
+     "fr": "Le présent des verbes en -er",
+     "vi": "Hiện tại của động từ đuôi -er",
+     "en": "The present of -er verbs"
+    },
+    "vi": [
+     "Bỏ -er, thêm: e, es, e, ons, ez, ent.",
+     "Các đuôi e, es, ent không đọc.",
+     "nous mangeons giữ e.",
+     "je thành j' trước nguyên âm và h câm."
+    ],
+    "en": [
+     "Drop -er and add: e, es, e, ons, ez, ent.",
+     "The endings e, es, ent are silent.",
+     "nous mangeons keeps the e.",
+     "je becomes j' before a vowel or silent h."
+    ],
+    "examples": [
+     {
+      "fr": "J'habite à Lyon.",
+      "vi": "Tôi sống ở Lyon.",
+      "en": "I live in Lyon."
+     },
+     {
+      "fr": "Ils travaillent ensemble.",
+      "vi": "Họ làm việc cùng nhau.",
+      "en": "They work together."
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Les adjectifs possessifs",
+     "vi": "Tính từ sở hữu",
+     "en": "Possessive adjectives"
+    },
+    "vi": [
+     "mon, ton, son + giống đực; ma, ta, sa + giống cái; mes, tes, ses + số nhiều; notre, votre, leur; nos, vos, leurs.",
+     "Hợp với vật, không hợp với người sở hữu.",
+     "Trước nguyên âm dùng mon, ton, son: mon amie."
+    ],
+    "en": [
+     "mon, ton, son + masculine; ma, ta, sa + feminine; mes, tes, ses + plural; notre, votre, leur; nos, vos, leurs.",
+     "They agree with the thing owned, not the owner.",
+     "Before a vowel use mon, ton, son: mon amie."
+    ],
+    "examples": [
+     {
+      "fr": "Son frère habite à Paris.",
+      "vi": "Anh trai của cô ấy (anh ấy) sống ở Paris.",
+      "en": "His or her brother lives in Paris."
+     },
+     {
+      "fr": "Voici mon amie Clara.",
+      "vi": "Đây là Clara, bạn tôi.",
+      "en": "This is my friend Clara."
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "C'est ou il est ?",
+     "vi": "C'est hay il est?",
+     "en": "C'est or il est?"
+    },
+    "vi": [
+     "c'est, ce sont + danh từ có mạo từ, tên riêng: C'est mon père.",
+     "il est, elle est + tính từ hoặc nghề nghiệp không có mạo từ: Elle est médecin."
+    ],
+    "en": [
+     "c'est, ce sont + noun with an article, or a name: C'est mon père.",
+     "il est, elle est + adjective, or a job with no article: Elle est médecin."
+    ],
+    "examples": [
+     {
+      "fr": "C'est un professeur.",
+      "vi": "Đó là một giáo viên.",
+      "en": "He's a teacher."
+     },
+     {
+      "fr": "Il est professeur.",
+      "vi": "Ông ấy là giáo viên.",
+      "en": "He is a teacher."
+     }
+    ]
    }
   ],
   "wordGroups": [
@@ -3973,6 +4242,93 @@
     "vi": "Trân trọng kính chào (cuối thư)",
     "en": "Best regards",
     "audio": "29d1e263f0c8"
+   }
+  ],
+  "grammar": [
+   {
+    "title": {
+     "fr": "Les verbes irréguliers au présent",
+     "vi": "Động từ bất quy tắc ở hiện tại",
+     "en": "Irregular verbs in the present"
+    },
+    "vi": [
+     "aller: vais, vas, va, allons, allez, vont.",
+     "faire: fais, fais, fait, faisons, faites, font.",
+     "prendre: prends, prends, prend, prenons, prenez, prennent.",
+     "mettre: mets, mets, met, mettons, mettez, mettent.",
+     "partir: pars, pars, part, partons, partez, partent."
+    ],
+    "en": [
+     "aller: vais, vas, va, allons, allez, vont.",
+     "faire: fais, fais, fait, faisons, faites, font.",
+     "prendre: prends, prends, prend, prenons, prenez, prennent.",
+     "mettre: mets, mets, met, mettons, mettez, mettent.",
+     "partir: pars, pars, part, partons, partez, partent."
+    ],
+    "examples": [
+     {
+      "fr": "Ils vont à la plage.",
+      "vi": "Họ đi ra biển.",
+      "en": "They're going to the beach."
+     },
+     {
+      "fr": "Vous faites du sport ?",
+      "vi": "Bạn có chơi thể thao không?",
+      "en": "Do you do sport?"
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Les prépositions de lieu avec les pays",
+     "vi": "Giới từ với tên nước",
+     "en": "Prepositions with countries"
+    },
+    "vi": [
+     "en + nước giống cái (thường tận cùng bằng e) hoặc bắt đầu bằng nguyên âm; au + giống đực; aux + số nhiều; à + thành phố; chez + người."
+    ],
+    "en": [
+     "en + feminine countries (usually ending in e) or those starting with a vowel; au + masculine; aux + plural; à + cities; chez + people."
+    ],
+    "examples": [
+     {
+      "fr": "Je vais en France, au Vietnam et aux États-Unis.",
+      "vi": "Tôi đi Pháp, Việt Nam và Mỹ.",
+      "en": "I'm going to France, Vietnam and the United States."
+     },
+     {
+      "fr": "Il est chez Sophie.",
+      "vi": "Anh ấy đang ở nhà Sophie.",
+      "en": "He's at Sophie's."
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Poser une question",
+     "vi": "Đặt câu hỏi",
+     "en": "Asking a question"
+    },
+    "vi": [
+     "Ba cách: lên giọng, est-ce que, hoặc đảo ngữ.",
+     "Từ hỏi: où, quand, comment, pourquoi, combien, qui, đứng trước est-ce que."
+    ],
+    "en": [
+     "Three ways: rising intonation, est-ce que, or inversion.",
+     "Question words (où, quand, comment, pourquoi, combien, qui) go before est-ce que."
+    ],
+    "examples": [
+     {
+      "fr": "Quand est-ce que vous partez ?",
+      "vi": "Khi nào bạn đi?",
+      "en": "When are you leaving?"
+     },
+     {
+      "fr": "Tu pars demain ?",
+      "vi": "Mai bạn đi à?",
+      "en": "Are you leaving tomorrow?"
+     }
+    ]
    }
   ],
   "wordGroups": [
@@ -5325,6 +5681,93 @@
     "audio": "84dd00e0ee2b"
    }
   ],
+  "grammar": [
+   {
+    "title": {
+     "fr": "Pouvoir, vouloir, devoir + infinitif",
+     "vi": "Pouvoir, vouloir, devoir + nguyên mẫu",
+     "en": "Pouvoir, vouloir, devoir + infinitive"
+    },
+    "vi": [
+     "pouvoir (có thể): peux, peux, peut, pouvons, pouvez, peuvent.",
+     "vouloir (muốn): veux, veux, veut, voulons, voulez, veulent.",
+     "devoir (phải): dois, dois, doit, devons, devez, doivent.",
+     "Động từ sau để nguyên mẫu."
+    ],
+    "en": [
+     "pouvoir (can): peux, peux, peut, pouvons, pouvez, peuvent.",
+     "vouloir (want): veux, veux, veut, voulons, voulez, veulent.",
+     "devoir (must): dois, dois, doit, devons, devez, doivent.",
+     "The next verb stays in the infinitive."
+    ],
+    "examples": [
+     {
+      "fr": "Vous devez remplir ce formulaire.",
+      "vi": "Bạn phải điền mẫu này.",
+      "en": "You must fill in this form."
+     },
+     {
+      "fr": "Je ne peux pas venir.",
+      "vi": "Tôi không đến được.",
+      "en": "I can't come."
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Qu'est-ce que ou est-ce que ?",
+     "vi": "Qu'est-ce que hay est-ce que?",
+     "en": "Qu'est-ce que or est-ce que?"
+    },
+    "vi": [
+     "est-ce que: câu trả lời là có hoặc không.",
+     "qu'est-ce que: hỏi \"cái gì\"."
+    ],
+    "en": [
+     "est-ce que: the answer is yes or no.",
+     "qu'est-ce que: asks \"what\"."
+    ],
+    "examples": [
+     {
+      "fr": "Est-ce que vous voulez un café ?",
+      "vi": "Bạn có muốn cà phê không?",
+      "en": "Do you want a coffee?"
+     },
+     {
+      "fr": "Qu'est-ce que vous voulez ?",
+      "vi": "Bạn muốn gì?",
+      "en": "What do you want?"
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Si + présent",
+     "vi": "Si + hiện tại",
+     "en": "Si + present"
+    },
+    "vi": [
+     "si nghĩa là \"nếu\", động từ ở hiện tại.",
+     "si thành s' chỉ trước il và ils."
+    ],
+    "en": [
+     "si means \"if\", with a verb in the present.",
+     "si becomes s' only before il and ils."
+    ],
+    "examples": [
+     {
+      "fr": "Si tu veux, on peut partir.",
+      "vi": "Nếu bạn muốn, mình có thể đi.",
+      "en": "If you like, we can go."
+     },
+     {
+      "fr": "S'il est là, je lui parle.",
+      "vi": "Nếu anh ấy ở đó thì tôi nói chuyện.",
+      "en": "If he's there, I'll talk to him."
+     }
+    ]
+   }
+  ],
   "wordGroups": [
    {
     "title": {
@@ -6536,6 +6979,86 @@
     "audio": "4d93bde98381"
    }
   ],
+  "grammar": [
+   {
+    "title": {
+     "fr": "Le futur proche",
+     "vi": "Tương lai gần",
+     "en": "The near future"
+    },
+    "vi": [
+     "aller ở hiện tại + động từ nguyên mẫu.",
+     "Phủ định bao quanh aller: Je ne vais pas partir."
+    ],
+    "en": [
+     "Present of aller + infinitive.",
+     "The negative goes around aller: Je ne vais pas partir."
+    ],
+    "examples": [
+     {
+      "fr": "Elle va avoir un bébé.",
+      "vi": "Cô ấy sắp có em bé.",
+      "en": "She's going to have a baby."
+     },
+     {
+      "fr": "Nous n'allons pas déménager.",
+      "vi": "Chúng tôi sẽ không chuyển nhà.",
+      "en": "We're not going to move."
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Les verbes pronominaux",
+     "vi": "Động từ phản thân",
+     "en": "Reflexive verbs"
+    },
+    "vi": [
+     "Có đại từ đi kèm: je me, tu te, il se, elle se, nous nous, vous vous, ils se.",
+     "me, te, se thành m', t', s' trước nguyên âm.",
+     "Với nguyên mẫu, đại từ vẫn theo chủ ngữ: Je vais me reposer."
+    ],
+    "en": [
+     "They take an extra pronoun: je me, tu te, il se, elle se, nous nous, vous vous, ils se.",
+     "me, te, se become m', t', s' before a vowel.",
+     "With an infinitive the pronoun still matches the subject: Je vais me reposer."
+    ],
+    "examples": [
+     {
+      "fr": "Je m'appelle Linh.",
+      "vi": "Tôi tên là Linh.",
+      "en": "My name is Linh."
+     },
+     {
+      "fr": "Ils se marient en juin.",
+      "vi": "Họ cưới vào tháng Sáu.",
+      "en": "They're getting married in June."
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "C'est moi qui...",
+     "vi": "C'est moi qui...",
+     "en": "C'est moi qui..."
+    },
+    "vi": [
+     "Dùng để nhấn mạnh người làm.",
+     "Động từ chia theo người đó: c'est moi qui vais, c'est toi qui vas."
+    ],
+    "en": [
+     "Used to stress who does something.",
+     "The verb agrees with that person: c'est moi qui vais, c'est toi qui vas."
+    ],
+    "examples": [
+     {
+      "fr": "C'est toi qui as la clé ?",
+      "vi": "Bạn là người giữ chìa khóa à?",
+      "en": "Are you the one with the key?"
+     }
+    ]
+   }
+  ],
   "wordGroups": [
    {
     "title": {
@@ -7714,6 +8237,84 @@
     "vi": "Không hẳn.",
     "en": "Not really.",
     "audio": "09e65ce2b205"
+   }
+  ],
+  "grammar": [
+   {
+    "title": {
+     "fr": "L'impératif",
+     "vi": "Câu mệnh lệnh",
+     "en": "The imperative"
+    },
+    "vi": [
+     "Dùng tu, nous, vous nhưng bỏ đại từ.",
+     "Động từ -er bỏ s ở ngôi tu: Mange! Bất quy tắc: être → sois, soyez; avoir → aie, ayez.",
+     "Phản thân: Repose-toi, Reposez-vous; phủ định: Ne te repose pas."
+    ],
+    "en": [
+     "Use the tu, nous or vous form without the pronoun.",
+     "-er verbs lose the s with tu: Mange! Irregular: être → sois, soyez; avoir → aie, ayez.",
+     "Reflexive: Repose-toi, Reposez-vous; negative: Ne te repose pas."
+    ],
+    "examples": [
+     {
+      "fr": "Prenez ce sirop.",
+      "vi": "Hãy uống xi-rô này.",
+      "en": "Take this syrup."
+     },
+     {
+      "fr": "Ne fume pas !",
+      "vi": "Đừng hút thuốc!",
+      "en": "Don't smoke!"
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Avoir mal à",
+     "vi": "Đau ở đâu",
+     "en": "Saying where it hurts"
+    },
+    "vi": [
+     "à + le → au, à + les → aux, à la và à l' giữ nguyên."
+    ],
+    "en": [
+     "à + le → au, à + les → aux, à la and à l' do not change."
+    ],
+    "examples": [
+     {
+      "fr": "J'ai mal au dos et aux jambes.",
+      "vi": "Tôi đau lưng và đau chân.",
+      "en": "My back and legs hurt."
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Être à + pronom",
+     "vi": "Être à + đại từ",
+     "en": "Être à + pronoun"
+    },
+    "vi": [
+     "Nói vật thuộc về ai: être à + moi, toi, lui, elle, nous, vous, eux, elles.",
+     "Các đại từ này cũng dùng sau avec, pour, chez, sans."
+    ],
+    "en": [
+     "To say who something belongs to: être à + moi, toi, lui, elle, nous, vous, eux, elles.",
+     "These pronouns also follow avec, pour, chez, sans."
+    ],
+    "examples": [
+     {
+      "fr": "Ce parapluie est à moi.",
+      "vi": "Cái ô này của tôi.",
+      "en": "This umbrella is mine."
+     },
+     {
+      "fr": "Viens avec nous !",
+      "vi": "Đi với bọn mình đi!",
+      "en": "Come with us!"
+     }
+    ]
    }
   ],
   "wordGroups": [
@@ -8994,6 +9595,64 @@
     "audio": "9f900b8d96cf"
    }
   ],
+  "grammar": [
+   {
+    "title": {
+     "fr": "Le passé composé avec avoir",
+     "vi": "Quá khứ kép với avoir",
+     "en": "The passé composé with avoir"
+    },
+    "vi": [
+     "avoir ở hiện tại + quá khứ phân từ.",
+     "-er → é, -ir → i, -re → u: parlé, fini, répondu.",
+     "Kể việc đã xong.",
+     "Phủ định: Je n'ai pas mangé."
+    ],
+    "en": [
+     "Present of avoir + past participle.",
+     "-er → é, -ir → i, -re → u: parlé, fini, répondu.",
+     "It tells completed events.",
+     "Negative: Je n'ai pas mangé."
+    ],
+    "examples": [
+     {
+      "fr": "Hier, j'ai rencontré ta sœur.",
+      "vi": "Hôm qua tôi gặp em gái bạn.",
+      "en": "Yesterday I met your sister."
+     },
+     {
+      "fr": "Il n'a pas répondu.",
+      "vi": "Anh ấy không trả lời.",
+      "en": "He didn't answer."
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "La place de l'adverbe au passé",
+     "vi": "Vị trí trạng từ ở quá khứ",
+     "en": "The adverb in the past"
+    },
+    "vi": [
+     "bien, mal, beaucoup, trop, déjà, encore đứng giữa avoir và phân từ."
+    ],
+    "en": [
+     "bien, mal, beaucoup, trop, déjà and encore go between avoir and the participle."
+    ],
+    "examples": [
+     {
+      "fr": "J'ai bien dormi.",
+      "vi": "Tôi ngủ ngon.",
+      "en": "I slept well."
+     },
+     {
+      "fr": "Nous avons beaucoup parlé.",
+      "vi": "Chúng tôi nói chuyện rất nhiều.",
+      "en": "We talked a lot."
+     }
+    ]
+   }
+  ],
   "wordGroups": [
    {
     "title": {
@@ -10120,6 +10779,86 @@
     "vi": "Tôi có điên đâu!",
     "en": "I'm not mad!",
     "audio": "0055525fbbb1"
+   }
+  ],
+  "grammar": [
+   {
+    "title": {
+     "fr": "Les participes passés irréguliers",
+     "vi": "Quá khứ phân từ bất quy tắc",
+     "en": "Irregular past participles"
+    },
+    "vi": [
+     "faire → fait, prendre → pris, mettre → mis, voir → vu, boire → bu, pouvoir → pu, vouloir → voulu, devoir → dû, avoir → eu, être → été, lire → lu, écrire → écrit."
+    ],
+    "en": [
+     "faire → fait, prendre → pris, mettre → mis, voir → vu, boire → bu, pouvoir → pu, vouloir → voulu, devoir → dû, avoir → eu, être → été, lire → lu, écrire → écrit."
+    ],
+    "examples": [
+     {
+      "fr": "J'ai mis la table.",
+      "vi": "Tôi đã dọn bàn.",
+      "en": "I've set the table."
+     },
+     {
+      "fr": "Elle a pris une douche.",
+      "vi": "Cô ấy đã tắm.",
+      "en": "She had a shower."
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Le gérondif",
+     "vi": "Gérondif (en + -ant)",
+     "en": "The gerund"
+    },
+    "vi": [
+     "en + gốc của nous + ant: en faisant, en travaillant.",
+     "Nói hai việc cùng lúc hoặc cách làm."
+    ],
+    "en": [
+     "en + the nous stem + ant: en faisant, en travaillant.",
+     "It shows two actions at the same time or how something is done."
+    ],
+    "examples": [
+     {
+      "fr": "Il chante en faisant le ménage.",
+      "vi": "Anh ấy vừa dọn nhà vừa hát.",
+      "en": "He sings while doing the housework."
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Déjà, jamais, pas encore, si",
+     "vi": "Déjà, jamais, pas encore, si",
+     "en": "Déjà, jamais, pas encore, si"
+    },
+    "vi": [
+     "déjà: rồi.",
+     "ne... jamais: chưa bao giờ.",
+     "ne... pas encore: chưa.",
+     "si: \"có chứ\", để đáp lại câu hỏi phủ định."
+    ],
+    "en": [
+     "déjà: already.",
+     "ne... jamais: never.",
+     "ne... pas encore: not yet.",
+     "si: \"yes\", in reply to a negative question."
+    ],
+    "examples": [
+     {
+      "fr": "Tu n'as pas fini ? – Si !",
+      "vi": "Bạn chưa xong à? – Xong rồi chứ!",
+      "en": "Haven't you finished? – Yes, I have!"
+     },
+     {
+      "fr": "Je n'ai pas encore rangé.",
+      "vi": "Tôi chưa dọn.",
+      "en": "I haven't tidied up yet."
+     }
+    ]
    }
   ],
   "wordGroups": [
@@ -11303,6 +12042,57 @@
     "audio": "91e1d36d4234"
    }
   ],
+  "grammar": [
+   {
+    "title": {
+     "fr": "Le passé composé avec être",
+     "vi": "Quá khứ kép với être",
+     "en": "The passé composé with être"
+    },
+    "vi": [
+     "Dùng être với các động từ di chuyển và thay đổi trạng thái: aller, venir, arriver, partir, entrer, sortir, monter, descendre, naître, mourir, rester, tomber, retourner, devenir.",
+     "Phân từ hợp với chủ ngữ: elle est partie, ils sont partis."
+    ],
+    "en": [
+     "Use être with verbs of movement and change: aller, venir, arriver, partir, entrer, sortir, monter, descendre, naître, mourir, rester, tomber, retourner, devenir.",
+     "The participle agrees with the subject: elle est partie, ils sont partis."
+    ],
+    "examples": [
+     {
+      "fr": "Elle est née à Hanoï.",
+      "vi": "Cô ấy sinh ở Hà Nội.",
+      "en": "She was born in Hanoi."
+     },
+     {
+      "fr": "Nous sommes restés deux jours.",
+      "vi": "Chúng tôi ở lại hai ngày.",
+      "en": "We stayed for two days."
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Les verbes pronominaux au passé composé",
+     "vi": "Động từ phản thân ở quá khứ kép",
+     "en": "Reflexive verbs in the passé composé"
+    },
+    "vi": [
+     "Luôn dùng être; đại từ đứng trước être: je me suis levé.",
+     "Phủ định: je ne me suis pas levé."
+    ],
+    "en": [
+     "Always with être; the pronoun goes before être: je me suis levé.",
+     "Negative: je ne me suis pas levé."
+    ],
+    "examples": [
+     {
+      "fr": "Ils se sont promenés en ville.",
+      "vi": "Họ đã đi dạo trong phố.",
+      "en": "They went for a walk in town."
+     }
+    ]
+   }
+  ],
   "wordGroups": [
    {
     "title": {
@@ -12426,6 +13216,81 @@
     "vi": "Căn hộ nhìn ra đường.",
     "en": "The flat looks onto the street.",
     "audio": "41bd55bfc692"
+   }
+  ],
+  "grammar": [
+   {
+    "title": {
+     "fr": "Avoir besoin de, avoir envie de, il faut",
+     "vi": "Cần, muốn, phải",
+     "en": "Needing, wanting, having to"
+    },
+    "vi": [
+     "avoir besoin de, avoir envie de + danh từ hoặc nguyên mẫu.",
+     "il faut + nguyên mẫu: phải (nói chung, không đổi)."
+    ],
+    "en": [
+     "avoir besoin de, avoir envie de + noun or infinitive.",
+     "il faut + infinitive: one must (general, never changes)."
+    ],
+    "examples": [
+     {
+      "fr": "J'ai besoin d'un appartement calme.",
+      "vi": "Tôi cần một căn hộ yên tĩnh.",
+      "en": "I need a quiet flat."
+     },
+     {
+      "fr": "Il faut repeindre la chambre.",
+      "vi": "Phải sơn lại phòng ngủ.",
+      "en": "The bedroom needs repainting."
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Beau, nouveau, vieux",
+     "vi": "Beau, nouveau, vieux",
+     "en": "Beau, nouveau, vieux"
+    },
+    "vi": [
+     "Đứng trước danh từ.",
+     "Trước danh từ giống đực bắt đầu bằng nguyên âm: bel, nouvel, vieil.",
+     "Giống cái: belle, nouvelle, vieille."
+    ],
+    "en": [
+     "They go before the noun.",
+     "Before a masculine noun starting with a vowel: bel, nouvel, vieil.",
+     "Feminine: belle, nouvelle, vieille."
+    ],
+    "examples": [
+     {
+      "fr": "Un bel appartement dans un vieil immeuble.",
+      "vi": "Một căn hộ đẹp trong tòa nhà cũ.",
+      "en": "A beautiful flat in an old building."
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Les verbes en -ir et en -re",
+     "vi": "Động từ đuôi -ir và -re",
+     "en": "-ir and -re verbs"
+    },
+    "vi": [
+     "finir: finis, finis, finit, finissons, finissez, finissent.",
+     "vendre: vends, vends, vend, vendons, vendez, vendent."
+    ],
+    "en": [
+     "finir: finis, finis, finit, finissons, finissez, finissent.",
+     "vendre: vends, vends, vend, vendons, vendez, vendent."
+    ],
+    "examples": [
+     {
+      "fr": "Ils vendent leur maison.",
+      "vi": "Họ bán nhà.",
+      "en": "They're selling their house."
+     }
+    ]
    }
   ],
   "wordGroups": [
@@ -13611,6 +14476,79 @@
     "vi": "Cái này để ở đâu?",
     "en": "Where does this go?",
     "audio": "8d40b1660177"
+   }
+  ],
+  "grammar": [
+   {
+    "title": {
+     "fr": "Situer dans l'espace",
+     "vi": "Chỉ vị trí",
+     "en": "Saying where things are"
+    },
+    "vi": [
+     "en face de, à côté de, près de, loin de, au milieu de, autour de + danh từ.",
+     "de + le → du, de + les → des.",
+     "sur, sous, dans, devant, derrière, entre không có de."
+    ],
+    "en": [
+     "en face de, à côté de, près de, loin de, au milieu de, autour de + noun.",
+     "de + le → du, de + les → des.",
+     "sur, sous, dans, devant, derrière, entre take no de."
+    ],
+    "examples": [
+     {
+      "fr": "La poste est à côté du café.",
+      "vi": "Bưu điện ở cạnh quán cà phê.",
+      "en": "The post office is next to the café."
+     },
+     {
+      "fr": "Le chat est sous la table.",
+      "vi": "Con mèo ở dưới bàn.",
+      "en": "The cat is under the table."
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Être en train de + infinitif",
+     "vi": "Đang làm gì",
+     "en": "Being in the middle of doing something"
+    },
+    "vi": [
+     "Diễn tả việc đang diễn ra ngay lúc nói."
+    ],
+    "en": [
+     "It describes something happening right now."
+    ],
+    "examples": [
+     {
+      "fr": "Je suis en train de manger.",
+      "vi": "Tôi đang ăn.",
+      "en": "I'm eating."
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Les verbes pronominaux passifs",
+     "vi": "Động từ phản thân nghĩa bị động",
+     "en": "Reflexives with a passive meaning"
+    },
+    "vi": [
+     "se trouver: nằm ở.",
+     "Với đồ vật, se + động từ nghĩa là \"được\": Ça se met ici."
+    ],
+    "en": [
+     "se trouver: to be located.",
+     "With things, se + verb means \"is done\": Ça se met ici."
+    ],
+    "examples": [
+     {
+      "fr": "Où se trouve la gare ?",
+      "vi": "Nhà ga ở đâu?",
+      "en": "Where is the station?"
+     }
+    ]
    }
   ],
   "wordGroups": [
@@ -14829,6 +15767,61 @@
     "audio": "20c0cfdb7c2e"
    }
   ],
+  "grammar": [
+   {
+    "title": {
+     "fr": "Les pronoms compléments indirects",
+     "vi": "Đại từ bổ ngữ gián tiếp",
+     "en": "Indirect object pronouns"
+    },
+    "vi": [
+     "Thay à + người: me, te, lui, nous, vous, leur.",
+     "lui dùng cho cả nam và nữ.",
+     "Đứng trước động từ; ở passé composé đứng trước avoir.",
+     "Dùng với parler à, téléphoner à, donner à, écrire à, répondre à."
+    ],
+    "en": [
+     "They replace à + person: me, te, lui, nous, vous, leur.",
+     "lui is for both him and her.",
+     "They go before the verb, or before avoir in the passé composé.",
+     "Used with parler à, téléphoner à, donner à, écrire à, répondre à."
+    ],
+    "examples": [
+     {
+      "fr": "Je lui téléphone demain.",
+      "vi": "Mai tôi gọi cho anh ấy (cô ấy).",
+      "en": "I'll phone him or her tomorrow."
+     },
+     {
+      "fr": "Je leur ai envoyé le dossier.",
+      "vi": "Tôi đã gửi hồ sơ cho họ.",
+      "en": "I sent them the file."
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Les adverbes en -ment",
+     "vi": "Trạng từ đuôi -ment",
+     "en": "Adverbs in -ment"
+    },
+    "vi": [
+     "Tính từ giống cái + ment: clair, claire → clairement.",
+     "Bổ nghĩa cho động từ và không đổi."
+    ],
+    "en": [
+     "Feminine adjective + ment: clair, claire → clairement.",
+     "They describe a verb and never change."
+    ],
+    "examples": [
+     {
+      "fr": "Elle parle lentement.",
+      "vi": "Cô ấy nói chậm.",
+      "en": "She speaks slowly."
+     }
+    ]
+   }
+  ],
   "wordGroups": [
    {
     "title": {
@@ -15879,6 +16872,97 @@
     "vi": "Đó là một người tốt.",
     "en": "He/She is a good person.",
     "audio": "7096b84ecb94"
+   }
+  ],
+  "grammar": [
+   {
+    "title": {
+     "fr": "Les pronoms compléments directs",
+     "vi": "Đại từ bổ ngữ trực tiếp",
+     "en": "Direct object pronouns"
+    },
+    "vi": [
+     "Thay danh từ không có giới từ: me, te, le, la, l', nous, vous, les.",
+     "Đứng trước động từ.",
+     "Phủ định: Je ne le connais pas."
+    ],
+    "en": [
+     "They replace a noun with no preposition: me, te, le, la, l', nous, vous, les.",
+     "They go before the verb.",
+     "Negative: Je ne le connais pas."
+    ],
+    "examples": [
+     {
+      "fr": "Marc ? Je le connais bien.",
+      "vi": "Marc à? Tôi biết rõ anh ấy.",
+      "en": "Marc? I know him well."
+     },
+     {
+      "fr": "Je l'invite samedi.",
+      "vi": "Thứ bảy tôi mời anh ấy (cô ấy).",
+      "en": "I'm inviting him or her on Saturday."
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Savoir ou connaître ?",
+     "vi": "Savoir hay connaître?",
+     "en": "Savoir or connaître?"
+    },
+    "vi": [
+     "connaître + danh từ: quen người, biết nơi chốn.",
+     "savoir + nguyên mẫu, que, si, où: biết một điều, biết làm gì."
+    ],
+    "en": [
+     "connaître + noun: to know a person or place.",
+     "savoir + infinitive, que, si, où: to know a fact or how to do something."
+    ],
+    "examples": [
+     {
+      "fr": "Je connais Hanoï.",
+      "vi": "Tôi biết Hà Nội.",
+      "en": "I know Hanoi."
+     },
+     {
+      "fr": "Je ne sais pas où il habite.",
+      "vi": "Tôi không biết anh ấy ở đâu.",
+      "en": "I don't know where he lives."
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Les négations",
+     "vi": "Các cách phủ định",
+     "en": "Negatives"
+    },
+    "vi": [
+     "ne... plus: không còn.",
+     "ne... rien: không gì.",
+     "ne... personne: không ai.",
+     "ne... jamais: không bao giờ.",
+     "Không dùng pas cùng lúc."
+    ],
+    "en": [
+     "ne... plus: no longer.",
+     "ne... rien: nothing.",
+     "ne... personne: nobody.",
+     "ne... jamais: never.",
+     "Do not add pas."
+    ],
+    "examples": [
+     {
+      "fr": "Il ne fume plus.",
+      "vi": "Anh ấy không hút thuốc nữa.",
+      "en": "He doesn't smoke any more."
+     },
+     {
+      "fr": "Je ne connais personne ici.",
+      "vi": "Tôi không quen ai ở đây.",
+      "en": "I don't know anyone here."
+     }
+    ]
    }
   ],
   "wordGroups": [
@@ -17066,6 +18150,84 @@
     "vi": "Tôi sẽ để lại tin nhắn cho bạn.",
     "en": "I'll leave you a message.",
     "audio": "848adfca8fb2"
+   }
+  ],
+  "grammar": [
+   {
+    "title": {
+     "fr": "Le futur simple",
+     "vi": "Tương lai đơn",
+     "en": "The simple future"
+    },
+    "vi": [
+     "Nguyên mẫu + ai, as, a, ons, ez, ont (bỏ e cuối của đuôi -re).",
+     "Bất quy tắc: être → ser-, avoir → aur-, aller → ir-, faire → fer-, pouvoir → pourr-, venir → viendr-, voir → verr-."
+    ],
+    "en": [
+     "Infinitive + ai, as, a, ons, ez, ont (drop the final e of -re verbs).",
+     "Irregular: être → ser-, avoir → aur-, aller → ir-, faire → fer-, pouvoir → pourr-, venir → viendr-, voir → verr-."
+    ],
+    "examples": [
+     {
+      "fr": "Demain, nous irons à la mer.",
+      "vi": "Mai chúng tôi sẽ ra biển.",
+      "en": "Tomorrow we'll go to the sea."
+     },
+     {
+      "fr": "Tu seras fatigué.",
+      "vi": "Bạn sẽ mệt.",
+      "en": "You'll be tired."
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Si et quand avec le futur",
+     "vi": "Si và quand với tương lai",
+     "en": "Si and quand with the future"
+    },
+    "vi": [
+     "si + présent, mệnh đề chính ở futur.",
+     "quand + futur, mệnh đề chính cũng ở futur."
+    ],
+    "en": [
+     "si + present, main clause in the future.",
+     "quand + future, main clause also in the future."
+    ],
+    "examples": [
+     {
+      "fr": "S'il fait beau, on sortira.",
+      "vi": "Nếu trời đẹp mình sẽ đi chơi.",
+      "en": "If the weather's nice, we'll go out."
+     },
+     {
+      "fr": "Quand tu arriveras, tu m'appelleras.",
+      "vi": "Khi nào đến thì gọi mình.",
+      "en": "When you arrive, call me."
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Jouer à, faire de",
+     "vi": "Jouer à, faire de",
+     "en": "Jouer à, faire de"
+    },
+    "vi": [
+     "jouer à + trò chơi hoặc môn có bóng: au tennis.",
+     "faire de + mọi môn thể thao: du vélo, de la natation, de l'escalade."
+    ],
+    "en": [
+     "jouer à + games and ball sports: au tennis.",
+     "faire de + any sport: du vélo, de la natation, de l'escalade."
+    ],
+    "examples": [
+     {
+      "fr": "Il joue au foot et il fait du ski.",
+      "vi": "Anh ấy chơi bóng đá và trượt tuyết.",
+      "en": "He plays football and he skis."
+     }
+    ]
    }
   ],
   "wordGroups": [
@@ -18330,6 +19492,61 @@
     "audio": "29f64c805c94"
    }
   ],
+  "grammar": [
+   {
+    "title": {
+     "fr": "Depuis, il y a, dans, pendant, en",
+     "vi": "Depuis, il y a, dans, pendant, en",
+     "en": "Depuis, il y a, dans, pendant, en"
+    },
+    "vi": [
+     "depuis + hiện tại: từ khi nào, vẫn đang tiếp.",
+     "il y a + quá khứ: cách đây.",
+     "dans + tương lai: sau bao lâu nữa.",
+     "pendant: trong suốt.",
+     "en: mất bao lâu để làm xong."
+    ],
+    "en": [
+     "depuis + present: since or for, still going on.",
+     "il y a + past: ago.",
+     "dans + future: in, from now.",
+     "pendant: for, during.",
+     "en: the time needed."
+    ],
+    "examples": [
+     {
+      "fr": "Je travaille ici depuis deux ans.",
+      "vi": "Tôi làm ở đây hai năm rồi.",
+      "en": "I've worked here for two years."
+     },
+     {
+      "fr": "Il est parti il y a une heure.",
+      "vi": "Anh ấy đi cách đây một tiếng.",
+      "en": "He left an hour ago."
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Avoir du mal à + infinitif",
+     "vi": "Khó làm gì",
+     "en": "Finding something hard"
+    },
+    "vi": [
+     "avoir du mal à + nguyên mẫu: thấy khó khi làm việc gì."
+    ],
+    "en": [
+     "avoir du mal à + infinitive: to find it hard to do something."
+    ],
+    "examples": [
+     {
+      "fr": "J'ai du mal à me lever le matin.",
+      "vi": "Tôi khó dậy buổi sáng.",
+      "en": "I find it hard to get up in the morning."
+     }
+    ]
+   }
+  ],
   "wordGroups": [
    {
     "title": {
@@ -19540,6 +20757,84 @@
     "audio": "f0ea961e112e"
    }
   ],
+  "grammar": [
+   {
+    "title": {
+     "fr": "Les pronoms en et y",
+     "vi": "Đại từ en và y",
+     "en": "The pronouns en and y"
+    },
+    "vi": [
+     "en thay de + vật hoặc một lượng: J'en veux deux.",
+     "y thay nơi chốn hoặc à + vật: J'y vais, j'y pense.",
+     "Đứng trước động từ."
+    ],
+    "en": [
+     "en replaces de + thing, or a quantity: J'en veux deux.",
+     "y replaces a place or à + thing: J'y vais, j'y pense.",
+     "They go before the verb."
+    ],
+    "examples": [
+     {
+      "fr": "Des clous ? J'en ai dix.",
+      "vi": "Đinh à? Tôi có mười cái.",
+      "en": "Nails? I have ten."
+     },
+     {
+      "fr": "Tu vas au magasin ? – Oui, j'y vais.",
+      "vi": "Bạn ra cửa hàng à? – Ừ, mình đi đây.",
+      "en": "Are you going to the shop? – Yes, I am."
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Les adjectifs démonstratifs",
+     "vi": "Tính từ chỉ định",
+     "en": "Demonstrative adjectives"
+    },
+    "vi": [
+     "ce + giống đực, cet + giống đực bắt đầu bằng nguyên âm, cette + giống cái, ces + số nhiều."
+    ],
+    "en": [
+     "ce + masculine, cet + masculine starting with a vowel, cette + feminine, ces + plural."
+    ],
+    "examples": [
+     {
+      "fr": "Cet outil est pratique.",
+      "vi": "Dụng cụ này tiện lợi.",
+      "en": "This tool is handy."
+     },
+     {
+      "fr": "Ces vis sont trop longues.",
+      "vi": "Những con vít này dài quá.",
+      "en": "These screws are too long."
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Arriver à + infinitif",
+     "vi": "Làm được việc gì",
+     "en": "Managing to do something"
+    },
+    "vi": [
+     "arriver à + nguyên mẫu: làm được.",
+     "ne pas arriver à: không làm nổi."
+    ],
+    "en": [
+     "arriver à + infinitive: to manage to.",
+     "ne pas arriver à: not to manage to."
+    ],
+    "examples": [
+     {
+      "fr": "Je n'arrive pas à ouvrir la boîte.",
+      "vi": "Tôi không mở được cái hộp.",
+      "en": "I can't get the box open."
+     }
+    ]
+   }
+  ],
   "wordGroups": [
    {
     "title": {
@@ -20639,6 +21934,85 @@
     "vi": "Ý bạn là...",
     "en": "You mean that...",
     "audio": "2c89e96d9bed"
+   }
+  ],
+  "grammar": [
+   {
+    "title": {
+     "fr": "Le comparatif",
+     "vi": "So sánh hơn kém",
+     "en": "Comparatives"
+    },
+    "vi": [
+     "plus, moins, aussi + tính từ hoặc trạng từ + que.",
+     "plus de, moins de, autant de + danh từ + que.",
+     "bon → meilleur, bien → mieux."
+    ],
+    "en": [
+     "plus, moins, aussi + adjective or adverb + que.",
+     "plus de, moins de, autant de + noun + que.",
+     "bon → meilleur, bien → mieux."
+    ],
+    "examples": [
+     {
+      "fr": "Il fait plus froid qu'hier.",
+      "vi": "Trời lạnh hơn hôm qua.",
+      "en": "It's colder than yesterday."
+     },
+     {
+      "fr": "Ce gâteau est meilleur.",
+      "vi": "Cái bánh này ngon hơn.",
+      "en": "This cake is better."
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "L'imparfait (1)",
+     "vi": "Quá khứ chưa hoàn thành (1)",
+     "en": "The imparfait (1)"
+    },
+    "vi": [
+     "Gốc của nous ở hiện tại + ais, ais, ait, ions, iez, aient.",
+     "être → ét-.",
+     "Dùng để tả thời tiết, bối cảnh, cảm giác trong quá khứ."
+    ],
+    "en": [
+     "The nous stem of the present + ais, ais, ait, ions, iez, aient.",
+     "être → ét-.",
+     "It describes weather, setting and feelings in the past."
+    ],
+    "examples": [
+     {
+      "fr": "Il faisait beau et la mer était calme.",
+      "vi": "Trời đẹp và biển lặng.",
+      "en": "The weather was nice and the sea was calm."
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Le temps qu'il fait",
+     "vi": "Nói về thời tiết",
+     "en": "Talking about the weather"
+    },
+    "vi": [
+     "il fait + tính từ: il fait chaud, froid, beau.",
+     "il y a + danh từ: il y a du vent, du soleil.",
+     "il pleut, il neige."
+    ],
+    "en": [
+     "il fait + adjective: il fait chaud, froid, beau.",
+     "il y a + noun: il y a du vent, du soleil.",
+     "il pleut, il neige."
+    ],
+    "examples": [
+     {
+      "fr": "Il pleut et il y a du vent.",
+      "vi": "Trời mưa và có gió.",
+      "en": "It's raining and it's windy."
+     }
+    ]
    }
   ],
   "wordGroups": [
@@ -21789,6 +23163,84 @@
     "vi": "Ê, chào! (thân mật)",
     "en": "Hi there!",
     "audio": "2dda5ef171ef"
+   }
+  ],
+  "grammar": [
+   {
+    "title": {
+     "fr": "Le passé récent",
+     "vi": "Quá khứ gần",
+     "en": "The recent past"
+    },
+    "vi": [
+     "venir de ở hiện tại + nguyên mẫu: vừa mới làm gì."
+    ],
+    "en": [
+     "Present of venir de + infinitive: to have just done something."
+    ],
+    "examples": [
+     {
+      "fr": "Je viens de finir mon mémoire.",
+      "vi": "Tôi vừa viết xong luận văn.",
+      "en": "I've just finished my dissertation."
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Les pronoms relatifs qui, que, où",
+     "vi": "Đại từ quan hệ qui, que, où",
+     "en": "Relative pronouns qui, que, où"
+    },
+    "vi": [
+     "qui là chủ ngữ của động từ sau.",
+     "que là bổ ngữ, sau nó có chủ ngữ khác.",
+     "où chỉ nơi chốn hoặc thời gian."
+    ],
+    "en": [
+     "qui is the subject of the next verb.",
+     "que is the object and is followed by another subject.",
+     "où is for a place or time."
+    ],
+    "examples": [
+     {
+      "fr": "C'est un cours qui me plaît.",
+      "vi": "Đó là môn học tôi thích.",
+      "en": "It's a class I like."
+     },
+     {
+      "fr": "C'est le livre que je lis.",
+      "vi": "Đây là cuốn sách tôi đang đọc.",
+      "en": "It's the book I'm reading."
+     },
+     {
+      "fr": "Voici la salle où j'étudie.",
+      "vi": "Đây là phòng tôi học.",
+      "en": "This is the room where I study."
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Donner son opinion",
+     "vi": "Nêu ý kiến",
+     "en": "Giving an opinion"
+    },
+    "vi": [
+     "je pense que, je crois que, je trouve que + indicatif.",
+     "à mon avis, pour moi đứng đầu câu."
+    ],
+    "en": [
+     "je pense que, je crois que, je trouve que + indicative.",
+     "à mon avis and pour moi start the sentence."
+    ],
+    "examples": [
+     {
+      "fr": "Je trouve que ce cours est utile.",
+      "vi": "Tôi thấy môn này có ích.",
+      "en": "I think this class is useful."
+     }
+    ]
    }
   ],
   "wordGroups": [
@@ -23018,6 +24470,82 @@
     "vi": "Điểm bất tiện là nó đắt.",
     "en": "The drawback is that it's expensive.",
     "audio": "24c22d685456"
+   }
+  ],
+  "grammar": [
+   {
+    "title": {
+     "fr": "L'imparfait (2)",
+     "vi": "Quá khứ chưa hoàn thành (2)",
+     "en": "The imparfait (2)"
+    },
+    "vi": [
+     "Kể thói quen trong quá khứ và so sánh xưa với nay: avant, autrefois + imparfait; maintenant + présent."
+    ],
+    "en": [
+     "For past habits and comparing then and now: avant, autrefois + imparfait; maintenant + present."
+    ],
+    "examples": [
+     {
+      "fr": "Avant, il y avait un cinéma ici.",
+      "vi": "Trước đây chỗ này có rạp chiếu phim.",
+      "en": "There used to be a cinema here."
+     },
+     {
+      "fr": "Quand j'étais petit, je jouais dehors.",
+      "vi": "Hồi nhỏ tôi chơi ngoài trời.",
+      "en": "When I was little, I played outside."
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Le passif",
+     "vi": "Bị động",
+     "en": "The passive"
+    },
+    "vi": [
+     "être + quá khứ phân từ, hợp với chủ ngữ.",
+     "Người làm đi sau par."
+    ],
+    "en": [
+     "être + past participle, which agrees with the subject.",
+     "The doer comes after par."
+    ],
+    "examples": [
+     {
+      "fr": "La tour a été construite en 1889.",
+      "vi": "Tòa tháp được xây năm 1889.",
+      "en": "The tower was built in 1889."
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "La phrase exclamative",
+     "vi": "Câu cảm thán",
+     "en": "Exclamations"
+    },
+    "vi": [
+     "quel, quelle, quels, quelles + danh từ, hợp giống và số.",
+     "que hoặc comme + câu."
+    ],
+    "en": [
+     "quel, quelle, quels, quelles + noun, with agreement.",
+     "que or comme + sentence."
+    ],
+    "examples": [
+     {
+      "fr": "Quelle belle ville !",
+      "vi": "Thành phố đẹp quá!",
+      "en": "What a beautiful town!"
+     },
+     {
+      "fr": "Comme c'est calme !",
+      "vi": "Yên tĩnh quá!",
+      "en": "How quiet it is!"
+     }
+    ]
    }
   ],
   "wordGroups": [

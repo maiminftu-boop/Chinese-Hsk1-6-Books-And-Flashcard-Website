@@ -1,11 +1,12 @@
-"""Turn vb1-*.txt into source-data/french/vite-et-bien-1.json.
+"""Turn the text files of each book into source-data/french/<book>.json.
 
-The dialogues, texts and questions are original. They follow the units, topics
-and word lists of the textbook. Grammar notes are left out on purpose.
+The dialogues, texts, grammar notes and questions are original. They follow the
+units, topics and word lists of the textbooks.
 
   # number|level|title|vi|en
   X phrase=vi=en                    useful phrases
-  N heading vi/en: word=vi=en; ...  words; *m or *f gives a hidden gender
+  N heading vi/en: word=vi=en; ...  words; *m or *f gives a hidden gender, *c none
+  P title=vi=en || vi || en || fr=vi=en | ...   grammar point with examples
   D title=vi=en                     dialogue, followed by "Name: text=vi=en"
   V statement=v|f                   true or false about the dialogues
   M +extra | line=>reply            matching
@@ -20,7 +21,13 @@ import json, random, re, sys, unicodedata
 from pathlib import Path
 
 HERE = Path(__file__).parent
-OUT = HERE.parents[1] / "source-data" / "french" / "vite-et-bien-1.json"
+OUT = HERE.parents[1] / "source-data" / "french"
+# File name start: book, number of units, dialogues in a unit, page of a unit
+BOOKS = {
+    "vb1": ("vite-et-bien-1", 20, 3, lambda n: 10 + 8 * (n - 1)),
+    "edito-b1": ("edito-b1", 12, 2, lambda n: 11 + [0, 14, 30, 44, 60, 74, 90, 104, 120, 134, 150, 164][n - 1]),
+    "edito-b2": ("edito-b2", 12, 2, lambda n: 11 + [0, 14, 30, 44, 60, 74, 90, 104, 120, 134, 150, 164][n - 1]),
+}
 NAMES = dict(V="true-false", M="match", A="pairs", W="word-bank", G="write-form",
              C="choose", R="comprehension", O="order")
 
@@ -103,58 +110,109 @@ def exercise(kind, body, rng):
     return dict(kind=NAMES[kind], **extra, items=items)
 
 
-lessons, seen, repeated = [], {}, []
-lines = [l for f in sorted(HERE.glob("vb1-*.txt")) for l in f.read_text("utf8").split("\n") if l.strip()]
-for line in lines:
-    if line[0] == "#":
-        number, level, fr, vi, en = line[1:].split("|")
-        lesson = dict(number=int(number), level=level, title=dict(fr=fr, vi=vi, en=en), bookPage=10 + 8 * (int(number) - 1),
-                      phrases=[], wordGroups=[], dialogues=[], exercises=[])
-        lessons.append(lesson)
-        rng = random.Random(f"vb1-{number}")
-        continue
-    kind, body = line[0], line[2:]
-    if line[1] != " " or kind not in "XNDVMAWGCRO":
-        name, text = line.split(": ", 1)
-        lesson["dialogues"][-1]["lines"].append(dict(speaker=name, **three(text)))
-    elif kind == "X":
-        lesson["phrases"].append(three(body))
-    elif kind == "N":
-        heading, words = body.split(": ", 1)
-        vi, en = heading.split("/")
-        group = dict(title=dict(vi=vi, en=en), words=[])
-        for entry in words.split("; "):
-            word = three(entry)
-            gender = re.search(r"\*([mf])$", word["fr"])
-            word["fr"] = re.sub(r"\*[mf]$", "", word["fr"])
-            start = re.match(r"(le|la|un|une)\s", word["fr"])
-            if gender:
-                word["gender"] = gender.group(1)
-            elif start and start.group(1) in ("le", "la"):
-                word["gender"] = "m" if start.group(1) == "le" else "f"
-            assert "gender" in word or not re.match(r"(l'|les\s)", word["fr"]), word
-            word["id"] = slug(word["fr"])
-            if word["id"] in seen:
-                repeated.append(f"{word['fr']} ({seen[word['id']]}, {number})")
-                continue
-            seen[word["id"]] = number
-            group["words"].append(word)
-        if group["words"]:
-            lesson["wordGroups"].append(group)
-    elif kind == "D":
-        lesson["dialogues"].append(dict(title=three(body), lines=[]))
-    else:
-        lesson["exercises"].append(exercise(kind, body, rng))
+def grammar(body):
+    title, vi, en, examples = body.split(" || ")
+    # One sentence on each line. "ne... pas" is not the end of a sentence.
+    lines = lambda text: re.split(r"(?<=[^.]\.) ", text)
+    return dict(title=three(title), vi=lines(vi), en=lines(en), examples=[three(e) for e in examples.split(" | ")])
 
-assert [l["number"] for l in lessons] == list(range(1, 21))
-for l in lessons:
-    assert len(l["dialogues"]) == 3 and len(l["exercises"]) == 8, l["number"]
-# Run audio.py after this, or the lessons lose their recordings.
-OUT.parent.mkdir(parents=True, exist_ok=True)
-OUT.write_text(json.dumps(lessons, ensure_ascii=False, indent=1) + "\n", "utf8")
-count = lambda f: sum(f(l) for l in lessons)
-print("words", count(lambda l: sum(len(g["words"]) for g in l["wordGroups"])), "phrases", count(lambda l: len(l["phrases"])),
-      "dialogues", count(lambda l: len(l["dialogues"])), "lines", count(lambda l: sum(len(d["lines"]) for d in l["dialogues"])),
-      "questions", count(lambda l: sum(len(e["items"]) for e in l["exercises"])))
-if repeated:
-    print("already taught, kept once:", "; ".join(repeated), file=sys.stderr)
+
+def read_word(entry):
+    word = three(entry)
+    gender = re.search(r"\*([mfc])$", word["fr"])
+    word["fr"] = re.sub(r"\*[mfc]$", "", word["fr"])
+    start = re.match(r"(le|la|un|une)\s", word["fr"])
+    if gender:
+        if gender.group(1) != "c":
+            word["gender"] = gender.group(1)
+    elif start and start.group(1) in ("le", "la") and not re.search(r"^le .*, la ", word["fr"]):
+        word["gender"] = "m" if start.group(1) == "le" else "f"
+    assert gender or "gender" in word or not re.match(r"(l'|les\s|une?\s)(?!.*, une )", word["fr"]), word
+    word["id"] = slug(word["fr"])
+    return word
+
+
+def build(prefix):
+    book, units, dialogues, page = BOOKS[prefix]
+    path = OUT / f"{book}.json"
+    # audio.py stores the name of each recording in the lessons. Keep them.
+    old = json.loads(path.read_text("utf8")) if path.exists() else []
+    word_audio = {w["fr"]: w["audio"] for l in old for g in l["wordGroups"] for w in g["words"] if "audio" in w}
+    line_audio = {x["fr"]: x["audio"] for l in old for x in l["phrases"] + [x for d in l["dialogues"] for x in d["lines"]] if "audio" in x}
+    lessons, seen, repeated, rng = [], {}, [], None
+    files = sorted(HERE.glob(f"{prefix}-?.txt"))
+    for line in [l for f in files for l in f.read_text("utf8").split("\n") if l.strip()]:
+        try:
+            if line[0] == "#":
+                number, level, fr, vi, en = line[1:].split("|")
+                lesson = dict(number=int(number), level=level, title=dict(fr=fr, vi=vi, en=en), bookPage=page(int(number)),
+                              phrases=[], grammar=[], wordGroups=[], dialogues=[], exercises=[])
+                lessons.append(lesson)
+                rng = random.Random(f"{prefix}-{number}")
+                continue
+            kind, body = line[0], line[2:]
+            if line[1] != " " or kind not in "XNPDVMAWGCRO":
+                name, text = line.split(": ", 1)
+                entry = dict(speaker=name, **three(text))
+                if entry["fr"] in line_audio:
+                    entry["audio"] = line_audio[entry["fr"]]
+                lesson["dialogues"][-1]["lines"].append(entry)
+            elif kind == "X":
+                entry = three(body)
+                if entry["fr"] in line_audio:
+                    entry["audio"] = line_audio[entry["fr"]]
+                lesson["phrases"].append(entry)
+            elif kind == "P":
+                lesson["grammar"].append(grammar(body))
+            elif kind == "N":
+                heading, words = body.split(": ", 1)
+                vi, en = heading.split("/")
+                group = dict(title=dict(vi=vi, en=en), words=[])
+                for text in words.split("; "):
+                    word = read_word(text)
+                    if word["id"] in seen:
+                        repeated.append(f"{word['fr']} ({seen[word['id']]}, {number})")
+                        continue
+                    seen[word["id"]] = number
+                    if word["fr"] in word_audio:
+                        word["audio"] = word_audio[word["fr"]]
+                    group["words"].append(word)
+                if group["words"]:
+                    lesson["wordGroups"].append(group)
+            elif kind == "D":
+                lesson["dialogues"].append(dict(title=three(body), lines=[]))
+            else:
+                section = exercise(kind, body, rng)
+                same = [e for e in lesson["exercises"] if e["kind"] == section["kind"]]
+                if same:  # a second text joins the first reading section
+                    for item in section["items"]:
+                        item["id"] = f"{section['kind']}-{len(same[0]['items']) + 1}"
+                        same[0]["items"].append(item)
+                else:
+                    lesson["exercises"].append(section)
+        except Exception:
+            print("in unit", len(lessons), line[:200], file=sys.stderr)
+            raise
+    # The grammar of a book that was written earlier is in a file of its own.
+    notes = HERE / f"{prefix}-grammar.txt"
+    if notes.exists():
+        for line in notes.read_text("utf8").split("\n"):
+            if line.startswith("#"):
+                lesson = lessons[int(line[1:]) - 1]
+            elif line.strip():
+                lesson["grammar"].append(grammar(line[2:]))
+    assert [l["number"] for l in lessons] == list(range(1, units + 1))
+    for l in lessons:
+        assert len(l["dialogues"]) == dialogues and len(l["exercises"]) >= 8 and l["grammar"], l["number"]
+    path.write_text(json.dumps(lessons, ensure_ascii=False, indent=1) + "\n", "utf8")
+    count = lambda f: sum(f(l) for l in lessons)
+    print(book, "words", count(lambda l: sum(len(g["words"]) for g in l["wordGroups"])), "phrases", count(lambda l: len(l["phrases"])),
+          "grammar", count(lambda l: len(l["grammar"])), "lines", count(lambda l: sum(len(d["lines"]) for d in l["dialogues"])),
+          "questions", count(lambda l: sum(len(e["items"]) for e in l["exercises"])),
+          "without audio", sum("audio" not in w for l in lessons for g in l["wordGroups"] for w in g["words"]))
+    if repeated:
+        print("already taught, kept once:", "; ".join(repeated), file=sys.stderr)
+
+
+for name in sys.argv[1:] or BOOKS:
+    build(name)
