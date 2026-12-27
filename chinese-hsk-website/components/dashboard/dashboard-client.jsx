@@ -274,8 +274,12 @@ export default function DashboardClient({ summaries, levelWords = [] }) {
             <p className="mt-3 text-sm font-semibold leading-7 text-slate-600">
               {tr("completedUnits")}: {progress.completedUnits.length}.{" "}
               {tr("completedConversations")}:{" "}
-              {progress.completedConversations.length}. {tr("reviews")}:{" "}
-              {progress.reviewHistory.length}.
+              {
+                progress.completedConversations.filter(
+                  (id) => !id.startsWith("fr-"),
+                ).length
+              }
+              . {tr("reviews")}: {progress.reviewHistory.length}.
             </p>
           </Card>
           <Card>

@@ -1,0 +1,328 @@
+#1|A1|Au café|Ở quán cà phê|At the café
+X Je voudrais un café, s'il vous plaît.=Cho tôi một cà phê ạ.=I would like a coffee, please.
+X Et comme boisson ?=Còn đồ uống thì sao ạ?=And to drink?
+X Voilà !=Của anh/chị đây!=Here you are!
+X Bien sûr !=Tất nhiên rồi!=Of course!
+X D'accord !=Đồng ý!=All right!
+X Très bien !=Rất tốt!=Very good!
+X Quelle horreur !=Kinh quá!=How awful!
+N Các bữa ăn/Meals: le repas=bữa ăn=meal; le petit-déjeuner=bữa sáng=breakfast; le déjeuner=bữa trưa=lunch; le dîner=bữa tối=dinner; le plat du jour=món trong ngày=dish of the day; la formule=suất ăn trọn gói=set menu
+N Trên bàn ăn/On the table: la table=cái bàn=table; l'assiette*f=cái đĩa=plate; le verre=cái ly=glass; le couteau=con dao=knife; la fourchette=cái nĩa=fork; la cuiller=cái thìa=spoon; le plat=món ăn, đĩa lớn=dish; la carafe=bình nước=carafe; la bouteille=cái chai=bottle
+N Người và thực đơn/People and menu: le serveur=nam phục vụ=waiter; la serveuse=nữ phục vụ=waitress; le client=khách (nam)=customer (man); la cliente=khách (nữ)=customer (woman); la carte=thực đơn=menu card; le menu=thực đơn theo suất=set menu list
+N Đồ uống/Drinks: la boisson=đồ uống=drink; l'eau*f=nước=water; l'eau plate*f=nước không ga=still water; l'eau gazeuse*f=nước có ga=sparkling water; le café=cà phê=coffee; le café crème=cà phê sữa=coffee with milk; le thé=trà=tea; le chocolat chaud=sô-cô-la nóng=hot chocolate; le jus de pomme=nước ép táo=apple juice; l'orange pressée*f=nước cam vắt=fresh orange juice; le citron pressé=nước chanh=fresh lemon juice; la bière=bia=beer; le vin rouge=rượu vang đỏ=red wine; le vin blanc=rượu vang trắng=white wine; le vin rosé=rượu vang hồng=rosé wine; le champagne=sâm panh=champagne
+N Món ăn/Food: le pain=bánh mì=bread; la tartine=lát bánh mì phết bơ=slice of bread and butter; le beurre=bơ=butter; le croissant=bánh sừng bò=croissant; le sandwich=bánh mì kẹp=sandwich; le jambon=giăm bông=ham; le fromage=phô mai=cheese; l'omelette*f=trứng tráng=omelette; la salade=xa lát=salad; les crudités*f=rau sống trộn=raw vegetables; les légumes*m=rau củ=vegetables; les haricots verts*m=đậu que=green beans; les frites*f=khoai tây chiên=chips; le riz=cơm, gạo=rice; le saumon=cá hồi=salmon; la truite=cá hồi nước ngọt=trout; le lapin=thịt thỏ=rabbit; la moutarde=mù tạt=mustard; la viande=thịt=meat; le poisson=cá=fish
+N Tráng miệng/Desserts: le dessert=món tráng miệng=dessert; la tarte aux pommes=bánh táo=apple tart; le gâteau au chocolat=bánh sô-cô-la=chocolate cake; la mousse au chocolat=mút sô-cô-la=chocolate mousse; la glace à la vanille=kem va-ni=vanilla ice cream; la crème brûlée=kem trứng cháy=crème brûlée; la salade de fruits=trái cây trộn=fruit salad; la fraise=dâu tây=strawberry; la banane=chuối=banana; la poire=quả lê=pear; la chantilly=kem tươi đánh bông=whipped cream
+N Tính từ/Adjectives: chaud, chaude=nóng=hot; froid, froide=lạnh=cold; grillé, grillée=nướng=grilled; cuit, cuite=chín, đã nấu=cooked; cru, crue=sống=raw; végétarien, végétarienne=ăn chay=vegetarian
+N Số từ 0 đến 20/Numbers 0 to 20: zéro=0=0; un, une=1=1; deux=2=2; trois=3=3; quatre=4=4; cinq=5=5; six=6=6; sept=7=7; huit=8=8; neuf=9=9; dix=10=10; onze=11=11; douze=12=12; treize=13=13; quatorze=14=14; quinze=15=15; seize=16=16; dix-sept=17=17; dix-huit=18=18; dix-neuf=19=19; vingt=20=20
+N Từ khác trong bài/More words: mademoiselle=cô (chưa chồng)=Miss; la politesse=phép lịch sự=politeness; la culture=văn hóa=culture; l'eau minérale*f=nước khoáng=mineral water
+D Deux amis au comptoir=Hai người bạn ở quầy=Two friends at the counter
+Le serveur: Bonjour ! Qu'est-ce que vous prenez ?=Xin chào! Hai bạn dùng gì ạ?=Hello! What would you like?
+Linh: Bonjour, monsieur. Je voudrais un thé, s'il vous plaît.=Chào anh. Cho tôi một trà ạ.=Hello. I would like a tea, please.
+Marc: Et pour moi, un café et une tarte aux pommes.=Còn tôi, một cà phê và một bánh táo.=And for me, a coffee and an apple tart.
+Le serveur: Nous n'avons pas de tarte aujourd'hui. Il y a un gâteau au chocolat.=Hôm nay quán không có bánh táo. Có bánh sô-cô-la ạ.=We don't have any tart today. There is a chocolate cake.
+Marc: Très bien ! Un gâteau au chocolat, alors.=Tốt quá! Vậy cho tôi bánh sô-cô-la.=Very good! A chocolate cake, then.
+Linh: Et deux fourchettes, s'il vous plaît !=Và hai cái nĩa ạ!=And two forks, please!
+D Le déjeuner de madame Perrin=Bữa trưa của bà Perrin=Mrs Perrin's lunch
+La serveuse: Bonjour, madame. Voici la carte.=Chào bà. Thực đơn đây ạ.=Hello, madam. Here is the menu.
+Mme Perrin: Merci. Vous avez un plat du jour ?=Cảm ơn. Quán có món trong ngày không?=Thank you. Do you have a dish of the day?
+La serveuse: Oui, une truite grillée avec du riz.=Có ạ, cá hồi nướng với cơm.=Yes, a grilled trout with rice.
+Mme Perrin: Je voudrais la truite, mais avec des haricots verts.=Tôi muốn món cá, nhưng ăn với đậu que.=I would like the trout, but with green beans.
+La serveuse: Bien sûr, madame. Et comme boisson ?=Tất nhiên ạ. Còn đồ uống thì sao ạ?=Of course, madam. And to drink?
+Mme Perrin: Une carafe d'eau et un petit verre de vin blanc.=Một bình nước và một ly nhỏ vang trắng.=A carafe of water and a small glass of white wine.
+D Hugo n'aime rien !=Hugo chẳng thích gì!=Hugo likes nothing!
+Sophie: Hugo, il y a une omelette au fromage.=Hugo, có trứng tráng phô mai này.=Hugo, there is a cheese omelette.
+Hugo: Avec du fromage ? Quelle horreur !=Có phô mai á? Kinh quá!=With cheese? How awful!
+Sophie: Alors, un sandwich au jambon ?=Vậy bánh mì giăm bông nhé?=A ham sandwich, then?
+Hugo: Non, je n'ai pas faim.=Không, con không đói.=No, I'm not hungry.
+Sophie: Ah bon ? Tu n'as pas faim ? Monsieur, juste un café pour moi, s'il vous plaît.=Vậy à? Con không đói? Anh ơi, cho tôi một cà phê thôi.=Really? You're not hungry? Just a coffee for me, please.
+Hugo: Maman... il y a de la glace à la fraise ?=Mẹ ơi... có kem dâu không ạ?=Mum... is there any strawberry ice cream?
+V Linh voudrait un café.=f|Il n'y a pas de tarte aujourd'hui.=v|Madame Perrin voudrait du riz.=f|Madame Perrin voudrait du vin blanc.=v|Hugo voudrait une glace.=v
+M +Vingt euros.|Bonjour, vous avez une table libre ?=>Oui, là-bas, madame.|Et comme boisson ?=>Une eau gazeuse, s'il vous plaît.|Un thé, s'il vous plaît.=>Voilà votre thé !|Vous avez du poisson ?=>Oui, nous avons un saumon grillé.|Le lapin est à la moutarde.=>Quelle horreur ! Je suis végétarien.
+A +à la fraise|une carafe=>d'eau|une tarte=>aux pommes|un jus=>de poire|une tranche=>de pain|un sandwich=>au jambon
+W +froid|Le matin, je prends un (petit-déjeuner).|Il y a un couteau, une cuiller et une (fourchette).|Je suis (végétarienne) : pas de viande !|Comme (dessert), je voudrais une mousse au chocolat.|Le (serveur) a la carte.|Un croissant avec du (beurre), s'il vous plaît.
+G Nous (avoir:avons) une table libre.|Tu (avoir:as) faim ?|Les clients (avoir:ont) la carte.|Je n'(avoir:ai) pas de fourchette.|Vous (avoir:avez) un plat du jour ?|Il y (avoir:a) des croissants.
+C Je voudrais [une/un/des] omelette.|Il n'y a pas [de/des/les] frites.|Une salade [verte/vert/verts], s'il vous plaît.|Un verre [d'/de/des]eau.|Des légumes [cuits/cuite/cuit].
+R Le café Bleu est un petit café à Lyon. Le matin, il y a une formule à huit euros : une boisson chaude, une orange pressée et un croissant. À midi, il y a un plat du jour à quatorze euros. Le café n'a pas de menu le soir.||Le petit-déjeuner coûte :|huit euros|quatorze euros|dix-huit euros||À midi, il y a :|un plat du jour|une formule avec un croissant|un menu à huit euros
+O Je/voudrais/une/salade/verte.|Nous/n'avons/pas/de/poisson.|Il y a/un/gâteau/au/chocolat.
+#2|A1|Au téléphone|Qua điện thoại|On the phone
+X Allô, c'est Marc !=A lô, Marc đây!=Hello, it's Marc!
+X Est-ce que Sophie est là ?=Có Sophie ở đó không ạ?=Is Sophie there?
+X Je voudrais un rendez-vous avec le docteur.=Tôi muốn đặt hẹn với bác sĩ.=I would like an appointment with the doctor.
+X Ne quittez pas !=Xin giữ máy!=Hold the line!
+X Un instant, s'il vous plaît.=Xin chờ một lát.=One moment, please.
+X C'est urgent !=Gấp lắm!=It's urgent!
+X C'est noté !=Tôi ghi lại rồi!=I've made a note!
+X Je suis désolé(e).=Tôi rất tiếc.=I am sorry.
+X Ce n'est pas grave !=Không sao đâu!=It doesn't matter!
+X Je vous en prie !=Không có gì ạ!=You're welcome!
+N Các ngày trong tuần/Days of the week: la semaine=tuần=week; le jour=ngày=day; lundi=thứ hai=Monday; mardi=thứ ba=Tuesday; mercredi=thứ tư=Wednesday; jeudi=thứ năm=Thursday; vendredi=thứ sáu=Friday; samedi=thứ bảy=Saturday; dimanche=chủ nhật=Sunday; le week-end=cuối tuần=weekend; aujourd'hui=hôm nay=today; demain=ngày mai=tomorrow; hier=hôm qua=yesterday
+N Giờ giấc/Time: l'heure*f=giờ=hour, time; le matin=buổi sáng=morning; midi=12 giờ trưa=noon; l'après-midi*m=buổi chiều=afternoon; le soir=buổi tối=evening; minuit=nửa đêm=midnight; et quart=mười lăm phút, một khắc=quarter past; et demie=rưỡi=half past; moins le quart=kém mười lăm=quarter to
+N Ở văn phòng/At the office: le bureau=văn phòng, bàn làm việc=office, desk; le travail=công việc=work; le collègue=đồng nghiệp=colleague; la réunion=cuộc họp=meeting; le rendez-vous=cuộc hẹn=appointment; le problème=vấn đề=problem; être là=có mặt=to be in; être en déplacement=đi công tác=to be away on business; être en réunion=đang họp=to be in a meeting; être en retard=trễ=to be late; être en avance=đến sớm=to be early; être en vacances=đang nghỉ=to be on holiday; être en voyage=đang đi xa=to be travelling; libre=rảnh=free; occupé, occupée=bận=busy; important, importante=quan trọng=important
+N Điện thoại/Telephone: le téléphone=điện thoại=telephone; le numéro de téléphone=số điện thoại=phone number; le portable=điện thoại di động=mobile phone; l'adresse*f=địa chỉ=address; réserver=đặt trước=to book; la réservation=việc đặt trước=booking; le taxi=taxi=taxi; l'aéroport*m=sân bay=airport; le vol=chuyến bay=flight; le cabinet médical=phòng khám=doctor's surgery; la secrétaire=thư ký=secretary; le docteur=bác sĩ=doctor
+N Lịch sự/Politeness: Salut !=Chào! (thân mật)=Hi! / Bye!; Bonjour !=Xin chào!=Hello!; Bonsoir !=Chào buổi tối!=Good evening!; Au revoir !=Tạm biệt!=Goodbye!; Merci !=Cảm ơn!=Thank you!; Pardon !=Xin lỗi!=Sorry!; Excusez-moi !=Xin lỗi! (lịch sự)=Excuse me! (polite); Excuse-moi !=Xin lỗi! (thân mật)=Excuse me! (informal); s'il te plaît=làm ơn (thân mật)=please (informal); s'il vous plaît=làm ơn (lịch sự)=please (polite)
+N Số từ 21 đến 100/Numbers 21 to 100: vingt et un=21=21; trente=30=30; quarante=40=40; cinquante=50=50; soixante=60=60; soixante-dix=70=70; soixante et onze=71=71; quatre-vingts=80=80; quatre-vingt-un=81=81; quatre-vingt-dix=90=90; quatre-vingt-onze=91=91; cent=100=100
+N Từ khác trong bài/More words: commencer=bắt đầu=to begin; finir=kết thúc=to finish; exact, exacte=chính xác=exact
+D Un coup de téléphone chez Sophie=Một cuộc gọi đến nhà Sophie=A phone call to Sophie's
+Hugo: Allô ?=A lô?=Hello?
+Linh: Bonjour, Hugo, c'est Linh. Ta maman est là ?=Chào Hugo, cô Linh đây. Mẹ cháu có nhà không?=Hello, Hugo, it's Linh. Is your mum there?
+Hugo: Oui, mais elle est occupée. Un instant ! Maman, c'est pour toi !=Có ạ, nhưng mẹ cháu đang bận. Cô chờ chút! Mẹ ơi, có người gọi mẹ!=Yes, but she is busy. One moment! Mum, it's for you!
+Sophie: Allô, Linh ? Excuse-moi, je suis dans la cuisine.=A lô, Linh à? Xin lỗi, mình đang ở trong bếp.=Hello, Linh? Sorry, I'm in the kitchen.
+Linh: Ce n'est pas grave. Tu es libre dimanche, à midi ?=Không sao. Trưa chủ nhật bạn rảnh không?=That's all right. Are you free on Sunday at noon?
+Sophie: Dimanche ? Oui, c'est parfait !=Chủ nhật à? Có, tuyệt quá!=Sunday? Yes, that's perfect!
+D Le directeur est très occupé=Giám đốc rất bận=The director is very busy
+La secrétaire: Entreprise Morel, bonjour !=Công ty Morel xin nghe!=Morel company, good morning!
+Marc: Bonjour, madame. Je voudrais parler à monsieur Morel, s'il vous plaît.=Chào chị. Tôi muốn nói chuyện với ông Morel ạ.=Good morning. I would like to speak to Mr Morel, please.
+La secrétaire: Je suis désolée, il est en déplacement aujourd'hui.=Rất tiếc, hôm nay ông ấy đi công tác.=I'm sorry, he is away on business today.
+Marc: Et demain matin ?=Còn sáng mai thì sao ạ?=And tomorrow morning?
+La secrétaire: Demain matin, il est en réunion de neuf heures à onze heures et demie.=Sáng mai ông ấy họp từ 9 giờ đến 11 giờ rưỡi.=Tomorrow morning he is in a meeting from nine to half past eleven.
+Marc: Alors, à midi moins le quart ?=Vậy 12 giờ kém 15 được không?=A quarter to twelve, then?
+La secrétaire: D'accord. C'est noté, monsieur. Au revoir !=Được ạ. Tôi ghi lại rồi. Tạm biệt anh!=All right. I've made a note. Goodbye!
+D Chez le dentiste=Ở phòng khám nha khoa=At the dentist's
+Mme Perrin: Allô, bonjour. Je voudrais un rendez-vous, c'est urgent !=A lô, chào cô. Tôi muốn đặt hẹn, gấp lắm!=Hello. I would like an appointment, it's urgent!
+La secrétaire: J'ai une possibilité jeudi à seize heures.=Thứ năm lúc 16 giờ còn chỗ ạ.=I have a slot on Thursday at four p.m.
+Mme Perrin: Pardon ? À six heures ?=Gì cơ? Lúc 6 giờ à?=Sorry? At six?
+La secrétaire: Non, madame, à seize heures ! À quatre heures de l'après-midi.=Không ạ, 16 giờ! 4 giờ chiều ạ.=No, madam, sixteen hundred! Four in the afternoon.
+Mme Perrin: Ah, très bien. Je suis madame Perrin : p, e, deux r, i, n.=À, tốt rồi. Tôi là bà Perrin: p, e, hai r, i, n.=Ah, very good. I am Mrs Perrin: p, e, double r, i, n.
+La secrétaire: Quel est votre numéro de téléphone ?=Số điện thoại của bà là gì ạ?=What is your phone number?
+Mme Perrin: C'est le zéro quatre, soixante-douze, trente, quinze, quatre-vingts.=Là 04 72 30 15 80.=It's 04 72 30 15 80.
+V Sophie est libre dimanche.=v|Monsieur Morel est au bureau aujourd'hui.=f|La réunion est de neuf heures à onze heures et demie.=v|Le rendez-vous de madame Perrin est à six heures.=f|Le rendez-vous est jeudi.=v
+M +Il est dix heures.|Allô, je voudrais parler à Sophie.=>Un instant, ne quittez pas !|Je suis en retard, excuse-moi !=>Ce n'est pas grave.|Quel est votre numéro ?=>C'est le 06 12 40 33 71.|Tu es libre vendredi ?=>Non, vendredi, je suis en voyage.|Merci, madame !=>Je vous en prie !
+A +le dimanche|7 h 30=>sept heures et demie|12 h 00=>midi|6 h 45=>sept heures moins le quart|0 h 00=>minuit|9 h 15=>neuf heures et quart
+W +vacances|Aujourd'hui, c'est lundi. (Demain), c'est mardi.|Samedi et dimanche, c'est le (week-end).|Il est 14 h 15, la réunion est à 14 h : Marc est en (retard).|Je voudrais (réserver) un taxi pour l'aéroport.|Le directeur n'est pas libre, il est (occupé).|Quelle est votre (adresse) ? – 12, rue Pasteur.
+G Je (être:suis) en réunion.|Vous (être:êtes) monsieur... ?|Nous (être:sommes) samedi.|Tu n'(être:es) pas libre demain ?|Sophie et Marc (être:sont) en vacances.|Il (être:est) midi.
+C Je voudrais [réserver/réserve/réservez] une table.|Il est huit heures et [quart/le quart/quarts].|[Quelle/Quel/Quels] heure est-il ?|Je suis en rendez-vous [de/à/le] deux heures à trois heures.|Excusez-moi, monsieur ! – Je [vous/te/tu] en prie !
+R Message de Marc : « Salut, Linh ! Je suis désolé, je ne suis pas libre mercredi, je suis à Paris avec un client. Mais jeudi soir, c'est possible ! Il y a un bon petit restaurant rue Victor-Hugo. À vingt heures, ça va ? Mon portable est le 06 58 21 90 14. »||Mercredi, Marc est :|à Paris|au restaurant|en vacances||Le rendez-vous au restaurant est à :|huit heures du soir|midi|dix heures du soir
+O Il/est/en réunion/jusqu'à/midi.|Quel/est/votre/numéro/de téléphone ?|Je/voudrais/un rendez-vous/avec/le docteur.
+#3|A1|La vie quotidienne|Cuộc sống hằng ngày|Everyday life
+X Ça va ? – Oui, ça va, merci !=Khỏe không? – Khỏe, cảm ơn!=How are you? – Fine, thanks!
+X J'arrive !=Tôi đến ngay!=I'm coming!
+X Ah bon ?=Vậy à?=Really?
+X C'est une bonne idée !=Ý hay đấy!=That's a good idea!
+X Pourquoi ? – Parce que je travaille.=Tại sao? – Vì tôi làm việc.=Why? – Because I'm working.
+X À bientôt, j'espère !=Hẹn sớm gặp lại nhé!=See you soon, I hope!
+X Cordialement=Trân trọng (cuối thư)=Kind regards
+N Hoạt động thường ngày/Everyday activities: regarder la télévision=xem ti vi=to watch television; écouter la radio=nghe đài=to listen to the radio; téléphoner=gọi điện=to phone; utiliser un ordinateur=dùng máy tính=to use a computer; travailler=làm việc=to work; préparer le repas=nấu ăn, chuẩn bị bữa ăn=to prepare the meal; manger=ăn=to eat; déjeuner=ăn trưa=to have lunch; dîner=ăn tối=to have dinner; étudier=học=to study; parler=nói=to speak; habiter=ở, sống=to live; chercher=tìm=to look for; aimer=yêu, thích=to like, to love; adorer=rất thích=to love; organiser=tổ chức=to organise; inviter=mời=to invite; vérifier=kiểm tra=to check; continuer=tiếp tục=to continue; arriver=đến=to arrive; espérer=hy vọng=to hope; apprécier=đánh giá cao, thích=to appreciate
+N Quốc tịch và ngôn ngữ/Nationalities and languages: français, française=người Pháp, tiếng Pháp=French; vietnamien, vietnamienne=người Việt, tiếng Việt=Vietnamese; espagnol, espagnole=người/tiếng Tây Ban Nha=Spanish; allemand, allemande=người/tiếng Đức=German; italien, italienne=người/tiếng Ý=Italian; anglais, anglaise=người/tiếng Anh=English; américain, américaine=người Mỹ=American; marocain, marocaine=người Ma-rốc=Moroccan; l'arabe*m=tiếng Ả Rập=Arabic; la langue étrangère=ngoại ngữ=foreign language
+N Gia đình/Family: la famille=gia đình=family; le père=bố=father; la mère=mẹ=mother; les parents*m=bố mẹ=parents; le mari=chồng=husband; la femme=vợ, phụ nữ=wife, woman; le fils=con trai=son; la fille=con gái, cô gái=daughter, girl; l'enfant*m=đứa trẻ, con=child; le frère=anh/em trai=brother; la sœur=chị/em gái=sister
+N Mọi người/People: les gens*m=mọi người=people; la personne=người=person; la dame=quý bà=lady; le monsieur=quý ông=gentleman; l'homme*m=đàn ông=man; le garçon=con trai, cậu bé=boy; l'ami*m=bạn (nam)=friend (man); l'amie*f=bạn (nữ)=friend (woman); le voisin=hàng xóm=neighbour
+N Tính cách/Character: sympa=dễ mến=nice; gentil, gentille=tử tế=kind; ouvert, ouverte=cởi mở=open; fermé, fermée=khép kín=reserved, closed; communicatif, communicative=hay trò chuyện=communicative; stressé, stressée=căng thẳng=stressed; calme=bình tĩnh, yên tĩnh=calm; patient, patiente=kiên nhẫn=patient; impatient, impatiente=nóng vội=impatient; bon en, bonne en=giỏi (môn gì)=good at; nul en, nulle en=dở (môn gì)=hopeless at; responsable=có trách nhiệm, phụ trách=responsible; âgé, âgée=lớn tuổi=elderly; jeune=trẻ=young; seul, seule=một mình=alone
+N Nhận xét/Reactions: C'est normal !=Bình thường mà!=It's normal!; C'est terrible !=Tệ quá!=It's terrible!; C'est fantastique !=Tuyệt vời!=It's fantastic!; C'est super !=Hay quá!=It's great!; tutoyer=xưng "tu"=to say "tu"; vouvoyer=xưng "vous"=to say "vous"
+N Số lớn/Big numbers: cent un=101=101; deux cents=200=200; cinq cents=500=500; mille=1 000=1,000; deux mille=2 000=2,000; dix mille=10 000=10,000
+N Từ khác trong bài/More words: la nationalité=quốc tịch=nationality; le quotidien=cuộc sống thường ngày=daily life; beaucoup=nhiều=a lot; un peu=một chút=a little; la conversation=cuộc trò chuyện=conversation; certain, certaine=chắc chắn=certain; horrible=kinh khủng=horrible; le verbe=động từ=verb
+D La nouvelle voisine=Cô hàng xóm mới=The new neighbour
+Mme Perrin: Bonjour, mademoiselle ! Vous habitez ici, maintenant ?=Chào cô! Giờ cô ở đây à?=Hello! Do you live here now?
+Linh: Oui, madame, j'habite au troisième étage. Je m'appelle Linh.=Vâng, cháu ở tầng ba. Cháu tên là Linh.=Yes, I live on the third floor. My name is Linh.
+Mme Perrin: Enchantée ! Vous n'êtes pas française ?=Rất vui được gặp! Cô không phải người Pháp à?=Nice to meet you! You're not French?
+Linh: Non, je suis vietnamienne. Je travaille à Lyon, je suis comptable.=Không ạ, cháu là người Việt Nam. Cháu làm việc ở Lyon, cháu là kế toán.=No, I'm Vietnamese. I work in Lyon, I'm an accountant.
+Mme Perrin: Vous parlez très bien français !=Cô nói tiếng Pháp giỏi quá!=You speak very good French!
+Linh: Merci, c'est gentil ! J'étudie beaucoup.=Cảm ơn bà ạ! Cháu học nhiều lắm.=Thank you, that's kind! I study a lot.
+D Thomas et les langues=Thomas và ngoại ngữ=Thomas and languages
+Marc: Tu connais mon frère Thomas ? Il cherche un professeur d'anglais.=Bạn biết em trai mình, Thomas không? Nó đang tìm giáo viên tiếng Anh.=Do you know my brother Thomas? He's looking for an English teacher.
+Linh: Pourquoi ? Il est nul en anglais ?=Sao vậy? Cậu ấy dở tiếng Anh à?=Why? Is he hopeless at English?
+Marc: Non, il parle un peu anglais, mais sa femme est américaine !=Không, nó nói được một chút, nhưng vợ nó là người Mỹ!=No, he speaks a little English, but his wife is American!
+Linh: Ah, d'accord ! Mon amie Emily est anglaise. Elle est très patiente.=À, ra vậy! Bạn mình Emily là người Anh. Cô ấy rất kiên nhẫn.=Oh, I see! My friend Emily is English. She's very patient.
+Marc: C'est une bonne idée ! Quel est son numéro ?=Ý hay đấy! Số của cô ấy là gì?=That's a good idea! What's her number?
+D Sophie travaille trop=Sophie làm việc quá nhiều=Sophie works too much
+Marc: Tu déjeunes avec nous, Sophie ?=Sophie ăn trưa với bọn mình không?=Are you having lunch with us, Sophie?
+Sophie: Non, je prépare une réunion pour cent cinquante personnes !=Không, mình đang chuẩn bị cuộc họp cho 150 người!=No, I'm preparing a meeting for a hundred and fifty people!
+Marc: Tu organises tout, toute seule ?=Bạn tổ chức tất cả một mình à?=Are you organising everything on your own?
+Sophie: Oui : j'invite les gens, je réserve la salle, je téléphone au restaurant...=Ừ: mình mời khách, đặt phòng, gọi nhà hàng...=Yes: I invite the people, I book the room, I phone the restaurant...
+Marc: Et tu n'es pas stressée ?=Mà bạn không căng thẳng à?=And you're not stressed?
+Sophie: Moi ? Pas du tout ! Je suis très calme. Où est mon téléphone ? OÙ EST MON TÉLÉPHONE ?=Mình á? Không hề! Mình rất bình tĩnh. Điện thoại đâu rồi? ĐIỆN THOẠI ĐÂU RỒI?=Me? Not at all! I'm very calm. Where's my phone? WHERE'S MY PHONE?
+V Linh habite au troisième étage.=v|Linh est professeur.=f|La femme de Thomas est anglaise.=f|Emily est patiente.=v|Sophie prépare une réunion pour cinquante personnes.=f
+M +Oui, elle est américaine.|Pourquoi est-ce que tu étudies l'allemand ?=>Parce que je travaille à Berlin.|Ça va, Marc ?=>Oui, ça va, et toi ?|Nous dînons ensemble vendredi ?=>C'est une bonne idée !|Tu es prêt ?=>Oui, oui, j'arrive !|Vous parlez espagnol ?=>Non, je suis nul en langues !
+A +la dame|le frère=>la sœur|le fils=>la fille|le père=>la mère|le mari=>la femme|le garçon=>la petite fille
+W +fermée|Le soir, mon père (regarde) la télévision.|Ma sœur (écoute) la radio dans la cuisine.|Carmen est de Madrid, elle est (espagnole).|Mon père et ma mère sont mes (parents).|Il a quatre-vingt-cinq ans, il est (âgé).|Dix fois cent, c'est (mille).
+G Je (travailler:travaille) à Lyon.|Nous (manger:mangeons) ensemble le mardi.|Ils (habiter:habitent) à Nice.|Tu (étudier:étudies) le français.|Vous (chercher:cherchez) une adresse ?|Elle n'(aimer:aime) pas le thé.
+C [Ma/Mon/Mes] mère s'appelle Anne.|C'est [mon/ma/mes] amie Emily.|Marc téléphone à [son/sa/ses] frère.|[Ce sont/C'est/Il est] mes parents.|Vous invitez [vos/votre/ses] amis ?
+R Je m'appelle Karim, j'ai trente ans et j'habite à Marseille avec ma femme, Julia. Elle est italienne. Nous avons deux enfants. À la maison, je parle français et arabe avec eux, et Julia parle italien. Mes enfants parlent trois langues, c'est fantastique ! Moi, je suis nul en italien, mais j'adore écouter ma femme.||Julia est :|italienne|marocaine|française||Les enfants parlent :|trois langues|deux langues|seulement le français||Karim est nul :|en italien|en arabe|en français
+O Mon/frère/ne parle pas/anglais.|Elle/cherche/un professeur/de français.|Mes/parents/habitent/à/Lyon.
+#4|A1|Le tourisme|Du lịch|Tourism
+X Où est-ce que vous allez ?=Anh/chị đi đâu?=Where are you going?
+X C'est la première fois !=Đây là lần đầu tiên!=It's the first time!
+X Tu as raison !=Bạn nói đúng!=You're right!
+X Oui, je vois !=Vâng, tôi hiểu rồi!=Yes, I see!
+X Nous sommes le premier mai.=Hôm nay là mùng 1 tháng 5.=It's the first of May.
+X Gros bisous !=Hôn bạn nhiều! (cuối thư)=Lots of love!
+X Meilleures salutations=Trân trọng kính chào (cuối thư)=Best regards
+N Các tháng/Months: l'année*f=năm=year; le mois=tháng=month; janvier=tháng một=January; février=tháng hai=February; mars=tháng ba=March; avril=tháng tư=April; mai=tháng năm=May; juin=tháng sáu=June; juillet=tháng bảy=July; août=tháng tám=August; septembre=tháng chín=September; octobre=tháng mười=October; novembre=tháng mười một=November; décembre=tháng mười hai=December
+N Bốn mùa/Seasons: la saison=mùa=season; le printemps=mùa xuân=spring; l'été*m=mùa hè=summer; l'automne*m=mùa thu=autumn; l'hiver*m=mùa đông=winter; la haute saison=mùa cao điểm=high season
+N Đồ mang theo/Things for travelling: la valise=va li=suitcase; le sac de voyage=túi du lịch=travel bag; le sac à main=túi xách tay=handbag; les bagages*m=hành lý=luggage; la carte de la région=bản đồ vùng=map of the area; le plan de la ville=bản đồ thành phố=town map; le guide=sách hướng dẫn du lịch=guidebook; le billet=vé=ticket; l'appareil photo*m=máy ảnh=camera; la carte postale=bưu thiếp=postcard
+N Phương tiện/Transport: le train=tàu hỏa=train; le TGV=tàu cao tốc=high-speed train; l'avion*m=máy bay=plane; la voiture=ô tô=car; le vélo=xe đạp=bicycle; le métro=tàu điện ngầm=underground; le bus=xe buýt=bus; le bateau=tàu, thuyền=boat
+N Động từ hay dùng/Useful verbs: aller=đi=to go; partir=khởi hành, rời đi=to leave; voyager=đi du lịch=to travel; rester=ở lại=to stay; comprendre=hiểu=to understand; voir=nhìn thấy, gặp=to see; prendre des vacances=đi nghỉ=to take a holiday; prendre une photo=chụp ảnh=to take a photo; mettre un vêtement=mặc quần áo=to put on a piece of clothing; mettre une heure=mất một tiếng=to take an hour; faire les bagages=xếp hành lý=to pack; faire le pont=nghỉ nối ngày lễ=to take a long weekend; faire du sport=chơi thể thao=to do sport; faire du piano=chơi piano=to play the piano; faire du tourisme=đi tham quan=to go sightseeing
+N Màu sắc/Colours: la couleur=màu sắc=colour; rouge=đỏ=red; orange=cam=orange; jaune=vàng=yellow; vert, verte=xanh lá=green; bleu, bleue=xanh dương=blue; violet, violette=tím=purple; rose=hồng=pink; beige=be=beige; marron=nâu=brown; noir, noire=đen=black; blanc, blanche=trắng=white; gris, grise=xám=grey
+N Khách sạn/Hotel: l'hôtel*m=khách sạn=hotel; la chambre simple=phòng đơn=single room; la chambre double=phòng đôi=double room; la nuit=đêm=night; la salle de bains=phòng tắm=bathroom; le prix=giá=price; complet, complète=hết chỗ, đầy=full; petit-déjeuner compris=gồm bữa sáng=breakfast included; le jardin=khu vườn=garden; la mer=biển=sea; le soleil=mặt trời=sun; l'île*f=hòn đảo=island
+N Ngày lễ/Public holidays: le jour férié=ngày nghỉ lễ=public holiday; Noël*m=Giáng sinh=Christmas; Pâques*f=lễ Phục sinh=Easter; la Toussaint=lễ Các Thánh=All Saints' Day; la fête nationale=quốc khánh=national day; la fête du travail=lễ Lao động=Labour Day; les vacances scolaires*f=kỳ nghỉ học=school holidays
+N Từ khác trong bài/More words: la guerre mondiale=chiến tranh thế giới=world war; la population=dân số=population; recevoir des touristes=đón khách du lịch=to welcome tourists; touristique=thuộc du lịch=tourist (adjective)
+D Un long week-end=Một kỳ nghỉ dài=A long weekend
+Marc: Qu'est-ce que tu fais pour le quatorze juillet, Linh ?=Ngày 14 tháng 7 bạn làm gì, Linh?=What are you doing for the fourteenth of July, Linh?
+Linh: Je fais le pont ! Je vais en Italie avec Emily.=Mình nghỉ nối ngày! Mình đi Ý với Emily.=I'm taking a long weekend! I'm going to Italy with Emily.
+Marc: C'est bien ! Vous prenez l'avion ?=Hay đấy! Hai bạn đi máy bay à?=That's nice! Are you flying?
+Linh: Non, nous prenons le train. On met cinq heures pour aller à Milan.=Không, bọn mình đi tàu. Mất năm tiếng để đến Milan.=No, we're taking the train. It takes five hours to get to Milan.
+Marc: C'est la première fois que tu vas là-bas ?=Đây là lần đầu bạn đến đó à?=Is it your first time there?
+Linh: Oui ! Et toi, tu pars ?=Ừ! Còn bạn, bạn có đi đâu không?=Yes! What about you, are you going away?
+Marc: Non, je reste chez moi. Je fais du sport et je dors !=Không, mình ở nhà. Mình tập thể thao và ngủ!=No, I'm staying at home. I do some sport and I sleep!
+D La valise de Hugo=Va li của Hugo=Hugo's suitcase
+Sophie: Hugo, qu'est-ce que tu mets dans ta valise ?=Hugo, con bỏ gì vào va li thế?=Hugo, what are you putting in your suitcase?
+Hugo: Mon ballon, mes livres et mon appareil photo.=Quả bóng, sách và máy ảnh của con ạ.=My ball, my books and my camera.
+Sophie: Et tes vêtements ?=Thế quần áo đâu?=And your clothes?
+Hugo: Ah oui ! Je prends mon pull bleu et mon pantalon marron.=À vâng! Con mang áo len xanh và quần nâu.=Oh yes! I'm taking my blue jumper and my brown trousers.
+Sophie: Un pull ? Nous partons au Maroc, au mois d'août !=Áo len à? Mình đi Ma-rốc, vào tháng 8 đấy!=A jumper? We're going to Morocco, in August!
+Hugo: Tu as raison, maman. Quand est-ce qu'on part ?=Mẹ nói đúng. Khi nào mình đi ạ?=You're right, Mum. When are we leaving?
+Sophie: Demain matin, à six heures. Et la valise est trop petite !=Sáng mai, lúc sáu giờ. Mà va li thì nhỏ quá!=Tomorrow morning, at six. And the suitcase is too small!
+D Une chambre avec vue sur la mer=Phòng nhìn ra biển=A room with a sea view
+Linh: Bonjour, je voudrais réserver une chambre double, du trois au six octobre.=Xin chào, tôi muốn đặt một phòng đôi, từ ngày 3 đến 6 tháng 10.=Hello, I would like to book a double room, from the third to the sixth of October.
+Le réceptionniste: Trois nuits... Oui, j'ai une chambre avec vue sur la mer.=Ba đêm... Vâng, có một phòng nhìn ra biển ạ.=Three nights... Yes, I have a room with a sea view.
+Linh: Combien est-ce que ça coûte ?=Giá bao nhiêu ạ?=How much is it?
+Le réceptionniste: Cent dix euros par nuit, petit-déjeuner compris.=110 euro một đêm, gồm bữa sáng.=A hundred and ten euros a night, breakfast included.
+Linh: C'est un peu cher. Est-ce que vous avez une autre chambre ?=Hơi đắt. Anh còn phòng khác không?=It's a little expensive. Do you have another room?
+Le réceptionniste: Oui, une chambre à quatre-vingts euros. Elle donne sur la rue.=Có, một phòng 80 euro. Phòng đó nhìn ra đường.=Yes, a room at eighty euros. It looks onto the street.
+Linh: Alors, je prends la chambre avec vue. Je suis en vacances !=Vậy tôi lấy phòng nhìn ra biển. Tôi đang đi nghỉ mà!=Then I'll take the room with a view. I'm on holiday!
+V Linh va en Italie en avion.=f|Marc reste chez lui.=v|Hugo et Sophie partent au Maroc.=v|La chambre avec vue coûte quatre-vingts euros.=f|Linh reste trois nuits à l'hôtel.=v
+M +En été, il y a du soleil.|Combien de temps est-ce que vous restez ?=>Une semaine.|Comment est-ce que tu vas à Nice ?=>En train, c'est rapide.|Quand est-ce qu'on part ?=>Jeudi, à huit heures.|Où est-ce que vous dormez ?=>Chez des amis.|Quel jour sommes-nous ?=>Nous sommes le deux mars.
+A +une carte postale|décembre=>l'hiver|juillet=>l'été|avril=>le printemps|octobre=>l'automne
+W +vélo|Avant le voyage, je fais les (bagages).|L'hôtel est (complet), il n'y a pas de chambre libre.|Je prends des photos avec mon (appareil photo).|Pour visiter Paris, je prends un (plan) de la ville.|Le 25 décembre, c'est (Noël).|En France, le premier mai est un jour (férié).
+G Nous (aller:allons) à la mer.|Ils (prendre:prennent) le train.|Je (mettre:mets) dix minutes pour aller au bureau.|Vous (faire:faites) le pont ?|Tu (partir:pars) quand ?|Elles (voir:voient) la tour Eiffel.
+C Je vais [en/au/à] Espagne.|Ils partent [au/en/à la] Japon.|Nous dînons [chez/à/dans] Sophie.|C'est la [deuxième/deux/seconds] fois.|[Où/Quand/Pourquoi] est-ce que tu habites ? – À Lyon.
+R Chers amis, nous sommes en Corse, c'est un vrai paradis ! L'hôtel est petit, mais il y a un grand jardin avec des fleurs roses et blanches. Le matin, je prends mon vélo et je vais à la plage. Marc, lui, reste dans la chambre : il n'aime pas la mer ! Nous rentrons le vingt-deux juin. Gros bisous, Léa.||Le matin, Léa :|fait du vélo|reste à l'hôtel|prend le bateau||Marc reste dans la chambre parce qu'il :|n'aime pas la mer|est malade|travaille||Ils rentrent :|en juin|en juillet|en mai
+O Est-ce que/tu/prends/la valise/noire ?|Nous/partons/en vacances/au mois/d'août.|C'est/la première fois/que/je vais/au Portugal.
+#5|A1|Les renseignements|Hỏi thông tin|Getting information
+X Je voudrais un renseignement, s'il vous plaît.=Tôi muốn hỏi thông tin ạ.=I would like some information, please.
+X Qu'est-ce que c'est ?=Đây là cái gì?=What is it?
+X Qu'est-ce que ça veut dire ?=Cái này nghĩa là gì?=What does that mean?
+X Comment est-ce que ça marche ?=Cái này hoạt động thế nào?=How does it work?
+X Est-ce que je peux prendre ce dépliant ?=Tôi lấy tờ giới thiệu này được không?=May I take this leaflet?
+X Ce n'est pas possible !=Không thể nào!=That's not possible!
+X Je vous remercie.=Tôi xin cảm ơn.=I thank you.
+N Giấy tờ/Paperwork: l'administration*f=cơ quan hành chính=administration; le formulaire=mẫu đơn=form; le papier=giấy, giấy tờ=paper; le justificatif de domicile=giấy chứng minh nơi ở=proof of address; la quittance de loyer=biên lai tiền nhà=rent receipt; la facture d'électricité=hóa đơn điện=electricity bill; la pièce d'identité=giấy tờ tùy thân=identity document; la carte d'identité=thẻ căn cước=identity card; le passeport=hộ chiếu=passport; le permis de conduire=bằng lái xe=driving licence; la photo d'identité=ảnh thẻ=passport photo; l'inscription*f=việc đăng ký=registration; la carte d'étudiant=thẻ sinh viên=student card; la carte de bibliothèque=thẻ thư viện=library card; le prospectus=tờ quảng cáo=brochure; le dépliant=tờ gấp giới thiệu=leaflet; le renseignement=thông tin=piece of information; l'employé*m=nhân viên (nam)=employee (man); l'employée*f=nhân viên (nữ)=employee (woman)
+N Động từ/Verbs: s'inscrire=đăng ký=to register; remplir=điền=to fill in; renseigner=cung cấp thông tin=to give information; obtenir=nhận được, có được=to obtain; apporter=mang đến=to bring; pouvoir=có thể=to be able to; vouloir=muốn=to want; devoir=phải=to have to; attendre=chờ=to wait; demander=hỏi, yêu cầu=to ask; expliquer=giải thích=to explain
+N Ngân hàng/Bank: la banque=ngân hàng=bank; l'argent*m=tiền=money; ouvrir un compte=mở tài khoản=to open an account; fermer un compte=đóng tài khoản=to close an account; le compte courant=tài khoản thanh toán=current account; le compte d'épargne=tài khoản tiết kiệm=savings account; retirer de l'argent=rút tiền=to withdraw money; le retrait=khoản rút=withdrawal; verser de l'argent=nộp tiền=to pay money in; le versement=khoản nộp=payment, deposit; les intérêts*m=tiền lãi=interest; payer=trả tiền=to pay; le prélèvement automatique=trích nợ tự động=direct debit; le guichet=quầy giao dịch=counter; la carte bleue=thẻ ngân hàng=bank card
+N Tàu và đình công/Trains and strikes: remboursable=hoàn tiền được=refundable; échangeable=đổi được=exchangeable; le remboursement=việc hoàn tiền=refund; rembourser=hoàn tiền=to refund; la grève=cuộc đình công=strike; protester=phản đối=to protest; arrêter=dừng lại=to stop; reporter un voyage=hoãn chuyến đi=to postpone a trip; valable un an=có giá trị một năm=valid for one year
+N Viết thư/Letters: le courrier=thư từ=mail; le courriel=thư điện tử=email; Chère madame=Thưa bà=Dear Madam; Cher monsieur=Thưa ông=Dear Sir; Merci d'avance=Xin cảm ơn trước=Thanks in advance; Bien à vous=Thân mến (cuối thư)=Yours; Bien cordialement=Thân ái (cuối thư)=Warm regards; la discussion=cuộc thảo luận=discussion; discuter=thảo luận, trò chuyện=to discuss
+N Tính từ/Adjectives: facile=dễ=easy; difficile=khó=difficult; possible=có thể=possible; impossible=không thể=impossible; poli, polie=lịch sự=polite; impoli, impolie=bất lịch sự=impolite
+N Từ khác trong bài/More words: oral, orale=nói, bằng miệng=spoken; écrit, écrite=viết=written; débattre=tranh luận=to debate; le commerçant=người buôn bán=shopkeeper; la police=cảnh sát=police
+D Linh à la piscine=Linh ở bể bơi=Linh at the swimming pool
+Linh: Bonjour, monsieur. Je voudrais m'inscrire, s'il vous plaît.=Chào anh. Tôi muốn đăng ký ạ.=Hello. I would like to register, please.
+L'employé: Bien sûr. Vous devez remplir ce formulaire.=Vâng. Chị phải điền mẫu đơn này.=Of course. You have to fill in this form.
+Linh: « Certificat médical »... Qu'est-ce que ça veut dire ?=“Certificat médical”... nghĩa là gì ạ?="Certificat médical"... What does that mean?
+L'employé: C'est un papier du médecin. Il dit que vous pouvez faire du sport.=Là giấy của bác sĩ, xác nhận chị có thể chơi thể thao.=It's a paper from the doctor. It says that you can do sport.
+Linh: Et si je n'ai pas ce papier ?=Nếu tôi không có giấy này thì sao?=And if I don't have that paper?
+L'employé: Alors, vous ne pouvez pas vous inscrire aujourd'hui, je suis désolé.=Vậy hôm nay chị chưa đăng ký được, rất tiếc.=Then you can't register today, I'm sorry.
+D Marc veut faire des économies=Marc muốn tiết kiệm=Marc wants to save money
+L'employée: Je peux vous renseigner, monsieur ?=Tôi có thể giúp gì cho anh ạ?=Can I help you, sir?
+Marc: Oui, je veux ouvrir un compte d'épargne. Qu'est-ce que je dois apporter ?=Vâng, tôi muốn mở tài khoản tiết kiệm. Tôi phải mang theo gì?=Yes, I want to open a savings account. What do I have to bring?
+L'employée: Une pièce d'identité et une facture de téléphone.=Giấy tờ tùy thân và một hóa đơn điện thoại.=An identity document and a phone bill.
+Marc: Est-ce que je peux retirer mon argent quand je veux ?=Tôi rút tiền lúc nào cũng được chứ?=Can I withdraw my money when I want?
+L'employée: Oui, mais si vous retirez de l'argent avant deux ans, les intérêts sont moins élevés.=Được, nhưng nếu rút trước hai năm thì lãi thấp hơn.=Yes, but if you withdraw money before two years, the interest is lower.
+Marc: Je comprends. Je peux prendre un dépliant ?=Tôi hiểu rồi. Tôi lấy tờ giới thiệu được không?=I understand. May I take a leaflet?
+L'employée: Je vous en prie, monsieur !=Xin mời anh!=Please do, sir!
+D Pas de train aujourd'hui=Hôm nay không có tàu=No train today
+Mme Perrin: Monsieur, mon train pour Dijon n'est pas là !=Anh ơi, tàu đi Dijon của tôi không có!=Excuse me, my train to Dijon isn't here!
+L'employé: Il y a une grève, madame. Vous devez attendre demain.=Có đình công, thưa bà. Bà phải chờ đến mai.=There's a strike, madam. You have to wait until tomorrow.
+Mme Perrin: Demain ? Ce n'est pas possible ! C'est l'anniversaire de ma sœur ce soir !=Ngày mai á? Không thể nào! Tối nay là sinh nhật em gái tôi!=Tomorrow? That's not possible! It's my sister's birthday tonight!
+L'employé: Je peux rembourser votre billet, si vous voulez.=Tôi có thể hoàn tiền vé, nếu bà muốn.=I can refund your ticket, if you want.
+Mme Perrin: Je ne veux pas de remboursement, je veux aller à Dijon !=Tôi không cần hoàn tiền, tôi muốn đi Dijon!=I don't want a refund, I want to go to Dijon!
+L'employé: Attendez... Il y a un bus à quinze heures. Votre billet est échangeable.=Chờ chút... Có một chuyến xe buýt lúc 15 giờ. Vé của bà đổi được.=Wait... There's a bus at three p.m. Your ticket is exchangeable.
+Mme Perrin: Ah, vous voyez ! Il faut toujours discuter !=Đấy, anh thấy chưa! Lúc nào cũng phải thương lượng chứ!=Ah, you see! One must always discuss!
+V Linh peut s'inscrire aujourd'hui.=f|Le certificat médical est un papier du médecin.=v|Marc veut fermer un compte.=f|Madame Perrin veut aller à Dijon.=v|Madame Perrin prend le bus.=v
+M +Il est midi et demi.|Qu'est-ce que c'est, une quittance ?=>C'est un papier : vous avez payé votre loyer.|Est-ce que je peux entrer ?=>Oui, bien sûr, entrez !|Comment est-ce que ça marche ?=>C'est facile : vous mettez votre carte ici.|Mon billet est remboursable ?=>Non, mais il est échangeable.|Je vous remercie, madame.=>Je vous en prie.
+A +une réunion|remplir=>un formulaire|ouvrir=>un compte|retirer=>de l'argent|payer=>une facture|prendre=>le train
+W +loyer|Les employés ne travaillent pas, c'est la (grève).|Pour voyager, vous devez avoir un (passeport).|Pour conduire une voiture, il faut un (permis).|Je mets de l'argent sur mon (compte) d'épargne.|Vous devez apporter une (photo) d'identité.|Vous pouvez me (renseigner), s'il vous plaît ?
+G Je (pouvoir:peux) vous aider ?|Nous (devoir:devons) partir.|Ils (vouloir:veulent) un renseignement.|Vous (pouvoir:pouvez) attendre ici.|Tu (devoir:dois) payer la facture.|Elle ne (vouloir:veut) pas discuter.
+C Vous devez [remplir/remplissez/rempli] ce papier.|[Si/Quand est-ce que/Où] tu veux, on peut partir demain.|[Qu'est-ce que/Est-ce que/Quel] vous voulez ? – Un dépliant.|C'est un livre [sur/de la/chez] Paris.|La carte [de/des/à] bibliothèque est gratuite.
+R Madame, Monsieur, je suis étudiante et je cherche un petit travail pour l'été. Je parle français, anglais et vietnamien, et je peux travailler le week-end. Est-ce que je peux vous téléphoner cette semaine pour avoir des renseignements ? Je vous en remercie par avance. Bien cordialement, Mai Tran.||Mai cherche :|un travail|un appartement|un cours de français||Quand est-ce que Mai peut travailler ?|le week-end|le soir|le lundi||Cette lettre est :|polie|impolie|pour une amie
+O Je/ne peux pas/retirer/d'argent/aujourd'hui.|Vous/devez/apporter/une pièce/d'identité.|Est-ce que/vous/pouvez/m'aider ?
+#6|A1|Autour de bébé|Chuyện em bé|Around baby
+X Tu connais la nouvelle ?=Bạn biết tin gì chưa?=Have you heard the news?
+X Je suis ravi(e) !=Tôi vui lắm!=I'm delighted!
+X Aucune idée !=Chịu, không biết!=No idea!
+X Tu plaisantes ?=Bạn đùa à?=Are you joking?
+X On va se débrouiller.=Rồi sẽ xoay xở được.=We'll manage.
+X On va voir.=Để xem sao.=We'll see.
+N Đôi lứa/The couple: le couple=cặp đôi=couple; le compagnon=bạn đời (nam)=partner (man); la compagne=bạn đời (nữ)=partner (woman); le petit ami=bạn trai=boyfriend; la petite amie=bạn gái=girlfriend; se marier avec=kết hôn với=to marry; le mariage=đám cưới, hôn nhân=wedding, marriage; marié, mariée=đã kết hôn=married; la robe de mariée=váy cưới=wedding dress; divorcer=ly hôn=to divorce
+N Em bé/The baby: le bébé=em bé=baby; enceinte=có thai=pregnant; attendre un bébé=mang thai=to be expecting a baby; accoucher=sinh con=to give birth; l'accouchement*m=ca sinh=delivery; la naissance=sự ra đời=birth; être né, être née=được sinh ra=to be born; la sage-femme=nữ hộ sinh=midwife; la clinique=phòng khám tư=private hospital; nourrir=cho ăn=to feed; le biberon=bình sữa=baby's bottle; la couche=tã=nappy; changer la couche=thay tã=to change the nappy; le berceau=nôi=cradle; la poussette=xe đẩy=pushchair; peser=cân nặng=to weigh; mesurer=đo được, cao=to measure
+N Gia đình lớn/The wider family: la maman=mẹ=mum; le papa=bố=dad; les grands-parents*m=ông bà=grandparents; le petit-fils=cháu trai=grandson; la petite-fille=cháu gái=granddaughter; le faire-part=thiệp báo tin=announcement card; l'invitation*f=lời mời=invitation; heureux, heureuse=hạnh phúc=happy; content, contente=vui, hài lòng=pleased; la joie=niềm vui=joy
+N Động từ và nghỉ phép/Verbs and leave: garder=giữ, trông=to keep, to look after; s'occuper de=chăm lo=to take care of; se débrouiller=tự xoay xở=to manage; s'organiser=sắp xếp=to get organised; s'appeler=tên là=to be called; reprendre=bắt đầu lại=to start again; abandonner=bỏ=to give up; annoncer=thông báo=to announce; devenir=trở thành=to become; le congé=kỳ nghỉ phép=leave; le congé de maternité=nghỉ thai sản=maternity leave; la semaine prochaine=tuần tới=next week
+N Con vật/Animals: l'animal*m=con vật=animal; le chat=con mèo=cat; le chien=con chó=dog; le poisson rouge=cá vàng=goldfish; l'oiseau*m=con chim=bird
+N Hôn lễ và tôn giáo/Weddings and religion: la mairie=tòa thị chính=town hall; le mariage civil=kết hôn dân sự=civil marriage; le mariage religieux=hôn lễ tôn giáo=religious marriage; catholique=Công giáo=Catholic; protestant, protestante=Tin Lành=Protestant; musulman, musulmane=Hồi giáo=Muslim; juif, juive=Do Thái=Jewish
+N Từ khác trong bài/More words: conserver=giữ lại=to keep; la natalité=tỷ lệ sinh=birth rate; la jeunesse=tuổi trẻ=youth; le grand-père=ông=grandfather; la grand-mère=bà=grandmother; efficace=hiệu quả=effective
+D La grande nouvelle de Sophie=Tin lớn của Sophie=Sophie's big news
+Sophie: Linh, je vais te dire un secret... Ma sœur attend un bébé !=Linh, mình kể bạn nghe một bí mật... Em gái mình có thai!=Linh, I'm going to tell you a secret... My sister is expecting a baby!
+Linh: C'est vrai ? C'est super ! C'est pour quand ?=Thật à? Tuyệt quá! Bao giờ sinh?=Really? That's great! When is it due?
+Sophie: Pour le mois de mars. Hugo va avoir un petit cousin !=Tháng ba. Hugo sắp có em họ rồi!=In March. Hugo is going to have a little cousin!
+Linh: Et ta sœur va continuer à travailler ?=Em gái bạn vẫn sẽ đi làm chứ?=And is your sister going to keep working?
+Sophie: Oui, mais elle va prendre un long congé de maternité.=Ừ, nhưng nó sẽ nghỉ thai sản dài.=Yes, but she's going to take a long maternity leave.
+Linh: Elle doit être ravie !=Chắc cô ấy vui lắm!=She must be delighted!
+Sophie: Oui, mais mon beau-frère ne dort plus !=Ừ, nhưng em rể mình thì mất ngủ!=Yes, but my brother-in-law can't sleep any more!
+D Qui va garder le chien ?=Ai sẽ trông con chó?=Who is going to look after the dog?
+Marc: Thomas et sa femme vont partir aux États-Unis pendant un mois.=Vợ chồng Thomas sắp đi Mỹ một tháng.=Thomas and his wife are going to the United States for a month.
+Linh: Et leur chien ? Qui va s'occuper du chien ?=Thế con chó? Ai sẽ chăm nó?=And their dog? Who is going to take care of the dog?
+Marc: C'est moi qui vais garder Filou...=Chính mình sẽ trông Filou...=I'm the one who is going to look after Filou...
+Linh: Toi ? Tu plaisantes ! Tu détestes les chiens !=Bạn á? Đùa à! Bạn ghét chó mà!=You? You're joking! You hate dogs!
+Marc: Je vais me débrouiller. Il est petit, il dort toute la journée.=Mình sẽ xoay xở được. Nó nhỏ, ngủ cả ngày.=I'll manage. He's small, he sleeps all day.
+Linh: Et la nuit ?=Còn ban đêm?=And at night?
+Marc: La nuit ? Aucune idée !=Ban đêm à? Chịu!=At night? No idea!
+D Ils vont se marier=Họ sắp cưới=They are getting married
+Mme Perrin: J'ai une invitation ! Mon petit-fils Paul va se marier !=Tôi có thiệp mời này! Cháu trai tôi, Paul, sắp cưới!=I have an invitation! My grandson Paul is getting married!
+Linh: Félicitations ! Où est-ce qu'ils vont se marier ?=Chúc mừng bà! Họ cưới ở đâu ạ?=Congratulations! Where are they getting married?
+Mme Perrin: D'abord à la mairie, et puis à l'église du village.=Trước tiên ở tòa thị chính, rồi ở nhà thờ làng.=First at the town hall, and then at the village church.
+Linh: Qu'est-ce que vous allez porter ?=Bà sẽ mặc gì ạ?=What are you going to wear?
+Mme Perrin: Une robe bleue et un très grand chapeau.=Váy xanh và một cái mũ thật to.=A blue dress and a very big hat.
+Linh: Et vous allez danser ?=Bà có nhảy không ạ?=And are you going to dance?
+Mme Perrin: Mais bien sûr ! C'est moi qui vais ouvrir le bal !=Dĩ nhiên! Chính tôi sẽ mở màn mà!=Of course! I'm the one who's going to open the dancing!
+V La sœur de Sophie attend un bébé.=v|Le bébé va arriver en mai.=f|C'est Linh qui va garder le chien.=f|Marc déteste les chiens.=v|Paul va se marier à la mairie et à l'église.=v
+M +Il pèse trois kilos.|Qui va organiser la fête ?=>C'est nous qui allons organiser tout ça !|Comment est-ce qu'il s'appelle ?=>Il s'appelle Léo.|Vous allez garder votre travail ?=>Oui, mais je vais travailler moins.|Tu vas te marier l'année prochaine ?=>Peut-être, on va voir !|Quand est-ce que tu reprends le travail ?=>Lundi prochain, après mon congé.
+A +le congé|le compagnon=>la compagne|le papa=>la maman|le petit-fils=>la petite-fille|le grand-père=>la grand-mère|le petit ami=>la petite amie
+W +marié|Elle va avoir un bébé, elle est (enceinte).|Le bébé dort dans son (berceau).|On met le bébé dans une (poussette) pour aller au parc.|Le bébé boit du lait dans un (biberon).|En France, on se marie d'abord à la (mairie).|J'ai deux chats et un (poisson) rouge.
+G Je (s'appeler:m'appelle) Linh.|Ils (se marier:se marient) samedi.|Nous (aller:allons) acheter un berceau.|Tu (s'occuper:t'occupes) du chat ?|Elle (se débrouiller:se débrouille) toute seule.|Vous (aller:allez) avoir un petit-fils !
+C C'est toi qui [vas/va/aller] téléphoner.|Il est facile [de/à/pour] comprendre.|Demain, elle va [reprendre/reprend/reprenez] le travail.|Le bébé [est né/a né/est naître] le deux juin.|Ils ne vont pas [se/les/leur] marier.
+R Camille et Antoine sont heureux de vous annoncer la naissance de leur fille, Rose, le quatorze février, à Nantes. Elle pèse trois kilos deux cents et mesure cinquante centimètres. La maman et le bébé vont très bien. Le papa, lui, est très fatigué ! Vous pouvez venir voir Rose à partir du premier mars.||Rose est née :|en février|en mars|en avril||Qui est fatigué ?|le papa|la maman|le bébé||C'est :|un faire-part|une facture|une carte postale
+O C'est/moi/qui/vais/garder/les enfants.|Elle/va/accoucher/au mois/de mai.|Nous/n'allons pas/nous/marier/cette année.
+#7|A1|La santé|Sức khỏe|Health
+X Qu'est-ce que tu as ?=Bạn bị sao vậy?=What's wrong with you?
+X Qu'est-ce qui ne va pas ?=Có chỗ nào không ổn?=What's the matter?
+X J'ai mal à la tête.=Tôi đau đầu.=I have a headache.
+X Tu as l'air fatigué(e).=Trông bạn mệt.=You look tired.
+X Je voudrais quelque chose pour le rhume.=Tôi muốn mua thuốc cảm.=I would like something for a cold.
+X Dis-moi !=Nói tôi nghe nào!=Tell me!
+X Pas vraiment.=Không hẳn.=Not really.
+N Cơ thể/The body: le corps=cơ thể=body; la tête=đầu=head; le cou=cổ=neck; l'épaule*f=vai=shoulder; le bras=cánh tay=arm; la main=bàn tay=hand; le doigt=ngón tay=finger; la poitrine=ngực=chest; le ventre=bụng=stomach, belly; le dos=lưng=back; les fesses*f=mông=buttocks; la jambe=chân (cẳng)=leg; la cuisse=đùi=thigh; le genou=đầu gối=knee; le pied=bàn chân=foot
+N Khuôn mặt/The face: le visage=khuôn mặt=face; les cheveux*m=tóc=hair; l'œil*m=con mắt=eye; les yeux*m=đôi mắt=eyes; l'oreille*f=tai=ear; le nez=mũi=nose; la bouche=miệng=mouth; la dent=răng=tooth; la gorge=họng=throat
+N Nội tạng/Organs: le cœur=tim=heart; les poumons*m=phổi=lungs; l'estomac*m=dạ dày=stomach; le foie=gan=liver; les intestins*m=ruột=intestines
+N Nói về sức khỏe/Talking about health: la santé=sức khỏe=health; avoir mal à=đau (chỗ nào)=to have a pain in; malade=ốm=ill; la maladie=bệnh=illness; le rhume=cảm lạnh=cold; enrhumé, enrhumée=bị cảm=having a cold; la grippe=cúm=flu; la fièvre=sốt=fever; tousser=ho=to cough; la toux=cơn ho=cough; l'indigestion*f=khó tiêu=indigestion; digérer=tiêu hóa=to digest; pâle=xanh xao=pale; la tension=huyết áp=blood pressure; allergique à=dị ứng với=allergic to; l'allergie*f=dị ứng=allergy; le rêve=giấc mơ=dream; le cauchemar=ác mộng=nightmare; l'insomnie*f=mất ngủ=insomnia; déprimé, déprimée=chán nản=depressed; être en forme=khỏe khoắn=to be in good shape; le souci=nỗi lo=worry; se reposer=nghỉ ngơi=to rest; dormir=ngủ=to sleep; fumer=hút thuốc=to smoke
+N Bác sĩ và thuốc/Doctors and medicine: le médecin=bác sĩ=doctor; le patient=bệnh nhân=patient; ausculter=khám (nghe ngực)=to examine; l'ordonnance*f=đơn thuốc=prescription; prescrire=kê đơn=to prescribe; la pharmacie=nhà thuốc=pharmacy; la pharmacienne=nữ dược sĩ=pharmacist (woman); le médicament=thuốc=medicine; le comprimé=viên nén=tablet; le sirop=xi-rô=syrup; la pommade=thuốc mỡ=ointment; l'aspirine*f=aspirin=aspirin; l'antibiotique*m=kháng sinh=antibiotic; la vitamine=vitamin=vitamin; le remontant=thuốc bổ=tonic; l'hôpital*m=bệnh viện=hospital; l'opération*f=ca mổ=operation; la Sécurité sociale=bảo hiểm y tế xã hội Pháp=French national health insurance
+N Từ khác trong bài/More words: la consultation=buổi khám bệnh=consultation; la pilule contraceptive=thuốc tránh thai=contraceptive pill; homéopathique=vi lượng đồng căn=homeopathic; le consommateur=người tiêu dùng=consumer; public, publique=công cộng=public; privé, privée=tư nhân=private
+D Linh ne va pas bien=Linh không khỏe=Linh is not well
+Marc: Linh, qu'est-ce que tu as ? Tu es toute pâle !=Linh, bạn sao thế? Trông bạn xanh xao quá!=Linh, what's wrong? You're very pale!
+Linh: J'ai mal à la gorge et je tousse beaucoup.=Mình đau họng và ho nhiều.=I have a sore throat and I'm coughing a lot.
+Marc: Tu as de la fièvre ?=Bạn có sốt không?=Do you have a fever?
+Linh: Un peu, oui. Mais je dois finir ce travail.=Có, hơi sốt. Nhưng mình phải làm xong việc này.=A little, yes. But I have to finish this work.
+Marc: Ne sois pas bête ! Rentre chez toi et repose-toi.=Đừng dại thế! Về nhà nghỉ đi.=Don't be silly! Go home and rest.
+Linh: D'accord, d'accord... Donne-moi mon manteau, s'il te plaît.=Được rồi, được rồi... Đưa mình cái áo khoác với.=All right, all right... Give me my coat, please.
+Marc: Et bois du thé avec du citron !=Và uống trà chanh nhé!=And drink some tea with lemon!
+D À la pharmacie=Ở nhà thuốc=At the pharmacy
+Linh: Bonjour, madame. Je voudrais quelque chose pour la toux.=Chào cô. Tôi muốn mua thuốc ho.=Hello. I would like something for a cough.
+La pharmacienne: Prenez ce sirop, une cuiller le matin et une le soir.=Chị uống xi-rô này, một thìa buổi sáng và một thìa buổi tối.=Take this syrup, a spoonful in the morning and one in the evening.
+Linh: Et pour la fièvre ?=Còn thuốc hạ sốt?=And for the fever?
+La pharmacienne: Voici des comprimés. Mais ne prenez pas trois comprimés en même temps !=Đây là thuốc viên. Nhưng đừng uống ba viên cùng lúc nhé!=Here are some tablets. But don't take three tablets at the same time!
+Linh: Est-ce que je dois voir un médecin ?=Tôi có cần đi khám không?=Do I have to see a doctor?
+La pharmacienne: Oui, si vous avez encore de la fièvre dans deux jours.=Có, nếu hai ngày nữa chị vẫn còn sốt.=Yes, if you still have a fever in two days.
+Linh: Merci. Ce parapluie est à vous ?=Cảm ơn cô. Cái ô này của cô ạ?=Thank you. Is this umbrella yours?
+La pharmacienne: Non, il n'est pas à moi. Il est peut-être à ce monsieur.=Không, không phải của tôi. Chắc của ông kia.=No, it's not mine. Perhaps it belongs to that gentleman.
+D Le docteur et le chocolat=Bác sĩ và sô-cô-la=The doctor and the chocolate
+Le médecin: Bonjour, madame Perrin. Qu'est-ce qui ne va pas ?=Chào bà Perrin. Bà thấy không khỏe chỗ nào?=Good morning, Mrs Perrin. What's the matter?
+Mme Perrin: Je dors très mal, docteur. Et j'ai mal au ventre.=Tôi ngủ rất kém, bác sĩ ạ. Và tôi đau bụng.=I sleep very badly, doctor. And I have a stomach ache.
+Le médecin: Qu'est-ce que vous mangez, le soir ?=Buổi tối bà ăn gì?=What do you eat in the evening?
+Mme Perrin: Une petite soupe... et du chocolat.=Một chút súp... và sô-cô-la.=A little soup... and some chocolate.
+Le médecin: Beaucoup de chocolat ?=Nhiều sô-cô-la không?=A lot of chocolate?
+Mme Perrin: Pas vraiment... Une boîte.=Không hẳn... Một hộp thôi.=Not really... One box.
+Le médecin: Une boîte par semaine ?=Một hộp mỗi tuần?=One box a week?
+Mme Perrin: Non, docteur. Une boîte par jour !=Không, bác sĩ. Một hộp mỗi ngày!=No, doctor. One box a day!
+V Linh a mal au ventre.=f|Linh a un peu de fièvre.=v|La pharmacienne donne un sirop à Linh.=v|Madame Perrin dort bien.=f|Madame Perrin mange beaucoup de chocolat.=v
+M +Il a les yeux bleus.|Tu as l'air fatigué !=>Oui, je dors mal.|Vous êtes allergique aux médicaments ?=>Oui, à l'aspirine.|Je prends combien de comprimés ?=>Deux par jour, matin et soir.|Ce sac est à toi ?=>Non, il est à Marc.|J'ai mal aux dents !=>Va chez le dentiste !
+A +avec le nez|on voit=>avec les yeux|on écoute=>avec les oreilles|on mange=>avec la bouche|on marche=>avec les pieds|on écrit=>avec la main
+W +jambe|Le médecin écrit une (ordonnance).|Je tousse et j'ai le nez qui coule : j'ai un (rhume).|Il a 39 degrés de (fièvre).|La nuit, les enfants font parfois des (cauchemars).|Elle est (allergique) aux fraises.|Pour la toux, prenez ce (sirop).
+G (Prendre:Prenez) ce médicament, madame !|(Aller:Va) chez le médecin, mon chéri !|Ne (fumer:fumez) pas, monsieur !|(Se reposer:Repose-toi), Linh !|(Être:Sois) raisonnable, Hugo !|(Boire:Bois) de l'eau, Marc !
+C J'ai mal [au/à la/aux] dos.|J'ai mal [aux/au/à la] pieds.|Ce livre est à [lui/il/le].|Elle mange [légèrement/légère/léger] le soir.|[Qu'est-ce qui/Qu'est-ce que/Qui est-ce que] se passe ?
+R Pour bien dormir, voici quelques conseils : ne buvez pas de café après seize heures, dînez légèrement et ne regardez pas votre téléphone au lit. Ouvrez la fenêtre de votre chambre dix minutes avant de dormir. Si vous avez des soucis, écrivez ces soucis sur un papier. Et surtout, couchez-vous toujours à la même heure !||Le soir, il faut :|manger léger|boire du café|regarder son téléphone||Si on a des soucis, on peut :|écrire|téléphoner|ouvrir la porte||Ce texte parle :|du sommeil|du sport|du café
+O J'ai/mal/à la tête/depuis/ce matin.|Ne/prenez/pas/trop/de médicaments !|Ce/parapluie/n'est pas/à/moi.

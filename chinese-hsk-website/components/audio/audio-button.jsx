@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { useLanguage } from "@/components/language/language-provider";
-import { speakChinese } from "@/lib/audio/speak";
+import { speak } from "@/lib/audio/speak";
 
 export default function AudioButton({
   src,
@@ -10,12 +10,13 @@ export default function AudioButton({
   label = "Play audio",
   playbackRate = 1.0,
   caption,
+  language = "zh",
 }) {
   const { tr } = useLanguage();
   const [isPlaying, setIsPlaying] = useState(false);
 
   const speakText = (content) =>
-    speakChinese(content, {
+    speak(content, language, {
       rate: playbackRate,
       onStart: () => setIsPlaying(true),
       onEnd: () => setIsPlaying(false),

@@ -25,7 +25,7 @@ export const STUDY_LANGUAGES = [
     native: "Français",
     mascot: "croissant",
     tint: "#fff0c4",
-    ready: false,
+    ready: true,
     path: "/french",
     levels: ["A1", "A2", "B1", "B2", "C1", "C2"],
     // Grammar is one shared list and is not split by level.

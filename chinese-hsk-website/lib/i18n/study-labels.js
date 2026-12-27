@@ -15,8 +15,8 @@ const LABELS = {
   ja: ["Japanese", "Tiếng Nhật"],
   noLessons: ["No lessons yet", "Chưa có bài"],
   frText: [
-    "French will follow the CEFR levels, A1 to C2. No lessons have been added yet.",
-    "Tiếng Pháp sẽ chia theo khung CEFR, từ A1 đến C2. Hiện chưa có bài học nào.",
+    "Levels A1 and A2 are ready, with the textbook Vite et bien 1. Grammar and levels B1 to C2 come later.",
+    "Đã có cấp A1 và A2, theo giáo trình Vite et bien 1. Ngữ pháp và các cấp B1 đến C2 sẽ thêm sau.",
   ],
   jaText: [
     "Japanese will follow the JLPT levels, N5 to N1. No lessons have been added yet.",

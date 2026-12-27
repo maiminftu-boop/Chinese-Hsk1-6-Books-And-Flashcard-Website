@@ -8,7 +8,7 @@ import { useStudyLabels } from "@/lib/i18n/study-labels";
 
 // One section of a language, with a tab for each level. `level` is null for a
 // section that is not split by level.
-export default function LevelSection({ languageId, section, level }) {
+export default function LevelSection({ languageId, section, level, children }) {
   const { tr } = useLanguage();
   const label = useStudyLabels();
   const language = getStudyLanguage(languageId);
@@ -59,15 +59,19 @@ export default function LevelSection({ languageId, section, level }) {
         </nav>
       ) : null}
 
-      <section className="flex flex-col items-center rounded-[2rem] border-2 border-slate-200 bg-white px-6 py-10 text-center">
-        <Mascot level={language.mascot} mood="sleep" className="size-28" />
-        <h2 className="mt-3 text-2xl font-black text-slate-950">
-          {level
-            ? `${level}: ${label("noLessons").toLowerCase()}`
-            : label("noLessons")}
-        </h2>
-        <p className="mt-1 font-medium text-slate-700">{label("emptyText")}</p>
-      </section>
+      {children || (
+        <section className="flex flex-col items-center rounded-[2rem] border-2 border-slate-200 bg-white px-6 py-10 text-center">
+          <Mascot level={language.mascot} mood="sleep" className="size-28" />
+          <h2 className="mt-3 text-2xl font-black text-slate-950">
+            {level
+              ? `${level}: ${label("noLessons").toLowerCase()}`
+              : label("noLessons")}
+          </h2>
+          <p className="mt-1 font-medium text-slate-700">
+            {label("emptyText")}
+          </p>
+        </section>
+      )}
     </div>
   );
 }

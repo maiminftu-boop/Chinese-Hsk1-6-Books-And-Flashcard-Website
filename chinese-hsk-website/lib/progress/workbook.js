@@ -16,9 +16,13 @@ export function saveWorkbook(lessonId, answers) {
   } catch {}
 }
 
+// Capitals, spacing and curly apostrophes do not count as mistakes.
+const normalize = (text) =>
+  String(text).toLowerCase().replace(/’/g, "'").replace(/\s+/g, " ").trim();
+
 export function isWorkbookAnswerRight(item, answer) {
   if (answer === undefined) return false;
   if (item.words) return item.answers.includes(answer);
-  if (item.answer) return item.answer === answer;
+  if (item.answer) return normalize(item.answer) === normalize(answer);
   return item.answerIndex === answer;
 }

@@ -2,11 +2,13 @@ import { cookies } from "next/headers";
 import DashboardClient from "@/components/dashboard/dashboard-client";
 import StudyLanguagePicker from "@/components/dashboard/study-language-picker";
 import UpcomingLanguage from "@/components/dashboard/upcoming-language";
+import { FrenchDashboard } from "@/components/french/french-lists";
 import StudySections from "@/components/study/study-sections";
 import {
   getManagedHskSummary,
   getManagedHskWords,
 } from "@/lib/admin/course-words";
+import { getFrenchSummaries } from "@/lib/data/french";
 import { getStudyLanguage, STUDY_COOKIE } from "@/lib/data/study-languages";
 
 export const dynamic = "force-dynamic";
@@ -21,9 +23,11 @@ export default async function DashboardPage({ searchParams }) {
     <div className="space-y-8">
       <StudyLanguagePicker selected={language.id} />
       <StudySections id={language.id} />
-      {language.ready
-        ? <ChineseDashboard />
-        : <UpcomingLanguage id={language.id} />}
+      {language.id === "zh" ? <ChineseDashboard /> : null}
+      {language.id === "fr"
+        ? <FrenchDashboard lessons={getFrenchSummaries()} />
+        : null}
+      {language.ready ? null : <UpcomingLanguage id={language.id} />}
     </div>
   );
 }

@@ -1,0 +1,314 @@
+#14|A2|Les gens|Con người|People
+X Je n'en sais rien !=Tôi chẳng biết gì cả!=I have no idea!
+X Ça n'a rien à voir !=Chẳng liên quan gì!=That's completely different!
+X Ce n'est pas la peine.=Không cần đâu.=There's no need.
+X Il a quelqu'un dans sa vie.=Anh ấy có người yêu rồi.=He has someone in his life.
+X Après tout, pourquoi pas ?=Rốt cuộc thì sao lại không?=After all, why not?
+X C'est quelqu'un de bien.=Đó là một người tốt.=He/She is a good person.
+N Sở thích/Likes and dislikes: aimer bien=khá thích, mến=to like; détester=ghét=to hate; avoir horreur de=rất ghét=to loathe; préférer=thích hơn=to prefer; le goût=sở thích, gu=taste; la sympathie=thiện cảm=liking; l'amitié*f=tình bạn=friendship; l'amour*m=tình yêu=love; l'antipathie*f=ác cảm=dislike
+N Các bước của một mối quan hệ/Stages of a relationship: plaire à=làm ai thích=to be attractive to; attiré, attirée par=bị thu hút bởi=attracted by; trouver=thấy (cho là)=to find; tomber amoureux de=phải lòng=to fall in love with; la rencontre=cuộc gặp gỡ=meeting; le copain=bạn trai, bạn bè (thân mật)=mate, boyfriend; la copine=bạn gái, bạn bè (thân mật)=mate, girlfriend; déranger=làm phiền=to disturb; connaître=quen, biết=to know (a person, a place); savoir=biết (thông tin)=to know (a fact); la nouvelle=tin tức=piece of news; le comportement=cách cư xử=behaviour
+N Tính cách tốt/Good qualities: sympathique=dễ mến=friendly; réservé, réservée=kín đáo=reserved; extraverti, extravertie=hướng ngoại=outgoing; sociable=hòa đồng=sociable; modeste=khiêm tốn=modest; intelligent, intelligente=thông minh=intelligent; vif, vive=lanh lợi=quick-witted; brillant, brillante=xuất sắc=brilliant; sensible=nhạy cảm=sensitive; chaleureux, chaleureuse=nồng hậu=warm; honnête=trung thực=honest; franc, franche=thẳng thắn=frank; sincère=chân thành=sincere; direct, directe=thẳng tính=direct; cultivé, cultivée=có học thức=cultured; généreux, généreuse=hào phóng=generous; attentionné, attentionnée=chu đáo=considerate; travailleur, travailleuse=chăm chỉ=hard-working; drôle=vui tính=funny; joyeux, joyeuse=vui vẻ=cheerful
+N Tính cách xấu/Faults: antipathique=khó ưa=unpleasant; méchant, méchante=ác=nasty; arrogant, arrogante=kiêu ngạo=arrogant; prétentieux, prétentieuse=tự phụ=pretentious; stupide=ngu ngốc=stupid; bête=ngốc=silly; idiot, idiote=đần=idiotic; indifférent, indifférente=thờ ơ=indifferent; distant, distante=xa cách=distant; malhonnête=không trung thực=dishonest; faux, fausse=giả dối=false; hypocrite=đạo đức giả=hypocritical; ignorant, ignorante=thiếu hiểu biết=ignorant; égoïste=ích kỷ=selfish; passif, passive=thụ động=passive; paresseux, paresseuse=lười=lazy
+N Ấn tượng/Impressions: curieux, curieuse=tò mò, lạ=curious; étrange=kỳ lạ=strange; bizarre=quái lạ=odd; être de bonne humeur=vui vẻ, tâm trạng tốt=to be in a good mood; être de mauvaise humeur=cáu kỉnh, tâm trạng xấu=to be in a bad mood; laid, laide=xấu xí=ugly; l'humour*m=khiếu hài hước=sense of humour; la personnalité=tính cách=personality; la réputation=danh tiếng=reputation
+N Từ khác trong bài/More words: l'étape*f=giai đoạn=stage; la parole=lời nói=speech; charmer=làm say mê=to charm; exprimer=diễn đạt=to express; clairement=một cách rõ ràng=clearly; le personnage=nhân vật=character
+D Le nouveau collègue=Đồng nghiệp mới=The new colleague
+Sophie: Alors, Karim, tu le trouves comment ?=Thế nào, bạn thấy Karim ra sao?=So, Karim, what do you think of him?
+Linh: Je l'aime bien. Il est ouvert, travailleur, toujours de bonne humeur.=Mình quý anh ấy. Cởi mở, chăm chỉ, lúc nào cũng vui vẻ.=I like him. He's open, hard-working, always in a good mood.
+Sophie: Moi aussi. Ça change de Gérard !=Mình cũng vậy. Khác hẳn Gérard!=Me too. It makes a change from Gérard!
+Linh: Gérard ? Je ne le connais pas.=Gérard à? Mình không biết ông ấy.=Gérard? I don't know him.
+Sophie: L'ancien responsable. Il ne disait jamais bonjour et il n'écoutait personne.=Trưởng phòng cũ. Không bao giờ chào ai, chẳng nghe ai cả.=The former manager. He never said hello and he didn't listen to anyone.
+Linh: Il n'était peut-être pas méchant, juste timide ?=Có khi ông ấy không ác, chỉ nhút nhát thôi?=Perhaps he wasn't nasty, just shy?
+Sophie: Timide ? Ça n'a rien à voir ! Il était arrogant, c'est tout.=Nhút nhát á? Chẳng liên quan! Kiêu ngạo, thế thôi.=Shy? That's completely different! He was arrogant, that's all.
+D Une invitation pour Clara=Lời mời cho Clara=An invitation for Clara
+Emily: Tu connais Clara ? Je voudrais l'inviter à mon anniversaire.=Cậu biết Clara không? Tớ muốn mời cô ấy đến sinh nhật.=Do you know Clara? I'd like to invite her to my birthday.
+Linh: Oui, je la connais un peu. C'est la copine de Marc.=Có, mình biết sơ. Bạn gái của Marc mà.=Yes, I know her a little. She's Marc's girlfriend.
+Emily: Tu sais où elle habite ?=Cậu biết cô ấy ở đâu không?=Do you know where she lives?
+Linh: Non, je n'en sais rien. Mais je peux l'appeler, j'ai son numéro.=Không, mình chẳng biết. Nhưng mình gọi được, có số của cô ấy.=No, I have no idea. But I can call her, I have her number.
+Emily: Ce n'est pas la peine, je la vois demain à la gym.=Không cần đâu, mai tớ gặp cô ấy ở phòng tập.=There's no need, I'm seeing her tomorrow at the gym.
+Linh: Et Marc ? Tu l'invites aussi ?=Còn Marc? Cậu mời luôn chứ?=And Marc? Are you inviting him too?
+Emily: Évidemment ! Il ne danse pas, mais il mange beaucoup.=Dĩ nhiên! Cậu ấy không nhảy, nhưng ăn khỏe.=Of course! He doesn't dance, but he eats a lot.
+D Madame Perrin a un secret=Bà Perrin có một bí mật=Mrs Perrin has a secret
+Linh: Vous avez l'air très heureuse, aujourd'hui !=Hôm nay trông bà vui quá!=You look very happy today!
+Mme Perrin: Ah, ça se voit ? C'est à cause de Robert...=À, lộ thế à? Tại ông Robert đấy...=Ah, does it show? It's because of Robert...
+Linh: Robert ? Le propriétaire de mon appartement ?=Ông Robert? Chủ nhà của cháu ạ?=Robert? The owner of my flat?
+Mme Perrin: Oui. Je le connais depuis trente ans et je ne l'ai jamais vraiment regardé.=Ừ. Tôi quen ông ấy ba mươi năm mà chưa bao giờ thực sự để ý.=Yes. I've known him for thirty years and I have never really looked at him.
+Linh: Et maintenant ?=Còn bây giờ ạ?=And now?
+Mme Perrin: Maintenant, je le trouve drôle, cultivé, très attentionné. Il m'appelle tous les soirs.=Bây giờ tôi thấy ông ấy vui tính, có học thức, rất chu đáo. Tối nào cũng gọi cho tôi.=Now, I find him funny, cultured, very considerate. He calls me every evening.
+Linh: C'est merveilleux ! Vous allez le revoir ?=Tuyệt quá! Bà sẽ gặp lại ông ấy chứ?=That's wonderful! Are you going to see him again?
+Mme Perrin: Oui, samedi. Et je ne veux plus porter mon vieux manteau !=Có, thứ bảy. Và tôi không muốn mặc cái áo khoác cũ nữa!=Yes, on Saturday. And I don't want to wear my old coat any more!
+V Linh connaît Gérard.=f|Karim est toujours de bonne humeur.=v|Clara est la copine de Marc.=v|Emily n'invite pas Marc.=f|Robert appelle madame Perrin tous les soirs.=v
+M +Elle est rousse.|Tu connais Lisbonne ?=>Oui, j'y suis allé deux fois.|Tu sais où est Paul ?=>Non, je n'en sais rien.|Je l'appelle maintenant ?=>Non, ce n'est pas la peine.|Il y a quelqu'un ?=>Non, il n'y a personne.|Vous le trouvez comment ?=>Un peu froid, mais honnête.
+A +curieux|généreux=>égoïste|travailleur=>paresseux|sincère=>hypocrite|modeste=>prétentieux|chaleureux=>froid
+W +laid|Il fait rire tout le monde, il a beaucoup d'(humour).|Elle ne dit jamais la vérité, elle est (malhonnête).|Il parle peu, il est (réservé).|Elle est de mauvaise (humeur), le lundi.|Il pense qu'il est le meilleur : il est (arrogant).|Elle pense toujours aux autres, elle est très (attentionnée).
+G Tu connais Marc ? – Oui, je (pronom:le) connais.|Tu vois Clara ? – Oui, je (pronom:la) vois demain.|Tu invites tes voisins ? – Oui, je (pronom:les) invite.|Je (savoir:sais) parler espagnol.|Vous (connaître:connaissez) cette rue ?|Ils (savoir:savent) la vérité.
+C Je ne [sais/connais/peux] pas s'il vient.|Tu [connais/sais/es] le Vietnam ?|Elle ne fume [plus/pas de/rien] depuis un an.|Je ne vois [rien/personne/jamais], il fait noir !|C'est quelqu'un [de/du/d'un] gentil.
+R Ma chère Linh, tu me demandes comment est ma nouvelle directrice. Eh bien, elle est brillante, mais très froide. Elle ne sourit jamais et elle ne parle à personne le matin. Hier, je l'ai rencontrée par hasard au cinéma avec ses enfants : elle a ri pendant tout le film ! Elle m'a même offert une glace. Je ne comprends plus rien. Au bureau, elle a l'air sévère, mais je crois que c'est quelqu'un de bien. Bises, Mai.||Au bureau, la directrice a l'air :|sévère|drôle|triste||Mai a rencontré sa directrice :|au cinéma|au restaurant|au bureau||À la fin, Mai pense que sa directrice est :|une personne bien|méchante|stupide
+O Je/ne/la/connais/pas/très bien.|Il/a/l'air/timide/mais/sympathique.||Il/a/l'air/sympathique/mais/timide|Elle/ne parle/jamais/à/personne.
+#15|A2|Le sport|Thể thao|Sport
+X Tout ira bien !=Mọi chuyện sẽ ổn thôi!=Everything will be fine!
+X Calme-toi !=Bình tĩnh nào!=Calm down!
+X J'ai horreur de ça !=Tôi ghét cái đó lắm!=I hate that!
+X Justement !=Chính vì thế!=Exactly! / That's just it!
+X C'est pour ça que j'aime la montagne.=Vì thế mà tôi thích núi.=That's why I like the mountains.
+X Je te laisserai un message.=Tôi sẽ để lại tin nhắn cho bạn.=I'll leave you a message.
+N Các môn thể thao/Sports: le sport=thể thao=sport; l'exercice*m=bài tập vận động=exercise; le sport d'équipe=môn đồng đội=team sport; le rugby=bóng bầu dục=rugby; le football=bóng đá=football; le basket=bóng rổ=basketball; le volley=bóng chuyền=volleyball; le handball=bóng ném=handball; le tennis=quần vợt=tennis; le ping-pong=bóng bàn=table tennis; la natation=bơi lội=swimming; nager=bơi=to swim; la gymnastique=thể dục=gymnastics; la danse=khiêu vũ=dance; l'équitation*f=cưỡi ngựa=horse riding; la randonnée=đi bộ đường dài=hiking; l'escalade*f=leo núi đá=climbing; la marche à pied=đi bộ=walking; le jogging=chạy bộ=jogging; la pétanque=bi sắt=pétanque; jouer à=chơi (môn)=to play; l'entraînement*m=buổi tập=training; s'entraîner=luyện tập=to train; le match=trận đấu=match
+N Trượt tuyết/Skiing: le ski=trượt tuyết=skiing; le ski de fond=trượt tuyết băng đồng=cross-country skiing; skier=trượt tuyết (động từ)=to ski; la piste=đường trượt=slope; les remontées mécaniques*f=cáp treo=ski lifts; les bâtons*m=gậy=ski poles; la neige=tuyết=snow; la montagne=núi=mountain; le moniteur=huấn luyện viên=instructor; débutant, débutante=người mới học=beginner; les sports d'hiver*m=thể thao mùa đông=winter sports; le vertige=chóng mặt vì độ cao=vertigo; dur, dure=cứng=hard; mou, molle=mềm=soft
+N Chấn thương/Injuries: l'accident*m=tai nạn=accident; la chute=cú ngã=fall; la courbature=đau cơ=stiffness; la cheville=mắt cá chân=ankle; se tordre la cheville=trẹo mắt cá=to twist one's ankle; l'entorse*f=bong gân=sprain; se casser la jambe=gãy chân=to break one's leg; la fracture=chỗ gãy xương=fracture; le plâtre=bó bột=plaster cast; la douleur=cơn đau=pain; l'effort*m=sự gắng sức=effort
+N Lợi ích/Benefits: se muscler=tập cơ bắp=to build muscle; l'énergie*f=năng lượng=energy; perdre du poids=giảm cân=to lose weight; prendre du poids=tăng cân=to put on weight; prendre l'air=hít thở không khí=to get some fresh air; respirer=thở=to breathe; se changer les idées=thay đổi không khí=to take one's mind off things; avoir bonne mine=trông khỏe mạnh=to look well; se détendre=thư giãn=to relax; le dynamisme=sự năng động=energy, drive; le paysage=phong cảnh=landscape
+N Tương lai/The future: demain matin=sáng mai=tomorrow morning; bientôt=sắp, chẳng bao lâu=soon; l'année prochaine*f=năm tới=next year; apprendre à=học (làm gì)=to learn to; essayer de=thử, cố=to try to; aider=giúp=to help; inquiet, inquiète=lo lắng=worried; tranquillement=thong thả=quietly
+N Từ khác trong bài/More words: la musculation=tập tạ=weight training; musculaire=thuộc cơ bắp=muscular; le bienfait=lợi ích=benefit; pratiquer=chơi, tập=to practise; la pratique=việc luyện tập=practice; populaire=phổ biến=popular; encourager=khuyến khích=to encourage; les Jeux olympiques*m=Thế vận hội=Olympic Games; l'événement*m=sự kiện=event; le journal=tờ báo=newspaper; paraître=xuất bản, ra mắt=to be published; le ministère=bộ (chính phủ)=ministry
+D Clara veut courir un marathon=Clara muốn chạy marathon=Clara wants to run a marathon
+Clara: L'année prochaine, je courrai le marathon de Paris !=Năm tới em sẽ chạy marathon Paris!=Next year I'll run the Paris marathon!
+Marc: Quarante-deux kilomètres ? Tu t'entraîneras quand ?=42 cây số á? Em sẽ tập lúc nào?=Forty-two kilometres? When will you train?
+Clara: Tous les matins, à six heures. Et toi, tu viendras avec moi.=Sáng nào cũng 6 giờ. Còn anh sẽ đi với em.=Every morning, at six. And you'll come with me.
+Marc: Moi ? À six heures ? J'ai horreur de ça !=Anh á? 6 giờ sáng? Anh ghét chuyện đó lắm!=Me? At six? I hate that!
+Clara: Si tu viens, je te ferai des croissants tous les dimanches.=Nếu anh đi, chủ nhật nào em cũng làm bánh sừng bò.=If you come, I'll make you croissants every Sunday.
+Marc: Hmm... Je serai prêt à cinq heures et demie !=Hừm... 5 rưỡi anh sẽ sẵn sàng!=Hmm... I'll be ready at half past five!
+D Hugo part au ski=Hugo đi trượt tuyết=Hugo goes skiing
+Sophie: Hugo, tu mettras ton casque, tu me le promets ?=Hugo, con sẽ đội mũ bảo hiểm, hứa nhé?=Hugo, you'll wear your helmet, promise?
+Hugo: Oui, maman. Le moniteur sera là, tout ira bien.=Vâng, mẹ. Có huấn luyện viên mà, sẽ ổn thôi.=Yes, Mum. The instructor will be there, everything will be fine.
+Sophie: Et si tu tombes ?=Nếu con ngã thì sao?=And if you fall?
+Hugo: Si je tombe, je me relèverai !=Nếu ngã thì con đứng dậy!=If I fall, I'll get up again!
+Sophie: Tu m'appelleras tous les soirs ?=Tối nào con cũng gọi mẹ chứ?=Will you call me every evening?
+Hugo: Non, il n'y aura pas de réseau dans la montagne.=Không ạ, trên núi không có sóng.=No, there won't be any signal in the mountains.
+Sophie: Alors, je viendrai avec toi !=Vậy mẹ sẽ đi cùng con!=Then I'll come with you!
+Hugo: Maman ! C'est un voyage scolaire !=Mẹ! Đây là chuyến đi của trường mà!=Mum! It's a school trip!
+D Un dimanche au stade=Chủ nhật ở sân vận động=A Sunday at the stadium
+Thomas: Linh, tu viendras voir le match, dimanche ?=Linh, chủ nhật đến xem trận đấu nhé?=Linh, will you come and see the match on Sunday?
+Linh: Du football ? Je ne comprends pas les règles.=Bóng đá à? Mình không hiểu luật.=Football? I don't understand the rules.
+Thomas: Je t'expliquerai. Et il y aura une super ambiance !=Mình sẽ giải thích. Và không khí sẽ tuyệt lắm!=I'll explain to you. And there'll be a great atmosphere!
+Linh: Et s'il pleut ?=Nếu trời mưa thì sao?=And if it rains?
+Thomas: S'il pleut, on prendra des parapluies. Un match, c'est sacré !=Mưa thì mang ô. Trận đấu là thiêng liêng!=If it rains, we'll take umbrellas. A match is sacred!
+Linh: D'accord. Mais quand le match sera fini, tu m'offriras un chocolat chaud.=Được rồi. Nhưng khi trận đấu kết thúc, bạn mời mình sô-cô-la nóng nhé.=All right. But when the match is over, you'll buy me a hot chocolate.
+V Clara veut courir le matin.=v|Marc adore se lever à six heures.=f|Hugo part avec son école.=v|Hugo appellera sa mère tous les soirs.=f|Linh comprend bien les règles du football.=f
+M +Le vélo est rouge.|Tu sais skier ?=>Pas vraiment, je suis débutant.|Si tu te casses la jambe ?=>Eh bien, j'aurai un plâtre !|Tu joues au tennis ?=>Oui, deux fois par semaine.|Pourquoi tu n'aimes pas l'escalade ?=>Parce que j'ai le vertige.|Vous partirez quand ?=>En février, pour une semaine.
+A +à cheval|jouer=>au tennis|faire=>de la natation|descendre=>une piste|se casser=>la jambe|perdre=>du poids
+W +courbature|Pour nager, on va à la (piscine).|Il est tombé, il a la jambe dans le (plâtre).|En hiver, il y a de la (neige) sur la montagne.|Le football est un sport d'(équipe).|Le (moniteur) nous apprend à skier.|J'ai peur en haut de la tour : j'ai le (vertige).
+G Demain, je (faire:ferai) du vélo.|Nous (aller:irons) à la montagne.|Tu (être:seras) là dimanche ?|Ils (avoir:auront) un cours de tennis.|Vous (pouvoir:pourrez) nager dans la mer.|Elle (prendre:prendra) le train.
+C S'il fait beau, nous [irons/allons aller/allions] à la plage.|Quand tu [arriveras/arrives/es arrivé], tu m'appelleras.|Elle joue [au/du/à la] volley.|Il fait [de la/à la/du] randonnée.|J'apprends [à/de/pour] nager.
+R Vous êtes fatigué, stressé ? Venez passer une semaine au centre Alpina, à mille cinq cents mètres ! Le matin, un guide vous emmènera en randonnée. L'après-midi, vous choisirez votre activité : natation, yoga ou escalade. Le soir, notre cuisinier vous préparera des plats légers avec les produits de la ferme. Il n'y aura ni télévision ni téléphone dans les chambres. Après sept jours, vous aurez bonne mine et beaucoup d'énergie !||Le matin, on fait :|une marche|du yoga|la cuisine||Dans les chambres, il n'y a pas :|de télévision|de lit|de fenêtre||Le centre se trouve :|à la montagne|à la mer|en ville
+O Si/tu/viens,/je/serai/très content.|Nous/ferons/une randonnée/en/montagne.|Tu/m'appelleras/quand/tu/arriveras.
+#16|A2|L'entreprise|Doanh nghiệp|The company
+X Parlez-moi de votre parcours.=Hãy kể về quá trình làm việc của anh/chị.=Tell me about your career.
+X Oui, effectivement.=Vâng, đúng vậy.=Yes, indeed.
+X Oui, c'est le cas.=Vâng, đúng là thế.=Yes, that's the case.
+X J'ai du mal à comprendre.=Tôi thấy khó hiểu.=I have trouble understanding.
+X J'ai fait une gaffe !=Tôi lỡ lời/lỡ việc rồi!=I've put my foot in it!
+X Cependant...=Tuy nhiên...=However...
+N Công ty/The company: la PME=doanh nghiệp vừa và nhỏ=small or medium-sized business; créer=thành lập, tạo ra=to create; l'entrepreneur*m=chủ doanh nghiệp=entrepreneur; le chiffre d'affaires=doanh thu=turnover; le bénéfice=lợi nhuận=profit; diminuer=giảm=to decrease; faire faillite=phá sản=to go bankrupt; le succès=thành công=success; le financement=nguồn vốn=funding; se développer=phát triển=to grow; les horaires de travail*m=giờ làm việc=working hours
+N Việc làm/Employment: l'emploi*m=việc làm=job; le poste=vị trí công việc=position; le salaire=lương=salary; embaucher=tuyển dụng=to hire; l'embauche*f=việc tuyển dụng=hiring; l'entretien*m=buổi phỏng vấn=interview; licencier=sa thải=to lay off; le licenciement=việc sa thải=redundancy; le chômage=thất nghiệp=unemployment; retrouver du travail=tìm lại được việc=to find work again; la promotion=thăng chức=promotion; prendre sa retraite=về hưu=to retire; le retraité=người về hưu=pensioner; la pension=lương hưu=pension; la carrière=sự nghiệp=career
+N Đào tạo và năng lực/Training and skills: la formation=đào tạo=training; le formateur=người đào tạo (nam)=trainer (man); la formatrice=người đào tạo (nữ)=trainer (woman); le stage=kỳ thực tập=internship, course; le stagiaire=thực tập sinh=trainee; suivre une formation=theo học khóa đào tạo=to take a training course; la compétence=năng lực=skill; la qualification=trình độ chuyên môn=qualification; bilingue=song ngữ=bilingual; maîtriser=thành thạo=to master; le logiciel=phần mềm=software; l'ordinateur*m=máy tính=computer; l'expérience*f=kinh nghiệm=experience
+N Chức vụ/Job titles: le directeur=giám đốc (nam)=director (man); la directrice=giám đốc (nữ)=director (woman); le directeur des ressources humaines=giám đốc nhân sự=human resources director; le comptable=kế toán=accountant; le chef de projet=trưởng dự án=project manager; le responsable des ventes=phụ trách bán hàng=sales manager; l'attaché commercial*m=nhân viên kinh doanh=sales representative; le standardiste=nhân viên trực điện thoại=switchboard operator; le cadre (d'entreprise)=quản lý cấp cao=executive; le personnel=toàn thể nhân viên=staff; gérer=quản lý=to manage; encadrer=dẫn dắt (nhóm)=to supervise; l'équipe*f=nhóm, đội=team; négocier=đàm phán=to negotiate; la vente=việc bán hàng=sale
+N Thời gian/Time expressions: depuis=từ, được (vẫn tiếp diễn)=since, for; pendant=trong suốt=for, during; il y a deux ans=cách đây hai năm=two years ago; dans un mois=một tháng nữa=in a month; en trois jours=trong vòng ba ngày=within three days; avant=trước=before; après=sau=after
+N Từ khác trong bài/More words: la comptabilité=kế toán (ngành)=accounting; les conditions*f=điều kiện=conditions; la catégorie=loại, hạng=category; bénéficier de=được hưởng=to benefit from; moyen, moyenne=trung bình=average; le management=quản trị=management; le marketing=tiếp thị=marketing; le franglais=tiếng Pháp pha Anh=mixture of French and English; le mail=thư điện tử=e-mail
+D L'entretien de Clara=Buổi phỏng vấn của Clara=Clara's interview
+Le directeur: Parlez-moi de votre expérience, mademoiselle.=Cô hãy kể về kinh nghiệm của mình.=Tell me about your experience.
+Clara: J'ai travaillé pendant quatre ans dans une librairie, à Grenoble.=Tôi đã làm bốn năm ở một hiệu sách tại Grenoble.=I worked for four years in a bookshop in Grenoble.
+Le directeur: Pourquoi est-ce que vous êtes partie ?=Vì sao cô nghỉ?=Why did you leave?
+Clara: La librairie a fait faillite il y a six mois. Depuis, je suis au chômage.=Hiệu sách phá sản sáu tháng trước. Từ đó tôi thất nghiệp.=The bookshop went bankrupt six months ago. Since then I've been unemployed.
+Le directeur: Vous maîtrisez l'informatique ?=Cô thành thạo tin học chứ?=Are you good with computers?
+Clara: Oui, je connais bien tous les logiciels courants. Et je parle anglais et italien.=Vâng, tôi biết rõ các phần mềm thông dụng. Và tôi nói tiếng Anh, tiếng Ý.=Yes, I know all the usual software well. And I speak English and Italian.
+Le directeur: Le poste est à pourvoir dans deux semaines. Ça vous intéresse ?=Vị trí này cần người trong hai tuần nữa. Cô có quan tâm không?=The position is to be filled in two weeks. Are you interested?
+Clara: Oui, beaucoup !=Có ạ, rất quan tâm!=Yes, very much!
+D Karim et la gaffe=Karim lỡ lời=Karim puts his foot in it
+Karim: Je dois absolument suivre une formation en anglais !=Mình nhất định phải học một khóa tiếng Anh!=I absolutely have to take an English course!
+Linh: Pourquoi ? Tu te débrouilles très bien.=Sao thế? Bạn nói tốt mà.=Why? You manage very well.
+Karim: Hier, j'ai fait une gaffe terrible avec un client américain.=Hôm qua mình lỡ lời kinh khủng với một khách Mỹ.=Yesterday, I put my foot in it terribly with an American client.
+Linh: Qu'est-ce que tu as dit ?=Bạn nói gì?=What did you say?
+Karim: Je lui ai demandé : « Vous prenez votre retraite quand ? » Il a trente-neuf ans.=Mình hỏi bao giờ ông ấy về hưu. Ông ấy 39 tuổi.=I asked him when he would retire. He's thirty-nine.
+Linh: Aïe ! Et il a signé le contrat ?=Ôi! Thế ông ấy có ký hợp đồng không?=Ouch! And did he sign the contract?
+Karim: Oui ! Il a ri pendant dix minutes, et il a signé.=Có! Ông ấy cười mười phút rồi ký.=Yes! He laughed for ten minutes, and he signed.
+D Un projet délicieux=Một dự án ngon lành=A delicious project
+Linh: Emily, j'ai envie de créer ma propre entreprise.=Emily, mình muốn mở công ty riêng.=Emily, I want to start my own company.
+Emily: C'est vrai ? Dans quel domaine ?=Thật à? Lĩnh vực gì?=Really? In what field?
+Linh: La cuisine vietnamienne. Je prépare des repas pour mes collègues depuis un an, et ils adorent.=Món Việt. Mình nấu cho đồng nghiệp cả năm nay rồi, họ mê lắm.=Vietnamese cooking. I've been making meals for my colleagues for a year, and they love it.
+Emily: Mais tu as déjà un bon poste !=Nhưng cậu đang có công việc tốt mà!=But you already have a good job!
+Linh: Oui, je ne vais pas le quitter tout de suite. Je vais d'abord faire un stage de gestion.=Ừ, mình chưa bỏ ngay đâu. Trước hết mình sẽ học một khóa quản lý.=Yes, I'm not going to leave it straight away. First I'm going to do a management course.
+Emily: Et l'argent ?=Còn tiền vốn?=And the money?
+Linh: La banque me donnera une réponse dans un mois.=Một tháng nữa ngân hàng sẽ trả lời.=The bank will give me an answer in a month.
+V Clara a travaillé quatre ans dans une librairie.=v|Clara cherche du travail depuis deux ans.=f|Le client américain est à la retraite.=f|Le client a signé le contrat.=v|Linh va quitter son poste demain.=f
+M +Il est de Marseille.|Vous travaillez ici depuis longtemps ?=>Oui, depuis dix ans.|Vous maîtrisez l'espagnol ?=>Oui, je suis bilingue.|Quand est-ce que vous avez fini vos études ?=>Il y a trois ans.|L'entreprise marche bien ?=>Non, elle a fait faillite.|Quel est le salaire ?=>Deux mille euros par mois.
+A +la pension|embaucher=>licencier|augmenter=>diminuer|le bénéfice=>la perte|l'emploi=>le chômage|commencer sa carrière=>prendre sa retraite
+W +logiciel|Un étudiant qui travaille deux mois dans une entreprise est un (stagiaire).|Elle parle deux langues parfaitement, elle est (bilingue).|Chaque mois, mon entreprise me paye un (salaire).|Avant l'embauche, il y a un (entretien) avec le directeur.|Il a 65 ans, il prend sa (retraite).|Elle est chef de projet, elle encadre une (équipe).
+G Clara (devenir:est devenue) directrice l'an dernier.|Je (suivre:suis) un cours d'anglais en ce moment.|Ils (créer:ont créé) leur entreprise il y a cinq ans.|Ce projet m'(intéresser:intéresse) beaucoup.|Nous (obtenir:obtiendrons) une réponse dans un mois.|Vous (perdre:avez perdu) votre emploi quand ?
+C J'habite à Lyon [depuis/pendant/il y a] 2019.|Il est parti [il y a/depuis/dans] trois jours.|Le train part [dans/il y a/depuis] dix minutes.|Elle a fini ce travail [en/dans/depuis] deux heures, c'est rapide !|J'ai du mal [à/de/en] parler anglais.
+R Il y a six ans, Nora et Julie ont perdu leur emploi. Les deux amies ont alors décidé de créer une petite entreprise de vélos électriques. Elles ont travaillé pendant un an dans un garage, sans salaire. Puis un hôtel leur a acheté vingt vélos. Depuis, l'entreprise se développe vite : elle emploie maintenant douze personnes et fait des bénéfices. Dans deux ans, Nora et Julie voudraient ouvrir une boutique à Bruxelles.||Nora et Julie vendent :|des vélos|des voitures|des chambres d'hôtel||La première année, elles ont travaillé :|sans argent|dans un hôtel|à Bruxelles||L'entreprise emploie :|douze personnes|vingt personnes|deux personnes
+O Je/travaille/dans/cette entreprise/depuis/trois ans.||Je/travaille/depuis/trois ans/dans/cette entreprise|Elle/a/retrouvé/du travail/il y a/un mois.|J'ai/du mal/à/comprendre/les clients.
+#17|A2|Le bricolage|Tự sửa chữa đồ đạc|Do-it-yourself
+X J'y vais !=Để tôi đi!=I'm going!
+X On n'y arrivera jamais !=Chẳng bao giờ làm được đâu!=We'll never manage!
+X Attention à l'échelle !=Cẩn thận cái thang!=Mind the ladder!
+X Tu risques de te faire mal.=Coi chừng bị đau.=You might hurt yourself.
+X Je suis crevé(e) !=Tôi mệt rã rời!=I'm exhausted!
+X Je suis en plein travail.=Tôi đang làm dở việc.=I'm in the middle of working.
+X Je plaisante !=Tôi đùa thôi!=I'm joking!
+N Dụng cụ/Tools: le bricolage=việc tự sửa chữa=do-it-yourself; le bricoleur=người khéo tay (nam)=handyman; la bricoleuse=người khéo tay (nữ)=handywoman; bricoler=sửa sang lặt vặt=to do odd jobs; l'outil*m=dụng cụ=tool; la boîte à outils=hộp đồ nghề=toolbox; le marteau=cái búa=hammer; le tournevis=tua vít=screwdriver; la clé à molette=mỏ lết=adjustable spanner; la pince=cái kìm=pliers; la scie=cái cưa=saw; l'échelle*f=cái thang=ladder; la perceuse=máy khoan=drill; le clou=cái đinh=nail; la vis=ốc vít=screw; le tuyau=ống nước=pipe; la planche=tấm ván=board
+N Sơn và điện/Painting and electricity: le peintre=thợ sơn=painter; le pinceau=cọ sơn=paintbrush; le rouleau=con lăn sơn=roller; la peinture=sơn=paint; le papier peint=giấy dán tường=wallpaper; l'électricien*m=thợ điện=electrician; le plombier=thợ ống nước=plumber; l'ampoule*f=bóng đèn=light bulb; le fil électrique=dây điện=electric wire; la rallonge=dây nối dài=extension lead; l'interrupteur*m=công tắc=switch; la prise de courant=ổ cắm điện=socket; l'électricité*f=điện=electricity; brancher=cắm điện=to plug in; grillé, grillée (une ampoule)=cháy (bóng đèn)=blown (bulb)
+N Hành động/Actions: peindre=sơn=to paint; réparer=sửa=to repair; fixer=gắn chặt=to fix; enlever=tháo bỏ=to remove; poser=đặt, lắp=to lay, to put down; monter un meuble=lắp đồ gỗ=to assemble furniture; démonter=tháo rời=to dismantle; planter un clou=đóng đinh=to hammer in a nail; faire un trou=khoan lỗ=to make a hole; se servir de=sử dụng=to use; avoir besoin de=cần=to need; prêter=cho mượn=to lend; emprunter=mượn=to borrow; arriver à=làm được=to manage to; appeler=gọi=to call
+N Tai nạn và tính từ/Accidents and adjectives: se faire mal=bị đau=to hurt oneself; se blesser=bị thương=to injure oneself; se couper=bị đứt tay=to cut oneself; se taper sur le doigt=đập vào ngón tay=to hit one's finger; dangereux, dangereuse=nguy hiểm=dangerous; indispensable=không thể thiếu=essential; droit, droite=thẳng=straight; serviable=hay giúp đỡ=helpful; le matériel=vật dụng, thiết bị=equipment
+N Từ khác trong bài/More words: le rayon=quầy hàng=department (in a shop); arranger=sửa, thu xếp=to fix; traditionnel, traditionnelle=truyền thống=traditional; économique=tiết kiệm, thuộc kinh tế=economical; la progression=sự tăng trưởng=growth; annuel, annuelle=hằng năm=annual
+D Marc monte une étagère=Marc lắp cái kệ=Marc puts up a shelf
+Clara: Tu as besoin d'aide ?=Anh cần giúp không?=Do you need help?
+Marc: Non, non, j'y arrive très bien. Tu as vu le tournevis ?=Không, không, anh làm được. Em thấy tua vít đâu không?=No, no, I'm managing very well. Have you seen the screwdriver?
+Clara: Il y en a un dans la boîte à outils. Tu en veux un grand ou un petit ?=Có một cái trong hộp đồ nghề. Anh cần cái to hay nhỏ?=There's one in the toolbox. Do you want a big one or a small one?
+Marc: Un petit. Voilà... C'est fini ! Qu'est-ce que tu en penses ?=Cái nhỏ. Đây... Xong! Em thấy sao?=A small one. There... It's finished! What do you think of it?
+Clara: Elle est jolie. Mais il reste six vis par terre...=Đẹp. Nhưng còn sáu con ốc dưới sàn...=It's nice. But there are six screws left on the floor...
+Marc: Ah... Celles-là ne sont pas indispensables !=À... Mấy con đó không cần thiết đâu!=Ah... Those ones aren't essential!
+D Panne de lumière chez Linh=Mất điện ở nhà Linh=No light at Linh's
+Linh: Monsieur Robert, il n'y a plus de lumière dans la cuisine.=Bác Robert ơi, bếp không còn đèn nữa ạ.=Mr Robert, there's no light in the kitchen any more.
+Robert: Vous avez changé l'ampoule ?=Cô thay bóng chưa?=Have you changed the bulb?
+Linh: Oui, j'en ai mis une neuve, mais ça ne marche toujours pas.=Rồi ạ, cháu lắp bóng mới, mà vẫn không sáng.=Yes, I put in a new one, but it still doesn't work.
+Robert: Alors, c'est l'interrupteur. Ne touchez à rien, c'est dangereux !=Vậy là do công tắc. Đừng đụng vào gì cả, nguy hiểm đấy!=Then it's the switch. Don't touch anything, it's dangerous!
+Linh: Il faut appeler un électricien ?=Phải gọi thợ điện ạ?=Do we have to call an electrician?
+Robert: Mais j'en suis un ! Enfin... j'en étais un. J'arrive avec mes outils.=Tôi là thợ điện đây! À... ngày xưa thôi. Tôi mang đồ nghề đến ngay.=But I am one! Well... I was one. I'm coming with my tools.
+D La peinture de la chambre=Sơn phòng ngủ=Painting the bedroom
+Sophie: Hugo, qu'est-ce que tu penses de cette couleur ?=Hugo, con thấy màu này thế nào?=Hugo, what do you think of this colour?
+Hugo: Ce jaune ? Il est horrible ! Je préfère ce bleu.=Màu vàng này á? Xấu lắm! Con thích màu xanh này hơn.=This yellow? It's horrible! I prefer this blue.
+Sophie: D'accord. Mets ces vieux vêtements et prends un pinceau.=Được. Mặc bộ đồ cũ này vào và cầm cọ đi.=All right. Put on these old clothes and take a paintbrush.
+Hugo: Je peux me servir du rouleau ?=Con dùng con lăn được không?=Can I use the roller?
+Sophie: Non, c'est moi qui m'en sers. Attention à l'échelle ! Tu risques de tomber.=Không, mẹ dùng rồi. Cẩn thận cái thang! Coi chừng ngã.=No, I'm using it. Mind the ladder! You might fall.
+Hugo: Maman... Le chat est bleu.=Mẹ ơi... Con mèo xanh lè rồi.=Mum... The cat is blue.
+V Marc n'a plus de vis.=f|Linh a changé l'ampoule.=v|Robert était électricien.=v|Hugo aime le jaune.=f|Sophie se sert du rouleau.=v
+M +Le peintre est grand.|On sonne à la porte !=>J'y vais !|Tu as des clous ?=>Oui, j'en ai une dizaine.|Tu as besoin de la perceuse ?=>Non, je n'en ai pas besoin.|Tu peux me prêter ton marteau ?=>Bien sûr, le voilà.|Il y a une fuite dans la salle de bains !=>Il faut appeler le plombier.
+A +une échelle|un clou=>un marteau|une vis=>un tournevis|un trou=>une perceuse|la peinture=>un pinceau|une planche à couper=>une scie
+W +tuyau|Il fait noir, l'(ampoule) est grillée.|Le fil est trop court, il me faut une (rallonge).|Pour monter sur le toit, je prends une (échelle).|Le (plombier) répare les robinets.|Je mets mes outils dans une (boîte).|Je n'ai pas de scie, je vais en (emprunter) une au voisin.
+G Tu veux du café ? – Oui, j'(pronom:en) veux bien.|Tu vas à la banque ? – Oui, j'(pronom:y) vais.|Il se sert de la scie ? – Oui, il s'(pronom:en) sert.|Elle pense à son travail ? – Oui, elle (pronom:y) pense.|Nous (peindre:peignons) le salon.|Il (se servir:se sert) d'un pinceau.
+C [Cet/Ce/Cette] outil est très utile.|[Ces/Ce/Cette] vis sont trop petites.|Des étagères ? On [en/y/les] a trois.|Je n'arrive pas [à/de/en] ouvrir la porte.|[Cette/Cet/Ce] échelle est dangereuse.
+R Chère Mai, je suis crevée ! Depuis une semaine, je refais mon salon toute seule. J'ai enlevé le vieux papier peint et j'ai peint les murs en blanc. Pour la moquette, je n'y suis pas arrivée : elle était trop lourde. Heureusement, Marc est venu m'aider avec ses outils. Il s'est tapé trois fois sur le doigt, mais il a réussi ! Demain, l'électricien viendra changer deux prises. Et samedi, on fait la fête ! Tu viens ? Bises, Linh.||Linh a peint les murs :|en blanc|en bleu|en jaune||Marc :|s'est fait mal|n'est pas venu|a peint les murs||Demain, on va changer :|des prises|la moquette|les fenêtres
+O J'en/ai/acheté/trois/au magasin/de bricolage.|Il/n'arrive pas/à/réparer/le robinet.|Est-ce que/tu/peux/me prêter/ta perceuse ?
+#18|A2|La météo|Thời tiết|The weather
+X Quel temps fait-il ?=Thời tiết thế nào?=What's the weather like?
+X Il fait combien ? – Il fait dix-huit.=Bao nhiêu độ? – 18 độ.=What's the temperature? – It's eighteen.
+X Tant mieux !=Càng tốt!=So much the better!
+X C'est une question d'habitude.=Quen rồi sẽ được.=It's a matter of habit.
+X Il y a un monde fou !=Đông nghẹt người!=It's incredibly crowded!
+X Pense à prendre un parapluie !=Nhớ mang ô nhé!=Remember to take an umbrella!
+X Tu veux dire que...=Ý bạn là...=You mean that...
+N Thời tiết/Weather: la météo=dự báo thời tiết=weather forecast; il fait chaud=trời nóng=it's hot; il fait frais=trời mát=it's cool; il fait froid=trời lạnh=it's cold; il fait doux=trời ấm dịu=it's mild; il fait beau=trời đẹp=the weather is fine; il fait mauvais=trời xấu=the weather is bad; il fait gris=trời âm u=it's grey; il fait lourd=trời oi bức=it's muggy; magnifique=tuyệt đẹp=magnificent; épouvantable=kinh khủng=dreadful; le ciel=bầu trời=sky; le nuage=đám mây=cloud; nuageux, nuageuse=nhiều mây=cloudy; couvert, couverte=âm u, bị che phủ=overcast; l'éclaircie*f=lúc trời quang=sunny spell
+N Mưa gió/Rain and wind: la pluie=mưa=rain; pleuvoir=mưa (động từ)=to rain; l'averse*f=mưa rào=shower; pleuvoir à torrents=mưa như trút=to pour with rain; neiger=tuyết rơi=to snow; le brouillard=sương mù=fog; le vent=gió=wind; la tempête=bão=storm; l'orage*m=giông=thunderstorm; orageux, orageuse=có giông=stormy; la glace=băng=ice; le climat=khí hậu=climate; le changement climatique=biến đổi khí hậu=climate change
+N Nhiệt độ/Temperature: la température=nhiệt độ=temperature; le degré=độ=degree; se dégager=quang ra=to clear; se couvrir=phủ mây=to cloud over; meilleur, meilleure=tốt hơn=better (adjective); mieux=tốt hơn (trạng từ)=better (adverb); pire=tệ hơn=worse; plus... que=hơn=more... than; moins... que=kém hơn=less... than; aussi... que=bằng=as... as
+N Ở bãi biển/At the beach: la plage=bãi biển=beach; se baigner=tắm biển=to go for a swim; le baigneur=người tắm biển=swimmer; prendre le soleil=tắm nắng=to sunbathe; le coup de soleil=cháy nắng=sunburn; la crème solaire=kem chống nắng=sun cream; le parasol=ô che nắng=beach umbrella; l'ombre*f=bóng râm=shade; le sable=cát=sand; le château de sable=lâu đài cát=sandcastle; les lunettes de soleil*f=kính râm=sunglasses; le chapeau=cái mũ=hat; le parapluie=cái ô=umbrella
+N Cách gọi thân mật/Affectionate names: papi=ông (thân mật)=grandpa; mamie=bà (thân mật)=grandma; tonton=chú, bác (thân mật)=uncle (informal); tatie=cô, dì (thân mật)=auntie; l'oncle*m=chú, bác, cậu=uncle; la tante=cô, dì, bác gái=aunt; sourd, sourde=điếc=deaf; le vacancier=người đi nghỉ=holidaymaker; la destination=điểm đến=destination
+N Từ khác trong bài/More words: affectueux, affectueuse=trìu mến=affectionate; l'actualité*f=thời sự=current affairs; séjourner=lưu trú=to stay
+D Quel temps à Hanoï ?=Hà Nội thời tiết ra sao?=What's the weather like in Hanoi?
+Mme Perrin: Dites-moi, Linh, il fait quel temps dans votre pays ?=Này Linh, thời tiết nước cô thế nào?=Tell me, Linh, what's the weather like in your country?
+Linh: Ça dépend. À Hanoï, en été, il fait très chaud et il pleut beaucoup.=Tùy ạ. Ở Hà Nội, mùa hè rất nóng và mưa nhiều.=It depends. In Hanoi, in summer, it's very hot and it rains a lot.
+Mme Perrin: Plus chaud qu'à Lyon ?=Nóng hơn Lyon à?=Hotter than in Lyon?
+Linh: Oh oui ! Parfois trente-neuf degrés. Mais l'hiver est moins froid qu'ici.=Ôi vâng! Có khi 39 độ. Nhưng mùa đông đỡ lạnh hơn ở đây.=Oh yes! Sometimes thirty-nine degrees. But winter is less cold than here.
+Mme Perrin: Et dans le sud ?=Còn miền Nam?=And in the south?
+Linh: Dans le sud, il fait aussi chaud en janvier qu'en juillet !=Ở miền Nam, tháng một cũng nóng như tháng bảy!=In the south, it's as hot in January as in July!
+Mme Perrin: Le paradis ! Mes genoux sont d'accord pour partir demain.=Thiên đường! Đầu gối tôi đồng ý mai đi luôn.=Paradise! My knees agree to leave tomorrow.
+D Robert n'entend rien=Ông Robert chẳng nghe thấy gì=Robert can't hear a thing
+Mme Perrin: Robert, prends ton manteau, il y a du vent !=Robert, mặc áo khoác vào, gió đấy!=Robert, take your coat, it's windy!
+Robert: Vendredi ? Non, aujourd'hui, c'est jeudi.=Thứ sáu à? Không, hôm nay thứ năm mà.=Friday? No, today is Thursday.
+Mme Perrin: DU VENT ! Il fait plus froid qu'hier !=CÓ GIÓ! Lạnh hơn hôm qua!=IT'S WINDY! It's colder than yesterday!
+Robert: Ah, le vent ! Parle moins vite, s'il te plaît.=À, gió! Nói chậm thôi.=Ah, the wind! Don't speak so fast, please.
+Mme Perrin: Je parle aussi lentement que possible...=Tôi nói chậm hết mức rồi đấy...=I'm speaking as slowly as possible...
+Robert: Tu trouves que j'entends mal ?=Bà thấy tôi nghe kém à?=Do you think my hearing is bad?
+Mme Perrin: Non, mon cher Robert. Je trouve que tu es très élégant avec ce manteau !=Không, Robert thân mến. Tôi thấy ông mặc áo này lịch sự lắm!=No, my dear Robert. I think you're very elegant in that coat!
+D À la plage=Ở bãi biển=At the beach
+Clara: Il y a moins de monde qu'hier, tant mieux !=Vắng hơn hôm qua, càng tốt!=There are fewer people than yesterday, so much the better!
+Marc: Normal, regarde ces nuages. La météo annonce un orage.=Phải rồi, nhìn mây kìa. Dự báo có giông.=Of course, look at those clouds. The forecast says there'll be a storm.
+Clara: Pour l'instant, il fait beau. Viens te baigner !=Giờ trời vẫn đẹp. Xuống tắm đi!=For the moment, it's fine. Come for a swim!
+Marc: Elle est à combien, l'eau ?=Nước bao nhiêu độ?=What's the water temperature?
+Clara: Dix-huit degrés. C'est une question d'habitude.=18 độ. Quen là được.=Eighteen degrees. It's a matter of habit.
+Marc: Dix-huit ? Mon bain est à trente-huit !=18 á? Nước tắm của anh 38 độ!=Eighteen? My bath is at thirty-eight!
+Clara: Alors reste sous le parasol. Et pense à mettre de la crème !=Thế thì ở dưới ô đi. Và nhớ bôi kem!=Then stay under the beach umbrella. And remember to put on some cream!
+V À Hanoï, l'hiver est plus froid qu'à Lyon.=f|Dans le sud du Vietnam, il fait chaud en janvier.=v|Robert entend très bien.=f|La météo annonce un orage.=v|Marc a envie de se baigner.=f
+M +J'habite près de la mer.|Il fait combien, dehors ?=>Il fait douze degrés.|Il pleut encore ?=>Non, le ciel se dégage.|L'eau est froide !=>C'est une question d'habitude.|Le concert est annulé, on reste à la maison.=>Tant mieux, je suis fatigué !|J'ai pris un coup de soleil.=>Il fallait mettre de la crème !
+A +le sable|la pluie=>un parapluie|le soleil=>un parasol|le froid=>un manteau|la neige=>des skis|la mer=>un bateau
+W +température|On ne voit rien ce matin, il y a du (brouillard).|Il a plu cinq minutes, c'était une (averse).|Le ciel est noir, il va y avoir un (orage).|Il y a trop de soleil, je me mets à l'(ombre).|Les enfants font des châteaux de (sable).|Il fait trente-huit (degrés) !
+G Hier, il (faire:faisait) beau.|Quand j'(être:étais) petit, il neigeait beaucoup.|Il y (avoir:avait) du vent sur la plage.|Il (pleuvoir:pleut) en ce moment.|Nous (être:étions) à la mer la semaine dernière.|Demain, il (neiger:neigera) sur les Alpes.
+C Il fait [plus/aussi/meilleur] chaud ici que chez moi.|Ce gâteau est [meilleur/mieux/plus bon] que l'autre.|Elle nage [mieux/meilleure/plus bien] que moi.|Il y a [moins de/moins/aussi] monde qu'hier.|Il est aussi grand [que/comme/de] son père.
+R Voici la météo pour demain, samedi. Dans le nord, le ciel sera couvert toute la journée, avec quelques averses le matin. Dans l'ouest, il y aura beaucoup de vent près de la mer : soyez prudents si vous prenez le bateau ! Dans le sud, il fera un temps magnifique, avec trente et un degrés à Nice. Dimanche, il fera un peu moins chaud, et un orage arrivera par l'Espagne dans la soirée.||Samedi, où est-ce qu'il fera beau ?|dans le sud|dans le nord|dans l'ouest||Près de la mer, dans l'ouest, il y aura :|du vent|de la neige|du brouillard||L'orage arrivera :|dimanche soir|samedi matin|dimanche matin
+O Il/fait/moins/froid/aujourd'hui/qu'hier.|Pensez/à/mettre/de la crème/solaire !|Elle/parle/français/mieux/que/moi.
+#19|A2|La fac|Đại học|University
+X Qu'est-ce que tu en penses ?=Bạn nghĩ sao?=What do you think of it?
+X Ça a l'air bien.=Trông có vẻ hay.=It looks good.
+X À mon avis...=Theo tôi...=In my opinion...
+X Je suis pour ! Je suis contre !=Tôi ủng hộ! Tôi phản đối!=I'm in favour! I'm against it!
+X J'hésite un peu.=Tôi hơi phân vân.=I'm hesitating a little.
+X C'est fait pour !=Nó sinh ra để làm việc đó mà!=That's what it's for!
+X Je suis débordé(e) !=Tôi ngập đầu trong việc!=I'm snowed under!
+X Coucou !=Ê, chào! (thân mật)=Hi there!
+N Trường đại học/The university: la fac=trường đại học (thân mật)=uni; l'université*f=trường đại học=university; l'étudiant*m=sinh viên (nam)=student (man); l'étudiante*f=sinh viên (nữ)=student (woman); le professeur=giáo viên, giáo sư=teacher, professor; le secrétariat=phòng giáo vụ=administrative office; la bibliothèque universitaire=thư viện đại học=university library; la cité universitaire=ký túc xá=halls of residence; le restaurant universitaire=căng tin đại học=university canteen; l'amphithéâtre*m=giảng đường=lecture hall; la salle=phòng=room; le semestre=học kỳ=semester
+N Ngành học/Subjects: le droit=luật=law; la médecine=y khoa=medicine; les lettres*f=văn học=arts, literature; la littérature=văn học=literature; la science=khoa học=science; la philosophie=triết học=philosophy; l'histoire*f=lịch sử=history; l'histoire de l'art*f=lịch sử mỹ thuật=art history; l'économie*f=kinh tế=economics
+N Việc học/Studying: les études*f=việc học=studies; faire des études de=học ngành=to study (a subject); le cours=buổi học, khóa học=class; le cours magistral=bài giảng lớn=lecture; les travaux dirigés*m=lớp bài tập=tutorial; le séminaire=hội thảo chuyên đề=seminar; choisir=chọn=to choose; suivre un cours=theo học=to take a class; enseigner=dạy=to teach; avoir lieu=diễn ra=to take place; l'exposé*m=bài thuyết trình=presentation; la dissertation=bài luận=essay; le mémoire=luận văn=dissertation; l'examen*m=kỳ thi=exam; passer un examen=đi thi=to take an exam; réussir=đỗ, thành công=to pass, to succeed; le diplôme=bằng cấp=degree; le crédit=tín chỉ=credit; la licence=bằng cử nhân=bachelor's degree; le master=bằng thạc sĩ=master's degree; le doctorat=bằng tiến sĩ=doctorate; l'échange*m=trao đổi=exchange; la bourse=học bổng=scholarship; l'étranger*m=nước ngoài=abroad
+N Nêu ý kiến/Giving an opinion: penser=nghĩ=to think; croire=tin, nghĩ=to believe; supposer=cho rằng=to suppose; sembler=có vẻ=to seem; avoir l'impression que=có cảm giác rằng=to have the impression that; l'avis*m=ý kiến=opinion; l'opinion*f=quan điểm=opinion; le point de vue=góc nhìn=point of view; conseiller=khuyên=to advise; recommander=giới thiệu, khuyên dùng=to recommend; hésiter=do dự=to hesitate
+N Nói về một ý tưởng/Talking about an idea: l'idée*f=ý tưởng=idea; intéressant, intéressante=thú vị=interesting; ennuyeux, ennuyeuse=chán=boring; passionnant, passionnante=hấp dẫn=fascinating; utile=hữu ích=useful; inutile=vô ích=useless; original, originale=độc đáo=original; banal, banale=tầm thường=ordinary; bien organisé, bien organisée=tổ chức tốt=well organised; confus, confuse=lộn xộn=confused; enrichissant, enrichissante=bổ ích=enriching; le projet=dự án=project; le budget=ngân sách=budget
+N Từ khác trong bài/More words: accueillir=đón tiếp=to welcome; européen, européenne=thuộc châu Âu=European; l'abréviation*f=chữ viết tắt=abbreviation; l'anatomie*f=giải phẫu học=anatomy; le livre=quyển sách=book; écrire=viết=to write; lire=đọc=to read
+D Mai arrive en France=Mai đến Pháp=Mai arrives in France
+Mai: Coucou, Linh ! Je viens d'arriver à la cité universitaire !=Chào Linh! Em vừa đến ký túc xá!=Hi, Linh! I've just arrived at the halls of residence!
+Linh: Super ! Ta chambre est bien ?=Tuyệt! Phòng em ổn không?=Great! Is your room nice?
+Mai: Elle est minuscule, mais elle a l'air calme. Je viens aussi de m'inscrire à la fac.=Bé tí, nhưng có vẻ yên tĩnh. Em cũng vừa đăng ký ở trường.=It's tiny, but it seems quiet. I've also just registered at the university.
+Linh: En économie ?=Ngành kinh tế à?=In economics?
+Mai: Non, j'ai changé d'avis. Je vais faire des études d'histoire de l'art !=Không, em đổi ý rồi. Em sẽ học lịch sử mỹ thuật!=No, I've changed my mind. I'm going to study art history!
+Linh: Et qu'est-ce que papa en pense ?=Thế bố nghĩ sao?=And what does Dad think of it?
+Mai: Justement... Tu peux lui téléphoner, s'il te plaît ?=Chính thế... Chị gọi cho bố giúp em nhé?=That's just it... Can you phone him, please?
+D Choisir ses cours=Chọn môn học=Choosing classes
+Mai: J'hésite entre le cours de cinéma et le cours de philosophie.=Mình phân vân giữa môn điện ảnh và môn triết.=I'm hesitating between the film class and the philosophy class.
+Léo: À mon avis, prends le cinéma. C'est un cours que tout le monde adore.=Theo mình thì chọn điện ảnh. Môn đó ai cũng thích.=In my opinion, take film. It's a class that everyone loves.
+Mai: Et le professeur ?=Còn thầy giáo?=And the teacher?
+Léo: C'est quelqu'un qui connaît tout ! Il montre des films qui sont vraiment originaux.=Thầy ấy biết tuốt! Thầy chiếu những phim độc đáo lắm.=He's someone who knows everything! He shows films that are really original.
+Mai: Et l'examen est difficile ?=Thi có khó không?=And is the exam difficult?
+Léo: Il n'y a pas d'examen, il y a un exposé. C'est l'amphi où il y a toujours de la place le lundi matin !=Không thi, chỉ thuyết trình. Giảng đường đó sáng thứ hai lúc nào cũng còn chỗ!=There's no exam, there's a presentation. It's the lecture hall where there's always room on Monday mornings!
+D Un conseil du professeur=Lời khuyên của giáo sư=Advice from the professor
+Mai: Monsieur, je voudrais votre avis. Je pense partir un semestre en Italie.=Thưa thầy, em muốn xin ý kiến thầy. Em định đi Ý một học kỳ.=Sir, I'd like your opinion. I'm thinking of going to Italy for a semester.
+Le professeur: C'est une excellente idée ! Florence est la ville où il faut aller.=Ý rất hay! Florence là nơi phải đến.=That's an excellent idea! Florence is the city you have to go to.
+Mai: J'ai l'impression que c'est difficile d'obtenir une bourse.=Em có cảm giác xin học bổng khó lắm.=I have the impression that it's difficult to get a scholarship.
+Le professeur: Pas pour vous. Vous venez de faire un exposé remarquable.=Với em thì không. Em vừa có bài thuyết trình xuất sắc.=Not for you. You've just given a remarkable presentation.
+Mai: Et je ne parle pas italien...=Mà em không nói được tiếng Ý...=And I don't speak Italian...
+Le professeur: Vous apprendrez sur place. C'est fait pour, un échange !=Sang đó sẽ học được. Trao đổi sinh viên là để thế mà!=You'll learn there. That's what an exchange is for!
+V Mai étudie l'économie.=f|La chambre de Mai est petite.=v|Dans le cours de cinéma, il y a un examen.=f|Le professeur pense que Florence est une bonne idée.=v|Mai parle déjà italien.=f
+M +Le cours est à neuf heures.|Qu'est-ce que tu penses de ce film ?=>Je le trouve ennuyeux.|Tu as déjà mangé ?=>Oui, je viens de déjeuner.|Vous êtes pour ou contre ce projet ?=>Je suis plutôt pour.|Tu fais des études de quoi ?=>De droit, à Bordeaux.|Tu viens au cinéma ce soir ?=>Impossible, je suis débordée !
+A +la salle|utile=>inutile|intéressant=>ennuyeux|original=>banal|clair=>confus|pour=>contre
+W +doctorat|Après trois ans d'études, on obtient une (licence).|Les étudiants mangent au (restaurant) universitaire.|Pour devenir avocat, il fait des études de (droit).|Le professeur parle devant trois cents personnes dans l'(amphithéâtre).|Demain, je passe un (examen) d'histoire.|L'université me donne de l'argent : j'ai une (bourse).
+G Il est parti il y a deux minutes : il (venir:vient) de partir.|Je (venir:viens) de lire ton message.|Nous (venir:venons) de nous inscrire.|C'est un livre (relatif:que) j'adore.|C'est la ville (relatif:où) je suis né.|C'est une étudiante (relatif:qui) travaille beaucoup.
+C Voici le professeur [qui/que/où] enseigne le droit.|C'est un film [que/qui/où] je recommande.|C'est le café [où/que/qui] nous déjeunons.|Elle vient [de/à/en] réussir son examen.|J'étudie [l'/le/de l']histoire.
+R Coucou Linh ! Je viens de passer mon premier mois à Florence et je suis ravie. J'habite avec deux étudiantes espagnoles qui sont très drôles. Les cours ont lieu le matin, dans un vieux palais où il fait très froid ! L'après-midi, je vais dans les musées, qui sont gratuits pour les étudiants. J'ai déjà fait un exposé en italien : tout le monde a ri, mais le professeur m'a donné une bonne note. Et papa ? Il m'a écrit hier : il viendra me voir en avril ! Bises, Mai.||Mai habite avec :|des Espagnoles|des Italiennes|sa sœur||Pour les étudiants, les musées sont :|gratuits|fermés|chers||En avril, Mai va voir :|son père|son professeur|Linh
+O Je/viens/de/finir/mon mémoire.|C'est/un professeur/qui/donne/des cours/passionnants.|À/mon avis,/c'est/une très/bonne idée.
+#20|A2|La ville|Thành phố|The city
+X Qu'il est beau, ce musée !=Bảo tàng này đẹp quá!=What a beautiful museum!
+X C'est une réussite !=Thành công quá!=It's a success!
+X Les choses ont changé.=Mọi thứ đã thay đổi.=Things have changed.
+X C'était le bon vieux temps...=Đó là thời xưa tươi đẹp...=Those were the good old days...
+X Hélas !=Than ôi!=Alas!
+X Je m'en souviens très bien.=Tôi nhớ rất rõ.=I remember it very well.
+X L'inconvénient, c'est que c'est cher.=Điểm bất tiện là nó đắt.=The drawback is that it's expensive.
+N Thành phố và công trình/The town and its buildings: la ville=thành phố=town, city; le quartier=khu phố=district; le bâtiment=tòa nhà, công trình=building; l'hôtel de ville*m=tòa thị chính=town hall; le maire=thị trưởng=mayor; la commune=xã, đơn vị hành chính=municipality; le commissariat de police=đồn cảnh sát=police station; les pompiers*m=lính cứu hỏa=fire brigade; l'urgence*f=trường hợp khẩn cấp=emergency; le marché=chợ=market; le marché aux fleurs=chợ hoa=flower market; le jardin public=công viên=public garden; le commerce=cửa hàng, thương mại=shop, trade; le centre commercial=trung tâm thương mại=shopping centre
+N Giao thông/Transport: le transport=giao thông=transport; le tramway=tàu điện=tram; la station=trạm=station; l'arrêt de bus*m=bến xe buýt=bus stop; le vélo en libre-service=xe đạp công cộng=self-service bicycle; la circulation=lưu thông xe cộ=traffic; le parking=bãi đỗ xe=car park
+N Văn hóa và thể thao/Culture and sport: le musée=bảo tàng=museum; le cinéma=rạp chiếu phim=cinema; le théâtre=nhà hát=theatre; la salle de concert=phòng hòa nhạc=concert hall; l'exposition*f=triển lãm=exhibition; la sculpture=tượng điêu khắc=sculpture; la piscine=bể bơi=swimming pool; le stade=sân vận động=stadium; le court de tennis=sân quần vợt=tennis court; le club de gym=phòng tập=gym
+N Thay đổi/Changes: rénover=cải tạo=to renovate; construire=xây dựng=to build; détruire=phá hủy=to destroy; remplacer=thay thế=to replace; abandonné, abandonnée=bị bỏ hoang=abandoned; inaugurer=khánh thành=to inaugurate; l'architecte*m=kiến trúc sư=architect; changer=thay đổi=to change; évoluer=phát triển, tiến hóa=to evolve; autrefois=ngày xưa=in the past; regretter=tiếc=to regret, to miss; se souvenir de=nhớ=to remember; l'avantage*m=lợi thế=advantage; l'inconvénient*m=bất lợi=drawback; fier, fière=tự hào=proud; ému, émue=xúc động=moved
+N Vấn đề xã hội/Social problems: le logement social=nhà ở xã hội=social housing; le HLM=nhà cho thuê giá rẻ=council flat; pauvre=nghèo=poor; riche=giàu=rich; la criminalité=tội phạm=crime; le vol (un délit)=vụ trộm=theft; le trafic de drogue=buôn bán ma túy=drug trafficking; l'amende*f=tiền phạt=fine; la pollution=ô nhiễm=pollution; le compliment=lời khen=compliment; féliciter=chúc mừng=to congratulate; l'enthousiasme*m=sự hào hứng=enthusiasm
+N Từ khác trong bài/More words: municipal, municipale=thuộc thành phố=municipal; urbain, urbaine=thuộc đô thị=urban; le conseil municipal=hội đồng thành phố=town council; approprié, appropriée=thích hợp=appropriate
+D La nouvelle médiathèque=Thư viện đa phương tiện mới=The new media library
+Linh: Qu'elle est belle, cette bibliothèque ! Elle a été construite quand ?=Thư viện này đẹp quá! Xây khi nào thế?=What a beautiful library! When was it built?
+Thomas: Elle a été inaugurée le mois dernier. Avant, c'était une vieille usine.=Tháng trước vừa khánh thành. Trước đây là nhà máy cũ.=It was opened last month. Before, it was an old factory.
+Linh: Une usine ? On ne le voit pas du tout !=Nhà máy à? Chẳng nhận ra chút nào!=A factory? You can't tell at all!
+Thomas: Si, regarde : les murs ont été gardés, mais le toit a été remplacé par du verre.=Có chứ, nhìn kìa: tường được giữ lại, nhưng mái được thay bằng kính.=You can, look: the walls were kept, but the roof was replaced with glass.
+Linh: C'est une vraie réussite. Tu connais l'architecte ?=Thành công thật. Bạn biết kiến trúc sư không?=It's a real success. Do you know the architect?
+Thomas: Très bien, même ! C'est ma femme.=Biết rõ là đằng khác! Vợ mình đấy.=Very well, in fact! It's my wife.
+D Quand madame Perrin était jeune=Hồi bà Perrin còn trẻ=When Mrs Perrin was young
+Hugo: Madame Perrin, qu'est-ce qu'il y avait ici, quand vous étiez jeune ?=Bà Perrin ơi, hồi bà còn trẻ, ở đây có gì ạ?=Mrs Perrin, what was here when you were young?
+Mme Perrin: À la place du supermarché, il y avait un cinéma. J'y allais tous les samedis.=Chỗ siêu thị kia ngày xưa là rạp chiếu phim. Thứ bảy nào tôi cũng đến.=Where the supermarket is, there was a cinema. I went there every Saturday.
+Hugo: Vous n'aviez pas la télévision ?=Bà không có ti vi ạ?=Didn't you have a television?
+Mme Perrin: Non ! Le soir, nous écoutions la radio et nous jouions aux cartes.=Không! Buổi tối chúng tôi nghe đài và chơi bài.=No! In the evening, we listened to the radio and played cards.
+Hugo: Et vous n'aviez pas de téléphone portable ? C'était horrible !=Cả điện thoại di động cũng không ạ? Kinh khủng quá!=And you didn't have a mobile phone? That was awful!
+Mme Perrin: Mais non ! Les gens se parlaient dans la rue. Tu regrettes de ne pas connaître ça ?=Không đâu! Mọi người nói chuyện với nhau ngoài phố. Cháu có tiếc vì không được biết thời đó không?=Not at all! People talked to each other in the street. Are you sorry you never knew that?
+Hugo: Euh... Il y avait des frites ?=Ờ... Hồi đó có khoai tây chiên không ạ?=Er... Were there chips?
+D Le restaurant de Linh=Nhà hàng của Linh=Linh's restaurant
+Marc: Je suis très fier de toi, Linh ! Quel succès !=Mình tự hào về bạn lắm, Linh! Thành công quá!=I'm very proud of you, Linh! What a success!
+Linh: Merci ! Il y a trois ans, je ne connaissais personne ici.=Cảm ơn! Ba năm trước, mình chẳng quen ai ở đây.=Thank you! Three years ago, I didn't know anyone here.
+Marc: Et tu avais peur de parler au téléphone !=Mà bạn còn sợ nói chuyện điện thoại nữa!=And you were afraid of talking on the phone!
+Linh: C'est vrai. Je travaillais toute la journée et j'étudiais le soir.=Đúng vậy. Mình làm cả ngày và học buổi tối.=That's true. I worked all day and studied in the evening.
+Mme Perrin: Et moi, je mangeais du chocolat toute seule ! Maintenant, je mange vos nems.=Còn tôi thì ngồi ăn sô-cô-la một mình! Giờ tôi ăn nem của cô.=And I was eating chocolate all alone! Now I eat your spring rolls.
+Robert: Ces nems sont délicieux ! C'est vous qui les avez faits ?=Nem ngon quá! Cô tự làm à?=These spring rolls are delicious! Did you make them?
+Linh: Oui, avec la recette de ma grand-mère. Allez, à table, tout le monde !=Vâng, theo công thức của bà cháu. Nào, mời mọi người vào bàn!=Yes, with my grandmother's recipe. Come on, everybody, dinner is ready!
+V La bibliothèque était une usine.=v|L'architecte est la sœur de Thomas.=f|Madame Perrin allait au cinéma le samedi.=v|Madame Perrin avait la télévision.=f|Linh a ouvert un restaurant.=v
+M +Le tramway est bleu.|Tu te souviens de notre école ?=>Oui, je m'en souviens très bien.|Que faisais-tu le dimanche ?=>J'allais chez mes grands-parents.|Ce quartier a changé !=>Oui, il a été rénové.|Votre plat est délicieux !=>Merci, c'est une recette de ma mère.|Il y a des inconvénients ?=>Oui, le parking est très cher.
+A +la mairie|nager=>la piscine|voir un film=>le cinéma|voir des tableaux=>le musée|acheter des légumes=>le marché|voir un match=>le stade
+W +amende|Le (maire) dirige la ville.|Il y a le feu ! Appelez les (pompiers) !|On m'a pris mon téléphone, c'est un (vol).|Le vieux cinéma a été (détruit), il n'existe plus.|Le musée présente une (exposition) sur Picasso.|Il y a trop de voitures, trop de (circulation).
+G Quand j'(être:étais) enfant, j'habitais à la campagne.|Le soir, nous (jouer:jouions) dans la rue.|Ils ne (voyager:voyageaient) jamais.|Tu (prendre:prenais) le bus pour aller à l'école ?|La tour (construire:a été construite) en 1889. (passif)|Elle (écrire:écrivait) des lettres tous les soirs.
+C [Quelle/Quel/Que] belle ville !|Le pont a été [détruit/détruire/détruisait] en 1944.|[Avant/Demain/Maintenant], il y avait une ferme ici.|Le musée a été rénové [par/de/avec] un architecte italien.|[Ce qui/Que/Quel] est agréable, c'est le calme.
+R Quand j'avais dix ans, mon quartier était très différent. Il n'y avait pas de tramway et les rues étaient sales. Les enfants jouaient dehors, et tout le monde se connaissait. En 2005, les vieux immeubles ont été détruits et remplacés par des bâtiments modernes. Un jardin public a été créé près de la gare. C'est plus propre et plus calme, bien sûr. L'inconvénient, c'est que les logements sont devenus très chers et que beaucoup de mes amis ont dû partir. Je ne regrette pas la saleté, mais je regrette mes voisins !||Avant, dans ce quartier :|les gens se connaissaient|il y avait un tramway|les rues étaient propres||En 2005, on a :|détruit les vieux immeubles|fermé la gare|construit une école||L'auteur regrette :|ses voisins|les rues sales|le tramway
+O Quand/j'étais/petite,/je/jouais/dans la rue.|Ce quartier/a/été/entièrement/rénové.|Avant,/il y avait/un cinéma/à la place/du supermarché.||Avant,/à la place/du supermarché/il y avait/un cinéma||Avant,/il y avait/à la place/du supermarché/un cinéma

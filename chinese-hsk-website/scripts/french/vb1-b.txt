@@ -1,0 +1,259 @@
+#8|A1|Les relations humaines|Quan hệ con người|People and relationships
+X Il est comment ?=Anh ấy trông thế nào?=What is he like?
+X Il n'est pas mal.=Anh ấy cũng được đấy.=He's not bad.
+X En fait...=Thực ra...=Actually...
+X Ça y est !=Xong rồi!=That's it! It's done!
+X Où ça ? Quand ça ? Qui ça ?=Ở đâu? Khi nào? Ai cơ? (thân mật)=Where? When? Who? (informal)
+X Nous avons passé une bonne soirée.=Chúng tôi đã có một buổi tối vui vẻ.=We had a nice evening.
+N Quần áo/Clothes: le vêtement=quần áo=item of clothing; le manteau=áo khoác dài=coat; le tailleur=bộ vét nữ=woman's suit; le costume=bộ com-lê=man's suit; la veste=áo vét, áo khoác ngắn=jacket; le pantalon=quần dài=trousers; la jupe=chân váy=skirt; la robe=váy liền=dress; la chemise=áo sơ mi=shirt; la cravate=cà vạt=tie; le pull=áo len=jumper; le tee-shirt=áo thun=T-shirt; le haut=áo (nói chung)=top; les chaussures*f=giày=shoes; porter=mặc, mang=to wear; s'habiller=mặc quần áo=to get dressed
+N Ngoại hình/Appearance: grand, grande=cao, to=tall; petit, petite=thấp, nhỏ=small; maigre=gầy=skinny; mince=mảnh mai=slim; rond, ronde=đầy đặn=plump; costaud=lực lưỡng=sturdy; gros, grosse=béo=fat; mignon, mignonne=dễ thương=cute; joli, jolie=xinh=pretty; beau, belle=đẹp=handsome, beautiful; blond, blonde=tóc vàng=blond; brun, brune=tóc nâu, đen=dark-haired; roux, rousse=tóc hung đỏ=red-haired; châtain=màu hạt dẻ=chestnut brown; court, courte=ngắn=short; long, longue=dài=long; raide=thẳng=straight; bouclé, bouclée=xoăn lọn=curly; frisé, frisée=xoăn tít=frizzy; le sourire=nụ cười=smile; le regard=ánh mắt=look, gaze; le charme=sự duyên dáng=charm; timide=nhút nhát=shy
+N Giao tiếp/Communication: bavarder=tán gẫu=to chat; raconter=kể=to tell; poser une question=đặt câu hỏi=to ask a question; répondre=trả lời=to answer; plaisanter=đùa=to joke; proposer=đề nghị=to suggest; accepter=chấp nhận=to accept; refuser=từ chối=to refuse; rappeler=gọi lại=to call back; laisser un message=để lại lời nhắn=to leave a message; le répondeur=hộp thư thoại=answering machine; oublier=quên=to forget; embrasser=hôn=to kiss; rencontrer=gặp=to meet; remarquer=để ý thấy=to notice; échanger=trao đổi=to exchange; éclater de rire=phá lên cười=to burst out laughing; passer la soirée=dành buổi tối=to spend the evening; danser=nhảy=to dance; s'intéresser à=quan tâm đến=to be interested in; la relation=mối quan hệ=relationship; la politique=chính trị=politics; désagréable=khó chịu=unpleasant
+N Từ khác trong bài/More words: la description=sự miêu tả=description; le commentaire=lời bình=comment; noisette=màu nâu hạt dẻ (mắt)=hazel; superficiel, superficielle=hời hợt=superficial; naturel, naturelle=tự nhiên=natural
+D Marc a rencontré quelqu'un=Marc đã gặp một người=Marc has met someone
+Marc: Hier, j'ai passé la soirée chez Thomas. J'ai rencontré une fille très drôle.=Hôm qua mình đến nhà Thomas chơi. Mình gặp một cô gái rất vui tính.=I spent yesterday evening at Thomas's. I met a very funny girl.
+Linh: Ah bon ? Elle est comment ?=Vậy à? Cô ấy thế nào?=Really? What is she like?
+Marc: Elle est brune, elle a les cheveux courts et un sourire magnifique.=Cô ấy tóc nâu, cắt ngắn, và cười đẹp tuyệt.=She has short dark hair and a wonderful smile.
+Linh: Vous avez parlé longtemps ?=Hai người nói chuyện lâu không?=Did you talk for long?
+Marc: Trois heures ! Nous avons parlé de cinéma, de voyages, de cuisine...=Ba tiếng! Bọn mình nói về phim, du lịch, nấu ăn...=Three hours! We talked about films, travel, cooking...
+Linh: Tu as demandé son numéro de téléphone ?=Bạn xin số điện thoại chưa?=Did you ask for her phone number?
+Marc: Non... J'ai oublié !=Chưa... Mình quên mất!=No... I forgot!
+D Et Clara, qu'est-ce qu'elle a pensé ?=Còn Clara, cô ấy nghĩ gì?=And what did Clara think?
+Emily: Alors, Clara, tu as bavardé avec Marc toute la soirée !=Này Clara, cậu tán gẫu với Marc cả tối đấy nhé!=So, Clara, you chatted with Marc all evening!
+Clara: Oui, il est sympa. Il a raconté des histoires, il a beaucoup plaisanté.=Ừ, anh ấy dễ mến. Anh ấy kể chuyện, đùa nhiều lắm.=Yes, he's nice. He told stories, he joked a lot.
+Emily: Et physiquement ?=Thế ngoại hình?=And what does he look like?
+Clara: Il n'est pas mal ! Il est grand, blond, un peu timide. J'aime bien son regard.=Cũng được đấy! Cao, tóc vàng, hơi nhút nhát. Tớ thích ánh mắt anh ấy.=He's not bad! He's tall, blond, a little shy. I like his eyes.
+Emily: Il t'a invitée à dîner ?=Anh ấy mời cậu đi ăn tối chưa?=Did he invite you to dinner?
+Clara: Non, pas encore. Et il n'a pas demandé mon numéro !=Chưa. Mà anh ấy cũng không hỏi số của tớ!=No, not yet. And he didn't ask for my number!
+D Linh aide un ami=Linh giúp bạn=Linh helps a friend
+Linh: Allô, Marc ? Ça y est, j'ai trouvé le numéro de Clara !=A lô, Marc à? Xong rồi, mình tìm được số của Clara!=Hello, Marc? That's it, I've found Clara's number!
+Marc: Comment ça ? Tu as téléphoné à qui ?=Là sao? Bạn gọi cho ai?=What do you mean? Who did you call?
+Linh: J'ai téléphoné à Emily, et Emily a demandé à Clara.=Mình gọi cho Emily, rồi Emily hỏi Clara.=I called Emily, and Emily asked Clara.
+Marc: Et Clara a accepté ?=Và Clara đồng ý à?=And Clara agreed?
+Linh: Elle a éclaté de rire, et elle a accepté !=Cô ấy phá lên cười, rồi đồng ý!=She burst out laughing, and she agreed!
+Marc: Qu'est-ce que je vais mettre ? Mon costume gris ?=Mình mặc gì đây? Bộ com-lê xám à?=What am I going to wear? My grey suit?
+Linh: Pour un café ? Mets un pull et sois naturel !=Đi uống cà phê thôi mà? Mặc áo len và cứ tự nhiên!=For a coffee? Put on a jumper and be natural!
+V Clara a les cheveux longs.=f|Marc et Clara ont parlé trois heures.=v|Marc a demandé le numéro de Clara.=f|Clara trouve Marc un peu timide.=v|Linh a téléphoné à Emily.=v
+M +Elle porte une jupe noire.|Elle est comment, ta sœur ?=>Petite, brune et très drôle.|Tu as aimé le film ?=>Pas du tout, j'ai dormi !|Vous avez dîné où ?=>Dans un petit restaurant italien.|Il a déjà téléphoné ?=>Non, pas encore.|Comment tu t'habilles, ce soir ?=>Je mets une robe verte.
+A +raide|grand=>petit|mince=>gros|long=>court|accepter=>refuser|bouclé=>lisse
+W +cravate|Il fait froid, mets ton (manteau).|Elle n'est pas là, je laisse un (message).|Sophie a les cheveux (roux), comme un renard.|Le professeur pose une question, l'étudiant (répond).|J'ai complètement (oublié) mon rendez-vous !|Avec mes amis, j'aime (bavarder) pendant des heures.
+G Hier, j'(rencontrer:ai rencontré) ta sœur.|Nous (danser:avons dansé) toute la nuit.|Ils n'(accepter:ont pas accepté) l'invitation. (négatif)|Tu (parler:as parlé) à ton père ?|Vous (manger:avez mangé) une pizza ?|Elle (porter:a porté) une robe rouge.
+C Il a [bien/bon/bonne] mangé.|Elle a beaucoup [travaillé/travailler/travaille].|Ils n'ont [pas encore/encore pas/pas déjà] dîné.|J'ai passé deux heures [à/de/en] téléphoner.|Marc s'intéresse [à/de/avec] Clara.
+R Chère maman, samedi, j'ai invité Clara au restaurant. J'ai mis ma chemise blanche et j'ai réservé une table dans le jardin. Nous avons mangé du poisson et nous avons beaucoup parlé. Le serveur a pensé que nous étions mariés ! Après le dîner, nous avons marché dans la vieille ville jusqu'à une heure du matin. Une soirée parfaite ! Bisous, Marc.||Marc et Clara ont mangé :|du poisson|de la viande|une pizza||Après le dîner, ils ont :|marché|dansé|pris un taxi||Le serveur a pensé qu'ils étaient :|mari et femme|frère et sœur|collègues
+O J'ai/passé/une bonne/soirée/avec/mes amis.|Elle/a/les cheveux/blonds/et/bouclés.||Elle/a/les cheveux/bouclés/et/blonds|Il/n'a pas/répondu/à/ma question.
+#9|A1|Les tâches domestiques|Việc nhà|Household chores
+X Comment est-ce que tu as fait ?=Bạn làm thế nào vậy?=How did you do it?
+X Il est comme ça !=Tính anh ấy thế!=That's the way he is!
+X Comme c'est gentil !=Tử tế quá!=How kind!
+X Disons que...=Nói thế này...=Let's say that...
+X Mais si !=Có chứ!=Yes, it is! / Yes, I do!
+X Je ne suis pas fou ! Je ne suis pas folle !=Tôi có điên đâu!=I'm not mad!
+N Việc nhà/Chores: le ménage=việc dọn dẹp=housework; faire la vaisselle=rửa bát=to do the dishes; faire les vitres=lau kính=to clean the windows; faire les lits=dọn giường=to make the beds; faire la lessive=giặt đồ=to do the laundry; le repassage=việc là ủi=ironing; repasser=là, ủi=to iron; le fer à repasser=bàn là=iron; passer l'aspirateur=hút bụi=to vacuum; ranger=sắp xếp=to tidy up; nettoyer=lau chùi=to clean; faire les courses=đi chợ, mua đồ=to do the shopping; faire la cuisine=nấu ăn=to cook; mettre la table=bày bàn=to set the table; débarrasser la table=dọn bàn=to clear the table; la femme de ménage=người giúp việc=cleaner; changer une ampoule=thay bóng đèn=to change a light bulb; le jardinage=làm vườn=gardening
+N Đồ lau dọn/Cleaning products: le produit de nettoyage=chất tẩy rửa=cleaning product; l'escabeau*m=ghế thang=stepladder; le chiffon=giẻ lau=cloth; l'aspirateur*m=máy hút bụi=vacuum cleaner; le seau=cái xô=bucket; la serpillière=giẻ lau sàn=floor cloth; le balai=cái chổi=broom; l'éponge*f=miếng bọt biển=sponge; la lessive=bột giặt=washing powder; le torchon=khăn lau bát=tea towel
+N Đồ vệ sinh cá nhân/Toiletries: le savon=xà phòng=soap; le shampooing=dầu gội=shampoo; le gant de toilette=găng tắm=flannel; la serviette de toilette=khăn tắm=towel; la brosse à dents=bàn chải đánh răng=toothbrush; le dentifrice=kem đánh răng=toothpaste; le rasoir=dao cạo=razor; la mousse à raser=bọt cạo râu=shaving foam; le lait démaquillant=sữa tẩy trang=cleansing milk; la crème=kem=cream; le déodorant=khử mùi=deodorant; le peigne=cái lược=comb; prendre une douche=tắm vòi sen=to take a shower; se laver=tắm rửa=to wash; se raser=cạo râu=to shave; se sécher=lau khô=to dry oneself; se coiffer=chải tóc=to do one's hair; se brosser les dents=đánh răng=to brush one's teeth
+N Cửa hàng/Shops: le magasin=cửa hàng=shop; la boulangerie=tiệm bánh mì=bakery; la boucherie=hàng thịt=butcher's; la poissonnerie=hàng cá=fishmonger's; la fromagerie=hàng phô mai=cheese shop; la droguerie=tiệm tạp hóa gia dụng=hardware shop; le marchand de fruits et légumes=người bán rau quả=greengrocer; la grande surface=đại siêu thị=superstore; le grand magasin=bách hóa tổng hợp=department store; vendre=bán=to sell; acheter=mua=to buy
+N Tính cách/Character: actif, active=năng động=active; dynamique=nhiều năng lượng=dynamic; parfait, parfaite=hoàn hảo=perfect; ordonné, ordonnée=ngăn nắp=tidy; désordonné, désordonnée=bừa bộn=untidy; maladroit, maladroite=vụng về=clumsy; la retraite=sự nghỉ hưu=retirement
+N Từ khác trong bài/More words: la longévité=tuổi thọ=longevity; vivre=sống=to live; l'alimentation*f=thực phẩm=food; la parfumerie=cửa hàng nước hoa=perfume shop; la lingerie=đồ lót nữ=lingerie; l'ustensile*m=đồ dùng nhà bếp=utensil; domestique=thuộc việc nhà=domestic
+D Madame Perrin fait les vitres=Bà Perrin lau cửa kính=Mrs Perrin cleans the windows
+Linh: Madame Perrin ! Qu'est-ce que vous faites sur cet escabeau ?=Bà Perrin! Bà làm gì trên thang thế kia?=Mrs Perrin! What are you doing on that stepladder?
+Mme Perrin: Je fais les vitres ! J'ai déjà fait la cuisine et le salon.=Tôi lau kính! Tôi lau xong bếp với phòng khách rồi.=I'm cleaning the windows! I've already done the kitchen and the living room.
+Linh: Toute seule ? Vous n'avez pas eu peur ?=Một mình ạ? Bà không sợ à?=All alone? Weren't you scared?
+Mme Perrin: Peur ? J'ai soixante-dix-huit ans, pas cent dix !=Sợ á? Tôi 78 tuổi chứ có phải 110 đâu!=Scared? I'm seventy-eight, not a hundred and ten!
+Linh: Mais un jour, vous allez tomber en faisant ça !=Nhưng có ngày bà ngã vì làm thế này đấy!=But one day you're going to fall doing that!
+Mme Perrin: Mais non ! Tenez, donnez-moi l'éponge, s'il vous plaît.=Không đâu! Này, đưa tôi miếng bọt biển nào.=Of course not! Here, give me the sponge, please.
+D L'homme parfait=Người đàn ông hoàn hảo=The perfect man
+Clara: Marc, tu as fait la vaisselle ?=Marc, anh rửa bát rồi à?=Marc, did you do the dishes?
+Marc: Oui ! Et j'ai aussi passé l'aspirateur.=Ừ! Anh hút bụi nữa.=Yes! And I also did the vacuuming.
+Clara: Comme c'est gentil ! Tu as pu faire les courses ?=Dễ thương quá! Anh có kịp đi chợ không?=How kind! Were you able to do the shopping?
+Marc: Bien sûr. En rentrant du bureau, j'ai pris du pain et du fromage.=Dĩ nhiên. Trên đường từ văn phòng về, anh mua bánh mì và phô mai.=Of course. On my way home from the office, I bought some bread and cheese.
+Clara: Et le repassage ?=Còn là quần áo?=And the ironing?
+Marc: Euh... J'ai repassé une chemise. Une seule. Elle est dans la poubelle.=Ờ... Anh là một cái sơ mi. Đúng một cái. Nó đang ở trong thùng rác.=Er... I ironed one shirt. Just one. It's in the bin.
+D Où est ma brosse à dents ?=Bàn chải của con đâu?=Where is my toothbrush?
+Hugo: Maman, où est ma brosse à dents ? Tu ne l'as pas vue ?=Mẹ ơi, bàn chải của con đâu? Mẹ không thấy ạ?=Mum, where's my toothbrush? Haven't you seen it?
+Sophie: Si, elle est dans la cuisine, avec les fourchettes !=Có, nó ở trong bếp, cùng với mấy cái nĩa!=Yes, it's in the kitchen, with the forks!
+Hugo: Ah oui, j'ai mangé en me brossant les dents.=À vâng, con vừa ăn vừa đánh răng.=Oh yes, I ate while brushing my teeth.
+Sophie: Tu es vraiment trop désordonné, Hugo ! Tu as rangé ta chambre ?=Con bừa bộn quá, Hugo! Con dọn phòng chưa?=You really are too untidy, Hugo! Have you tidied your room?
+Hugo: Pas encore. Mais j'ai toujours aimé le désordre !=Chưa ạ. Nhưng con lúc nào cũng thích bừa bộn!=Not yet. But I have always liked mess!
+Sophie: Disons que tu vas ranger maintenant. Avant le dîner !=Nói thế này: con đi dọn ngay đi. Trước bữa tối!=Let's say you're going to tidy up now. Before dinner!
+V Madame Perrin a soixante-dix-huit ans.=v|Madame Perrin a une femme de ménage.=f|Marc a acheté du pain et du fromage.=v|Marc repasse très bien.=f|Hugo n'a pas encore rangé sa chambre.=v
+M +J'ai acheté un rasoir.|Tu n'as pas fait les lits ?=>Si, ce matin !|Tu as déjà fini ?=>Non, pas encore.|Tu as vu mes clés ?=>Oui, elles sont sur la table.|Comment est-ce que tu as appris à cuisiner ?=>En regardant ma grand-mère.|Il ne range jamais rien !=>Il est comme ça, tu sais.
+A +le savon|le pain=>la boulangerie|la viande=>la boucherie|le poisson=>la poissonnerie|le camembert=>la fromagerie|les produits ménagers=>la droguerie
+W +balai|Je me lave les cheveux avec du (shampooing).|Il se rase avec un (rasoir).|Après le repas, on fait la (vaisselle).|Avant le repas, on met la (table).|Je sors de la douche, je prends ma (serviette).|Pour repasser, il faut un (fer).
+G J'(faire:ai fait) le ménage hier.|Tu (prendre:as pris) une douche ?|Nous (voir:avons vu) un bon film.|Ils (mettre:ont mis) la table.|Vous (devoir:avez dû) attendre longtemps ?|Elle (boire:a bu) son café.
+C Tu n'aimes pas le café ? – [Si/Oui/Non], j'adore ça !|Il est tombé [en montant/en monter/monter] sur une chaise.|Je n'ai [jamais/toujours/déjà] vu ce film, je veux le voir !|Elle a [déjà/jamais/pas encore] fini, elle est rapide.|Cette valise est [trop/pas assez/un peu de] lourde, je ne peux pas la porter.
+R Vous n'avez pas le temps de faire le ménage ? Vous détestez repasser ? L'agence Net et Clair est là pour vous ! Nos employés font les vitres, la cuisine et le repassage, du lundi au samedi, de huit heures à dix-neuf heures. Nous apportons tous les produits. La première heure est gratuite ! Téléphonez-nous pour avoir des renseignements.||L'agence ne travaille pas :|le dimanche|le samedi|le lundi||Le client doit acheter les produits.|Non, l'agence les apporte.|Oui, tous les produits.|Oui, seulement le savon.||Qu'est-ce qui est gratuit ?|la première heure|le samedi|le repassage
+O Je/n'ai pas encore/fait/la vaisselle.|Elle/écoute/la radio/en faisant/la cuisine.|Est-ce que/tu/as/déjà/fait/les courses ?
+#10|A1|Le patrimoine|Di sản|Heritage
+X Quelle merveille !=Thật tuyệt diệu!=How marvellous!
+X On s'est régalés !=Bọn tôi thích mê!=We had a great time! / We really enjoyed it!
+X Tant pis !=Thôi kệ!=Too bad!
+X J'ai hâte de partir !=Tôi nóng lòng muốn đi!=I can't wait to leave!
+X Il y a tant de choses à voir !=Có bao nhiêu thứ để xem!=There is so much to see!
+X Ça te va ?=Vậy được không?=Is that all right with you?
+X Ça fait rêver.=Nghe mà mơ mộng.=It makes you dream.
+N Nông thôn/The countryside: la campagne=nông thôn=countryside; le village=làng=village; le château=lâu đài=castle; l'église*f=nhà thờ=church; le cimetière=nghĩa trang=cemetery; la place=quảng trường=square; l'école*f=trường học=school; la route=con đường=road; la ferme=nông trại=farm; pittoresque=đẹp như tranh=picturesque; la région=vùng=region; la vallée=thung lũng=valley
+N Di tích/Monuments: le patrimoine=di sản=heritage; le monument historique=di tích lịch sử=historic monument; la cathédrale=nhà thờ lớn=cathedral; roman, romane=kiểu Roman=Romanesque; gothique=kiểu Gothic=Gothic; médiéval, médiévale=thời Trung cổ=medieval; ancien, ancienne=cổ, cũ=old, ancient; le siècle=thế kỷ=century; dater de=có từ (thời)=to date from; restaurer=trùng tu=to restore; la tradition=truyền thống=tradition; la gastronomie=ẩm thực=gastronomy; visiter=tham quan=to visit
+N Rượu vang/Wine: le vin=rượu vang=wine; la vigne=cây nho, vườn nho=vine; le raisin=quả nho=grapes; les vendanges*f=mùa hái nho=grape harvest; le vigneron=người làm rượu vang=winegrower; le tonneau=thùng gỗ=barrel; la cave=hầm rượu=cellar; la dégustation=nếm thử=tasting; le domaine=điền trang rượu=estate; la caisse=thùng=crate; le cidre=rượu táo=cider
+N Đi lại/Moving around: revenir=trở lại=to come back; retourner=quay lại=to go back; rentrer=về nhà=to go home; monter=đi lên=to go up; descendre=đi xuống=to go down; entrer=đi vào=to go in; sortir=đi ra, đi chơi=to go out; tomber=ngã=to fall; passer par=đi qua=to go through; se promener=đi dạo=to go for a walk; se lever=thức dậy=to get up; se coucher=đi ngủ=to go to bed; se préparer=chuẩn bị=to get ready; la chambre d'hôte=nhà nghỉ kiểu gia đình=guest house; le logement=chỗ ở=accommodation
+N Cách nói thân mật/Informal expressions: tomber sur=tình cờ gặp=to come across; se régaler=thưởng thức, thích mê=to enjoy thoroughly; se ruiner=tốn sạch tiền=to spend a fortune; par hasard=tình cờ=by chance; gourmand, gourmande=thích ăn ngon=fond of good food; charmant, charmante=duyên dáng=charming; superbe=tuyệt đẹp=superb; merveilleux, merveilleuse=kỳ diệu=marvellous
+N Từ khác trong bài/More words: découvrir=khám phá=to discover; gratuitement=miễn phí=free of charge; la spécialité=đặc sản=speciality; culturel, culturelle=thuộc văn hóa=cultural; le calvados=rượu táo mạnh Calvados=apple brandy
+D Un week-end en Alsace=Cuối tuần ở Alsace=A weekend in Alsace
+Linh: Alors, Marc, vous êtes allés en Alsace, Clara et toi ?=Thế nào Marc, bạn với Clara đi Alsace rồi à?=So, Marc, you and Clara went to Alsace?
+Marc: Oui, nous sommes partis vendredi soir et nous sommes rentrés hier.=Ừ, bọn mình đi tối thứ sáu và về hôm qua.=Yes, we left on Friday evening and came back yesterday.
+Linh: Vous avez visité Strasbourg ?=Hai bạn có thăm Strasbourg không?=Did you visit Strasbourg?
+Marc: Bien sûr ! Clara est montée en haut de la cathédrale. Trois cent trente marches !=Dĩ nhiên! Clara leo lên tận đỉnh nhà thờ lớn. 330 bậc!=Of course! Clara went up to the top of the cathedral. Three hundred and thirty steps!
+Linh: Et toi ?=Còn bạn?=And you?
+Marc: Moi, je suis resté sur la place, avec un gâteau. Je me suis régalé !=Mình thì ở lại quảng trường với một cái bánh ngọt. Ngon mê ly!=Me, I stayed on the square with a cake. I really enjoyed it!
+D Perdus dans la campagne=Lạc ở miền quê=Lost in the countryside
+Clara: Tu te souviens du petit village, samedi ?=Anh nhớ cái làng nhỏ hôm thứ bảy không?=Do you remember the little village on Saturday?
+Marc: Oui ! On est tombés dessus par hasard.=Nhớ chứ! Mình tình cờ đến đó.=Yes! We came across it by chance.
+Clara: Par hasard ? Tu t'es trompé de route !=Tình cờ á? Anh đi nhầm đường thì có!=By chance? You took the wrong road!
+Marc: D'accord, mais nous avons découvert un château du douzième siècle.=Ừ thì, nhưng mình khám phá ra một lâu đài thế kỷ 12.=All right, but we discovered a twelfth-century castle.
+Clara: Et le vigneron nous a invités dans sa cave...=Rồi ông làm rượu mời mình vào hầm rượu...=And the winegrower invited us into his cellar...
+Marc: Quelle merveille, cette cave ! Nous sommes revenus avec six bouteilles.=Hầm rượu tuyệt thật! Mình mang về sáu chai.=What a marvellous cellar! We came back with six bottles.
+Clara: On s'est ruinés, mais tant pis !=Tốn sạch tiền, nhưng kệ!=We spent a fortune, but too bad!
+D Madame Perrin raconte=Bà Perrin kể chuyện=Mrs Perrin tells a story
+Linh: Vous êtes née à Lyon, madame Perrin ?=Bà sinh ở Lyon ạ, bà Perrin?=Were you born in Lyon, Mrs Perrin?
+Mme Perrin: Non, je suis née dans une ferme, en Bretagne. Je suis arrivée ici à vingt ans.=Không, tôi sinh ở một nông trại vùng Bretagne. Tôi đến đây năm hai mươi tuổi.=No, I was born on a farm, in Brittany. I came here when I was twenty.
+Linh: Vous êtes venue seule ?=Bà đến một mình ạ?=Did you come alone?
+Mme Perrin: Oui, avec une petite valise ! Et je suis restée.=Ừ, với một cái va li nhỏ! Và tôi ở lại luôn.=Yes, with a small suitcase! And I stayed.
+Linh: Vous êtes retournée en Bretagne ?=Bà có quay lại Bretagne không?=Have you been back to Brittany?
+Mme Perrin: L'été dernier. Je me suis promenée dans mon village. Tout a changé, sauf l'église !=Hè năm ngoái. Tôi đi dạo trong làng. Mọi thứ đều thay đổi, trừ nhà thờ!=Last summer. I went for a walk in my village. Everything has changed, except the church!
+V Marc est monté en haut de la cathédrale.=f|Clara et Marc sont rentrés avec du vin.=v|Marc s'est trompé de route.=v|Madame Perrin est née à Lyon.=f|Madame Perrin est arrivée à Lyon à vingt ans.=v
+M +Le vin est dans la cave.|Vous êtes partis quand ?=>Vendredi soir, après le travail.|Cette église est ancienne ?=>Oui, elle date du onzième siècle.|Il n'y a plus de gâteau !=>Tant pis, je prends une glace.|Vous avez bien mangé ?=>Oh oui, on s'est régalés !|Tu t'es levé tôt ?=>Non, à dix heures !
+A +la vigne|aller=>revenir|monter=>descendre|entrer=>sortir|se lever=>se coucher|partir=>rester
+W +tonneau|En septembre, on coupe le raisin : ce sont les (vendanges).|Le vin est dans la (cave), sous la maison.|Le roi a habité dans ce (château).|J'ai dormi dans une (chambre) d'hôte.|La Loire est le nom d'un fleuve et d'une (région) avec beaucoup de châteaux.|J'ai rencontré Paul dans la rue, par (hasard).
+G Elle (aller:est allée) en Bourgogne.|Nous (partir:sommes partis) à midi.|Ils (se promener:se sont promenés) dans le parc.|Je (tomber:suis tombé) dans la rue. (Marc)|Elles (arriver:sont arrivées) hier.|Vous (se lever:vous êtes levé) tôt, monsieur ?
+C Elle [est/a/s'est] née en 1998.|Nous [avons/sommes/avons été] passé une bonne semaine.|Il est [passé/passer/passée] par Dijon.|Clara est [montée/monté/montés] en haut de la tour.|Il est parti [il y a/pendant/dans] deux jours.
+R Le village de Saint-Aubin a mille deux cents habitants. Son château date du quatorzième siècle. En 1950, la dernière comtesse est morte et le château est resté vide pendant trente ans. En 1980, un couple de Lyon l'a acheté et l'a restauré. Aujourd'hui, on peut visiter les jardins de mai à octobre et dormir dans une des cinq chambres d'hôte. En septembre, le village organise une grande fête du vin.||Le château est resté vide :|trente ans|quatorze ans|cinq ans||On peut visiter les jardins :|en juin|en décembre|en février||En septembre, il y a :|une fête du vin|un mariage|un marché aux fleurs
+O Nous/sommes/restés/trois jours/en Alsace.||Nous/sommes/restés/en Alsace/trois jours|Elle/s'est/promenée/dans/la vieille ville.|Je/suis/rentré/à Paris/dimanche soir.||Je/suis/rentré/dimanche soir/à Paris
+#11|A2|L'immobilier|Nhà đất|Property
+X Je téléphone à propos de l'appartement.=Tôi gọi về việc căn hộ.=I'm calling about the flat.
+X Je peux vous poser quelques questions ?=Tôi hỏi vài câu được không?=May I ask you a few questions?
+X Ce n'est rien du tout !=Chẳng có gì đâu!=It's nothing at all!
+X Non merci !=Không, cảm ơn!=No, thank you!
+X En plus...=Hơn nữa...=What's more...
+X L'appartement donne sur la rue.=Căn hộ nhìn ra đường.=The flat looks onto the street.
+N Căn hộ/The flat: l'immeuble*m=tòa nhà=building; l'appartement*m=căn hộ=flat; le studio=căn hộ một phòng=studio; le deux-pièces=căn hộ hai phòng=two-room flat; la pièce=phòng (nói chung)=room; l'entrée*f=lối vào=entrance hall; la salle de séjour=phòng khách=living room; la chambre=phòng ngủ=bedroom; la cuisine=bếp=kitchen; les toilettes*f=nhà vệ sinh=toilet; la surface=diện tích=floor area; l'étage*m=tầng=floor
+N Trong bếp và phòng tắm/In the kitchen and bathroom: le placard=tủ=cupboard; l'évier*m=bồn rửa bát=kitchen sink; le four=lò nướng=oven; la cuisinière=bếp nấu=cooker; le réfrigérateur=tủ lạnh=fridge; le lave-linge=máy giặt=washing machine; le lave-vaisselle=máy rửa bát=dishwasher; la baignoire=bồn tắm=bath; la douche=vòi sen=shower; le lavabo=bồn rửa mặt=washbasin; le miroir=gương=mirror
+N Miêu tả/Describing: situé, située=nằm ở=located; le centre-ville=trung tâm thành phố=town centre; la périphérie=ngoại vi=outskirts; clair, claire=sáng sủa=bright; lumineux, lumineuse=ngập ánh sáng=full of light; sombre=tối=dark; propre=sạch=clean; sale=bẩn=dirty; en bon état=trong tình trạng tốt=in good condition; en mauvais état=trong tình trạng tồi=in bad condition; bruyant, bruyante=ồn ào=noisy; immense=mênh mông=huge; minuscule=tí hon=tiny; équipé, équipée=đầy đủ thiết bị=fitted; récent, récente=mới xây=recent; chauffé, chauffée=có sưởi=heated
+N Hỏng hóc/Problems: le bruit=tiếng ồn=noise; le robinet=vòi nước=tap; fuir=rò rỉ=to leak; la fuite d'eau=chỗ rò nước=water leak; le trou=cái lỗ=hole; repeindre=sơn lại=to repaint; la moquette=thảm trải sàn=fitted carpet; le sol=sàn nhà=floor; la fenêtre=cửa sổ=window; la porte=cửa ra vào=door; cassé, cassée=bị vỡ, hỏng=broken; la plomberie=hệ thống nước=plumbing; les travaux*m=việc sửa chữa=building work
+N Thuê nhà/Renting: louer=thuê, cho thuê=to rent; le propriétaire=chủ nhà=owner; le locataire=người thuê=tenant; le loyer=tiền thuê=rent; les charges*f=phí dịch vụ=service charges; le bail=hợp đồng thuê=lease; la caution=tiền cọc=deposit; signer=ký=to sign; l'agence immobilière*f=văn phòng nhà đất=estate agency; le chauffage=hệ thống sưởi=heating; hors de prix=đắt cắt cổ=outrageously expensive; passer un coup de fil=gọi một cú điện thoại=to make a phone call; l'annonce*f=tin rao=advertisement
+N Từ khác trong bài/More words: décrire=miêu tả=to describe; dépenser=chi tiêu=to spend; la location=việc thuê=renting; la garantie=khoản bảo đảm=guarantee
+D Linh cherche un appartement=Linh tìm căn hộ=Linh is looking for a flat
+Linh: Bonjour, monsieur, je téléphone à propos du deux-pièces rue Pasteur.=Chào anh, tôi gọi về căn hộ hai phòng ở phố Pasteur.=Hello, I'm calling about the two-room flat on rue Pasteur.
+L'agent: Oui, il est encore libre. Qu'est-ce que vous voulez savoir ?=Vâng, căn đó vẫn còn. Chị muốn biết gì ạ?=Yes, it's still available. What would you like to know?
+Linh: Il est à quel étage ? Il y a un ascenseur ?=Nó ở tầng mấy? Có thang máy không?=Which floor is it on? Is there a lift?
+L'agent: Au cinquième, sans ascenseur. C'est bon pour la santé !=Tầng năm, không thang máy. Tốt cho sức khỏe mà!=On the fifth, without a lift. It's good for your health!
+Linh: Et quel est le loyer ?=Tiền thuê bao nhiêu ạ?=And how much is the rent?
+L'agent: Six cent cinquante euros, charges comprises.=650 euro, gồm phí dịch vụ.=Six hundred and fifty euros, including charges.
+Linh: Est-ce que je peux le visiter samedi ?=Thứ bảy tôi đến xem được không?=Can I visit it on Saturday?
+D La visite=Đi xem nhà=The visit
+L'agent: Entrez, entrez ! Voici la belle pièce principale.=Mời vào, mời vào! Đây là phòng chính rất đẹp.=Come in, come in! Here is the beautiful main room.
+Linh: Elle est un peu sombre, non ?=Hơi tối nhỉ?=It's a little dark, isn't it?
+L'agent: Il faut juste changer les rideaux. Regardez, il y a une grande fenêtre !=Chỉ cần thay rèm thôi. Chị xem, có cửa sổ lớn!=You just have to change the curtains. Look, there's a big window!
+Linh: Oui, et elle ne ferme pas. Et là, qu'est-ce que c'est, ce trou ?=Vâng, mà nó không đóng được. Còn cái lỗ này là gì?=Yes, and it doesn't close. And what's this hole here?
+L'agent: Oh, ce n'est rien du tout ! On peut mettre un tableau devant.=Ồ, chẳng có gì đâu! Treo bức tranh lên là xong.=Oh, it's nothing at all! You can put a picture in front of it.
+Linh: J'entends de l'eau... Il y a une fuite ?=Tôi nghe tiếng nước... Bị rò à?=I can hear water... Is there a leak?
+L'agent: Non, non... C'est une petite fontaine. C'est très reposant !=Không, không... Đài phun nước nhỏ đấy. Rất thư giãn!=No, no... It's a little fountain. It's very relaxing!
+D Enfin une bonne adresse !=Cuối cùng cũng có chỗ tốt!=A good address at last!
+Mme Perrin: Vous avez besoin d'un appartement plus grand ? J'ai une idée.=Cô cần căn hộ rộng hơn à? Tôi có ý này.=You need a bigger flat? I have an idea.
+Linh: Vraiment ? Vous connaissez quelqu'un ?=Thật ạ? Bà quen ai ạ?=Really? Do you know someone?
+Mme Perrin: Mon ami Robert loue un trois-pièces, au centre-ville. Il est propre, clair et calme.=Ông bạn Robert của tôi cho thuê căn ba phòng ở trung tâm. Sạch, sáng và yên tĩnh.=My friend Robert is renting out a three-room flat in the town centre. It's clean, bright and quiet.
+Linh: Et les autres locataires ?=Còn những người thuê khác?=And the other tenants?
+Mme Perrin: Des gens très gentils. Et la cuisine est équipée : four, réfrigérateur, tout neuf !=Toàn người tử tế. Bếp thì đủ cả: lò nướng, tủ lạnh, mới tinh!=Very nice people. And the kitchen is fitted: oven, fridge, all brand new!
+Linh: Il ne faut pas passer par une agence ?=Không cần qua văn phòng nhà đất ạ?=I don't have to go through an agency?
+Mme Perrin: Mais non ! Il faut juste apporter un bon gâteau à Robert !=Không! Chỉ cần mang cho Robert một cái bánh ngon!=Of course not! You just have to bring Robert a good cake!
+V Le premier appartement est au cinquième étage.=v|Il y a un ascenseur.=f|La fenêtre ne ferme pas.=v|Il y a une fontaine dans l'appartement.=f|La cuisine de Robert est équipée.=v
+M +Je suis locataire.|L'appartement donne sur la rue ?=>Non, sur un petit jardin.|Il y a combien de pièces ?=>Trois, plus la cuisine.|Quel est le loyer ?=>Huit cents euros par mois.|C'est en bon état ?=>Oui, il faut juste repeindre.|Vous voulez le visiter ?=>Non merci, il est trop petit.
+A +le four|clair=>sombre|propre=>sale|calme=>bruyant|immense=>minuscule|le propriétaire=>le locataire
+W +miroir|Chaque mois, le locataire paye le (loyer).|Avant d'entrer dans l'appartement, on signe un (bail).|Je lave mes vêtements dans le (lave-linge).|Il y a de l'eau par terre : c'est une (fuite) !|Le lait est dans le (réfrigérateur).|Je n'ai pas de baignoire, j'ai une (douche).
+G J'(avoir:ai) besoin de lumière.|Il (falloir:faut) changer la moquette.|Nous (avoir:avons) envie de déménager.|Vous (entendre:entendez) ce bruit ?|Ils (vendre:vendent) leur maison.|Tu (finir:finis) les travaux quand ?
+C C'est un [bel/beau/belle] appartement.|Une [vieille/vieux/vieil] maison.|Il y a [plusieurs/chaque/tout] trous dans le mur.|J'ai besoin [de/du/à] calme.|Il y a deux [journaux/journals/journal] sur la table.
+R À louer : grand trois-pièces, soixante-douze mètres carrés, au quatrième étage avec ascenseur. Séjour lumineux, deux chambres sur cour, cuisine équipée, salle de bains avec baignoire. Chauffage au gaz. Près du métro et des commerces. Loyer : neuf cent quarante euros, plus soixante euros de charges. Caution : un mois. Libre le premier septembre. Pas de frais d'agence.||Avec les charges, on paye par mois :|mille euros|neuf cent quarante euros|soixante euros||Les chambres :|donnent sur la cour|donnent sur la rue|n'ont pas de fenêtre||On peut entrer dans l'appartement :|en septembre|en juillet|en août
+O Il faut/repeindre/les murs/de la chambre.|L'appartement/est/chauffé/à/l'électricité.|Je/n'ai pas/envie/de/faire des travaux.
+#12|A2|Les lieux|Nơi chốn|Places
+X Pour aller à la gare, s'il vous plaît ?=Cho tôi hỏi đường ra ga ạ?=How do I get to the station, please?
+X C'est loin d'ici ? – Non, c'est tout près !=Có xa đây không? – Không, gần lắm!=Is it far from here? – No, it's very near!
+X C'est tout droit.=Đi thẳng là tới.=It's straight ahead.
+X Zut !=Chết, hỏng rồi!=Oh no! / Damn!
+X Ça ne marche pas !=Cái này hỏng rồi!=It doesn't work!
+X Où est-ce que ça se met ?=Cái này để ở đâu?=Where does this go?
+N Trong thành phố/In town: la rue=con phố=street; l'avenue*f=đại lộ=avenue; le rond-point=bùng binh=roundabout; le carrefour=ngã tư=crossroads; le feu rouge=đèn đỏ=red light; le pont=cây cầu=bridge; la gare=nhà ga=station; la poste=bưu điện=post office; le couloir=hành lang=corridor; l'escalier*m=cầu thang=stairs; l'ascenseur*m=thang máy=lift; en panne=bị hỏng=out of order
+N Chỉ đường/Directions: à gauche=bên trái=on the left; à droite=bên phải=on the right; tout droit=thẳng=straight ahead; tourner=rẽ=to turn; traverser=băng qua=to cross; le mètre=mét=metre; la minute=phút=minute; à pied=đi bộ=on foot; se trouver=nằm ở=to be located; se tromper=nhầm=to make a mistake
+N Vị trí/Position: contre=sát vào=against; loin de=xa=far from; près de=gần=near; à côté de=bên cạnh=next to; au fond de=ở cuối, tận trong=at the back of; autour de=xung quanh=around; devant=phía trước=in front of; derrière=phía sau=behind; au milieu de=ở giữa=in the middle of; en face de=đối diện=opposite; entre=giữa (hai vật)=between; sur=trên=on; sous=dưới=under; dans=trong=in; par terre=trên sàn, dưới đất=on the floor
+N Đồ đạc/Furniture: le meuble=đồ nội thất=piece of furniture; le canapé=ghế sô-pha=sofa; le fauteuil=ghế bành=armchair; la chaise=cái ghế=chair; l'étagère*f=kệ=shelf; l'armoire*f=tủ quần áo=wardrobe; la commode=tủ ngăn kéo=chest of drawers; le tiroir=ngăn kéo=drawer; le lit=giường=bed; le tapis=tấm thảm=rug; la lampe=đèn=lamp; le rideau=rèm=curtain
+N Đồ trang trí/Ornaments: le bibelot=đồ trang trí nhỏ=ornament; le vase=bình hoa=vase; le cadre=khung ảnh=frame; la poterie=đồ gốm=pottery; le tableau=bức tranh=painting; l'affiche*f=áp phích=poster; la photo=bức ảnh=photo; le mur=bức tường=wall; accrocher=treo=to hang up; le marché aux puces=chợ trời=flea market; la brocante=hội chợ đồ cũ=second-hand fair
+N Chuyển nhà/Moving house: déménager=chuyển nhà=to move house; le déménageur=người chuyển nhà=removal man; s'installer=dọn vào ở=to settle in; le carton=thùng các-tông=cardboard box; pousser=đẩy=to push; installer=lắp đặt=to install; lourd, lourde=nặng=heavy; laisser=để lại=to leave
+N Từ khác trong bài/More words: la localisation=vị trí=location; la direction=hướng=direction; la distance=khoảng cách=distance; la statue=bức tượng=statue; assis, assise=đang ngồi=sitting; décoratif, décorative=để trang trí=decorative
+D Perdue à Lyon=Lạc đường ở Lyon=Lost in Lyon
+Emily: Pardon, monsieur, je cherche le musée des Beaux-Arts.=Xin lỗi anh, tôi tìm Bảo tàng Mỹ thuật.=Excuse me, I'm looking for the Fine Arts Museum.
+Un passant: Vous êtes à pied ? Alors, traversez le pont, là, devant vous.=Cô đi bộ à? Vậy cô băng qua cây cầu trước mặt kia.=Are you on foot? Then cross the bridge there, in front of you.
+Emily: D'accord, et après ?=Vâng, rồi sao nữa ạ?=All right, and then?
+Un passant: Prenez la deuxième rue à droite, puis tournez à gauche au feu rouge.=Đi phố thứ hai bên phải, rồi rẽ trái ở đèn đỏ.=Take the second street on the right, then turn left at the red light.
+Emily: C'est loin ?=Có xa không ạ?=Is it far?
+Un passant: Non, à dix minutes. Le musée est sur une grande place, en face de la mairie.=Không, mười phút. Bảo tàng ở quảng trường lớn, đối diện tòa thị chính.=No, ten minutes. The museum is on a big square, opposite the town hall.
+Emily: Merci ! Alors... le pont... à gauche... ou à droite ? Zut !=Cảm ơn! Thế là... cây cầu... rẽ trái... hay phải nhỉ? Chết rồi!=Thank you! So... the bridge... left... or right? Oh no!
+D Linh déménage=Linh chuyển nhà=Linh moves house
+Marc: Ouf ! Ton armoire est lourde ! Où est-ce qu'on la met ?=Phù! Tủ của bạn nặng quá! Để ở đâu đây?=Phew! Your wardrobe is heavy! Where do we put it?
+Linh: Dans la chambre, contre le mur de gauche.=Trong phòng ngủ, sát tường bên trái.=In the bedroom, against the left-hand wall.
+Thomas: Et le canapé ?=Còn sô-pha?=And the sofa?
+Linh: Au milieu du séjour, en face de la fenêtre. Et le tapis, devant le canapé.=Giữa phòng khách, đối diện cửa sổ. Còn thảm thì trước sô-pha.=In the middle of the living room, opposite the window. And the rug, in front of the sofa.
+Marc: Il y a dix cartons de livres ! Tu as une bibliothèque ou un appartement ?=Mười thùng sách! Đây là thư viện hay căn hộ thế?=There are ten boxes of books! Do you have a library or a flat?
+Linh: Pose les cartons ici, je suis en train de monter les étagères.=Đặt thùng ở đây đi, mình đang lắp kệ.=Put the boxes down here, I'm putting up the shelves.
+D Au marché aux puces=Ở chợ trời=At the flea market
+Linh: Regarde ce petit vase bleu ! Il est joli, non ?=Nhìn cái bình xanh nhỏ này! Xinh nhỉ?=Look at this little blue vase! It's pretty, isn't it?
+Sophie: Oui, mais il est cassé derrière.=Ừ, nhưng phía sau bị vỡ.=Yes, but it's broken at the back.
+Linh: Ce n'est pas grave, je vais le mettre contre le mur.=Không sao, mình sẽ để sát tường.=It doesn't matter, I'll put it against the wall.
+Le vendeur: Quinze euros, mademoiselle. C'est une pièce très ancienne !=15 euro, cô ơi. Đồ cổ lắm đấy!=Fifteen euros, miss. It's a very old piece!
+Sophie: Très ancienne ? Il y a écrit « 2015 » sous le vase !=Cổ lắm à? Dưới đáy ghi “2015” kìa!=Very old? It says "2015" under the vase!
+Le vendeur: Bon... Cinq euros, ça vous va ?=Thôi... Năm euro, được không?=Well... Five euros, is that all right?
+V Emily est en voiture.=f|Le musée est en face de la mairie.=v|L'armoire va dans la chambre.=v|Linh a peu de livres.=f|Le vase est très ancien.=f
+M +Elle habite à Bordeaux.|C'est loin ?=>Non, à cinq minutes à pied.|L'ascenseur est en panne ?=>Oui, prenez l'escalier.|Où est le chat ?=>Il est sous le lit.|Où se trouve la poste ?=>À côté de la banque.|Qu'est-ce que tu fais ?=>Je suis en train de ranger.
+A +au milieu|devant=>derrière|à gauche=>à droite|sur=>sous|loin=>près|monter=>descendre
+W +rond-point|Les vêtements sont dans l'(armoire).|On met des fleurs dans un (vase).|Mes livres sont sur les (étagères).|Pour aller au dixième étage, je prends l'(ascenseur).|Le livre est tombé par (terre).|Vous (traversez) le pont, puis vous tournez à droite.
+G Vous (prendre:prenez) la première à gauche.|Je suis en train de (lire:lire).|Nous (se tromper:nous trompons) toujours de rue !|Ça (se mettre:se met) dans la cuisine.|Ils (s'installer:s'installent) à Lille.|Elle (descendre:descend) l'escalier.
+C Il va [à/en/au] Paris.|Elle habite [au/en/à] Vietnam.|Le café est en face [de la/du/de] gare.|Les chaises sont autour [de la/du/la] table.|Je suis en train [de/à/pour] manger.
+R Pour venir chez moi, prenez le métro et descendez à la station Bellecour. Sortez côté place et prenez la rue à côté de la pharmacie. Marchez tout droit pendant trois cents mètres. Mon immeuble est au numéro quarante-deux, entre une boulangerie et un restaurant chinois. L'ascenseur est au fond du couloir, mais il est souvent en panne : j'habite au troisième. À samedi !||L'immeuble est à côté :|d'une boulangerie|d'une banque|d'une école||L'ascenseur :|est souvent en panne|est devant l'immeuble|n'existe pas||Il faut prendre :|le métro|le bus|un taxi
+O Le musée/se trouve/en face/de/la mairie.|Tournez/à gauche/au feu/rouge.|Je/suis/en train/de/ranger/ma chambre.
+#13|A2|Au bureau|Ở văn phòng|At the office
+X Je vous présente ma collègue.=Xin giới thiệu đồng nghiệp của tôi.=Let me introduce my colleague.
+X Enchanté(e) !=Rất hân hạnh!=Pleased to meet you!
+X N'hésitez pas à me contacter.=Đừng ngại liên hệ với tôi.=Don't hesitate to contact me.
+X J'ai bien reçu votre message.=Tôi đã nhận được tin nhắn của ông/bà.=I have received your message.
+X Évidemment !=Hiển nhiên rồi!=Of course!
+X Tiens, c'est bizarre !=Ơ, lạ nhỉ!=That's strange!
+X Au fait...=À nhân tiện...=By the way...
+N Tổ chức họp/Organising a meeting: l'ordre du jour*m=chương trình họp=agenda; la convocation=giấy triệu tập=notice of meeting; confirmer=xác nhận=to confirm; la participation=sự tham gia=attendance; la salle de conférences=phòng hội nghị=conference room; le projecteur=máy chiếu=projector; la connexion=kết nối=connection; avancer une réunion=dời họp sớm hơn=to bring a meeting forward; reporter une réunion=hoãn họp=to postpone a meeting; prendre des notes=ghi chép=to take notes; disponible=có mặt, rảnh=available; l'accord*m=thỏa thuận=agreement
+N Tài liệu/Documents: le compte rendu=biên bản=minutes; le rapport=báo cáo=report; la note de service=thông báo nội bộ=memo; le graphique=biểu đồ=graph; le contrat=hợp đồng=contract; le document=tài liệu=document; le dossier=hồ sơ=file; les chiffres*m=số liệu=figures; le résultat=kết quả=result; le trimestre=quý=quarter; envoyer=gửi=to send; recevoir=nhận=to receive; transmettre=chuyển=to pass on
+N Nơi làm việc và nghề/Workplaces and jobs: l'entreprise*f=công ty=company; l'usine*f=nhà máy=factory; le cabinet=văn phòng (luật, bác sĩ)=practice, office; la boutique=cửa hàng nhỏ=boutique; l'ouvrier*m=công nhân=worker; l'avocat*m=luật sư=lawyer; le notaire=công chứng viên=notary; le vendeur=nam bán hàng=salesman; la vendeuse=nữ bán hàng=saleswoman; l'assistante*f=trợ lý (nữ)=assistant (woman); le collaborateur=cộng sự=colleague, associate; le responsable=người phụ trách=manager; fabriquer=sản xuất=to manufacture
+N Kinh doanh/Business: le concurrent=đối thủ cạnh tranh=competitor; le fournisseur=nhà cung cấp=supplier; la clientèle=khách hàng (nói chung)=customers; la fabrication=việc sản xuất=manufacturing; le coût=chi phí=cost; augmenter=tăng=to increase; baisser=giảm=to go down; professionnel, professionnelle=thuộc công việc=professional; nécessaire=cần thiết=necessary; se présenter=tự giới thiệu=to introduce oneself; convaincre=thuyết phục=to convince
+N Từ khác trong bài/More words: l'organisation*f=sự tổ chức=organisation; la présentation=sự giới thiệu=introduction; repousser=lùi lại=to put off; décider=quyết định=to decide; agir=hành động=to act; le consensus=sự đồng thuận=consensus
+D Le premier jour de Karim=Ngày đầu tiên của Karim=Karim's first day
+Sophie: Linh, je te présente Karim, notre nouveau responsable des ventes.=Linh, giới thiệu với bạn Karim, trưởng phòng bán hàng mới.=Linh, let me introduce Karim, our new sales manager.
+Karim: Enchanté ! Vous êtes bien la comptable de l'équipe ?=Rất hân hạnh! Chị là kế toán của nhóm phải không ạ?=Pleased to meet you! You're the team's accountant, aren't you?
+Linh: Oui, c'est moi. Bienvenue ! On peut se tutoyer ?=Vâng, đúng rồi. Chào mừng anh! Mình xưng hô thân mật nhé?=Yes, that's me. Welcome! Can we say "tu" to each other?
+Karim: Avec plaisir. Tu peux me montrer la salle de conférences ?=Rất sẵn lòng. Bạn chỉ mình phòng hội nghị được không?=With pleasure. Can you show me the conference room?
+Linh: Bien sûr. Elle est au fond du couloir. Je t'ai envoyé l'ordre du jour, tu l'as reçu ?=Dĩ nhiên. Nó ở cuối hành lang. Mình gửi bạn chương trình họp rồi, nhận được chưa?=Of course. It's at the end of the corridor. I sent you the agenda, did you get it?
+Karim: Oui, merci. Quatorze sujets en une heure... Vous êtes courageux !=Rồi, cảm ơn. Mười bốn đề mục trong một tiếng... Mọi người dũng cảm thật!=Yes, thank you. Fourteen items in one hour... You're brave!
+D De mauvais chiffres=Số liệu xấu=Bad figures
+Linh: Sophie, j'ai les chiffres du trimestre. Ils ne sont pas très bons.=Sophie, mình có số liệu quý rồi. Không tốt lắm.=Sophie, I have the figures for the quarter. They're not very good.
+Sophie: Aïe ! Tu as déjà parlé au directeur ?=Ôi! Bạn nói với giám đốc chưa?=Ouch! Have you talked to the director yet?
+Linh: Non, je dois lui donner le rapport demain.=Chưa, mai mình phải đưa báo cáo cho ông ấy.=No, I have to give him the report tomorrow.
+Sophie: Tu peux lui expliquer que les coûts ont augmenté.=Bạn có thể giải thích với ông ấy là chi phí đã tăng.=You can explain to him that costs have gone up.
+Linh: Il va me demander pourquoi !=Ông ấy sẽ hỏi mình vì sao!=He's going to ask me why!
+Sophie: Alors, montre-lui le graphique des fournisseurs. C'est très clair.=Thế thì cho ông ấy xem biểu đồ nhà cung cấp. Rất rõ ràng.=Then show him the graph of the suppliers. It's very clear.
+D La réunion est reportée=Cuộc họp bị hoãn=The meeting is postponed
+Karim: Tu as téléphoné aux clients de Nantes ?=Bạn gọi cho khách ở Nantes chưa?=Did you phone the customers in Nantes?
+Sophie: Oui, je leur ai téléphoné ce matin. Ils ne sont pas disponibles jeudi.=Rồi, sáng nay mình gọi cho họ. Thứ năm họ không rảnh.=Yes, I phoned them this morning. They're not available on Thursday.
+Karim: Zut ! On peut reporter la réunion à lundi ?=Chết! Dời họp sang thứ hai được không?=Oh no! Can we postpone the meeting to Monday?
+Sophie: Je leur ai proposé lundi à dix heures. Ils m'ont répondu tout de suite : c'est d'accord.=Mình đề nghị với họ 10 giờ thứ hai. Họ trả lời ngay: đồng ý.=I suggested Monday at ten to them. They answered me straight away: it's agreed.
+Karim: Bravo ! Et monsieur Morel ? Tu lui as dit ?=Giỏi quá! Còn ông Morel? Bạn báo ông ấy chưa?=Well done! And Mr Morel? Have you told him?
+Sophie: Non... C'est toi qui vas lui dire !=Chưa... Bạn đi báo ông ấy nhé!=No... You're the one who's going to tell him!
+V Karim est le nouveau responsable des ventes.=v|La réunion a quatre sujets.=f|Les chiffres du trimestre sont bons.=f|Les clients de Nantes sont libres jeudi.=f|La réunion est reportée à lundi.=v
+M +Il travaille dans une usine.|Je vous présente Mai Tran.=>Enchanté, madame !|Vous avez envoyé les convocations ?=>Oui, je les ai envoyées hier.|Comment s'appelle votre assistante ?=>Elle s'appelle Nadia.|Vous êtes bien monsieur Roux ?=>Oui, c'est moi.|Tu as répondu aux clients ?=>Évidemment, je leur ai écrit !
+A +le concurrent|un avocat=>un cabinet|un ouvrier=>une usine|une vendeuse=>une boutique|un professeur=>une école|un médecin=>un hôpital
+W +projecteur|Pendant la réunion, je prends des (notes).|Après la réunion, on écrit un (compte rendu).|Notre (fournisseur) nous vend le papier.|Avant de travailler, on signe un (contrat).|Le client est malade, on doit (reporter) la réunion.|Les prix montent, ils (augmentent).
+G Je téléphone à Paul : je (pronom:lui) téléphone.|Il parle aux clients : il (pronom:leur) parle.|Elle a écrit à Sophie : elle (pronom:lui) a écrit.|Tu réponds à tes parents ? Tu (pronom:leur) réponds ?|Il (devoir:doit) me donner sa réponse.|Vous (recevoir:recevez) beaucoup de courriels ?
+C Il [m'/me/moi] a donné son adresse.|Je [vous/votre/vos] présente mon mari.|Elle parle [clairement/claire/clair].|N'hésitez pas [à/de/pour] m'appeler.|Vous êtes [bien/bon/très] le directeur ?
+R Bonjour Karim, j'ai bien reçu votre dossier et je vous en remercie. Je l'ai transmis à notre directeur, monsieur Leroy. Il lui semble très intéressant, mais il voudrait plus de détails sur les coûts de fabrication. Pouvez-vous lui envoyer un tableau complet avant vendredi ? Nous pouvons aussi organiser une réunion dans nos bureaux, à Nantes, la semaine prochaine. N'hésitez pas à me téléphoner. Bien à vous, Claire Dumas.||Monsieur Leroy voudrait :|des détails sur les coûts|un nouveau contrat|un autre dossier||Karim doit répondre :|avant vendredi|la semaine prochaine|ce soir||La réunion peut avoir lieu :|à Nantes|à Lyon|au téléphone
+O Je/leur/ai/envoyé/l'ordre du jour.|Elle/lui/a/donné/son adresse/électronique.|La réunion/est/reportée/à/jeudi/matin.
