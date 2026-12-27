@@ -52,6 +52,13 @@ export const dictionary = {
     zh: "\u95ea\u5361",
     ar: "\u0627\u0644\u0628\u0637\u0627\u0642\u0627\u062a",
   },
+  wordDetails: { en: "Word details", zh: "词语详情", ar: "تفاصيل الكلمة" },
+  courses: { en: "Textbooks", zh: "教材", ar: "الكتب الدراسية" },
+  coursesDesc: {
+    en: "HSK or Boya, lesson by lesson",
+    zh: "按教材逐课学习",
+    ar: "ادرس درساً بعد درس",
+  },
   conversations: {
     en: "Conversations",
     zh: "\u4f1a\u8bdd",

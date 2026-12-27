@@ -21,6 +21,9 @@ export default function SiteFooter() {
         <div>
           <h3 className="font-black text-teal-700">{tr("study")}</h3>
           <div className="mt-4 grid gap-3 text-sm font-bold text-slate-600">
+            <Link href="/courses" className="transition hover:text-teal-700">
+              {tr("courses")}
+            </Link>
             <Link href="/hsk/1" className="transition hover:text-teal-700">
               HSK 1
             </Link>

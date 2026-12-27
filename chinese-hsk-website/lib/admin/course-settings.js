@@ -286,11 +286,17 @@ function normalizeKey(value) {
 }
 
 export function resolveAudioPath(rawPath, basePath = "") {
-  const cleanRaw = String(rawPath || "").trim().replaceAll("\\", "/");
-  const cleanBase = String(basePath || "").trim().replaceAll("\\", "/");
+  const cleanRaw = String(rawPath || "")
+    .trim()
+    .replaceAll("\\", "/");
+  const cleanBase = String(basePath || "")
+    .trim()
+    .replaceAll("\\", "/");
 
   if (cleanRaw.includes("..") || cleanBase.includes("..")) {
-    throw new Error("Invalid audio path: Directory traversal ('..') is not allowed.");
+    throw new Error(
+      "Invalid audio path: Directory traversal ('..') is not allowed.",
+    );
   }
 
   let combined = cleanRaw.startsWith("/")

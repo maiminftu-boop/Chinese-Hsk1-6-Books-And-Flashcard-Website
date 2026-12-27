@@ -14,7 +14,11 @@ export function getSafeRedirectPath(target, fallback = "/dashboard") {
   const clean = target.trim();
 
   // Reject empty string or paths that do not start with a single slash
-  if (!clean.startsWith("/") || clean.startsWith("//") || clean.startsWith("/\\")) {
+  if (
+    !clean.startsWith("/") ||
+    clean.startsWith("//") ||
+    clean.startsWith("/\\")
+  ) {
     return fallback;
   }
 
@@ -24,7 +28,7 @@ export function getSafeRedirectPath(target, fallback = "/dashboard") {
   }
 
   // Must only contain safe URL path and query characters
-  const isSafeRelativePath = /^\/[a-zA-Z0-9_\-\/\.\?=&%#~]*$/.test(clean);
+  const isSafeRelativePath = /^\/[a-zA-Z0-9_\-/.?=&%#~]*$/.test(clean);
   if (!isSafeRelativePath) {
     return fallback;
   }

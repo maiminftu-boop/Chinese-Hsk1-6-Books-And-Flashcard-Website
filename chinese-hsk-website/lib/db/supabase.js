@@ -14,12 +14,17 @@ async function getProxyDispatcher() {
 
   if (typeof window === "undefined" && typeof process !== "undefined") {
     const proxyUrl =
-      process.env?.HTTPS_PROXY || process.env?.HTTP_PROXY || process.env?.ALL_PROXY;
+      process.env?.HTTPS_PROXY ||
+      process.env?.HTTP_PROXY ||
+      process.env?.ALL_PROXY;
 
     if (proxyUrl) {
       try {
         const { ProxyAgent, fetch: uFetch } = await import("undici");
-        proxyAgentCache = { dispatcher: new ProxyAgent(proxyUrl), fetch: uFetch };
+        proxyAgentCache = {
+          dispatcher: new ProxyAgent(proxyUrl),
+          fetch: uFetch,
+        };
         return proxyAgentCache;
       } catch {
         proxyAgentCache = false;

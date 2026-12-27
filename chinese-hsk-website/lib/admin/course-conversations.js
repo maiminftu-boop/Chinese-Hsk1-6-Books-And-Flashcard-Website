@@ -132,7 +132,8 @@ function fromDbConversation(conversation) {
     hskLevel: Number(conversation.hsk_level || conversation.hskLevel || 1),
     unitId: Number(conversation.unit_id || conversation.unitId || 1),
     curriculum,
-    contentType: conversation.content_type || conversation.contentType || "dialogue",
+    contentType:
+      conversation.content_type || conversation.contentType || "dialogue",
     status: conversation.status || "needs-authoring",
     title: {
       en: conversation.title?.en || "",

@@ -75,10 +75,10 @@ export default function HomeHeroSection({ totalWords = 0, totalUnits = 0 }) {
             {tr("reviewFlashcards")}
           </Link>
           <Link
-            href="/grammar"
+            href="/courses"
             className="inline-flex min-h-11 items-center rounded-full border border-blue-200 bg-blue-50 px-5 py-2.5 text-xs font-black text-blue-900 shadow-xs transition hover:-translate-y-0.5 hover:border-blue-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-700 focus-visible:ring-offset-2 sm:px-6 sm:py-3 sm:text-sm"
           >
-            {tr("grammarPath")}
+            {tr("courses")}
           </Link>
         </div>
         <p className="font-bold text-slate-700">

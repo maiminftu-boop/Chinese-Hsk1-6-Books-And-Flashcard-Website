@@ -146,7 +146,31 @@ function Tanghulu() {
   );
 }
 
+// Tea is served with the snacks: the Boya series.
+function Tea() {
+  return (
+    <>
+      <path
+        {...line}
+        strokeWidth={3.5}
+        stroke="#4b9a5e"
+        fill="none"
+        d="M46 30c-6-6 4-9-1-16M66 28c-6-6 4-10-1-18"
+      />
+      <path {...line} fill="none" d="M94 54c20-4 20 28-6 28" />
+      <ellipse {...line} cx="57" cy="106" rx="42" ry="7" fill="#ffc2cf" />
+      <path
+        {...line}
+        fill="#fffdfa"
+        d="M16 44h82c0 36-14 60-41 60S16 80 16 44Z"
+      />
+      <ellipse {...line} cx="57" cy="44" rx="41" ry="8" fill="#a9d98f" />
+    </>
+  );
+}
+
 const shapes = {
+  tea: Tea,
   1: Bao,
   2: Jiaozi,
   3: Tangyuan,
@@ -155,7 +179,7 @@ const shapes = {
   6: Tanghulu,
 };
 // Where the middle of the face sits on each snack.
-const faceY = { 1: 72, 2: 78, 3: 54, 4: 74, 5: 62, 6: 63 };
+const faceY = { tea: 72, 1: 72, 2: 78, 3: 54, 4: 74, 5: 62, 6: 63 };
 
 function Face({ mood, y }) {
   const thin = { ...line, strokeWidth: 3.5, fill: "none" };
@@ -187,7 +211,7 @@ function Face({ mood, y }) {
 }
 
 export function Mascot({ level = 1, mood = "happy", className = "size-16" }) {
-  const id = shapes[level] ? Number(level) : 1;
+  const id = shapes[level] ? level : 1;
   const Shape = shapes[id];
   return (
     <svg

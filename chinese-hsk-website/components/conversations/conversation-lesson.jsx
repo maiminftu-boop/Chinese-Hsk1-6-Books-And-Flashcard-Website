@@ -37,6 +37,7 @@ export default function ConversationLesson({
   conversation,
   words = [],
   targetWords: propTargetWords,
+  textOnly = false,
 }) {
   const { lang, tr } = useLanguage();
   const label = useFlashcardLabels();
@@ -63,95 +64,99 @@ export default function ConversationLesson({
   const showZhSubtitle =
     Boolean(conversation.title?.zh) && conversation.title.zh !== title;
 
+  const speedButton = (
+    <button
+      type="button"
+      onClick={() =>
+        setPlaybackRate((previous) => (previous === 1.0 ? 0.75 : 1.0))
+      }
+      className={`inline-flex items-center gap-1.5 rounded-full border px-2.5 py-1 text-xs font-bold transition duration-200 active:scale-[0.98] ${
+        playbackRate === 0.75
+          ? "border-teal-700 bg-teal-50 text-teal-950"
+          : "border-slate-200 bg-white text-slate-600 hover:border-slate-300"
+      }`}
+      title={tr("toggleSpeechRate")}
+      aria-label={tr("toggleSpeechRate")}
+    >
+      <svg
+        aria-hidden="true"
+        className="size-3.5 shrink-0"
+        fill="none"
+        viewBox="0 0 24 24"
+        stroke="currentColor"
+        strokeWidth={2}
+      >
+        <path
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          d="M15.536 8.464a5 5 0 010 7.072M18.364 5.636a9 9 0 010 12.728M11 5L6 9H2v6h4l5 4V5z"
+        />
+      </svg>
+      <span className="font-mono text-[11px]">
+        {playbackRate === 0.75 ? "0.75x" : "1.0x"}
+      </span>
+      <span>{playbackRate === 0.75 ? tr("slowAudio") : tr("normalAudio")}</span>
+    </button>
+  );
+
   return (
     <Card className="space-y-6 overflow-hidden p-5 sm:p-7">
-      <header className="flex flex-col justify-between gap-5 sm:flex-row sm:items-start">
-        <div className="min-w-0">
-          <div className="flex flex-wrap items-center gap-2">
-            <Pill
-              tone={
-                conversation.status === "needs-authoring" ? "amber" : "green"
-              }
-            >
-              {conversation.status === "needs-authoring"
-                ? tr("comingSoon")
-                : tr("ready")}
-            </Pill>
-            {conversation.curriculum === "hsk3" ||
-            conversation.id?.includes("hsk3") ? (
-              <Pill tone="blue">HSK 3.0</Pill>
-            ) : (
-              <Pill tone="slate">{tr("standardCurriculum")}</Pill>
-            )}
-            <button
-              type="button"
-              onClick={() =>
-                setPlaybackRate((previous) => (previous === 1.0 ? 0.75 : 1.0))
-              }
-              className={`inline-flex items-center gap-1.5 rounded-full border px-2.5 py-1 text-xs font-bold transition duration-200 active:scale-[0.98] ${
-                playbackRate === 0.75
-                  ? "border-teal-700 bg-teal-50 text-teal-950"
-                  : "border-slate-200 bg-white text-slate-600 hover:border-slate-300"
-              }`}
-              title={tr("toggleSpeechRate")}
-              aria-label={tr("toggleSpeechRate")}
-            >
-              <svg
-                aria-hidden="true"
-                className="size-3.5 shrink-0"
-                fill="none"
-                viewBox="0 0 24 24"
-                stroke="currentColor"
-                strokeWidth={2}
+      {textOnly ? null : (
+        <header className="flex flex-col justify-between gap-5 sm:flex-row sm:items-start">
+          <div className="min-w-0">
+            <div className="flex flex-wrap items-center gap-2">
+              <Pill
+                tone={
+                  conversation.status === "needs-authoring" ? "amber" : "green"
+                }
               >
-                <path
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  d="M15.536 8.464a5 5 0 010 7.072M18.364 5.636a9 9 0 010 12.728M11 5L6 9H2v6h4l5 4V5z"
-                />
-              </svg>
-              <span className="font-mono text-[11px]">
-                {playbackRate === 0.75 ? "0.75x" : "1.0x"}
-              </span>
-              <span>
-                {playbackRate === 0.75 ? tr("slowAudio") : tr("normalAudio")}
-              </span>
-            </button>
+                {conversation.status === "needs-authoring"
+                  ? tr("comingSoon")
+                  : tr("ready")}
+              </Pill>
+              {conversation.curriculum === "hsk3" ||
+              conversation.id?.includes("hsk3") ? (
+                <Pill tone="blue">HSK 3.0</Pill>
+              ) : (
+                <Pill tone="slate">{tr("standardCurriculum")}</Pill>
+              )}
+              {speedButton}
+            </div>
+            <h2 className="mt-4 text-2xl font-black leading-tight text-slate-950 sm:text-3xl">
+              {title}
+            </h2>
+            {showZhSubtitle ? (
+              <p
+                lang="zh-Hans"
+                className="mt-1 text-base font-semibold leading-7 text-slate-600"
+              >
+                {conversation.title.zh}
+              </p>
+            ) : null}
+            {speakers.length ? (
+              <p className="mt-3 text-sm font-medium text-slate-500">
+                {speakers.join(" · ")}
+              </p>
+            ) : null}
           </div>
-          <h2 className="mt-4 text-2xl font-black leading-tight text-slate-950 sm:text-3xl">
-            {title}
-          </h2>
-          {showZhSubtitle ? (
-            <p
-              lang="zh-Hans"
-              className="mt-1 text-base font-semibold leading-7 text-slate-600"
-            >
-              {conversation.title.zh}
-            </p>
-          ) : null}
-          {speakers.length ? (
-            <p className="mt-3 text-sm font-medium text-slate-500">
-              {speakers.join(" · ")}
-            </p>
-          ) : null}
-        </div>
 
-        <div className="flex shrink-0 items-center gap-3 sm:flex-col sm:items-end">
-          <div className="min-w-24 rounded-xl bg-slate-50 px-3 py-2 text-center">
-            <strong className="block font-mono text-xl font-black text-slate-900">
-              {targetWords.length}
-            </strong>
-            <span className="text-[10px] font-black text-slate-500">
-              {tr("targetWords")}
-            </span>
+          <div className="flex shrink-0 items-center gap-3 sm:flex-col sm:items-end">
+            <div className="min-w-24 rounded-xl bg-slate-50 px-3 py-2 text-center">
+              <strong className="block font-mono text-xl font-black text-slate-900">
+                {targetWords.length}
+              </strong>
+              <span className="text-[10px] font-black text-slate-500">
+                {tr("targetWords")}
+              </span>
+            </div>
+            <CompletionToggle
+              id={conversation.id}
+              label="conversation"
+              type="conversation"
+            />
           </div>
-          <CompletionToggle
-            id={conversation.id}
-            label="conversation"
-            type="conversation"
-          />
-        </div>
-      </header>
+        </header>
+      )}
 
       {conversation.audio ? (
         <div className="flex items-center justify-between gap-4 border-y border-slate-200 py-3">
@@ -178,6 +183,7 @@ export default function ConversationLesson({
               {tr("dialogueTranscript")}
             </h3>
             <div className="flex flex-wrap items-center gap-2">
+              {textOnly ? speedButton : null}
               <button
                 type="button"
                 aria-pressed={showPinyin}
@@ -315,7 +321,7 @@ export default function ConversationLesson({
         </div>
       )}
 
-      {targetWords.length ? (
+      {targetWords.length && !textOnly ? (
         <section className="border-t border-slate-200 pt-5">
           <div className="flex items-baseline justify-between gap-3">
             <h3 className="text-sm font-black text-slate-700">
@@ -353,7 +359,7 @@ export default function ConversationLesson({
         </section>
       ) : null}
 
-      {conversation.textbook ? (
+      {conversation.textbook && !textOnly ? (
         <>
           <GrammarNotes
             notes={conversation.grammarNotes}
