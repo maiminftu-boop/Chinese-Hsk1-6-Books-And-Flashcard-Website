@@ -7,6 +7,7 @@ import { useLanguage } from "@/components/language/language-provider";
 import { Card, Pill, ProgressBar, Surface } from "@/components/ui/card";
 import { getTodayReviewCount } from "@/lib/progress/storage";
 import { usePersistentProgress } from "@/lib/progress/use-progress";
+import { getWordStats, hasWord, wordKey } from "@/lib/progress/words";
 
 export default function DashboardClient({ summaries, levelWords = [] }) {
   const { lang, tr } = useLanguage();
@@ -15,7 +16,11 @@ export default function DashboardClient({ summaries, levelWords = [] }) {
   const wordById = useMemo(() => {
     const map = new Map();
     for (const level of levelWords) {
-      for (const word of level.words || []) map.set(word.id, word);
+      for (const word of level.words || []) {
+        map.set(wordKey(word), word);
+        // Entries saved without a level point to the first match.
+        if (!map.has(word.id)) map.set(word.id, word);
+      }
     }
     return map;
   }, [levelWords]);
@@ -48,10 +53,11 @@ export default function DashboardClient({ summaries, levelWords = [] }) {
     return {
       ...summary,
       easyWords: words.filter(
-        (word) => progress.wordStats[word.id]?.lastQuality === "Easy",
+        (word) =>
+          getWordStats(progress.wordStats, word)?.lastQuality === "Easy",
       ),
-      hardWords: words.filter((word) => hardIds.has(word.id)),
-      learnedWords: words.filter((word) => learnedSet.has(word.id)),
+      hardWords: words.filter((word) => hasWord(hardIds, word)),
+      learnedWords: words.filter((word) => hasWord(learnedSet, word)),
     };
   });
   const weakWords = Object.entries(progress.wordStats)
@@ -338,8 +344,15 @@ export default function DashboardClient({ summaries, levelWords = [] }) {
             {recent.length ? (
               recent.map((item) => (
                 <span key={`${item.wordId}-${item.reviewedAt}`}>
-                  {formatWord(wordById.get(item.wordId), lang) || item.wordId} -{" "}
-                  {qualityLabel(item.quality, tr)}
+                  {formatWord(
+                    wordById.get(
+                      wordKey({ id: item.wordId, level: item.level }),
+                    ),
+                    lang,
+                  ) ||
+                    item.hanzi ||
+                    item.wordId}{" "}
+                  - {qualityLabel(item.quality, tr)}
                 </span>
               ))
             ) : (
@@ -435,7 +448,7 @@ export default function DashboardClient({ summaries, levelWords = [] }) {
               weakWords.map((item) => (
                 <Link
                   key={item.wordId}
-                  href={`/hsk/${item.word?.level || 1}/word/${item.wordId}`}
+                  href={`/hsk/${item.word?.level || 1}/word/${item.word?.id || item.wordId}`}
                   className="block rounded-2xl bg-rose-50 p-4 text-sm font-bold text-rose-950 transition hover:bg-rose-100 hover:shadow-2xs"
                 >
                   <strong>{formatWord(item.word, lang) || item.wordId}</strong>

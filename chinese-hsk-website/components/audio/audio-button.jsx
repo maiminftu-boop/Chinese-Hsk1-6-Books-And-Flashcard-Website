@@ -2,43 +2,24 @@
 
 import { useState } from "react";
 import { useLanguage } from "@/components/language/language-provider";
+import { speakChinese } from "@/lib/audio/speak";
 
 export default function AudioButton({
   src,
   text,
   label = "Play audio",
   playbackRate = 1.0,
+  caption,
 }) {
   const { tr } = useLanguage();
   const [isPlaying, setIsPlaying] = useState(false);
 
-  const speakText = (content) => {
-    if (typeof window === "undefined" || !("speechSynthesis" in window)) {
-      setIsPlaying(false);
-      return;
-    }
-    try {
-      window.speechSynthesis.cancel();
-      const utterance = new SpeechSynthesisUtterance(content);
-      utterance.lang = "zh-CN";
-      utterance.rate = playbackRate <= 0.8 ? 0.75 : 0.88;
-      const voices = window.speechSynthesis.getVoices();
-      const zhVoice = voices.find(
-        (v) =>
-          v.lang === "zh-CN" ||
-          v.lang === "zh" ||
-          v.lang?.startsWith?.("zh-") ||
-          v.lang?.startsWith?.("zh_"),
-      );
-      if (zhVoice) utterance.voice = zhVoice;
-      setIsPlaying(true);
-      utterance.onend = () => setIsPlaying(false);
-      utterance.onerror = () => setIsPlaying(false);
-      window.speechSynthesis.speak(utterance);
-    } catch {
-      setIsPlaying(false);
-    }
-  };
+  const speakText = (content) =>
+    speakChinese(content, {
+      rate: playbackRate,
+      onStart: () => setIsPlaying(true),
+      onEnd: () => setIsPlaying(false),
+    });
 
   const play = (event) => {
     event?.stopPropagation?.();
@@ -96,7 +77,7 @@ export default function AudioButton({
           d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z"
         />
       </svg>
-      <span>{hasAudio ? tr("listen") : tr("audioComingSoon")}</span>
+      <span>{hasAudio ? caption || tr("listen") : tr("audioComingSoon")}</span>
     </button>
   );
 }

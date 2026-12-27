@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { useAuth } from "@/components/auth/auth-provider";
 import {
   defaultProgress,
@@ -9,11 +9,16 @@ import {
   sanitizeProgress,
 } from "@/lib/progress/storage";
 
+const GUEST_KEY = "mandarin-flow-guest-session";
+
 export function usePersistentProgress() {
   const { user, loading: authLoading } = useAuth();
   const [progress, setProgress] = useState(defaultProgress());
   const [syncStatus, setSyncStatus] = useState("loading");
   const [storageKey, setStorageKey] = useState(null);
+  // Nothing is uploaded until the saved copy has been read, so a new device
+  // cannot replace an account's history with an empty one.
+  const remoteLoaded = useRef(false);
 
   useEffect(() => {
     let cancelled = false;
@@ -24,10 +29,9 @@ export function usePersistentProgress() {
 
       if (!user) {
         // Guest mode: local storage only, no remote cloud sync
-        const key = "mandarin-flow-guest-session";
         if (cancelled) return;
-        setStorageKey(key);
-        const local = loadLocalProgress(key);
+        setStorageKey(GUEST_KEY);
+        const local = loadLocalProgress(GUEST_KEY);
         setProgress(local);
         setSyncStatus("guest");
         return;
@@ -35,7 +39,8 @@ export function usePersistentProgress() {
 
       // Logged in user: load from local cache + remote Supabase
       const key = accountProgressKey(user.id);
-      const local = loadLocalProgress(key);
+      remoteLoaded.current = false;
+      const local = takeGuestProgress(key);
       if (cancelled) return;
       setStorageKey(key);
       setProgress(local);
@@ -50,8 +55,10 @@ export function usePersistentProgress() {
           return;
         }
         const data = await response.json();
-        const merged = mergeProgress(local, data.progress);
         if (cancelled) return;
+        // Read again: cards may have been rated while this was loading.
+        const merged = mergeProgress(loadLocalProgress(key), data.progress);
+        remoteLoaded.current = true;
         saveLocalProgress(key, merged);
         setProgress(merged);
         setSyncStatus("synced");
@@ -72,8 +79,7 @@ export function usePersistentProgress() {
   const saveProgress = useCallback(
     (nextProgress) => {
       const activeKey =
-        storageKey ||
-        (user ? accountProgressKey(user.id) : "mandarin-flow-guest-session");
+        storageKey || (user ? accountProgressKey(user.id) : GUEST_KEY);
 
       setProgress((current) => {
         const next =
@@ -85,7 +91,9 @@ export function usePersistentProgress() {
           lastStudiedDate: new Date().toISOString(),
         };
         saveLocalProgress(activeKey, withDate);
-        if (user) {
+        if (user && !remoteLoaded.current) {
+          setSyncStatus("local");
+        } else if (user) {
           setSyncStatus("syncing");
           saveRemoteProgress(user.id, withDate)
             .then((synced) => setSyncStatus(synced ? "synced" : "local"))
@@ -114,6 +122,21 @@ function loadLocalProgress(key) {
     return saved ? sanitizeProgress(JSON.parse(saved)) : defaultProgress();
   } catch {
     return defaultProgress();
+  }
+}
+
+// Cards studied before logging in move into the account.
+function takeGuestProgress(accountKey) {
+  const account = loadLocalProgress(accountKey);
+  try {
+    const saved = window.localStorage.getItem(GUEST_KEY);
+    if (!saved) return account;
+    const merged = mergeProgress(account, JSON.parse(saved));
+    saveLocalProgress(accountKey, merged);
+    window.localStorage.removeItem(GUEST_KEY);
+    return merged;
+  } catch {
+    return account;
   }
 }
 

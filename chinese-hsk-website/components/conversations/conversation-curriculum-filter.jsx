@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { useLanguage } from "@/components/language/language-provider";
 import { Card } from "@/components/ui/card";
 import ConversationLesson from "./conversation-lesson";
@@ -27,6 +27,18 @@ export default function ConversationCurriculumFilter({
   const isVi = lang === "vi";
   const [activeTab, setActiveTab] = useState("all");
   const [selectedId, setSelectedId] = useState(null);
+
+  // Links such as ?lesson=hsk-4-unit-3-conversation-1 open that lesson.
+  useEffect(() => {
+    const id = new URLSearchParams(window.location.search).get("lesson");
+    if (id && conversations.some((conversation) => conversation.id === id)) {
+      setSelectedId(id);
+    }
+  }, [conversations]);
+  const selectLesson = (id) => {
+    setSelectedId(id);
+    window.history.replaceState(null, "", `?lesson=${encodeURIComponent(id)}`);
+  };
 
   const counts = useMemo(() => {
     let standard = 0;
@@ -139,7 +151,7 @@ export default function ConversationCurriculumFilter({
                     key={conversation.id}
                     type="button"
                     aria-current={isSelected ? "page" : undefined}
-                    onClick={() => setSelectedId(conversation.id)}
+                    onClick={() => selectLesson(conversation.id)}
                     className={`group block w-full border-s-2 px-4 py-3 text-start transition duration-200 active:scale-[0.99] ${
                       isSelected
                         ? "border-s-teal-700 bg-teal-50/70"

@@ -99,10 +99,10 @@ export async function getAnalyticsStats() {
     for (const r of progressRecords) {
       for (const review of r.progress?.reviewHistory || []) {
         if (review.quality === "Again" || review.quality === "Hard") {
-          const key = review.wordId || review.hanzi;
+          const key = `${review.level || ""}:${review.wordId || review.hanzi}`;
           const current = hardWordMap.get(key) || {
-            wordId: key,
-            word: review.hanzi || key,
+            wordId: review.wordId || review.hanzi,
+            word: review.hanzi || review.wordId,
             pinyin: review.pinyin || "",
             level: review.level || "",
             count: 0,

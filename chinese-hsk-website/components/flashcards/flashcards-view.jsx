@@ -4,9 +4,17 @@ import Link from "next/link";
 import { useLanguage } from "@/components/language/language-provider";
 import { Card, Pill, SectionHeading, Surface } from "@/components/ui/card";
 import { levelThemes } from "@/lib/data/design";
+import { useFlashcardLabels } from "@/lib/i18n/flashcard-labels";
+import { usePersistentProgress } from "@/lib/progress/use-progress";
+import { isDue } from "@/lib/progress/words";
 
 export default function FlashcardsView({ summaries = [], deckCount = 0 }) {
   const { tr } = useLanguage();
+  const label = useFlashcardLabels();
+  const { progress } = usePersistentProgress();
+  const due = Object.values(progress.wordStats).filter((stats) =>
+    isDue(stats),
+  ).length;
 
   return (
     <div className="space-y-10 pb-8">
@@ -28,6 +36,26 @@ export default function FlashcardsView({ summaries = [], deckCount = 0 }) {
           </p>
         </Card>
       </Surface>
+
+      {due ? (
+        <section
+          data-no-static-translate
+          className="flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-amber-300 bg-amber-50 p-5 sm:p-6"
+        >
+          <div>
+            <h2 className="text-xl font-black text-slate-950">
+              {label("reviewTitle")}
+            </h2>
+            <p className="mt-1 text-slate-700">{label("reviewText")}</p>
+          </div>
+          <Link
+            href="/flashcards/review"
+            className="inline-flex min-h-11 items-center rounded-full bg-slate-900 px-5 text-sm font-black text-white transition hover:bg-slate-950"
+          >
+            {label("reviewStart", { n: due })}
+          </Link>
+        </section>
+      ) : null}
 
       {/* Mixed Flashcard Builder Callout */}
       <div className="rounded-3xl border border-teal-200 bg-gradient-to-r from-teal-50 via-white to-emerald-50/60 p-6 sm:p-8 flex flex-col md:flex-row md:items-center justify-between gap-6 shadow-xs">

@@ -4,28 +4,28 @@ import AudioButton from "@/components/audio/audio-button";
 import { useAuth } from "@/components/auth/auth-provider";
 import { useLanguage } from "@/components/language/language-provider";
 import { usePersistentProgress } from "@/lib/progress/use-progress";
+import { hasWord, toggleWord } from "@/lib/progress/words";
 
 export default function WordStudyPanel({ word }) {
   const { tr } = useLanguage();
   const { requestAuthAction } = useAuth();
   const { progress, saveProgress } = usePersistentProgress();
 
-  const toggle = (key, id) => {
+  const toggle = (key) => {
     requestAuthAction({
       title: tr("saveProgressPromptTitle"),
       description: tr("saveProgressPromptDesc"),
       onContinue: () => {
-        saveProgress((current) => {
-          const set = new Set(current[key] || []);
-          set.has(id) ? set.delete(id) : set.add(id);
-          return { ...current, [key]: [...set] };
-        });
+        saveProgress((current) => ({
+          ...current,
+          [key]: toggleWord(current[key], word),
+        }));
       },
     });
   };
 
-  const learned = progress.learnedWords?.includes(word.id);
-  const favorite = progress.favorites?.includes(word.id);
+  const learned = hasWord(new Set(progress.learnedWords), word);
+  const favorite = hasWord(new Set(progress.favorites), word);
   const exampleText = word.example?.hanzi || word.examples?.[0]?.hanzi || "";
 
   return (
@@ -45,7 +45,7 @@ export default function WordStudyPanel({ word }) {
         ) : null}
         <button
           type="button"
-          onClick={() => toggle("favorites", word.id)}
+          onClick={() => toggle("favorites")}
           className={`inline-flex items-center gap-2 rounded-full border px-4 py-2 text-sm font-black transition ${
             favorite
               ? "border-rose-400 bg-rose-50 text-rose-700"
@@ -83,7 +83,7 @@ export default function WordStudyPanel({ word }) {
         </button>
         <button
           type="button"
-          onClick={() => toggle("learnedWords", word.id)}
+          onClick={() => toggle("learnedWords")}
           className={`inline-flex items-center gap-2 rounded-full border px-4 py-2 text-sm font-black transition ${
             learned
               ? "border-emerald-500 bg-emerald-50 text-emerald-800 ring-1 ring-emerald-300"

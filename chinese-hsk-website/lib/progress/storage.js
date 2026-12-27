@@ -1,3 +1,5 @@
+import { addLevelsToProgress } from "./words.js";
+
 export const progressKey = "mandarin-flow-progress-v1";
 export const progressUserKey = "mandarin-flow-user-id-v1";
 
@@ -15,9 +17,10 @@ export function defaultProgress() {
   };
 }
 
-export function sanitizeProgress(progress = {}) {
+export function sanitizeProgress(input) {
+  const progress = input || {};
   const fallback = defaultProgress();
-  return {
+  return addLevelsToProgress({
     learnedWords: arrayOfStrings(progress.learnedWords),
     favorites: arrayOfStrings(progress.favorites),
     reviewHistory: Array.isArray(progress.reviewHistory)
@@ -40,7 +43,7 @@ export function sanitizeProgress(progress = {}) {
       typeof progress.lastStudiedDate === "string"
         ? progress.lastStudiedDate
         : fallback.lastStudiedDate,
-  };
+  });
 }
 
 export function getTodayReviewCount(reviewHistory = []) {
@@ -64,6 +67,7 @@ export function mergeProgress(localProgress, remoteProgress) {
     ].join("|");
     uniqueReviews.set(key, review);
   }
+  const wordStats = mergeWordStats(local.wordStats, remote.wordStats);
   return sanitizeProgress({
     learnedWords: unionStrings(local.learnedWords, remote.learnedWords),
     favorites: unionStrings(local.favorites, remote.favorites),
@@ -72,24 +76,29 @@ export function mergeProgress(localProgress, remoteProgress) {
       remote.completedConversations,
     ),
     completedUnits: unionStrings(local.completedUnits, remote.completedUnits),
-    hardWords: unionStrings(local.hardWords, remote.hardWords),
+    // A word one device still lists as hard may since have been remembered.
+    hardWords: unionStrings(local.hardWords, remote.hardWords).filter(
+      (key) => !["Good", "Easy"].includes(wordStats[key]?.lastQuality),
+    ),
     reviewHistory: [...uniqueReviews.values()].sort((a, b) =>
       String(a.reviewedAt || "").localeCompare(String(b.reviewedAt || "")),
     ),
-    wordStats: {
-      ...remote.wordStats,
-      ...local.wordStats,
-    },
+    wordStats,
     dailyGoal: remote.dailyGoal || local.dailyGoal || 15,
     lastStudiedDate: latestDate(local.lastStudiedDate, remote.lastStudiedDate),
   });
 }
 
-export function scoreReview(quality) {
-  const days = { Again: 0, Hard: 1, Good: 3, Easy: 7 }[quality] ?? 1;
-  const next = new Date();
-  next.setDate(next.getDate() + days);
-  return next.toISOString();
+function mergeWordStats(local, remote) {
+  const merged = { ...remote };
+  for (const [key, stats] of Object.entries(local)) {
+    const other = merged[key];
+    const isNewer =
+      !other ||
+      String(stats?.lastReviewedAt || "") >= String(other.lastReviewedAt || "");
+    if (isNewer) merged[key] = stats;
+  }
+  return merged;
 }
 
 function arrayOfStrings(value) {

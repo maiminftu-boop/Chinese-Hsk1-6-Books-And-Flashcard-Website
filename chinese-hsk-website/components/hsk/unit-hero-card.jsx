@@ -5,14 +5,17 @@ import { useLanguage } from "@/components/language/language-provider";
 import CompletionToggle from "@/components/progress/completion-toggle";
 import { Card, ProgressBar } from "@/components/ui/card";
 import { usePersistentProgress } from "@/lib/progress/use-progress";
+import { hasWord } from "@/lib/progress/words";
 
 export default function UnitHeroCard({ level, unit }) {
   const { tr } = useLanguage();
   const { progress } = usePersistentProgress();
-  const wordIds = unit?.words?.map((w) => w.id) || [];
+  const words = unit?.words || [];
   const learnedSet = new Set(progress?.learnedWords || []);
-  const learnedCount = wordIds.filter((id) => learnedSet.has(id)).length;
-  const totalCount = wordIds.length || 1;
+  const learnedCount = words.filter((w) =>
+    hasWord(learnedSet, w, level),
+  ).length;
+  const totalCount = words.length || 1;
   const progressPercent = Math.min(
     100,
     Math.round((learnedCount / totalCount) * 100),

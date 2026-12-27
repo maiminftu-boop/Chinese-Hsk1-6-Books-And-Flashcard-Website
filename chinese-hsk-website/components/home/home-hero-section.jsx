@@ -49,7 +49,7 @@ export default function HomeHeroSection({ totalWords = 0, totalUnits = 0 }) {
               </Link>
               {dueReviewCount > 0 ? (
                 <Link
-                  href="/dashboard/words?filter=due"
+                  href="/flashcards/review"
                   className="inline-flex min-h-11 items-center rounded-full border border-teal-200 bg-teal-50 px-5 py-2.5 text-xs font-black text-teal-900 shadow-xs transition hover:-translate-y-0.5 hover:border-teal-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-700 focus-visible:ring-offset-2 sm:px-6 sm:py-3 sm:text-sm"
                 >
                   {tr("reviewDueCards")} ({dueReviewCount})

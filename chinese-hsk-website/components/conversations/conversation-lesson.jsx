@@ -1,10 +1,12 @@
 "use client";
 
+import Link from "next/link";
 import { useMemo, useState } from "react";
 import AudioButton from "@/components/audio/audio-button";
 import { useLanguage } from "@/components/language/language-provider";
 import CompletionToggle from "@/components/progress/completion-toggle";
 import { Card, Pill } from "@/components/ui/card";
+import { useFlashcardLabels } from "@/lib/i18n/flashcard-labels";
 import { GrammarNotes, LessonQuiz } from "./lesson-practice";
 
 function groupDialogueByScene(dialogue) {
@@ -36,6 +38,7 @@ export default function ConversationLesson({
   targetWords: propTargetWords,
 }) {
   const { lang, tr } = useLanguage();
+  const label = useFlashcardLabels();
   const [playbackRate, setPlaybackRate] = useState(1.0);
   const [showPinyin, setShowPinyin] = useState(true);
   const [showTranslation, setShowTranslation] = useState(true);
@@ -329,6 +332,16 @@ export default function ConversationLesson({
               </span>
             ))}
           </div>
+          {dialogue.length ? (
+            <Link
+              href={`/flashcards/hsk/${conversation.hskLevel}/lesson/${
+                conversation.curriculum === "hsk3" ? "" : "standard-"
+              }${conversation.unitId}`}
+              className="mt-4 inline-flex min-h-11 items-center rounded-full bg-teal-700 px-5 text-sm font-black text-white transition hover:bg-teal-800"
+            >
+              {label("flashcardsFor", { n: targetWords.length })}
+            </Link>
+          ) : null}
         </section>
       ) : null}
 

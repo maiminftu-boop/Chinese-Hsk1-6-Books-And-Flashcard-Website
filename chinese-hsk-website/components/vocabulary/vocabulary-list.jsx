@@ -7,6 +7,7 @@ import { useAuth } from "@/components/auth/auth-provider";
 import { useLanguage } from "@/components/language/language-provider";
 import { getLocalizedMeaning } from "@/lib/i18n/dictionaries";
 import { usePersistentProgress } from "@/lib/progress/use-progress";
+import { hasWord, toggleWord } from "@/lib/progress/words";
 
 export default function VocabularyList({ words = [], level }) {
   const { lang, tr } = useLanguage();
@@ -23,16 +24,15 @@ export default function VocabularyList({ words = [], level }) {
     [progress.learnedWords],
   );
 
-  const toggle = (key, id) => {
+  const toggle = (key, word) => {
     requestAuthAction({
       title: tr("saveProgressPromptTitle"),
       description: tr("saveProgressPromptDesc"),
       onContinue: () => {
-        saveProgress((current) => {
-          const set = new Set(current[key] || []);
-          set.has(id) ? set.delete(id) : set.add(id);
-          return { ...current, [key]: [...set] };
-        });
+        saveProgress((current) => ({
+          ...current,
+          [key]: toggleWord(current[key], word, level),
+        }));
       },
     });
   };
@@ -86,8 +86,8 @@ export default function VocabularyList({ words = [], level }) {
           {/* Mobile Card Layout (< sm) */}
           <div className="space-y-3 sm:hidden">
             {filteredWords.map((word) => {
-              const isFav = favoriteSet.has(word.id);
-              const isLearned = learnedSet.has(word.id);
+              const isFav = hasWord(favoriteSet, word, level);
+              const isLearned = hasWord(learnedSet, word, level);
               const localizedMeaning =
                 getLocalizedMeaning(word.meaning, lang) ||
                 (lang === "ar"
@@ -120,7 +120,7 @@ export default function VocabularyList({ words = [], level }) {
                     <div className="flex items-center gap-2 shrink-0">
                       <button
                         type="button"
-                        onClick={() => toggle("favorites", word.id)}
+                        onClick={() => toggle("favorites", word)}
                         className="grid h-10 w-10 place-items-center rounded-full border border-slate-200 text-slate-400 hover:border-rose-300 hover:text-rose-600 transition"
                         title={isFav ? tr("favorited") : tr("addToFavorites")}
                         aria-label={
@@ -177,7 +177,7 @@ export default function VocabularyList({ words = [], level }) {
 
                     <button
                       type="button"
-                      onClick={() => toggle("learnedWords", word.id)}
+                      onClick={() => toggle("learnedWords", word)}
                       className={`rounded-full px-3.5 py-1.5 text-xs font-black transition ${
                         isLearned
                           ? "bg-emerald-100 text-emerald-800"
@@ -206,8 +206,8 @@ export default function VocabularyList({ words = [], level }) {
             </div>
 
             {filteredWords.map((word) => {
-              const isFav = favoriteSet.has(word.id);
-              const isLearned = learnedSet.has(word.id);
+              const isFav = hasWord(favoriteSet, word, level);
+              const isLearned = hasWord(learnedSet, word, level);
               const localizedMeaning =
                 getLocalizedMeaning(word.meaning, lang) ||
                 (lang === "ar"
@@ -244,7 +244,7 @@ export default function VocabularyList({ words = [], level }) {
                   <div className="flex items-center gap-1.5">
                     <button
                       type="button"
-                      onClick={() => toggle("favorites", word.id)}
+                      onClick={() => toggle("favorites", word)}
                       className="rounded-full p-1.5 transition hover:scale-110"
                       title={isFav ? tr("favorited") : tr("addToFavorites")}
                     >
@@ -279,7 +279,7 @@ export default function VocabularyList({ words = [], level }) {
 
                     <button
                       type="button"
-                      onClick={() => toggle("learnedWords", word.id)}
+                      onClick={() => toggle("learnedWords", word)}
                       className={`rounded-full px-2 py-0.5 text-xs font-black transition ${
                         isLearned
                           ? "bg-emerald-100 text-emerald-800"

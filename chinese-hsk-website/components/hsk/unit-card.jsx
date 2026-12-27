@@ -5,14 +5,17 @@ import { Localized } from "@/components/language/language-provider";
 import { Card, Pill, ProgressBar } from "@/components/ui/card";
 import { levelThemes } from "@/lib/data/design";
 import { usePersistentProgress } from "@/lib/progress/use-progress";
+import { hasWord } from "@/lib/progress/words";
 
 export default function UnitCard({ unit, isCustom = false }) {
   const theme = levelThemes[unit.level];
   const { progress } = usePersistentProgress();
-  const wordIds = unit.words?.map((w) => w.id) || [];
+  const words = unit.words || [];
   const learnedSet = new Set(progress?.learnedWords || []);
-  const learnedCount = wordIds.filter((id) => learnedSet.has(id)).length;
-  const totalCount = unit.wordCount || wordIds.length || 1;
+  const learnedCount = words.filter((w) =>
+    hasWord(learnedSet, w, unit.level),
+  ).length;
+  const totalCount = unit.wordCount || words.length || 1;
   const percent = Math.min(100, Math.round((learnedCount / totalCount) * 100));
 
   const unitHref = isCustom

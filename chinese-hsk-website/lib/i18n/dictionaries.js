@@ -594,8 +594,8 @@ export const dictionary = {
     ar: "أنت تدرس حالياً بوضع الضيف",
   },
   guestBannerDesc: {
-    en: "You can freely browse words and practice flashcards. To track daily streaks, save hard/easy words, and backup progress, log in to your account.",
-    zh: "您可以自由浏览单词和练习闪卡。要记录连续打卡天数、保存难易词汇并备份学习进度，请登录您的账户。",
+    en: "Your flashcard progress is saved on this device only. Log in to track daily streaks and use the same progress on every device.",
+    zh: "您的闪卡进度只保存在这台设备上。登录后可以记录连续打卡天数，并在所有设备上同步进度。",
     ar: "يمكنك تصفح الكلمات وممارسة البطاقات بحرية. لتسجيل أيام الدراسة المتتالية، وحفظ الكلمات الصعبة والسهلة ومزامنة تقدمك، سجّل الدخول إلى حسابك.",
   },
   guestStreakNotice: {

@@ -4,6 +4,7 @@ import PasswordChangeForm from "@/components/auth/password-change-form";
 import { useLanguage } from "@/components/language/language-provider";
 import { Card, Pill, ProgressBar, Surface } from "@/components/ui/card";
 import { defaultProgress, sanitizeProgress } from "@/lib/progress/storage";
+import { hasWord } from "@/lib/progress/words";
 
 export default function AccountProfile({
   user,
@@ -13,12 +14,15 @@ export default function AccountProfile({
 }) {
   const { lang, tr } = useLanguage();
   const progress = sanitizeProgress(savedProgress || defaultProgress());
-  const courseWordIds = new Set(levels.flatMap((level) => level.wordIds));
-  const learnedWordIds = new Set(
-    progress.learnedWords.filter((wordId) => courseWordIds.has(wordId)),
-  );
+  const learnedSet = new Set(progress.learnedWords);
+  const countLearned = (level) =>
+    level.wordIds.filter((id) => hasWord(learnedSet, { id }, level.level))
+      .length;
   const totalWords = levels.reduce((sum, level) => sum + level.wordCount, 0);
-  const learnedCount = learnedWordIds.size;
+  const learnedCount = levels.reduce(
+    (sum, level) => sum + countLearned(level),
+    0,
+  );
   const percent = totalWords
     ? Math.round((learnedCount / totalWords) * 100)
     : 0;
@@ -103,10 +107,7 @@ export default function AccountProfile({
           </div>
           <div className="mt-8 space-y-4">
             {levels.map((level) => {
-              const learnedInLevel = progress.learnedWords.filter(
-                (wordId) =>
-                  learnedWordIds.has(wordId) && level.wordIds.includes(wordId),
-              ).length;
+              const learnedInLevel = countLearned(level);
               const levelPercent = level.wordCount
                 ? Math.round((learnedInLevel / level.wordCount) * 100)
                 : 0;

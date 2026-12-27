@@ -37,7 +37,7 @@ madeBy:"Thực hiện bởi",feedbackAndSuggestions:"Góp ý và đề xuất",c
 databaseStatus:"Trạng thái cơ sở dữ liệu",databaseStatusHelp:"Kiểm tra ứng dụng có kết nối được cơ sở dữ liệu tiến độ không.",checkDatabase:"Kiểm tra",checkMongoDb:"Kiểm tra",checkingDatabase:"Đang kiểm tra...",databaseOnline:"Đã kết nối",databaseUnreachable:"Hiện chưa kết nối được cơ sở dữ liệu.",
 brandSubtitle:"Hội thoại HSK 3.0",account:"Tài khoản",logOut:"Đăng xuất",guestMode:"Chế độ khách",
 guestBannerTitle:"Bạn đang học ở chế độ khách",
-guestBannerDesc:"Bạn có thể xem từ và luyện thẻ thoải mái. Đăng nhập để theo dõi chuỗi ngày, lưu từ khó/dễ và sao lưu tiến độ.",
+guestBannerDesc:"Tiến độ học thẻ chỉ đang lưu trên máy này. Đăng nhập để theo dõi chuỗi ngày và dùng chung tiến độ trên mọi thiết bị.",
 guestStreakNotice:"Chuỗi ngày học chỉ được ghi cho tài khoản đã đăng nhập.",logInToTrackStreak:"Đăng nhập để bắt đầu chuỗi",
 saveProgressPromptTitle:"Lưu tiến độ học?",
 saveProgressPromptDesc:"Đăng nhập hoặc tạo tài khoản miễn phí để ghi chuỗi ngày, lưu từ khó/dễ và đồng bộ giữa các thiết bị. Bạn cũng có thể bỏ qua và học tiếp với tư cách khách.",

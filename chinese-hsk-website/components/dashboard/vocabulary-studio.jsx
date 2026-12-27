@@ -10,7 +10,9 @@ import FlashcardDeck from "@/components/flashcards/flashcard-deck";
 import { useLanguage } from "@/components/language/language-provider";
 import { Card, Pill, Surface } from "@/components/ui/card";
 import { getLocalizedMeaning } from "@/lib/i18n/dictionaries";
+import { withExamples } from "@/lib/data/load-cards";
 import { usePersistentProgress } from "@/lib/progress/use-progress";
+import { getWordStats, hasWord, isDue, toggleWord, wordKey } from "@/lib/progress/words";
 
 export default function VocabularyStudio({ allWords = [] }) {
   const { lang, tr } = useLanguage();
@@ -121,23 +123,20 @@ export default function VocabularyStudio({ allWords = [] }) {
     const now = Date.now();
 
     for (const word of allWords) {
-      const stats = wordStats[word.id] || {};
-      const isFav = favoriteSet.has(word.id);
+      const stats = getWordStats(wordStats, word) || {};
+      const isFav = hasWord(favoriteSet, word);
       const isHard =
-        hardSet.has(word.id) ||
+        hasWord(hardSet, word) ||
         stats.lastQuality === "Hard" ||
         stats.lastQuality === "Again";
       const isMid = stats.lastQuality === "Good";
       const isEasy = stats.lastQuality === "Easy";
-      const isDue =
-        stats.nextReviewAt && new Date(stats.nextReviewAt).getTime() <= now;
-
-      map.set(word.id, {
+      map.set(wordKey(word), {
         isHard,
         isFav,
         isMid,
         isEasy,
-        isDue,
+        isDue: isDue(stats, now),
         stats,
       });
     }
@@ -152,7 +151,7 @@ export default function VocabularyStudio({ allWords = [] }) {
       easy = 0,
       due = 0;
     for (const word of allWords) {
-      const cat = wordCategoryMap.get(word.id);
+      const cat = wordCategoryMap.get(wordKey(word));
       if (!cat) continue;
       if (cat.isHard) hard++;
       if (cat.isFav) fav++;
@@ -173,7 +172,7 @@ export default function VocabularyStudio({ allWords = [] }) {
       if (!mixerLevels.includes(word.level)) return false;
       if (selectedKeys.length === 0) return false;
 
-      const cat = wordCategoryMap.get(word.id);
+      const cat = wordCategoryMap.get(wordKey(word));
       if (!cat) return false;
 
       if (mixerDifficulties.hard && cat.isHard) return true;
@@ -195,7 +194,7 @@ export default function VocabularyStudio({ allWords = [] }) {
       if (catalogLevel !== 0 && word.level !== catalogLevel) return false;
 
       // Category tab filter
-      const cat = wordCategoryMap.get(word.id);
+      const cat = wordCategoryMap.get(wordKey(word));
       if (catalogTab === "hard" && !cat?.isHard) return false;
       if (catalogTab === "fav" && !cat?.isFav) return false;
       if (catalogTab === "mid" && !cat?.isMid) return false;
@@ -231,7 +230,7 @@ export default function VocabularyStudio({ allWords = [] }) {
   };
 
   // Launch Session from Mixer
-  const handleStartMixerSession = () => {
+  const handleStartMixerSession = async () => {
     let deck = [...mixerMatchingWords];
     if (mixerShuffle) {
       deck.sort(() => Math.random() - 0.5);
@@ -239,17 +238,17 @@ export default function VocabularyStudio({ allWords = [] }) {
     if (mixerLimit > 0 && deck.length > mixerLimit) {
       deck = deck.slice(0, mixerLimit);
     }
-    setActiveDeck(deck);
+    setActiveDeck(await withExamples(deck));
     setViewMode("practice");
   };
 
   // Launch Session from individual checkmarks
-  const handleStartCustomSelected = () => {
-    const selectedWords = allWords.filter((w) => selectedWordIds.has(w.id));
+  const handleStartCustomSelected = async () => {
+    const selectedWords = allWords.filter((w) => selectedWordIds.has(wordKey(w)));
     if (mixerShuffle) {
       selectedWords.sort(() => Math.random() - 0.5);
     }
-    setActiveDeck(selectedWords);
+    setActiveDeck(await withExamples(selectedWords));
     setViewMode("practice");
   };
 
@@ -261,16 +260,15 @@ export default function VocabularyStudio({ allWords = [] }) {
     });
   };
 
-  const toggleFavorite = (wordId) => {
+  const toggleFavorite = (word) => {
     requestAuthAction({
       title: tr("saveProgressPromptTitle"),
       description: tr("saveProgressPromptDesc"),
       onContinue: () => {
-        saveProgress((current) => {
-          const set = new Set(current.favorites || []);
-          set.has(wordId) ? set.delete(wordId) : set.add(wordId);
-          return { ...current, favorites: [...set] };
-        });
+        saveProgress((current) => ({
+          ...current,
+          favorites: toggleWord(current.favorites, word),
+        }));
       },
     });
   };
@@ -529,8 +527,8 @@ export default function VocabularyStudio({ allWords = [] }) {
             ) : (
               <div className="divide-y divide-slate-100">
                 {catalogFilteredWords.slice(0, 150).map((word) => {
-                  const cat = wordCategoryMap.get(word.id) || {};
-                  const isChecked = selectedWordIds.has(word.id);
+                  const cat = wordCategoryMap.get(wordKey(word)) || {};
+                  const isChecked = selectedWordIds.has(wordKey(word));
                   const isFav = cat.isFav;
                   const localizedMeaning =
                     getLocalizedMeaning(word.meaning, lang) ||
@@ -539,7 +537,7 @@ export default function VocabularyStudio({ allWords = [] }) {
 
                   return (
                     <div
-                      key={word.id}
+                      key={wordKey(word)}
                       className="py-3 sm:py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 hover:bg-slate-50/70 rounded-xl px-2 transition"
                     >
                       <div className="flex items-center gap-3 min-w-0">
@@ -547,7 +545,7 @@ export default function VocabularyStudio({ allWords = [] }) {
                         <input
                           type="checkbox"
                           checked={isChecked}
-                          onChange={() => toggleWordSelection(word.id)}
+                          onChange={() => toggleWordSelection(wordKey(word))}
                           title="Select word for custom deck"
                           className="h-4 w-4 rounded accent-teal-600 shrink-0 cursor-pointer"
                         />
@@ -604,7 +602,7 @@ export default function VocabularyStudio({ allWords = [] }) {
                         {/* Favorite button */}
                         <button
                           type="button"
-                          onClick={() => toggleFavorite(word.id)}
+                          onClick={() => toggleFavorite(word)}
                           className={`text-base p-1 hover:scale-110 transition ${
                             isFav
                               ? "text-amber-500"

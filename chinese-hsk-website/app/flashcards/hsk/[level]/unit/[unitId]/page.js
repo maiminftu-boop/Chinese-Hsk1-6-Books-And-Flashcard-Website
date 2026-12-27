@@ -1,6 +1,7 @@
 import Link from "next/link";
 import FlashcardDeck from "@/components/flashcards/flashcard-deck";
-import { Card, Pill, Surface } from "@/components/ui/card";
+import { Pill, Surface } from "@/components/ui/card";
+import { getCards } from "@/lib/admin/course-lessons";
 import { getManagedUnit } from "@/lib/admin/course-words";
 import { levelThemes } from "@/lib/data/design";
 import { getUnitsForLevel } from "@/lib/data/hsk";
@@ -68,7 +69,7 @@ export default async function UnitFlashcardsPage({ params }) {
               href={`/flashcards/hsk/${level}`}
               className="rounded-full border border-slate-200 bg-white px-3.5 py-1.5 text-xs font-black text-slate-600 hover:border-slate-300 hover:text-slate-900"
             >
-              All HSK {level} Cards →
+              All HSK {level} decks →
             </Link>
           </div>
         </div>
@@ -76,9 +77,7 @@ export default async function UnitFlashcardsPage({ params }) {
 
       {/* Focused Flashcard Deck Container */}
       <div className="mx-auto max-w-4xl">
-        <Card className="p-4 sm:p-8 shadow-sm">
-          <FlashcardDeck words={unit.words} />
-        </Card>
+        <FlashcardDeck words={await getCards(level, unit.words)} />
       </div>
     </div>
   );
