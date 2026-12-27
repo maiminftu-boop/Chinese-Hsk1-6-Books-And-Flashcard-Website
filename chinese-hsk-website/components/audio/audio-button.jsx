@@ -4,6 +4,17 @@ import { useState } from "react";
 import { useLanguage } from "@/components/language/language-provider";
 import { speak } from "@/lib/audio/speak";
 
+const NO_VOICE = {
+  zh: [
+    "This device has no Chinese voice.",
+    "Máy này chưa có giọng đọc tiếng Trung.",
+  ],
+  fr: [
+    "This device has no French voice.",
+    "Máy này chưa có giọng đọc tiếng Pháp.",
+  ],
+};
+
 export default function AudioButton({
   src,
   text,
@@ -12,15 +23,19 @@ export default function AudioButton({
   caption,
   language = "zh",
 }) {
-  const { tr } = useLanguage();
+  const { tr, lang } = useLanguage();
   const [isPlaying, setIsPlaying] = useState(false);
+  const [failed, setFailed] = useState(false);
 
-  const speakText = (content) =>
+  const speakText = (content) => {
+    setFailed(false);
     speak(content, language, {
       rate: playbackRate,
       onStart: () => setIsPlaying(true),
       onEnd: () => setIsPlaying(false),
+      onFail: () => setFailed(true),
     });
+  };
 
   const play = (event) => {
     event?.stopPropagation?.();
@@ -52,7 +67,7 @@ export default function AudioButton({
   const hasAudio = Boolean(src || text);
   const audioLabel = label === "Play audio" ? tr("playAudio") : label;
 
-  return (
+  const button = (
     <button
       type="button"
       onClick={play}
@@ -80,5 +95,17 @@ export default function AudioButton({
       </svg>
       <span>{hasAudio ? caption || tr("listen") : tr("audioComingSoon")}</span>
     </button>
+  );
+  if (!failed) return button;
+  return (
+    <span className="inline-flex max-w-48 flex-col items-end gap-1">
+      {button}
+      <span
+        role="alert"
+        className="text-end text-xs font-semibold text-red-800"
+      >
+        {NO_VOICE[language][lang === "vi" ? 1 : 0]}
+      </span>
+    </span>
   );
 }
